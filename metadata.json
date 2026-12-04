@@ -1,0 +1,6 @@
+{
+  "name": "Maudsley Prescribing",
+  "description": "Offline psychiatric prescribing reference based on The Maudsley Prescribing Guidelines in Psychiatry (15th Edition), with full-book protocols, medication database, dosing, monitoring, and fast synonym search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

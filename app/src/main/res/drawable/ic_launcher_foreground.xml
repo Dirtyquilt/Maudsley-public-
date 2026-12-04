@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clinical Handbook Shield Silhouette inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,27h34c4.4,0 8,3.6 8,8v38c0,4.4 -3.6,8 -8,8H34c-2.2,0 -4,-1.8 -4,-4V31c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Spine Accent Bar -->
+    <path
+        android:fillColor="#B2E4EE"
+        android:pathData="M30,31c0,-2.2 1.8,-4 4,-4h4v54h-4c-2.2,0 -4,-1.8 -4,-4V31z" />
+    <!-- Bold Medical Cross -->
+    <path
+        android:fillColor="#0E5A6D"
+        android:pathData="M53,40h8v10h10v8H61v10h-8V58H43v-8h10V40z" />
+</vector>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Maudsley Prescribing</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_conditions">Conditions</string>
+    <string name="nav_medications">Medications</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_more">More</string>
+    <string name="search_placeholder">Search disorders, drugs, TRD, EPS, QTc…</string>
+    <string name="clinical_disclaimer">Clinical decision-support reference derived from The Maudsley Prescribing Guidelines in Psychiatry, 15th Edition (2025). Always verify against local formulary, BNF/SPC, and patient-specific clinical factors.</string>
+</resources>
