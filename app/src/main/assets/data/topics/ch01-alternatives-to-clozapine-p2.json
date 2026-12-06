@@ -1,0 +1,258 @@
+{
+  "id": "ch01-alternatives-to-clozapine-p2",
+  "title": "Alternatives to Clozapine (Part 2 of 2): Adjunctive Agents (Table 1.53), Physical/Psychological Therapies & Evidence Hierarchy (Table 1.54)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "carbamazepine",
+    "clozapine",
+    "lamotrigine",
+    "memantine",
+    "mirtazapine",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "topiramate",
+    "valproate",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 1.54 polypharmacy example (amisulpride + olanzapine or quetiapine + amisulpride; Weak + evidence)",
+    "aripiprazole": "Table 1.54 monotherapy (15–30 mg/day) and polypharmacy (aripiprazole + olanzapine) example (Weak + evidence)",
+    "carbamazepine": "Table 1.54 adjunctive anticonvulsant example (Weak +; data difficult to interpret)",
+    "clozapine": "Table 1.54 best-evidenced physical treatment is ECT AS AN ADJUNCT TO CLOZAPINE (Modest ++); memantine (1 small RCT) and minocycline (1 RCT) also studied as clozapine adjuncts, whereas large NAC RCT failed on clozapine",
+    "lamotrigine": "Up to 400 mg/day added to olanzapine/risperidone (Table 1.53–1.54): contradictory/unconvincing reports, reasonable theoretical basis, usually well tolerated (Weak +)",
+    "memantine": "20 mg/day NMDA antagonist (Table 1.53–1.54): larger RCT (n = 138) negative; smaller RCT (n = 21) improved positive/negative symptoms added to clozapine; improved negative symptoms added to risperidone (Very weak ±)",
+    "mirtazapine": "30 mg/day (+ antipsychotic, Table 1.53–1.54): 2 RCTs (1 positive, 1 negative), mainly positive symptoms; adjunctive antidepressants overall Weak +",
+    "olanzapine": "Combined with glycine 0.8 g/kg/day (small crossover trial improved negative symptoms), D-serine 30 mg/kg/day (1 positive RCT), or lamotrigine (unconvincing); high-dose olanzapine outperformed D-serine monotherapy for positive symptoms",
+    "quetiapine": "Table 1.54 polypharmacy example (quetiapine + amisulpride; Weak +)",
+    "risperidone": "Base antipsychotic in several adjunct RCTs: + propentofylline 900 mg/day (positive symptoms), + riluzole 100 mg/day (negative symptoms), + ritanserin 12 mg/day (small negative symptom effect), + memantine (negative symptoms)",
+    "topiramate": "300 mg/day (+ antipsychotic, Table 1.53–1.54): small effect in 1 RCT, induces weight loss, BUT cognitive adverse effects likely and TERATOGENIC (Weak +)",
+    "valproate": "Table 1.53–1.54: doubtful effect in TRS overall, but may be useful when there is a clear affective component (Weak +)",
+    "vortioxetine": "Table 1.54 adjunctive antidepressant example (Weak +; small case series combined with lurasidone)"
+  },
+  "synonyms": [
+    "Table 1.54",
+    "clozapine alternatives summary",
+    "minocycline ondansetron TRS",
+    "estradiol raloxifene TRS",
+    "ECT rTMS DBS TRS",
+    "allopurinol NAC glycine D-serine TRS"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Alternatives to clozapine (Part 2 of 2: Adjuncts, Table 1.54 & References)",
+    "book_pages": "230-233",
+    "pdf_pages": "254-257",
+    "tables_figures": [
+      "Table 1.53 Alternatives to clozapine — Non-Antipsychotic Adjuncts & Physical/Psychological Treatments (pp.226-229)",
+      "Table 1.54 Summary of alternatives to clozapine in refractory schizophrenia (pp.229-230)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Recognise Limited Evidence Across All Non-Clozapine Adjuncts (Table 1.54): Best Physical Evidence Is ECT (Modest ++); Among Unconventional Drugs, Minocycline & Ondansetron Have Low Toxicity; Always Consider Non-Drug Therapy (CBT)",
+      "drug_id": "",
+      "dose": "Evidence hierarchy (Table 1.54): Physical treatments/ECT = Modest (++) | Monotherapy, polypharmacy, adjunctive antidepressants & anticonvulsants = Weak (+) | Anti-inflammatories, NMDA modulators & CBT = Very weak (±)",
+      "evidence": "Maudsley 15e (pp.226–233, Tables 1.53–1.54 & Refs 1–105): Most adjunctive treatments are experimental with small trials and short follow-up; consult primary literature and ensure informed off-label consent."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "UNCONVENTIONAL LOW-TOXICITY & ANTI-INFLAMMATORY ADJUNCTS (pp.226–230, Tables 1.53–1.54 — Very weak ±): Maudsley specifically highlights MINOCYCLINE and ONDANSETRON among unconventional agents for their LOW TOXICITY and GOOD TOLERABILITY: (1) MINOCYCLINE 200 mg/day (+ antipsychotic) -> anti-inflammatory/neuroprotective; 1 open study (n = 22), 1 RCT (n = 54) for negative/cognitive symptoms, 1 clozapine-augmentation RCT (n = 52), and early-psychosis RCT; (2) ONDANSETRON 8 mg/day (+ antipsychotic) -> systematic review of RCTs showed improvements in negative symptoms and general psychopathology (cognition inconclusive); (3) N-ACETYLCYSTEINE (NAC) 2 g/day -> 1 RCT small benefits in negative symptoms/akathisia, 1 RCT benefit in chronic schizophrenia, 600 mg/day case report, BUT a large RCT added to clozapine was NEGATIVE; (4) ALLOPURINOL 300–600 mg/day -> increases adenosinergic transmission (3 positive RCTs); (5) FAMOTIDINE 100 mg BD -> 1 short 4-week RCT improved PANSS/CGI; (6) GINKGO BILOBA (Chinese systematic review), PROPENTOFYLLINE 900 mg/day (+ risperidone), URSODEOXYCHOLIC ACID (single case report), and YOKUKANSAN (Japanese herbal medicine; modest RCT benefit) have very limited data.",
+      "drug": "Where an unconventional low-toxicity adjunct is tried off-label, minocycline 200 mg/day or ondansetron 8 mg/day have the best tolerability profile",
+      "drug_id": "",
+      "dose": "Minocycline 200 mg/day | Ondansetron 8 mg/day | Allopurinol 300–600 mg/day | NAC 2 g/day (all off-label; obtain informed consent)",
+      "duration": "Time-limited trial with objective symptom tracking; stop if ineffective",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HORMONAL, GLUTAMATERGIC/NMDA, ANTIDEPRESSANT & ANTICONVULSANT ADJUNCTS (pp.227–230, Tables 1.53–1.54): (1) OESTROGENS / SERMs (WOMEN ONLY — NO EVIDENCE IN MEN) -> TRANSDERMAL ESTRADIOL 100–200 mcg/day (+ antipsychotic) has psychoprotective/antipsychotic effects in women of childbearing age (especially positive symptoms at higher doses), BUT is contraindicated in post-menopausal women, VTE, stroke, breast cancer, and migraine with aura, AND unopposed estradiol increases endometrial hyperplasia/malignancy risk (CONSULT ENDOCRINOLOGIST); RALOXIFENE 60–120 mg/day (SERM) avoids long-term oestrogen malignancy risks (1 positive RCT in refractory psychosis in women; conflicting non-TRS trials; may cause sexual dysfunction/weight gain). (2) NMDA / GLUTAMATE MODULATORS (Very weak ±; often hard to obtain) -> GLYCINE 0.8 g/kg/day (+ olanzapine), D-SERINE 30 mg/kg/day (+ olanzapine; monotherapy up to 3 g inferior to high-dose olanzapine for positive symptoms), D-ALANINE 100 mg/kg/day, SARCOSINE 2 g/day (2 RCTs; benefit may be in non-TRS), MEMANTINE 20 mg/day (larger RCT n = 138 negative; small clozapine RCT positive), RILUZOLE 100 mg/day (+ risperidone; negative symptoms), RITANSERIN 12 mg/day (+ risperidone). (3) ADJUNCTIVE ANTIDEPRESSANTS (Weak +) -> MIRTAZAPINE 30 mg/day (1 positive, 1 negative RCT; mainly positive symptoms), VORTIOXETINE, SSRIs (small negative/cognitive benefits). (4) ADJUNCTIVE ANTICONVULSANTS (Weak +; hard to interpret) -> LAMOTRIGINE up to 400 mg/day (well tolerated but contradictory), TOPIRAMATE 300 mg/day (small RCT effect + weight loss, BUT cognitive impairment & TERATOGENIC), VALPROATE (doubtful overall; consider if clear affective component), CARBAMAZEPINE.",
+      "drug": "Restrict estradiol/raloxifene to appropriate female patients (with endocrinology input for unopposed estradiol); weigh topiramate cognitive/teratogenic risks and valproate affective indications",
+      "drug_id": "mirtazapine",
+      "dose": "Mirtazapine 30 mg/day | Lamotrigine up to 400 mg/day | Topiramate 300 mg/day | Raloxifene 60–120 mg/day | Estradiol 100–200 mcg/day transdermal (check contraindications)",
+      "duration": "Individualised off-label trial with clear stop criteria",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "PHYSICAL TREATMENTS (MODEST ++ — HIGHEST RANKED IN TABLE 1.54) & PSYCHOLOGICAL THERAPIES (pp.227–230, Tables 1.53–1.54): (1) ECT -> Ranked MODEST (++) in Table 1.54 (strongest evidence is ECT AS AN ADJUNCT TO CLOZAPINE); open/retrospective studies suggest moderate short- and long-term benefit in TRS, although a 2024 sham-controlled RCT in clozapine-resistant schizophrenia was NEGATIVE. (2) OTHER NEUROMODULATION (largely experimental) -> rTMS (conflicting results), tDCS, and DEEP BRAIN STIMULATION (DBS targeting nucleus accumbens & subgenual ACC benefited 4 of 7 TRS patients in a pilot crossover trial). (3) CBT -> Evidence in TRS is Very weak (±) with small/conflicting effects, BUT non-drug therapies should ALWAYS be considered alongside pharmacotherapy.",
+      "drug": "Consider ECT (especially as clozapine adjunct or last-line TRS option) and always offer CBT alongside optimised pharmacotherapy",
+      "drug_id": "clozapine",
+      "dose": "ECT per local/NICE protocols; rTMS/tDCS/DBS remain experimental",
+      "duration": "Acute course ± maintenance ECT where responsive",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Woman of childbearing age with TRS requires a non-clozapine adjunct",
+      "action": "Avoid teratogenic topiramate and valproate; if considering transdermal estradiol (100–200 mcg/day), exclude VTE/stroke/breast cancer/migraine with aura and consult an endocrinologist regarding endometrial protection (or consider raloxifene 60–120 mg/day in post-menopausal/appropriate women)."
+    },
+    {
+      "condition": "Patient with clozapine-resistant or clozapine-ineligible severe TRS has failed pharmacological options",
+      "action": "Consider a course of ECT (highest Table 1.54 strength of evidence: Modest ++, especially with clozapine, while noting the negative 2024 sham-controlled trial) and ensure psychological support (CBT) is offered."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.54 Summary of Alternatives to Clozapine in Refractory Schizophrenia (pp.229–230)",
+      "headers": [
+        "Treatment Category",
+        "Examples",
+        "Clinical Comments",
+        "Strength of Evidence"
+      ],
+      "rows": [
+        [
+          "Physical treatments",
+          "ECT, rTMS, tDCS, DBS",
+          "Best evidence for ECT as adjunct to clozapine. Others still largely experimental.",
+          "Modest ++"
+        ],
+        [
+          "Monotherapy using non-clozapine antipsychotics (standard or high doses)",
+          "Aripiprazole 15–30 mg/day; Olanzapine 25–60 mg/day",
+          "Efficacy controversial for any non-clozapine antipsychotic in TRS; high-dose olanzapine shows some efficacy at risk of gross metabolic adverse effects.",
+          "Weak +"
+        ],
+        [
+          "Non-clozapine antipsychotic polypharmacy",
+          "Amisulpride + olanzapine, quetiapine + amisulpride, aripiprazole + olanzapine, etc.",
+          "Common in practice; controlled evidence limited, though open/real-world data suggest some effectiveness; adverse effect burden increases.",
+          "Weak +"
+        ],
+        [
+          "Adjunctive antidepressants",
+          "Mirtazapine, vortioxetine, SSRIs",
+          "Limited data suggest small benefits in negative and cognitive symptoms.",
+          "Weak +"
+        ],
+        [
+          "Adjunctive anticonvulsants",
+          "Lamotrigine, topiramate, sodium valproate, carbamazepine",
+          "Data difficult to interpret (valproate if affective component; topiramate cognitive/teratogenic risks).",
+          "Weak +"
+        ],
+        [
+          "Anti-inflammatory agents as adjuncts",
+          "N-acetylcysteine, NSAIDs, minocycline, oestrogens, aspirin, omega-3 fatty acids",
+          "Heterogeneous group with anti-inflammatory properties; possible negative/cognitive benefits in small trials.",
+          "Very weak ±"
+        ],
+        [
+          "NMDA receptor modulators as adjuncts",
+          "Memantine, glycine, D-serine, sarcosine",
+          "Rarely used in clinical practice (often hard to obtain); possible benefit in negative symptoms.",
+          "Very weak ±"
+        ],
+        [
+          "Psychological therapies",
+          "CBT",
+          "Conflicting findings, effects small — but non-drug therapies should always be considered.",
+          "Very weak ±"
+        ]
+      ]
+    },
+    {
+      "title": "Table 1.53 Key Non-Antipsychotic Adjuncts & Physical/Psychological Options (pp.226–229)",
+      "headers": [
+        "Agent / Modality & Dose",
+        "Mechanism / Class",
+        "Evidence Summary & Key Cautions"
+      ],
+      "rows": [
+        [
+          "Allopurinol 300–600 mg/day",
+          "Increases adenosinergic transmission",
+          "Three positive RCTs as antipsychotic adjunct."
+        ],
+        [
+          "Estradiol 100–200 mcg/day transdermal",
+          "Oestrogen (women of childbearing age)",
+          "Positive symptom benefit at higher doses; contraindicated in post-menopause, VTE, stroke, breast cancer, migraine with aura; unopposed use causes endometrial hyperplasia/cancer (consult endocrinologist); no evidence in men."
+        ],
+        [
+          "Raloxifene 60–120 mg/day",
+          "SERM (women)",
+          "Avoids long-term estradiol risks; 1 positive refractory RCT in women (conflicting non-TRS data); sexual dysfunction/weight gain; no evidence in men."
+        ],
+        [
+          "Minocycline 200 mg/day",
+          "Anti-inflammatory / neuroprotective",
+          "Low toxicity/good tolerability; positive open study, negative/cognitive RCT (n = 54), and clozapine-augmentation RCT (n = 52)."
+        ],
+        [
+          "Ondansetron 8 mg/day",
+          "5-HT3 antagonist",
+          "Low toxicity/good tolerability; RCT systematic review improved negative symptoms & general psychopathology (cognition inconclusive)."
+        ],
+        [
+          "N-acetylcysteine (NAC) 2 g/day",
+          "Antioxidant / glutamatergic",
+          "Small negative/akathisia & chronic schizophrenia RCT benefits; large RCT added to clozapine was NEGATIVE."
+        ],
+        [
+          "Memantine 20 mg/day | Glycine 0.8 g/kg | D-serine 30 mg/kg | D-alanine 100 mg/kg | Sarcosine 2 g/day",
+          "NMDA / glycine modulators",
+          "Larger memantine RCT (n = 138) negative; small clozapine/risperidone & single-RCT positive results for D-alanine/D-serine/glycine/sarcosine; compounds often difficult to obtain."
+        ],
+        [
+          "Mirtazapine 30 mg/day | Lamotrigine ≤400 mg/day | Topiramate 300 mg/day | Valproate",
+          "Antidepressant / anticonvulsants",
+          "Mirtazapine: 1 positive, 1 negative RCT (positive symptoms); Lamotrigine: contradictory/well tolerated; Topiramate: 1 small RCT + weight loss, cognitive AE & teratogenic; Valproate: only if clear affective component."
+        ],
+        [
+          "ECT | rTMS | DBS | CBT",
+          "Physical & psychological",
+          "ECT: Modest ++ (best with clozapine; 2024 sham RCT negative); DBS: 4/7 responded in pilot; rTMS: conflicting; CBT: small/conflicting but always consider."
+        ],
+        [
+          "Famotidine 100 mg BD | Ginkgo biloba | Propentofylline 900 mg | Riluzole 100 mg | Ritanserin 12 mg | UDCA | Yokukansan",
+          "Miscellaneous experimental",
+          "Single small RCTs, regional reviews, or case reports only; consult primary literature."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Standardised psychiatric outcome rating + agent-specific safety checks (e.g. gynaecological/VTE screening for estradiol, cognitive/pregnancy checks for topiramate)",
+      "when": "Before starting any off-label adjunct and at 6–12 weeks to evaluate true clinical benefit",
+      "action_threshold": "Lack of clear clinical improvement -> stop experimental adjunct promptly to avoid cumulative polypharmacy toxicity."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Topiramate and valproate are TERATOGENIC — avoid in women of childbearing potential without strict contraception/pregnancy prevention protocols.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Transdermal estradiol is contraindicated in history of VTE or stroke.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "UNOPPOSED ESTRADIOL CANCER & VTE RISK: Never prescribe transdermal estradiol to post-menopausal women or patients with VTE, stroke, breast cancer, or migraine with aura; unopposed estradiol increases endometrial hyperplasia/malignancy risk (consult an endocrinologist).",
+    "OFF-LABEL & EXPERIMENTAL STATUS: Many Table 1.53 adjuncts have very weak evidence and some (glycine, D-serine, sarcosine) are hard to source — consult primary studies and secure informed patient consent.",
+    "TOPIRAMATE COGNITIVE & TERATOGENIC TOXICITY: Topiramate (300 mg/day) causes likely cognitive adverse effects and is teratogenic."
+  ],
+  "notes": [
+    "Book pages 230–233 contain the second half of Table 1.54 and the complete 105-reference bibliography for 'Alternatives to clozapine'; this Part 2 protocol pairs all Table 1.53 non-antipsychotic/physical adjuncts with the full Table 1.54 evidence hierarchy.",
+    "Minocycline and ondansetron are highlighted by Maudsley as unconventional adjuncts with low toxicity and good tolerability."
+  ],
+  "verify_flags": [
+    "TYPO IN TABLE 1.54 ('INFLAMMATORY PROPERTIES') & MISCITED REF 40 FOR NAC (Book pp.227, 229, 231 | PDF pp.251, 253, 255): Table 1.54 (p.229) describes anti-inflammatory adjuncts as 'medicinal agents with inflammatory properties' (typo for 'anti-inflammatory properties'). Also, Table 1.53 (p.227) cites Ref 40 for 'N-acetylcysteine 2g/day (+ antipsychotic)', whereas Ref 40 (Meskanen et al., 2013, p.231) is the famotidine H2-antagonist trial."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,186 @@
+{
+  "id": "ch10-learning-disabilities",
+  "title": "Learning Disabilities (Intellectual Disability): Dual Diagnosis, STOMP Deprescribing, Adverse Effect Sensitivity & Table 10.8",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "neurodevelopmental-genetic-conditions",
+    "child-adolescent-asd-tics",
+    "child-adolescent-adhd"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "carbamazepine",
+    "clonidine",
+    "clozapine",
+    "fluoxetine",
+    "haloperidol",
+    "lamotrigine",
+    "lithium",
+    "methylphenidate",
+    "naltrexone",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "valproate",
+    "venlafaxine",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 10.8 Antipsychotics: US FDA-licensed for behavioural disturbance in young people with autism",
+    "carbamazepine": "Table 10.8 Anticonvulsants: Evidence unconvincing for aggression/self-injury, though still widely used",
+    "clonidine": "Table 10.8 Methylphenidate row: NICE NG54 meta-analysis found benefit for clonidine (alongside methylphenidate & risperidone) in ADHD with LD",
+    "clozapine": "p.825 Risk of swallowing problems; Table 10.8: case reports for very severe aggression in specialist inpatient settings (2015 Cochrane found no RCT for LD psychosis)",
+    "fluoxetine": "Table 10.8 SSRIs: Some good evidence for OCD in LD/autism (high dropout rate; beware hypomania risk)",
+    "haloperidol": "Table 10.8 Antipsychotics: Best pre-SGA evidence in autism",
+    "lamotrigine": "Table 10.8 Anticonvulsants: Limited studies (mostly children) suggest NO effect in autism without affective instability",
+    "lithium": "Table 10.8: Licensed for self-injurious behaviour & aggression; older RCTs; consider if affective / missed rapid-cycling bipolar component; short-term 6 mg/kg reasonably tolerated",
+    "methylphenidate": "Table 10.8: NICE NG54 meta-analysis found clear benefit in ADHD with LD; insomnia is common",
+    "naltrexone": "Table 10.8: Weak/inconsistent evidence for severe intractable self-injurious behaviour (one kleptomania case report; use declining)",
+    "olanzapine": "Table 10.8 Antipsychotics: Some evidence supporting use for behavioural problems",
+    "quetiapine": "Table 10.8 Antipsychotics: Results modest at best",
+    "risperidone": "p.825 EPSEs even at normal doses (esp. mobility problems); Table 10.8: best SGA evidence at low dose 0.5–2 mg (printed typo '0.5–2mcg'!) for aggression/mood instability & NICE benefit in LD ADHD",
+    "valproate": "Table 10.8 Anticonvulsants: Best supported anticonvulsant for mood lability & aggression (though LD-specific findings contradictory)",
+    "venlafaxine": "Table 10.8 SSRIs row: Probably NOT effective for behavioural disturbance in LD",
+    "zuclopenthixol": "Table 10.8 Antipsychotics: Best pre-SGA evidence for behavioural disturbance; may reduce aggression & challenging behaviour"
+  },
+  "synonyms": [
+    "learning disabilities",
+    "intellectual disability",
+    "STOMP",
+    "challenging behaviour",
+    "diagnostic overshadowing",
+    "dual diagnosis",
+    "Table 10.8"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Learning disabilities",
+    "book_pages": "824-829",
+    "pdf_pages": "848-853",
+    "tables_figures": [
+      "Table 10.8 Some notes on currently and historically used medications for behaviour disorder (pp.826-827)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Rule Out Diagnostic Overshadowing, Epilepsy & Care-Environment Failings — Use Psychological/Behavioural Interventions First-Line for Challenging Behaviour Without Mental Illness",
+      "drug_id": "risperidone",
+      "dose": "Start lower & titrate slower (30% higher antipsychotic EPS rate in LD!). For severe aggression/irritability when drugs are needed: low-dose risperidone 0.5–2 mg/day (printed typo '0.5–2mcg' — see verify_flags!) or aripiprazole; consider STOMP slow withdrawal if no psychosis",
+      "evidence": "Maudsley 15e (pp.824–827, Table 10.8): Follow standard protocols when a diagnosable psychiatric disorder is present; involve specialist LD clinicians for marked/atypical cognitive impairment or autism."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ASSESSMENT, DUAL DIAGNOSIS, CAPACITY & CARE ENVIRONMENT (pp.824–825): Avoid 'diagnostic overshadowing' (blaming LD for comorbid mental illness or Down's syndrome dementia) while recognising atypical presentations (e.g. depression presenting as self-injury; persecutory ideation as 'being picked on'; normal self-talk mistaken for psychosis). Comorbid ASD raises risk of anxiety, depression, bipolar, severe obsessionality, anger and psychosis-like episodes. Mild/borderline LD may be treated in mainstream services; marked impairment or autism requires specialist LD input. Key practice areas: (1) Capacity & consent — support with accessible verbal/written communication and involve carers; (2) Epilepsy — affects ~1/3 of LD patients by early adulthood (higher with severe LD) -> avoid seizure-threshold-lowering drugs & check AED interactions; (3) Care environments — assess prospectively with ABC or sleep charts before prescribing, educate care-home staff on side effects and define strict PRN guidelines; (4) First-line psychological care — functional behavioural analysis before medication unless severe/intractable or clear mental illness is present.",
+      "drug": "Use prospective ABC/sleep charts, screen for epilepsy (~1/3 prevalence) & apply functional behavioural analysis first-line",
+      "drug_id": "",
+      "dose": "Treat confirmed mental illness using standard/modified guidelines; involve carers & accessible communication for consent",
+      "duration": "Review all regular & PRN psychotropics rigorously to curb overprescribing",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ADVERSE EFFECT SENSITIVITY & ANTIPSYCHOTIC / STOMP PRESCRIBING (pp.825–826, Table 10.8): Adults with LD have a 30% HIGHER incidence of antipsychotic EPSEs than adults without LD -> start at lower doses and titrate slower! Watch worsening seizures, sedation, EPSEs (including with normal-dose risperidone, esp. with pre-existing mobility problems), SWALLOWING DIFFICULTIES (clozapine & other antipsychotics), metabolic syndrome, and cognitive worsening with anticholinergics. Antipsychotics are justified for psychosis in LD, and used for severe aggression/irritability/behavioural disturbance — best SGA evidence: low-dose RISPERIDONE (0.5–2 mg/day; printed as typo '0.5–2mcg'!), ARIPIPRAZOLE (US FDA-licensed for autism irritability), some OLANZAPINE, modest QUETIAPINE, specialist-only CLOZAPINE for extreme aggression (no LD psychosis RCT); pre-SGA evidence: haloperidol (autism) & zuclopenthixol (aggression). NICE NG54 & UK STOMP programme promote slow antipsychotic withdrawal in non-psychotic patients (note: discontinuation often causes behaviour re-emergence, and antidepressants have now overtaken antipsychotics as the most prescribed psychotropic in England NHS LD data).",
+      "drug": "If pharmacotherapy is required for severe aggression/irritability: low-dose risperidone (0.5–2 mg/day) or aripiprazole; consider STOMP slow deprescribing if no psychosis",
+      "drug_id": "risperidone",
+      "dose": "Start lower & titrate slower; avoid anticholinergics (cognitive decline) and watch dysphagia & EPS",
+      "duration": "Review efficacy & adverse effects regularly; taper slowly under STOMP where no psychotic disorder exists",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SSRIs, ANTICONVULSANTS, LITHIUM, ADHD & NALTREXONE (pp.826–827, Table 10.8): (1) SSRIs: useful for severe anxiety/obsessionality in ASD (off-label unless anxiety/OCD diagnosed) and used as first-line alternative to antipsychotics for aggression/impulsivity — 2013 Cochrane pessimistic for behavioural disorder in autistic children (higher AEs), slightly better in adults; FLUOXETINE has good evidence for OCD in LD/autism (high dropout); watch HYPOMANIA precipitation and overprescribing; VENLAFAXINE probably ineffective. (2) ANTICONVULSANTS: SODIUM VALPROATE best supported for mood lability/aggression (contradictory LD data); LAMOTRIGINE ineffective in autism without affective instability; CARBAMAZEPINE unconvincing yet widely used. (3) LITHIUM: licensed for self-injurious behaviour & aggression — consider when other drugs fail or sub-syndromal affective / missed rapid-cycling bipolar disorder is suspected (short-term 6 mg/kg reasonably well tolerated). (4) ADHD WITH LD: NICE NG54 meta-analysis supports METHYLPHENIDATE (plus risperidone & clonidine); insomnia common. (5) NALTREXONE: weak/inconsistent evidence for intractable severe self-injury (declining use).",
+      "drug": "Match non-antipsychotic choices to target comorbidity: fluoxetine (OCD/ASD), valproate or lithium (affective/aggression), methylphenidate/clonidine (LD ADHD)",
+      "drug_id": "lithium",
+      "dose": "Lithium short-term 6 mg/kg in paediatric/LD RCTs; avoid venlafaxine & lamotrigine for non-affective behavioural disturbance",
+      "duration": "Document target behaviour scores (ABC charts) and stop ineffective trials",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with LD is on long-term antipsychotic for historical challenging behaviour with NO psychotic symptoms",
+      "action": "Follow NICE NG54 & UK STOMP guidance to consider a planned, SLOW withdrawal with care-team behavioural support (anticipating possible re-emergence of challenging behaviour and avoiding automatic substitution with another unnecessary psychotropic)."
+    },
+    {
+      "condition": "Severe cyclical challenging behaviour or self-injury in severe/profound LD refractory to behavioural & antipsychotic measures",
+      "action": "Screen closely for a missed affective disorder / rapid-cycling bipolar disorder and consider lithium (licensed for aggression/self-injury) or sodium valproate."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.8 Medications for Behaviour Disorder in Learning Disabilities (pp.826–827)",
+      "headers": [
+        "Drug Class / Agent",
+        "Clinical Applications",
+        "Evidence & Prescribing Notes"
+      ],
+      "rows": [
+        [
+          "Antipsychotics (risperidone, aripiprazole, olanzapine, quetiapine, clozapine, haloperidol, zuclopenthixol)",
+          "Psychosis with LD; severe aggression, irritability & behavioural disturbance",
+          "Best SGA evidence: low-dose risperidone 0.5–2 mg/day (printed typo '0.5–2mcg'!) & aripiprazole (US FDA autism); olanzapine some; quetiapine modest; clozapine specialist-only severe aggression. Pre-SGA: haloperidol (autism), zuclopenthixol. Apply NICE/STOMP slow deprescribing if non-psychotic"
+        ],
+        [
+          "SSRIs (fluoxetine) & Venlafaxine",
+          "Anxiety & obsessionality in ASD (off-label unless OCD/anxiety); alternative for aggression/impulsivity",
+          "2013 Cochrane pessimistic in autistic children (higher AEs), slightly better in adults; good evidence for fluoxetine in OCD (high dropout); beware hypomania & overprescribing. Venlafaxine probably ineffective"
+        ],
+        [
+          "Anticonvulsants (valproate, lamotrigine, carbamazepine)",
+          "Aggression & self-injury",
+          "Sodium valproate best supported for mood lability/aggression (contradictory LD data); lamotrigine no effect in autism without affective instability; carbamazepine unconvincing"
+        ],
+        [
+          "Lithium",
+          "Licensed for self-injurious behaviour & aggression",
+          "Older LD RCTs; valuable when other treatments fail or missed rapid-cycling bipolar/affective component suspected; short-term 6 mg/kg reasonably well tolerated"
+        ],
+        [
+          "Methylphenidate (plus risperidone, clonidine)",
+          "ADHD associated with LD",
+          "NICE NG54 meta-analysis found clear benefit for methylphenidate (and risperidone & clonidine); insomnia common"
+        ],
+        [
+          "Naltrexone",
+          "Severe intractable self-injurious behaviour",
+          "Weak/inconsistent evidence; clinical use declining (1 kleptomania case report)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Prospective ABC/sleep behaviour charts, EPSEs, dysphagia/swallowing, seizure frequency, metabolic syndrome & regular STOMP deprescribing review",
+      "when": "Baseline before prescribing, at every dose change, and at structured regular reviews",
+      "action_threshold": "30% higher antipsychotic EPS rate in LD; emergent dysphagia, worsening seizures, hypomania on SSRIs, or absence of target-behaviour improvement warrants dose reduction or slow withdrawal."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "LD — particularly Down's syndrome — is a major risk factor for dementia.",
+    "children": "Small antipsychotic RCTs support low-dose risperidone and aripiprazole (US FDA-licensed in autism); autistic children on SSRIs have heightened adverse-effect risk and poor behavioural evidence; NICE supports methylphenidate/risperidone/clonidine for LD ADHD.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "30% HIGHER ANTIPSYCHOTIC EPS RISK & DYSPHAGIA: Adults with LD have 30% higher EPS rates (including on normal-dose risperidone, especially with mobility impairment) and heightened swallowing problems on clozapine/antipsychotics — start low, go slow.",
+    "EPILEPSY IN ~1/3 OF LD PATIENTS: Roughly one-third develop seizures by early adulthood — beware seizure-threshold-lowering psychotropics and antiepileptic drug interactions.",
+    "AVOID ANTICHOLINERGICS & OVERPRESCRIBING: Anticholinergics worsen cognitive function; antidepressants have now overtaken antipsychotics as the most prescribed psychotropic in UK LD services — apply STOMP scrutiny to ALL classes.",
+    "SSRI HYPOMANIA RISK: Monitor carefully for SSRI-precipitated hypomania in patients with LD/ASD."
+  ],
+  "notes": [
+    "Always consult Chapter 5 for detailed guidance on mental health prescribing in autism spectrum disorder."
+  ],
+  "verify_flags": [
+    "CRITICAL 1,000-FOLD DOSING UNIT ERROR (Book p.826 | PDF p.850, Table 10.8): Under Antipsychotics, the text prints 'risperidone at low dose (0.5–2mcg)' — this is a 1,000-fold unit error and should read '0.5–2 mg' (milligrams, NOT micrograms)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "ch01-restarting-clozapine-after-a-break-in-treatment",
+  "title": "Restarting clozapine after a break in treatment (>48 hours)",
+  "is_example": false,
+  "type": "titration",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine"
+  ],
+  "drug_roles": {
+    "clozapine": "re-titrate if >48 hours since last dose; if >1 week break, treat as first-time initiation; for shorter breaks (>48h to <=1 week), flexible individualised 'stat' dosing doubling per tolerated dose (12.5mg -> 25mg -> 50mg...)"
+  },
+  "synonyms": [
+    "missed clozapine",
+    "clozapine break",
+    "48 hour rule",
+    "clozapine re-titration",
+    "cholinergic rebound",
+    "withdrawal catatonia"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Restarting clozapine after a break in treatment",
+    "book_pages": "234-235",
+    "pdf_pages": "258-259",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Clozapine (re-titration after >48h break)",
+      "drug_id": "clozapine",
+      "start_dose": "12.5mg single 'stat' dose (for break >48h up to ~1 week); OR full initial 6.25mg 20-day schedule if break >1 week",
+      "usual_dose": "If well tolerated (no sedation, tachycardia, or hypotension), double each subsequent tolerated 'stat' dose (12.5mg -> 25mg -> 50mg...) up to prior target dose",
+      "max_dose": "Prior maintenance dose (guided by tolerability at every step)",
+      "route": "PO",
+      "frequency": "Prescribe as single 'stat' doses one at a time (usually OD or BD; TDS increases drug accumulation risk)",
+      "notes": "If a dose is NOT tolerated, delay the next dose and do NOT increase (or decrease it). Slower initial-style titration is required for breaks >1 week, older adults, Parkinson's disease, or hesitant outpatients."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ASSESS BREAK DURATION & MONITOR FOR ABRUPT WITHDRAWAL SYNDROMES: Immediately after abrupt clozapine interruption, monitor for cholinergic rebound (nausea, vomiting, diarrhoea, sweating, headache) and withdrawal-emergent dystonias, dyskinesias, or catatonia. If >48 hours have elapsed since the last dose, clozapine MUST be re-titrated rather than resumed at full dose.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": ">48 hours missed = mandatory re-titration",
+      "duration": "Immediate clinical assessment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "BREAK >1 WEEK (OR HIGH-RISK PATIENT) -> FULL FIRST-TIME INITIATION: Because tolerance to clozapine's cardiovascular and sedative effects is lost after a few weeks (and risk rises markedly beyond 1 week), patients who have missed clozapine for >1 week should restart using a standard first-time initiation schedule (start 6.25mg). Use similarly cautious slow titration in elderly patients, Parkinson's disease, and outpatients uncertain of benefit.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Standard initiation schedule (from 6.25mg)",
+      "duration": "Full slow titration",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "BREAK >48 HOURS TO <=1 WEEK -> FLEXIBLE 'STAT' DOSE-BY-DOSE RE-TITRATION: Prescribe single 'stat' doses ONE AT A TIME rather than pre-writing a fixed schedule. Start with 12.5mg; if tolerated without sedation, tachycardia, or lowered BP, give 25mg for the next dose; if tolerated, 50mg next — broadly doubling each tolerated dose until reaching the prior daily target. Prefer OD or BD (12h spacing limits accumulation); TDS allows quicker titration but increases cumulative toxicity (e.g. 12.5mg + 25mg + 50mg in one day produces an effect exceeding a single 50mg dose).",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "12.5mg -> 25mg -> 50mg -> double per tolerated 'stat' dose",
+      "duration": "Until prior daily target reached",
+      "if_no_response": "If ANY dose is poorly tolerated, delay the next dose and do NOT increase it (consider stepping down)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Dose not tolerated during re-titration (sedation, increased HR, or hypotension)",
+      "action": "Delay the next dose, do NOT increase the dose (possibly decrease it), and reassess vital signs before giving the next individual 'stat' prescription."
+    },
+    {
+      "condition": "Risk profile of faster vs slower re-titration",
+      "action": "Slower titration probably reduces risks of myocarditis, pneumonia, agranulocytosis, seizures, tachycardia, and orthostatic hypotension, as well as discontinuation from intolerance."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Clozapine restart framework after treatment interruption (p.234)",
+      "headers": [
+        "Length of break / Patient factor",
+        "Recommended restart approach",
+        "Key safety rules"
+      ],
+      "rows": [
+        [
+          ">48 hours up to ~1 week (standard inpatient/monitored adult)",
+          "Flexible single 'stat' doses: 12.5mg -> 25mg -> 50mg (double each dose only if prior dose tolerated) to prior target",
+          "Check sedation, HR, and BP before every dose; OD or BD (12h apart) limits accumulation vs TDS; if poorly tolerated, delay & hold/reduce"
+        ],
+        [
+          ">1 week break",
+          "Restart as a first-time clozapine initiation (full slow schedule from 6.25mg)",
+          "Tolerance is lost after interruptions; rapid restart risks severe cardiovascular adverse effects & myocarditis"
+        ],
+        [
+          "Elderly, Parkinson's disease, or hesitant outpatients",
+          "Use cautious, slow titration schedule regardless of shorter break",
+          "Minimises orthostatic hypotension, tachycardia, falls, and treatment abandonment"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Sedation, heart rate, and blood pressure before every 'stat' dose",
+      "when": "Before and after each re-titration dose (and watch for cholinergic rebound / withdrawal catatonia during interruption)",
+      "action_threshold": "Any sedation, tachycardia, or hypotension -> delay next dose and do NOT escalate (or step down)"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Use more cautious slow re-titration.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Rapid re-titration increases risks of severe orthostatic hypotension, tachycardia, and myocarditis.",
+    "substance_use": "Check if smoking status changed during the treatment break (e.g. hospital smoke-free admission) before targeting the prior dose."
+  },
+  "warnings": [
+    "NEVER resume full maintenance clozapine after a >48-hour break — mandatory re-titration is required.",
+    "If >1 week has been missed, restart clozapine as if initiating for the VERY FIRST TIME.",
+    "Prescribe individual 'stat' doses one at a time during re-titration — do NOT pre-chart an unmonitored rapid schedule.",
+    "Avoid unmonitored TDS re-titration accumulation (12.5mg + 25mg + 50mg on Day 1 yields greater systemic exposure than a single 50mg dose).",
+    "Monitor abruptly interrupted patients for cholinergic rebound (nausea, vomiting, diarrhoea, sweating, headache), dystonia, dyskinesia, and withdrawal catatonia."
+  ],
+  "notes": [
+    "Faster titrations increase the risk of myocarditis, pneumonia, agranulocytosis, seizures, tachycardia, orthostatic hypotension, and discontinuation.",
+    "Book p.235 contains References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

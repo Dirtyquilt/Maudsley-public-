@@ -1,0 +1,171 @@
+{
+  "id": "ch09-attention-deficit-hyperactivity-disorder-adhd-in-adults",
+  "title": "Attention Deficit Hyperactivity Disorder (ADHD) in Adults: DIVA-5 Diagnosis, Stimulants vs Non-Stimulants, NICE NG87 & Cardiovascular Monitoring",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "adult-adhd"
+  ],
+  "drug_tags": [
+    "atomoxetine",
+    "bupropion",
+    "dexamfetamine",
+    "guanfacine",
+    "lisdexamfetamine",
+    "methylphenidate"
+  ],
+  "drug_roles": {
+    "atomoxetine": "Second-line non-stimulant NRI (pp.798-801, Box 9.2, Table 9.1): UK licensed for first-time adult initiation; offer if intolerant of OR failed separate 6-week trials of lisdexamfetamine & methylphenidate (or high misuse/diversion risk/tics/active SUD); NOT a Controlled Drug; takes weeks for full effect; lower effect size; CYP2D6 interactions/genotype variability (CPIC Ref 26); monitor LIVER DYSFUNCTION & SUICIDAL THINKING",
+    "bupropion": "Off-label alternative non-stimulant (pp.799, 801, Table 9.1, Ref 22): NDRI with limited evidence base in adult ADHD (less data than guanfacine)",
+    "dexamfetamine": "IR psychostimulant (pp.798, 800, Table 9.1): Quick onset & flexible titration, BUT higher euphoric, misuse/diversion & adverse-effect liability than MR stimulants (Controlled Drug)",
+    "guanfacine": "Off-label specialist non-stimulant (pp.799-801, Table 9.1, Ref 20): Alpha-2A agonist; 2023 meta-analysis (12 studies) showed ~60% response vs 30% placebo & good tolerability; off-label in adults in many countries (may restrict primary-care transfer)",
+    "lisdexamfetamine": "FIRST-LINE adult ADHD MR stimulant (pp.798-800, Box 9.2, Table 9.1): UK licensed for first-time adult initiation; once-daily, lower misuse/diversion than IR; amfetamines preferred short-term first choice (Ref 16); improved outcomes in ADHD + amphetamine/methamphetamine use disorder (Swedish cohort Ref 17); Controlled Drug",
+    "methylphenidate": "FIRST-LINE adult ADHD stimulant (pp.798-800, Box 9.2, Table 9.1): MR preferred over IR (Medikinet XL & Ritalin XL are the two UK MR capsule brands licensed for first-time adult initiation; most MR tablets licensed only for children/continuation >18y); NON-EQUIVALENT biphasic IR/MR release profiles — caution switching brands; Controlled Drug"
+  },
+  "synonyms": [
+    "adult ADHD",
+    "DIVA-5",
+    "NICE NG87",
+    "Medikinet XL",
+    "Ritalin XL",
+    "stimulant CVD risk",
+    "Table 9.1",
+    "Box 9.2"
+  ],
+  "source": {
+    "chapter": 9,
+    "section": "Attention deficit hyperactivity disorder (ADHD) in adults",
+    "book_pages": "798-802",
+    "pdf_pages": "822-826",
+    "tables_figures": [
+      "Box 9.2 Summary of NICE guidance for the treatment of ADHD in adults (p.800)",
+      "Table 9.1 The advantages and disadvantages of medications indicated for treating ADHD in adults (pp.800-801)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lisdexamfetamine OR Modified-Release (MR) Methylphenidate (after environmental modifications & specialist DIVA-5 assessment)",
+      "drug_id": "lisdexamfetamine",
+      "dose": "Once-daily MR preparation preferred over IR (lower misuse/diversion); switch between lisdexamfetamine and methylphenidate after an adequate 6-week trial with suboptimal response",
+      "evidence": "NICE NG87 (Box 9.2, pp.799-800): Amfetamines show highest short-term efficacy in adults followed by methylphenidate (Ref 16); UK first-time adult licences cover lisdexamfetamine, atomoxetine, Medikinet XL & Ritalin XL."
+    },
+    {
+      "drug": "Atomoxetine (Second-Line Non-Stimulant — or First Choice if Misuse/Diversion Risk, Tics or Stimulant Contraindication)",
+      "drug_id": "atomoxetine",
+      "dose": "Non-Controlled Drug; allow several weeks for full effect; CYP2D6 genotype/interaction adjustments per CPIC guideline (Ref 26)",
+      "evidence": "NICE NG87 (Box 9.2, pp.799-801): Offer if intolerant of stimulants or failed separate 6-week trials of lisdexamfetamine and methylphenidate; monitor liver dysfunction & suicidal thinking."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS, EVIDENCE REALITY & TREATMENT THRESHOLD (pp.798, 800, Box 9.2): First-time adult ADHD diagnosis (DSM-5 & ICD-11) MUST be made by a trained specialist using a validated diagnostic interview (DIVA-5) plus informant/childhood collateral history where possible (comprehensive mental, physical & social assessment). Offer medication ONLY if ADHD symptoms still cause significant impairment in >=1 domain AFTER environmental modifications have been implemented and reviewed (consider supportive therapy / CBT / combined care). Evidence caveats: placebo-controlled RCT data >52 weeks are scarce; Cochrane rates adult efficacy certainty as 'low' or 'very low' (Refs 7-9); short-term trials improve inattentiveness/restlessness more than quality of life, and stimulant response can wane over time (Ref 18). Screen carefully for BIPOLAR DISORDER / PSYCHOSIS (stimulants may precipitate mania/worsen psychosis, Ref 13) and SUBSTANCE USE DISORDERS (liaise closely with addiction specialists; access full medical records before prescribing Controlled Drugs).",
+      "drug": "Specialist DIVA-5 diagnosis + environmental modifications + CV/psychiatric/SUD risk screen",
+      "drug_id": "",
+      "dose": "Baseline weight, BP, HR & CV history/exam (baseline ECG NOT needed if CV history/exam normal & no other CV-risk drug)",
+      "duration": "At least ANNUAL specialist review of ongoing need + consider ad hoc trial stops, off-days or dose cuts",
+      "if_no_response": "Initiate first-line stimulant per Step 2"
+    },
+    {
+      "n": 2,
+      "action": "FIRST-LINE PHARMACOTHERAPY — STIMULANTS (pp.798-800, Box 9.2 & Table 9.1): Offer LISDEXAMFETAMINE or METHYLPHENIDATE as first-line (evidence favours amfetamines slightly over methylphenidate short-term, Ref 16; higher effect size than non-stimulants; lisdexamfetamine also improved hospitalisation/mortality outcomes in comorbid amphetamine/methamphetamine use disorder, Ref 17). PREFER MODIFIED-RELEASE (MR) over immediate-release (IR) methylphenidate/dexamfetamine (lower tolerance, euphoria, misuse & diversion; once-daily convenience). UK FIRST-TIME ADULT LICENCES: lisdexamfetamine & two MR methylphenidate capsule brands (Medikinet XL, Ritalin XL) — most MR MPH tablets are licensed for children/continuation >18y (off-label adult initiation sometimes appropriate). CRITICAL SWITCHING RULE: Different MR methylphenidate brands have NON-EQUIVALENT biphasic IR/MR release profiles & food requirements — caution when switching brands (especially during global ADHD medication supply shortages!). If suboptimal response after an adequate 6-WEEK TRIAL of one first-line stimulant, switch to the other (lisdexamfetamine <-> methylphenidate).",
+      "drug": "Lisdexamfetamine OR MR Methylphenidate (Medikinet XL / Ritalin XL)",
+      "drug_id": "methylphenidate",
+      "dose": "Titrate to optimal response/tolerability; IR MPH or dexamfetamine useful for flexible initial titration only (higher misuse risk)",
+      "duration": "Evaluate over an adequate 6-week trial before switching stimulant class",
+      "if_no_response": "Switch between lisdexamfetamine and methylphenidate for a second 6-week trial; if both fail or not tolerated -> Step 3"
+    },
+    {
+      "n": 3,
+      "action": "SECOND-LINE & SPECIALIST NON-STIMULANTS (pp.799-801, Box 9.2 & Table 9.1): (1) ATOMOXETINE (NRI; UK licensed in adults; NOT a Controlled Drug): offer after intolerance or failure of separate 6-week trials of lisdexamfetamine AND methylphenidate (or earlier if active SUD, tic disorder or high diversion concern). Takes weeks for full effect; lower effect size; CYP2D6 metabolism causes interaction & genotype variability (CPIC Ref 26); MANDATORY monitoring for LIVER DYSFUNCTION and SUICIDAL THINKING. (2) GUANFACINE (alpha-2A agonist): 2023 meta-analysis (12 studies) showed ~60% response vs 30% placebo & good tolerability; specialist option for refractory ADHD or stimulant alternative, though OFF-LABEL in adults in many countries (may restrict primary-care shared care). (3) OTHER OPTIONS: VILOXAZINE (5-HT/NE modulator; effective in Phase III adult RCT, USA ONLY) and BUPROPION (NDRI; limited Cochrane evidence base).",
+      "drug": "Atomoxetine (or specialist off-label Guanfacine / USA Viloxazine / Bupropion)",
+      "drug_id": "atomoxetine",
+      "dose": "Allow several weeks for atomoxetine effect; adjust for CYP2D6 inhibitors/poor metabolisers",
+      "duration": "Monitor weight, BP, HR, liver symptoms & suicidality; review at least annually",
+      "if_no_response": "Combine pharmacotherapy with CBT/supportive therapy & specialist review"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Adult with ADHD has co-occurring substance use disorder (especially amphetamine/methamphetamine use)",
+      "action": "Liaise closely with an addiction specialist and weigh misuse/diversion risk against therapeutic benefit. Prefer non-stimulants (atomoxetine) or MR stimulants; note Swedish nationwide cohort data (Ref 17) showed lisdexamfetamine was associated with lower hospitalisation and death in ADHD with comorbid amphetamine/methamphetamine use disorder."
+    },
+    {
+      "condition": "Adult with ADHD has comorbid bipolar disorder or psychotic illness",
+      "action": "Use extreme caution — ADHD medications (especially stimulants) can worsen psychosis and trigger treatment-emergent mania in bipolar disorder (Ref 13). Stabilise mood/psychosis first and monitor closely."
+    },
+    {
+      "condition": "Global ADHD medication supply disruption forces a brand switch",
+      "action": "Guide changes with patient preference and account for non-equivalent biphasic IR/MR proportions, food requirements and dosing schedules across MR methylphenidate products — symptom control at specific times of day may change."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 9.1: Adult ADHD Medications — Advantages, Disadvantages & Licensing (pp.800-801)",
+      "headers": [
+        "Drug Group & Agent",
+        "Advantages",
+        "Disadvantages & Safety Notes"
+      ],
+      "rows": [
+        [
+          "IR Stimulants: Methylphenidate, Dexamfetamine",
+          "Higher effect size vs non-stimulants; quick onset; flexible titration/regimens",
+          "Controlled Drugs; euphoria, higher misuse/diversion & AE liability; multiple daily doses"
+        ],
+        [
+          "MR/PR Stimulants: Lisdexamfetamine, Methylphenidate (Medikinet XL, Ritalin XL)",
+          "Higher effect size; convenient once-daily; lower misuse/diversion vs IR; generally safe short-term",
+          "Controlled Drugs; less flexible titration; non-equivalent MR brands (caution switching); some UK MR tablets unlicensed for adult initiation; swallowing difficulty"
+        ],
+        [
+          "Non-Stimulant: Atomoxetine (NRI)",
+          "NOT a Controlled Drug; UK licensed in adults; useful in tics, active SUD or diversion risk",
+          "Weeks to full effect; lower effect size; CYP2D6 interactions/genotype variability; monitor LIVER dysfunction & SUICIDALITY"
+        ],
+        [
+          "Non-Stimulant: Guanfacine (alpha-2A agonist)",
+          "~60% vs 30% placebo response (2023 MA); well tolerated; specialist refractory/alternative option",
+          "Off-label (unlicensed) for adults in many countries — may block transfer to primary care"
+        ],
+        [
+          "Non-Stimulants: Viloxazine / Bupropion",
+          "Non-Controlled alternatives (viloxazine Phase III effective)",
+          "Viloxazine USA ONLY; bupropion has limited evidence base"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Weight, blood pressure, heart rate & cardiovascular symptoms (+ liver dysfunction & suicidal thinking on atomoxetine)",
+      "when": "Baseline, during titration, regularly throughout treatment (2024 cohort shows dose-related long-term CVD risk, Ref 11) and at least ANNUAL specialist continuation review",
+      "action_threshold": "Baseline ECG is NOT required if CV history & exam are normal and no other CV-risk medication is prescribed (Box 9.2); evaluate ad hoc drug holidays/dose reductions/discontinuation annually."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Most UK MR methylphenidate tablets are licensed for children and for continuation into adulthood when started <18y (see Chapter 5 for paediatric products).",
+    "renal": "",
+    "hepatic": "Monitor for symptoms of liver dysfunction on atomoxetine (Box 9.2).",
+    "cardiac": "While a 2022 meta-analysis showed no excess CVD, a 2024 population study (Zhang et al., JAMA Psychiatry 2024, Ref 11) found increased, dose-related long-term CVD risk with ADHD medication — monitor BP, HR & CV symptoms consistently throughout treatment.",
+    "substance_use": "Prefer MR stimulants or non-stimulants (atomoxetine) to limit diversion/misuse; liaise with addiction specialists; access medical records before prescribing Controlled Drugs; note lisdexamfetamine benefit in comorbid amphetamine/methamphetamine use disorder (Ref 17)."
+  },
+  "warnings": [
+    "LONG-TERM CARDIOVASCULAR RISK: A 2024 population study (Ref 11) found an increased, dose-related risk of cardiovascular disease with ADHD medications — monitor BP, HR and CV signs consistently throughout treatment.",
+    "PSYCHIATRIC EXACERBATION: ADHD medications can trigger treatment-emergent mania in bipolar disorder (Ref 13) and worsen psychosis.",
+    "ATOMOXETINE SAFETY: Monitor specifically for symptoms of LIVER DYSFUNCTION and SUICIDAL THINKING, plus CYP2D6 drug interactions/poor-metaboliser toxicity.",
+    "NON-EQUIVALENT MR METHYLPHENIDATE BRANDS: Biphasic IR/MR ratios and food requirements differ across products — do NOT switch interchangeably without adjusting expectations and monitoring.",
+    "CONTROLLED DRUG SAFEGUARDS: Only prescribe stimulants/Controlled Drugs when patient medical records can be accessed and diversion/misuse risks are actively managed."
+  ],
+  "notes": [
+    "Controlled trial evidence beyond 52 weeks is scarce and Cochrane rates adult ADHD drug efficacy certainty as 'low' or 'very low' — conduct at least an annual specialist review and consider ad hoc stopping trials, off-days or dose reductions.",
+    "See Chapter 5 for UK ADHD product formulation details."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

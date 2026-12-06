@@ -1,0 +1,173 @@
+{
+  "id": "ch01-pneumonia",
+  "title": "Antipsychotic-Associated Pneumonia: Risk Factors (Table 1.47), Mechanisms (Box 1.2), Clozapine Precautions & Prevention",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-hyponatraemia-bp-vte",
+    "clozapine-adverse-effects",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "clozapine",
+    "haloperidol",
+    "lithium",
+    "olanzapine",
+    "quetiapine"
+  ],
+  "drug_roles": {
+    "amisulpride": "LOWER RISK: Dopamine antagonist with minimal anticholinergic activity; NOT linked to pneumonia in one cohort study",
+    "aripiprazole": "LOWER RISK: Aripiprazole (and probably other D2 partial agonists) appears to carry a lower risk of pneumonia than pure dopamine antagonists",
+    "clozapine": "HIGHEST RISK: Most frequently associated with pneumonia (estimated incidence up to 30%, though TRS itself increases risk by 2/3); mechanisms include high anticholinergic activity, hypersalivation, constipation, and antibody deficiency (unrelated to neutrophil count). Pneumonia RAISES clozapine plasma levels (close level monitoring mandatory); slower titration may prevent hypersensitivity pneumonia; re-exposure carries HIGHER recurrent pneumonia risk than initial exposure",
+    "haloperidol": "Reference comparator in FDA spontaneous reporting analysis showing relatively higher pneumonia reporting with clozapine, olanzapine, and antipsychotic polypharmacy",
+    "lithium": "Concomitant mood stabilisers are listed as a risk factor in Table 1.47, EXCEPT LITHIUM — which seems to have a PROTECTIVE effect against pneumonia",
+    "olanzapine": "HIGH RISK: High anticholinergic activity; FDA reporting and cohort data show elevated pneumonia risk, especially at high doses",
+    "quetiapine": "HIGH RISK AT HIGH DOSES: High-dose quetiapine (high anticholinergic burden) is highlighted alongside clozapine and high-dose olanzapine as carrying the most pronounced pneumonia risk"
+  },
+  "synonyms": [
+    "antipsychotic pneumonia",
+    "clozapine pneumonia",
+    "aspiration pneumonia",
+    "hypersensitivity pneumonia",
+    "Table 1.47",
+    "Box 1.2",
+    "clozapine antibody deficiency"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Pneumonia",
+    "book_pages": "204-206",
+    "pdf_pages": "228-230",
+    "tables_figures": [
+      "Table 1.47 Factors associated with antipsychotic-induced pneumonia (p.204)",
+      "Box 1.2 Proposed mechanisms for antipsychotic-induced pneumonia (p.205)",
+      "Summary box (p.205)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Assume Elevated Pneumonia Risk With ALL Antipsychotics (Especially Clozapine & High-Dose Olanzapine/Quetiapine); Avoid Concomitant Benzodiazepines, Treat Chest Infections Promptly, Monitor Clozapine Plasma Levels During Infection, and Offer Vaccinations",
+      "drug_id": "clozapine",
+      "dose": "Offer COVID-19, influenza, and pneumococcal vaccines to all high-risk patients; treat clozapine hypersalivation proactively; monitor clozapine plasma levels closely during any pneumonia (levels rise!)",
+      "evidence": "Maudsley 15e (pp.204–205, Table 1.47, Box 1.2 & Summary): 2018 meta-analysis (n = 206,899) showed near doubling of pneumonia incidence (no FGA vs SGA difference); 2024 Finnish 20-year study (n = 61,889) confirmed higher pneumonia hospitalisation with monotherapy; clozapine incidence reaches up to 30%."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EPIDEMIOLOGY & DRUG-SPECIFIC RISK PROFILE (pp.204–205, Table 1.47): A 2018 meta-analysis (14 observational studies, n = 206,899) found a NEAR DOUBLING of pneumonia incidence with antipsychotics vs no use (no difference between FGAs and SGAs; no ↑fatality rate), and a 2024 Finnish 20-year study (n = 61,889) found ↑pneumonia hospitalisation on monotherapy. Causality remains partly debated (a self-controlled study of >8,000 found no before/after change, and illness severity/comorbidity contribute), and schizophrenia itself increases ICU complications. Risk is elevated in BOTH Alzheimer's disease and non-AD patients, regardless of age or diagnosis. DRUG HIERARCHY: Risk is most pronounced with HIGH-ANTICHOLINERGIC agents and appears DOSE-DEPENDENT — notably CLOZAPINE (most implicated; estimated incidence up to 30%, though TRS itself increases pneumonia risk by two-thirds!), HIGH-DOSE OLANZAPINE, and HIGH-DOSE QUETIAPINE. LOWER-RISK AGENTS: ARIPIPRAZOLE (and probably other D2 partial agonists) appears lower risk than pure D2 antagonists, and AMISULPRIDE (minimal anticholinergic activity) was not linked to pneumonia in one study. Note LITHIUM appears PROTECTIVE among mood stabilisers.",
+      "drug": "Assume all antipsychotics carry pneumonia risk — highest with clozapine and high-dose olanzapine/quetiapine; consider lower-risk agents (aripiprazole, amisulpride) when clinically suitable",
+      "drug_id": "olanzapine",
+      "dose": "Minimise anticholinergic burden, avoid unnecessarily high antipsychotic doses, and avoid antipsychotic polypharmacy where possible",
+      "duration": "Throughout antipsychotic treatment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MULTIFACTORIAL MECHANISMS & RISK FACTORS (pp.204–205, Table 1.47 & Box 1.2): Antipsychotic-associated aspiration, infective (viral & bacterial), and HYPERSENSITIVITY pneumonia are all documented. PROPOSED MECHANISMS (Box 1.2): Sedation, dystonia/dyskinesia (dysphagia/aspiration), dry mouth, general poor physical health, REDUCED IMMUNE RESPONSE (clozapine is associated with ANTIBODY DEFICIENCY and increased antibiotic use — NOT related to neutrophil counts!), and clozapine-specific HYPERSALIVATION and CONSTIPATION. MODIFIABLE/PATIENT RISK FACTORS (Table 1.47): High-anticholinergic antipsychotics, high doses, antipsychotic polypharmacy (not found in one study), CONCOMITANT BENZODIAZEPINES, concomitant mood stabilisers (except lithium — protective), decreased CYP2C19 & CYP1A2 activity, smoking, obesity, and schizophrenia/TRS.",
+      "drug": "Avoid concomitant benzodiazepines where possible; address smoking, obesity, dysphagia/EPS, and clozapine hypersalivation/constipation",
+      "drug_id": "amisulpride",
+      "dose": "Screen for sedation, dysphagia, sialorrhoea, and constipation; avoid unnecessary benzodiazepine co-prescription",
+      "duration": "Continuous risk reduction",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CLINICAL MONITORING, VACCINATION & CLOZAPINE-SPECIFIC PRECAUTIONS (p.205, Summary): (1) VIGILANCE & EARLY TREATMENT -> Monitor ALL antipsychotic-treated patients closely for signs of chest infection, start effective treatment promptly, and consider EARLY REFERRAL TO GENERAL MEDICAL SERVICES whenever there is any doubt about severity or type. (2) VACCINATION -> Offer COVID-19, INFLUENZA, and PNEUMOCOCCAL VACCINES to all high-risk patients (despite lack of direct RCT evidence specifically in this subgroup). (3) CLOZAPINE-SPECIFIC ACTIONS -> (a) Proactively monitor and treat HYPERSALIVATION; (b) MONITOR CLOZAPINE PLASMA LEVELS CLOSELY DURING PNEUMONIA — acute infection/inflammation INCREASES CLOZAPINE LEVELS (risk of severe toxicity); (c) Use SLOWER-THAN-USUAL CLOZAPINE TITRATION to help prevent HYPERSENSITIVITY PNEUMONIA; (d) Exercise EXTRA VIGILANCE ON CLOZAPINE RE-EXPOSURE in patients with a prior history of clozapine-induced pneumonia (two studies show recurrent pneumonia risk on re-exposure is GREATER than baseline risk during initial clozapine therapy).",
+      "drug": "Offer COVID-19, influenza, and pneumococcal vaccination; treat chest infections urgently; monitor clozapine plasma levels during infection and titrate clozapine slowly",
+      "drug_id": "clozapine",
+      "dose": "Check clozapine plasma level & toxicity signs promptly during pneumonia (consider temporary dose reduction); use slower titration on initiation or re-challenge",
+      "duration": "Ongoing surveillance; acute medical escalation whenever chest infection is suspected",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient taking clozapine develops fever, cough, dyspnoea, or confirmed pneumonia",
+      "action": "Arrange prompt antibiotic/medical assessment (low threshold for general medical referral), check FBC/neutrophils AND clozapine plasma level urgently (inflammation elevates clozapine levels and can trigger toxicity), review hypersalivation/constipation, and avoid benzodiazepines."
+    },
+    {
+      "condition": "Patient with a prior history of clozapine-induced pneumonia requires clozapine re-exposure for TRS",
+      "action": "Use slower-than-usual clozapine titration (reduces hypersensitivity pneumonia risk), exercise heightened respiratory surveillance (recurrent pneumonia risk exceeds baseline initial risk), proactively manage hypersalivation/constipation, avoid benzodiazepines, and ensure up-to-date COVID-19, influenza, and pneumococcal vaccinations."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.47 Factors Associated With Antipsychotic-Induced Pneumonia (p.204)",
+      "headers": [
+        "Factor Category",
+        "Associated Factors & Footnotes"
+      ],
+      "rows": [
+        [
+          "Treatment factors",
+          "Antipsychotics with high anticholinergic effects (e.g. clozapine, olanzapine, high-dose quetiapine); high antipsychotic doses; antipsychotic polypharmacy (not found in one study); concomitant benzodiazepines; concomitant mood stabilisers (LITHIUM seems to have a protective effect)."
+        ],
+        [
+          "Patient factors",
+          "Decreased CYP2C19 and CYP1A2 activity; smoking; obesity; diagnosis of schizophrenia (especially treatment-resistant schizophrenia [TRS], which increases risk by two-thirds)."
+        ]
+      ]
+    },
+    {
+      "title": "Box 1.2 Proposed Mechanisms for Antipsychotic-Induced Pneumonia (p.205)",
+      "headers": [
+        "Mechanism",
+        "Clinical Relevance"
+      ],
+      "rows": [
+        [
+          "Sedation & dystonia / dyskinesia",
+          "Impair swallowing and airway protection, predisposing to aspiration pneumonia."
+        ],
+        [
+          "Dry mouth & poor physical health",
+          "Anticholinergic xerostomia and comorbid physical frailty increase respiratory infection risk."
+        ],
+        [
+          "Reduced immune response",
+          "Clozapine is associated with ANTIBODY DEFICIENCY and greater antibiotic use — increased infection risk is NOT related to neutrophil counts."
+        ],
+        [
+          "Clozapine-specific: hypersalivation & constipation",
+          "Nocturnal/daytime sialorrhoea promotes aspiration; severe constipation/ileus increases aspiration and systemic morbidity."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical respiratory infection vigilance + clozapine plasma level (during any acute infection) + hypersalivation/constipation & vaccination status review",
+      "when": "At baseline (especially clozapine initiation/re-exposure), during titration, seasonally (vaccines), and immediately upon any cough, fever, dyspnoea, or acute sedation",
+      "action_threshold": "Any suspected chest infection -> prompt antimicrobial treatment and early referral to general medical services if severity/type is uncertain; on clozapine -> urgent clozapine plasma level & toxicity review."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Risk of antipsychotic-associated pneumonia is increased in patients with Alzheimer's disease as well as those without; neither age nor diagnosis appears to modify the relative effect of antipsychotics.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Decreased CYP1A2 and CYP2C19 metabolic activity increases antipsychotic exposure and is a patient risk factor for pneumonia (notably with clozapine).",
+    "cardiac": "",
+    "substance_use": "Smoking is an independent patient risk factor for antipsychotic-associated pneumonia (and smoking cessation abruptly elevates clozapine plasma levels via CYP1A2)."
+  },
+  "warnings": [
+    "PNEUMONIA ELEVATES CLOZAPINE PLASMA LEVELS: Acute systemic inflammation/pneumonia inhibits CYP1A2 and raises clozapine levels — monitor closely for clozapine toxicity whenever chest infection occurs.",
+    "CLOZAPINE RE-EXPOSURE CARRIES HIGHER RECURRENT RISK: Recurrent pneumonia risk upon re-exposing a patient with prior clozapine-induced pneumonia exceeds baseline initial risk; use slower-than-usual titration and heightened vigilance.",
+    "ANTIBODY DEFICIENCY INDEPENDENT OF NEUTROPHILS: Clozapine increases infection risk via antibody deficiency even when neutrophil counts are completely normal.",
+    "AVOID CONCOMITANT BENZODIAZEPINES: Co-prescribed benzodiazepines compound sedation, aspiration, and pneumonia risk."
+  ],
+  "notes": [
+    "Summary box (p.205): (1) Assume all antipsychotics increase pneumonia risk — especially clozapine and high-dose olanzapine or quetiapine; (2) Avoid concomitant benzodiazepines where possible; (3) Monitor all patients for chest infection and treat promptly; (4) Offer COVID-19, influenza, and pneumococcal vaccination to all high-risk patients.",
+    "Aripiprazole (and likely other D2 partial agonists) and amisulpride appear to have lower pneumonia risk; lithium appears protective among mood stabilisers."
+  ],
+  "verify_flags": [
+    "DUPLICATE REFERENCE & MISCITED TABLE 1.47 REFERENCE (Book pp.204, 206 | PDF pp.228, 230): References 2 and 9 on p.206 duplicate the exact same paper (Cepaityte D et al., Schizophr Bull vol. 47:672–681) with conflicting years ('2020' in Ref 2 vs '2021' in Ref 9). Additionally, Table 1.47 (p.204) cites Refs 14–15 for 'Concomitant benzodiazepines', whereas Ref 14 (Kang N et al., 2024) studies initial clozapine titration and pneumonia risk (properly cited on p.205) rather than benzodiazepines (Ref 15 Cheng 2018 is benzodiazepines)."
+  ],
+  "status": "approved"
+}

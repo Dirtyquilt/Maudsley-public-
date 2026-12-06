@@ -1,0 +1,211 @@
+{
+  "id": "ch04-alcohol-dependence-p2",
+  "title": "Alcohol dependence (Part 2): SAWS (Table 4.3), withdrawal regimens (Tables 4.4–4.6), symptom-triggered dosing, carbamazepine & Wernicke's/thiamine",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "alcohol-dependence"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "chlordiazepoxide",
+    "diazepam",
+    "lorazepam",
+    "oxazepam",
+    "thiamine"
+  ],
+  "drug_roles": {
+    "carbamazepine": "Alternative to benzodiazepines for assisted alcohol withdrawal when BZDs are unsafe (e.g. BZD allergy/adverse reaction or harmful/dependent BZD use)",
+    "chlordiazepoxide": "UK benzodiazepine of choice for assisted alcohol withdrawal (low dependence potential): fixed-dose moderate 5-day (80->10mg/day, Table 4.5), severe 10-day (200->10mg/day, Table 4.6), or specialist inpatient symptom-triggered 20-30mg hourly PRN",
+    "diazepam": "Alternative long-acting benzodiazepine used in some centres for assisted alcohol withdrawal",
+    "lorazepam": "Short-acting benzodiazepine preferred over chlordiazepoxide/diazepam in impaired liver function or older adults (slower metabolism)",
+    "oxazepam": "Short-acting benzodiazepine preferred over chlordiazepoxide/diazepam in impaired liver function or older adults (slower metabolism)",
+    "thiamine": "Essential Wernicke's encephalopathy prophylaxis: oral 300mg/day (low-risk, adequate diet); IM 200-300mg OD >=3 days (high-risk community) or IM/IV 200-300mg OD 3-5 days (high-risk hospital) -> oral; urgent IV transfer if Wernicke's suspected"
+  },
+  "synonyms": [
+    "SAWS",
+    "Table 4.3",
+    "Table 4.4",
+    "Table 4.5",
+    "Table 4.6",
+    "chlordiazepoxide detox",
+    "symptom-triggered",
+    "front-loading",
+    "Wernicke's encephalopathy",
+    "Korsakoff's syndrome",
+    "Pabrinex",
+    "parenteral thiamine"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Alcohol dependence",
+    "book_pages": "484-488",
+    "pdf_pages": "508-512",
+    "tables_figures": [
+      "Table 4.3 Short Alcohol Withdrawal Scale (SAWS) (p.484)",
+      "Table 4.4 Summary of interventions for alcohol withdrawal (p.484)",
+      "Table 4.5 Example fixed-dose chlordiazepoxide regimen for moderate alcohol dependence (p.485)",
+      "Table 4.6 Example fixed-dose chlordiazepoxide regimen for severe alcohol dependence (p.486)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Chlordiazepoxide (fixed-dose or inpatient symptom-triggered)",
+      "drug_id": "chlordiazepoxide",
+      "dose": "Rule of thumb: units/day ≈ starting QDS dose (e.g. 20 units/day -> 20mg QDS, taper over 5-10 days). Moderate (Table 4.5): 20mg QDS Day 1 -> 5mg BD Day 5. Severe (Table 4.6): 40mg QDS + 40mg PRN Day 1 -> 10mg ON Day 10.",
+      "evidence": "UK treatment of choice (cross-tolerance, anticonvulsant, low dependence potential); use oxazepam/lorazepam in liver impairment or older adults"
+    },
+    {
+      "drug": "Thiamine (prophylactic oral or parenteral)",
+      "drug_id": "thiamine",
+      "dose": "Low-risk: oral 300mg/day. High-risk (malnourished/BMI <18/decompensated liver disease/ED or hospital): IM 200-300mg OD >=3 days (community) or IM/IV 200-300mg OD 3-5 days (hospital) -> oral.",
+      "evidence": "NICE CG100/CG115 standard to prevent Wernicke-Korsakoff syndrome"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "VERIFY SAFE STARTING CONDITIONS & MATCH SETTING TO SEVERITY (Tables 4.3–4.4, p.484): NEVER initiate benzodiazepine-assisted withdrawal while BAC is very high or still rising, or if the patient is intoxicated — review once no longer intoxicated. Use SAWS (10 self-rated items 0-3, max 30; >12 prompts assisted withdrawal) or CIWA-Ar to match intervention & setting (Table 4.4): Mild <=10 (supportive, home), Moderate <=15 (symptomatic + IM thiamine if malnourished, home/community), Severe >15 (substitution e.g. chlordiazepoxide + IM thiamine, community/hospital), CIWA-Ar >10 + alcohol-related medical comorbidity (Hospital).",
+      "drug": "SAWS (Table 4.3) & Table 4.4 intervention matrix",
+      "drug_id": "chlordiazepoxide",
+      "dose": "Do NOT start BZD if intoxicated or BAC high/rising",
+      "duration": "Monitor daily for oversedation, respiratory depression, BAC & withdrawal score",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CHOOSE BENZODIAZEPINE & REGIMEN TYPE (pp.484-487): Benzodiazepines are treatment of choice (chlordiazepoxide standard in UK; diazepam in some centres). Switch to short-acting OXAZEPAM or LORAZEPAM in impaired liver function or older adults. Fixed-dose reduction (Tables 4.5–4.6) is standard in community & non-specialist settings (rule of thumb: units/day ≈ starting QDS dose in mg, tapered to zero over 5-10 days; community detox often starts Monday for 5 days with daily withdrawal & BAC checks). Symptom-triggered dosing uses less total BZD but is restricted to specialist IN-PATIENT/RESIDENTIAL units with trained staff and no complication history (e.g. chlordiazepoxide 20-30mg hourly PRN Days 1-5; total should fall from Day 2; typically 24-48h before switching to individualised fixed taper, longer in DT). Front-loading is infrequent (severe withdrawal).",
+      "drug": "Chlordiazepoxide (or Oxazepam / Lorazepam in hepatic impairment / elderly)",
+      "drug_id": "chlordiazepoxide",
+      "dose": "Moderate: 80mg->10mg over 5d (Table 4.5); Severe: 200mg->10mg over 10d (Table 4.6); Symptom-triggered: 20-30mg hourly PRN",
+      "duration": "5-10 days (individualise to withdrawal response)",
+      "if_no_response": "If BZDs are unsafe (allergy, adverse reaction, or harmful/dependent BZD use), consider carbamazepine as an alternative."
+    },
+    {
+      "n": 3,
+      "action": "PREVENT & RAPIDLY TREAT WERNICKE'S ENCEPHALOPATHY WITH THIAMINE (pp.487-488): The classic triad (ophthalmoplegia, ataxia, confusion) is RARELY present — make a PRESUMPTIVE diagnosis during detox if ANY of: ataxia, hypothermia, hypotension, confusion, ophthalmoplegia/nystagmus, memory disturbance, or unconsciousness/coma (also consider malnutrition, weight loss, vomiting/diarrhoea, peripheral neuropathy). Low-risk (adequate diet, no neuropsychiatric complications): oral thiamine 300mg daily during withdrawal & continued drinking. High-risk (NICE: harmful/dependent + malnourished/at-risk [weight loss, poor diet, BMI <18] OR decompensated liver disease + ED/hospital admission): community IM thiamine 200-300mg OD for >=3 days; hospital IM/IV thiamine 200-300mg OD for 3-5 days with daily review, followed by oral thiamine. Suspected Wernicke's -> URGENT transfer to medical unit for IV thiamine.",
+      "drug": "Thiamine (Oral / IM / IV)",
+      "drug_id": "thiamine",
+      "dose": "Oral 300mg OD (low-risk) | IM 200-300mg OD >=3d (high-risk community) | IM/IV 200-300mg OD 3-5d (high-risk hospital)",
+      "duration": "3-5 days parenteral then continue oral thiamine",
+      "if_no_response": "Urgent transfer to medical unit for high-dose IV thiamine if ANY presumptive sign of Wernicke's encephalopathy appears (untreated progresses to permanent Korsakoff's syndrome)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Impaired liver function or older adult requiring alcohol withdrawal",
+      "action": "Prefer short-acting oxazepam or lorazepam instead of chlordiazepoxide/diazepam to avoid toxic accumulation from slower hepatic metabolism; use lower doses and monitor closely for sedation."
+    },
+    {
+      "condition": "Benzodiazepines unsafe (allergy, adverse reaction, or harmful/dependent BZD use)",
+      "action": "Consider carbamazepine as an alternative withdrawal agent (p.487)."
+    },
+    {
+      "condition": "Any presumptive feature of Wernicke's encephalopathy (ataxia, ophthalmoplegia/nystagmus, confusion, hypothermia, hypotension, memory disturbance, coma)",
+      "action": "Treat immediately as suspected Wernicke's encephalopathy — transfer to a medical unit for IV thiamine before irreversible Korsakoff's syndrome develops. NEVER give a glucose load before thiamine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.4: Summary of Interventions for Alcohol Withdrawal (p.484)",
+      "headers": [
+        "Severity",
+        "CIWA-Ar",
+        "Intervention",
+        "Thiamine",
+        "Setting"
+      ],
+      "rows": [
+        ["Mild", "<=10", "Supportive care; little or no pharmacotherapy", "Oral if well nourished", "Home"],
+        ["Moderate", "<=15", "Supportive care; symptomatic treatment", "IM if malnourished -> oral", "Home or community team"],
+        ["Severe", ">15", "High-level supportive care & medical monitoring; substitution (chlordiazepoxide) probably required", "IM -> oral", "Community team or hospital"],
+        ["Comorbid alcohol-related medical problems", ">10", "Specialist medical care; substitution usually required", "IM -> oral", "Hospital"]
+      ]
+    },
+    {
+      "title": "Table 4.5: Fixed-Dose Chlordiazepoxide — Moderate Dependence (5 Days, p.485)",
+      "headers": [
+        "Day",
+        "Dose",
+        "Total daily dose (mg)"
+      ],
+      "rows": [
+        ["1", "20mg four times a day", "80"],
+        ["2", "15mg four times a day", "60"],
+        ["3", "10mg four times a day", "40"],
+        ["4", "5mg four times a day", "20"],
+        ["5", "5mg twice a day", "10"]
+      ]
+    },
+    {
+      "title": "Table 4.6: Fixed-Dose Chlordiazepoxide — Severe Dependence (10 Days, p.486 — SEE VERIFY FLAG ON DAY 8)",
+      "headers": [
+        "Day",
+        "Dose",
+        "Total daily dose (mg)"
+      ],
+      "rows": [
+        ["1", "40mg four times a day (+ up to 40mg PRN)", "200"],
+        ["2", "40mg four times a day", "160"],
+        ["3", "30mg four times a day", "120"],
+        ["4", "25mg four times a day", "100"],
+        ["5", "20mg four times a day", "80"],
+        ["6", "15mg four times a day", "60"],
+        ["7", "10mg four times a day", "40"],
+        ["8", "Printed: 10mg four times a day [VERIFY: likely 10mg TDS = 30mg]", "30"],
+        ["9", "5mg four times a day", "20"],
+        ["10", "10mg at night", "10"]
+      ]
+    },
+    {
+      "title": "Table 4.3: Short Alcohol Withdrawal Scale (SAWS, p.484 — 0 None, 1 Mild, 2 Moderate, 3 Severe; >12 prompts detox)",
+      "headers": [
+        "Item #",
+        "Self-rated symptom (max total = 30)"
+      ],
+      "rows": [
+        ["1–5", "Anxious | Sleep disturbance | Problems with memory | Nausea | Restless"],
+        ["6–10", "Tremor (shakes) | Feeling confused | Sweating | Miserable | Heart pounding"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Oversedation, respiratory depression, vital signs, LOC, BAC & CIWA-Ar/SAWS",
+      "when": "Daily in community fixed-dose detox; hourly/frequently in inpatient symptom-triggered regimens",
+      "action_threshold": "Hold/reduce benzodiazepine if oversedated or intoxicated; escalate setting if withdrawal escalates or total PRN dose fails to fall from Day 2."
+    },
+    {
+      "test": "Daily review for emergent Wernicke's encephalopathy signs",
+      "when": "Daily during 3-5 day parenteral thiamine course and throughout detox",
+      "action_threshold": "Any sign (ataxia, ophthalmoplegia/nystagmus, confusion, hypothermia, hypotension, memory loss, coma) -> immediate medical transfer for IV thiamine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Prefer shorter-acting oxazepam or lorazepam due to slower metabolism.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Impaired liver function: prefer short-acting oxazepam or lorazepam. Decompensated liver disease is a NICE high-risk indication for parenteral (IM/IV) thiamine.",
+    "cardiac": "",
+    "substance_use": "If harmful/dependent benzodiazepine use makes BZDs unsafe, consider carbamazepine (or combined BZD protocol in Part 3)."
+  },
+  "warnings": [
+    "NEVER give a glucose load to a thiamine-deficient patient — it can precipitate acute Wernicke's encephalopathy! Always administer thiamine first.",
+    "NEVER initiate benzodiazepine-assisted withdrawal while BAC is very high or rising, or while the patient is intoxicated; monitor closely for oversedation and respiratory depression.",
+    "Symptom-triggered benzodiazepine dosing should ONLY be used in specialist in-patient or residential settings with trained staff and no history of withdrawal complications.",
+    "SOURCE TABLE ERROR (Table 4.6 Day 8, p.486): Book prints '10mg four times a day' (40mg) alongside 'Total daily dose: 30mg' — verify locally (clearly intended 10mg three times a day = 30mg)."
+  ],
+  "notes": [
+    "Risk factors for Wernicke's encephalopathy (p.487): acute withdrawal, malnourishment, decompensated liver disease, ED attendance, hospitalisation for comorbidity, homelessness, memory disturbance, peripheral neuropathy, prior Wernicke's.",
+    "Untreated Wernicke's encephalopathy progresses to Korsakoff's syndrome (permanent memory impairment, confabulation, confusion, personality changes)."
+  ],
+  "verify_flags": [
+    "CRITICAL DOSING DISCREPANCY (Book p.486 | PDF p.510, Table 4.6 Day 8): 'Dose' column prints '10mg four times a day' (= 40mg) whereas 'Total daily dose (mg)' prints '30' (falling between Day 7 40mg and Day 9 20mg). Clearly intended '10mg three times a day' (30mg) — verify against local trust protocol before prescribing.",
+    "Typo (Book p.488 | PDF p.512, Parenteral thiamine para 1): prints 'Wernike's encephalopathy' instead of 'Wernicke's encephalopathy'."
+  ],
+  "status": "approved"
+}

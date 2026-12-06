@@ -1,0 +1,354 @@
+{
+  "id": "ch08-renal-impairment-p2",
+  "title": "Renal Impairment (Part 2 of 4): Antidepressants (Table 8.9), Mood Stabilisers (Table 8.10) & Anxiolytics/Hypnotics Part A (Table 8.11)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "renal-impairment"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "buspirone",
+    "carbamazepine",
+    "chlordiazepoxide",
+    "citalopram",
+    "clomipramine",
+    "clonazepam",
+    "desvenlafaxine",
+    "diazepam",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "eszopiclone",
+    "fluoxetine",
+    "fluvoxamine",
+    "gabapentin",
+    "imipramine",
+    "lamotrigine",
+    "lithium",
+    "lofepramine",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "paroxetine",
+    "phenelzine",
+    "reboxetine",
+    "sertraline",
+    "trazodone",
+    "trimipramine",
+    "valproate",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 8.9: Negligible renal excretion; PK unchanged in small 25mg severe CKD study, but manufacturer cautions in moderate/severe CKD (no clinical use data)",
+    "amitriptyline": "Table 8.9: <2% unchanged; no dose adjustment needed — start low, go slow; monitor urinary retention, confusion, sedation & postural hypotension; used for pain; associated with AKI",
+    "bupropion": "Table 8.9: 0.5% unchanged, BUT active metabolites accumulate -> INCREASED SEIZURE RISK -> reduce to 150mg od and/or reduce frequency (HD single-dose study: 150mg every 3 days); used for sexual dysfunction in CKD",
+    "buspirone": "Table 8.11: <1% unchanged, BUT active metabolite renally excreted -> manufacturer CONTRAINDICATES in severe renal impairment (GFR <20mL/min); GFR 20-50mL/min start low bd; if anuric & essential reduce 25-50%",
+    "carbamazepine": "Table 8.10: 2-3% unchanged; no dose cut required, though metabolites may accumulate & rare ARF/tubular necrosis/TIN/SJS-TEN; maintenance therapy in BD linked to increased CKD rate",
+    "chlordiazepoxide": "Table 8.11: 1-2% unchanged, long-acting active metabolite accumulates -> GFR 10-50mL/min normal dose; GFR <10mL/min reduce dose by 50%; monitor sedation; long-term use linked to CKD",
+    "citalopram": "Table 8.9: <13% unchanged; normal dose mild-moderate; caution <10mL/min (SmPC advises avoid <20mL/min). CRITICAL IN HAEMODIALYSIS: higher sudden cardiac death vs fluoxetine/fluvoxamine/paroxetine/sertraline (aHR 1.18, 95% CI 1.05-1.31), worsened by concurrent PPIs & attenuated by minimising serum-to-dialysate K+ gradient",
+    "clomipramine": "Table 8.9: 2% unchanged; GFR 20-50mL/min normal dose; GFR <20mL/min start low & monitor retention/confusion/sedation/hypotension; rare AIN & reversible ARF",
+    "clonazepam": "Table 8.11: <0.5% unchanged; no cut needed, but active metabolites accumulate long-term -> start low & monitor sedation; used for insomnia in HD; long-term use linked to CKD",
+    "desvenlafaxine": "Table 8.9: 45% excreted unchanged in urine (accumulates as GFR falls) -> GFR 30-50mL/min 50mg/day; GFR <30mL/min 25mg/day OR 50mg alternate days; urinary retention/hesitancy & proteinuria reported",
+    "diazepam": "Table 8.11: <0.5% unchanged, long-acting active metabolites accumulate -> GFR 20-50mL/min normal dose; GFR <20mL/min small doses; monitor excessive sedation & encephalopathy; rare AIN; long-term CKD link",
+    "dosulepin": "Table 8.9: 56% excreted as mainly active long-t1/2 metabolites -> excessive sedation risk; GFR 20-50mL/min normal dose; GFR <20mL/min start small & monitor anticholinergic/sedative AEs",
+    "doxepin": "Table 8.9: <1% unchanged; GFR 10-50mL/min normal dose; GFR <10mL/min start small & go slowly (caution); rare haemolytic anaemia w/ renal failure; used topically for uraemic pruritus",
+    "duloxetine": "Table 8.9 CONTRAINDICATED IF GFR <30mL/min (accumulates in CKD): <1% unchanged; GFR >30mL/min no cut (start low/go slow); rare ARF & serotonin syndrome w/ trazodone in CKD",
+    "escitalopram": "Table 8.9: 8% unchanged; no cut mild-moderate; GFR <30mL/min caution, start low/go slow; CRITICAL IN HAEMODIALYSIS: higher sudden cardiac death vs other SSRIs (aHR 1.18, 95% CI 1.05-1.31), worsened by PPIs & serum-to-dialysate K+ gradient; rare reversible tubular defects/ARF",
+    "eszopiclone": "Table 8.11: <10% excreted unchanged in urine; no dose adjustment needed in renal impairment",
+    "fluoxetine": "Table 8.9: 2.5-5% parent + 10% norfluoxetine unchanged; GFR 20-50mL/min normal dose; GFR <20mL/min low dose or alternate days (20mg steady state similar in HD); conflicting HD efficacy; weekly 90mg better tolerated than 180mg in small HD series",
+    "fluvoxamine": "Table 8.9: 2% unchanged; PK unaffected, though UK SmPC advises starting low; rare ARF; albumin swings in HD may alter serum levels",
+    "gabapentin": "Table 8.11: 100% EXCRETED UNCHANGED IN URINE -> accumulates & causes toxicity (myoclonus, altered mental status, falls, fractures in HD; rare ARF)! GFR 15-60mL/min start low; GFR <15mL/min 300mg alt days or 100mg nocte (follow specific SmPC renal table); RCT evidence in HD pruritus, cramps & RLS",
+    "imipramine": "Table 8.9: <5% unchanged; no specific cut needed, caution in severe CKD; monitor anticholinergic/sedative/hypotensive AEs; rare renal damage",
+    "lamotrigine": "Table 8.10: <10% unchanged; single-dose PK little changed, but inactive metabolites accumulate & t1/2 prolonged -> GFR 10-50/<10mL/min use cautiously, start low & titrate slowly (one source: 100mg alt days if GFR <10); rare ARF/AIN",
+    "lithium": "Table 8.10 NEPHROTOXIC & CONTRAINDICATED IN SEVERE RENAL IMPAIRMENT: 95% unchanged; 'creatinine creep' in ~25% long-term, NDI, microcysts, oncocytoma/collecting duct carcinoma; prevent w/ ONCE-DAILY dosing, strict 0.6-0.8mmol/L target & avoiding toxicity; GFR 10-50 avoid or 50-75% dose; GFR <10 avoid or 25-50% dose (can be used successfully in HD)",
+    "lofepramine": "Table 8.9: <5% unchanged; GFR 10-50mL/min normal dose; GFR <10mL/min start small; manufacturer CONTRAINDICATES in severe renal impairment",
+    "mirtazapine": "Table 8.9: Clearance -30% (GFR 11-39) and -50% (GFR <10) -> GFR 10-40mL/min normal dose + close monitoring; GFR <10mL/min start low & monitor closely; used for uraemic pruritus & CKD appetite loss; rare kidney stones (source PK typo '75% unchanged' — see verify_flags)",
+    "moclobemide": "Table 8.9: <1% unchanged; raised active metabolite not clinically significant -> no dose adjustment required",
+    "nortriptyline": "Table 8.9: <5% unchanged; GFR 10-50mL/min normal dose; GFR <10mL/min start low; TDM recommended at doses >100mg/day (active metabolites accumulate); worsening GFR reported in elderly",
+    "paroxetine": "Table 8.9: <2% unchanged, BUT levels rise if GFR <30mL/min -> GFR 30-50 normal; GFR <30 start 10mg/d (other source 20mg), +10mg/w max 40mg/d; ER severe CKD start 12.5mg/d, max 50mg (MDD/panic) or 37.5mg (SAD); 10mg/d used in HD; rare Fanconi/ARF",
+    "phenelzine": "Table 8.9: ~1% excreted unchanged in urine; no dose adjustment required in renal failure",
+    "reboxetine": "Table 8.9: ~10% unchanged; t1/2 prolonged & levels rise -> GFR <80mL/min start 2mg bd & adjust to response",
+    "sertraline": "Table 8.9: <0.2% unchanged; normal dosing (caution — rare ARF, HD serotonin syndrome & ESRD neutropenia); RCTs in CKD/HD largely negative (CAST, ASSertID; ASCEND = CBT, lower QIDS-C); high CRP may predict response; used for intradialytic hypotension & uraemic pruritus",
+    "trazodone": "Table 8.9: <5% unchanged, BUT ~70% of active metabolite renally excreted -> GFR 20-50 normal; GFR <20 start small & titrate gradually; failed RCT for HD insomnia (more AEs); serotonin syndrome w/ duloxetine; long-term CKD risk",
+    "trimipramine": "Table 8.9: No dose reduction required; monitor anticholinergic/sedative/hypotensive AEs; rare raised urea, ARF & AIN",
+    "valproate": "Table 8.10: ~2% unchanged; normal dosing, EXCEPT GFR <10mL/min adjust using FREE (unbound) valproate levels (free fraction rises); rare AIN, Fanconi syndrome & RTA (risk factors: bedbound, low carnitine/phosphorus); possibly less CKD than lithium (conflicting)",
+    "venlafaxine": "Table 8.9: 1-10% unchanged (+30% active metabolite) -> GFR 30-90mL/min reduce dose by 25-50%; GFR <30mL/min reduce by >=50% & consider alternate-day dosing; rare rhabdomyolysis/ARF; high-dose HTN",
+    "vortioxetine": "Table 8.9: Negligible unchanged excretion; manufacturer states no dose adjustment needed even in ESRD (caution due to limited data)"
+  },
+  "synonyms": [
+    "Table 8.9",
+    "Table 8.10",
+    "Table 8.11",
+    "antidepressants CKD",
+    "lithium nephrotoxicity",
+    "gabapentin renal dosing",
+    "CAST trial",
+    "ASCEND trial"
+  ],
+  "source": {
+    "chapter": 8,
+    "section": "Renal impairment",
+    "book_pages": "772-776",
+    "pdf_pages": "796-800",
+    "tables_figures": [
+      "Table 8.9 Antidepressants in renal impairment (pp.772-775)",
+      "Table 8.10 Mood stabilisers in renal impairment (pp.775-776)",
+      "Table 8.11 Anxiolytics and hypnotics in renal impairment — Buspirone to Gabapentin (p.776)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Sertraline or Fluoxetine (preferred SSRIs — CAUTION w/ Citalopram/Escitalopram in haemodialysis; CONTRAINDICATED: Duloxetine <30mL/min)",
+      "drug_id": "sertraline",
+      "dose": "Sertraline normal dosing (note weak CKD/HD efficacy in CAST & ASSertID); Fluoxetine normal dose >=20mL/min or low/alt-day if <20mL/min",
+      "evidence": "Citalopram & escitalopram carry a HIGHER risk of sudden cardiac death vs other SSRIs in haemodialysis (aHR 1.18, 95% CI 1.05-1.31, worsened by PPIs). Duloxetine is CONTRAINDICATED if GFR <30mL/min (Table 8.9 & Table 8.15)."
+    },
+    {
+      "drug": "Valproate or Lamotrigine (preferred mood stabilisers — AVOID Lithium in CKD)",
+      "drug_id": "valproate",
+      "dose": "Valproate normal dose (check FREE/unbound levels if GFR <10mL/min); Lamotrigine start low & titrate slowly (100mg alt days suggested if GFR <10mL/min)",
+      "evidence": "Lithium is 95% renally excreted, nephrotoxic and contraindicated in severe renal impairment (Table 8.10 & Table 8.15)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIDEPRESSANTS IN RENAL IMPAIRMENT (pp.772-775, Table 8.9): CONTRAINDICATED / AVOID: DULOXETINE (CONTRAINDICATED if GFR <30mL/min), LOFEPRAMINE (SmPC contraindicated in severe CKD), BREXANOLONE (AVOID <15mL/min — betadex sulfobutyl ether sodium vehicle accumulates), CITALOPRAM (SmPC advises avoid <20mL/min). HAEMODIALYSIS CARDIAC WARNING: Citalopram & escitalopram increase sudden cardiac death vs fluoxetine/fluvoxamine/paroxetine/sertraline in HD (aHR 1.18, 95% CI 1.05-1.31) — PPI co-prescribing increases risk; minimising serum-to-dialysate K+ gradient attenuates it! MAJOR DOSE REDUCTIONS: VENLAFAXINE (GFR 30-90 cut 25-50%; <30 cut >=50% / alt days), DESVENLAFAXINE (45% unchanged; GFR 30-50 50mg/d; <30 25mg/d or 50mg alt days), BUPROPION (active metabolites -> seizures; 150mg od or less frequent; HD 150mg q3d), PAROXETINE (GFR <30 start 10mg [or 20mg] max 40mg; ER start 12.5mg max 50mg MDD / 37.5mg SAD), REBOXETINE (GFR <80 2mg bd), MIRTAZAPINE (clearance -30% at 11-39, -50% at <10 -> start low <10), FLUOXETINE (<20 low/alt-day), TRAZODONE (<20 start small; 70% active metabolite renal; failed HD insomnia RCT), TCAs (watch urinary retention/delirium/hypotension; nortriptyline TDM >100mg/d). SERTRALINE TRIALS: CAST (non-HD CKD) & ASSertID (HD) showed no benefit over placebo; ASCEND showed similar response/remission vs CBT (lower QIDS-C at 12w); high baseline CRP may predict sertraline response.",
+      "drug": "Sertraline / Fluoxetine / Vortioxetine (AVOID Duloxetine <30 & watch Citalopram/Escitalopram SCD in HD)",
+      "drug_id": "duloxetine",
+      "dose": "See Table 8.9 below for exact GFR dose reductions across all 24 antidepressants",
+      "duration": "Monitor for urinary retention, hypotension, hyponatraemia, QTc & bleeding",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MOOD STABILISERS IN RENAL IMPAIRMENT (pp.775-776, Table 8.10): LITHIUM (95% unchanged, nephrotoxic, CONTRAINDICATED in severe renal impairment): long-term 'creatinine creep' in ~1/4 of patients, NDI, microcysts, oncocytoma, collecting duct carcinoma & nephrotic syndrome (shorter younger-cohort studies show less ESRD, likely via modern 0.6-0.8mmol/L targets & monitoring). RISK FACTORS: older age, duration, cumulative dose, lower baseline eGFR, female sex, HTN, diabetes, nephrotoxins, NDI & prior toxicity. PREVENTION: ONCE-DAILY dosing, strict 0.6-0.8mmol/L maintenance, avoid intoxication, treat comorbidities, shared psychiatrist–nephrologist–patient decisions. DOSING IF ESSENTIAL: GFR 10-50mL/min avoid or 50-75% dose + close levels; GFR <10mL/min avoid or 25-50% dose (successfully used in HD). ALTERNATIVES: VALPROATE (~2% unchanged; normal dose, EXCEPT GFR <10mL/min guide by FREE/unbound valproate levels; rare Fanconi/RTA in bedbound/low-carnitine/low-PO4 patients), LAMOTRIGINE (<10% unchanged; start low, go slow — inactive metabolites accumulate; 100mg alt days suggested <10mL/min), CARBAMAZEPINE (2-3% unchanged; no cut needed, watch metabolite accumulation, rare AIN/SJS-TEN & CKD risk).",
+      "drug": "Valproate (monitor FREE levels if GFR <10) or Lamotrigine (AVOID Lithium in CKD)",
+      "drug_id": "lithium",
+      "dose": "If lithium unavoidable: GFR 10-50 -> 50-75% dose; GFR <10 -> 25-50% dose + tight TDM",
+      "duration": "Co-manage any CKD on lithium with nephrology",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANXIOLYTICS & HYPNOTICS — PART A (p.776, Table 8.11): BUSPIRONE (active metabolite renally excreted -> SmPC CONTRAINDICATED if GFR <20mL/min; GFR 20-50 start low bd; anuric cut 25-50%). GABAPENTIN (100% EXCRETED UNCHANGED -> major toxicity risk in CKD/HD: myoclonus, altered mental status, falls, fractures & rare ARF! GFR 15-60 start low; GFR <15 300mg alt days or 100mg nocte — ALWAYS follow exact SmPC renal table; RCT evidence in HD pruritus, muscle cramps & RLS). BENZODIAZEPINES/OTHERS: CHLORDIAZEPOXIDE (long-acting metabolite -> <10mL/min cut 50%), DIAZEPAM (long-acting metabolites -> <20mL/min small doses; encephalopathy risk), CLONAZEPAM (no initial cut, active metabolites accumulate long-term -> start low), CLOMETHIAZOLE (normal dose, monitor sedation), ESZOPICLONE (<10% unchanged -> no cut). Note long-term benzodiazepine/hypnotic use is associated with increased CKD risk (Ref 123). See Part 3 for Lorazepam–Zopiclone.",
+      "drug": "Gabapentin (mandatory SmPC renal cut — 100% renal!) / Avoid Buspirone <20mL/min",
+      "drug_id": "gabapentin",
+      "dose": "Gabapentin GFR <15: 300mg alt days or 100mg nocte; Chlordiazepoxide <10: -50%; Diazepam <20: small doses",
+      "duration": "Monitor closely for sedation, myoclonus, encephalopathy & falls",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on haemodialysis requires an SSRI for depression",
+      "action": "Prefer sertraline or fluoxetine (or non-drug CBT/exercise/relaxation given weak SSRI RCT efficacy in CAST/ASSertID). Avoid citalopram and escitalopram where possible due to significantly higher sudden cardiac death risk vs other SSRIs in haemodialysis (aHR 1.18), especially with concurrent PPIs or wide serum-to-dialysate potassium gradients."
+    },
+    {
+      "condition": "Patient on long-term lithium develops progressive CKD",
+      "action": "Hold a joint psychiatrist–nephrologist–patient review weighing bipolar relapse/suicide risk against ESRD progression. Switch to once-daily dosing, keep levels strictly 0.6-0.8 mmol/L, eliminate nephrotoxins (NSAIDs), manage HTN/diabetes, reduce dose to 50-75% (GFR 10-50) or 25-50% (GFR <10) if continued, or consider switching to valproate (checking free levels if GFR <10) or lamotrigine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 8.9: Antidepressants in Renal Impairment — Exact GFR Rules (pp.772-775)",
+      "headers": [
+        "Antidepressant",
+        "% Unchanged in Urine",
+        "Exact Renal Dosing & Safety Rules"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "Negligible",
+          "PK unchanged in 25mg severe CKD study; SmPC cautions in mod-severe CKD (no clinical data)"
+        ],
+        [
+          "Amitriptyline / Imipramine / Trimipramine",
+          "<2-5%",
+          "No dose cut; start low/go slow; watch urinary retention, confusion, sedation, hypotension & rare AKI/AIN"
+        ],
+        [
+          "Brexanolone",
+          "<1%",
+          "GFR 15-60: no cut; AVOID <15mL/min (betadex sulfobutyl ether sodium vehicle accumulates)"
+        ],
+        [
+          "Bupropion",
+          "0.5% (active metab)",
+          "Metabolites accumulate -> SEIZURE RISK; cut to 150mg od &/or reduce frequency (HD: 150mg q3d)"
+        ],
+        [
+          "Citalopram",
+          "<13%",
+          "Normal mild-mod; caution <10 (SmPC avoid <20); HD SUDDEN CARDIAC DEATH aHR 1.18 (+PPIs / K+ gradient)"
+        ],
+        [
+          "Clomipramine / Dosulepin",
+          "2% / 56% active metab",
+          "GFR 20-50: normal; GFR <20: start low & monitor retention/sedation/hypotension"
+        ],
+        [
+          "Desvenlafaxine",
+          "45%",
+          "GFR 30-50: 50mg/d; GFR <30: 25mg/d OR 50mg alt days; retention & proteinuria reported"
+        ],
+        [
+          "Doxepin / Nortriptyline",
+          "<1% / <5%",
+          "GFR 10-50: normal; GFR <10: start low (nortriptyline TDM if >100mg/d; topical doxepin for pruritus)"
+        ],
+        [
+          "Duloxetine",
+          "<1%",
+          "CONTRAINDICATED IF GFR <30mL/min (accumulates); >30: start low/go slow; rare ARF & serotonin syndrome w/ trazodone"
+        ],
+        [
+          "Escitalopram",
+          "8%",
+          "No cut mild-mod; <30 start low/go slow; HD SUDDEN CARDIAC DEATH aHR 1.18 (+PPIs / K+ gradient)"
+        ],
+        [
+          "Fluoxetine",
+          "2.5-5% (+10% norfluox)",
+          "GFR 20-50: normal; GFR <20: low dose or alt days; HD 20mg steady state similar; weekly 90mg > 180mg tolerability"
+        ],
+        [
+          "Fluvoxamine / Moclobemide / Phenelzine / Vortioxetine",
+          "<1-2%",
+          "No PK cut required (UK SmPC fluvoxamine start low; caution vortioxetine limited data; HD albumin shifts fluvoxamine)"
+        ],
+        [
+          "Lofepramine",
+          "<5%",
+          "GFR 10-50: normal; <10: start small; manufacturer CONTRAINDICATES in severe renal impairment"
+        ],
+        [
+          "Mirtazapine",
+          "~75% total urine (<4% unch)",
+          "Clearance -30% (GFR 11-39), -50% (<10); GFR 10-40 normal + watch AEs; <10 start low; used for uraemic pruritus & appetite"
+        ],
+        [
+          "Paroxetine",
+          "<2%",
+          "GFR 30-50: normal; GFR <30: start 10mg (or 20mg), +10mg/w max 40mg; ER severe: 12.5mg max 50mg (37.5mg SAD)"
+        ],
+        [
+          "Reboxetine",
+          "~10%",
+          "GFR <80mL/min: start 2mg bd & titrate to response (prolonged t1/2 & higher levels)"
+        ],
+        [
+          "Sertraline",
+          "<0.2%",
+          "Normal dosing; weak CKD/HD efficacy (CAST/ASSertID negative; ASCEND = CBT); used for HD hypotension & pruritus"
+        ],
+        [
+          "Trazodone",
+          "<5% (70% active metab)",
+          "GFR 20-50: normal; <20: start small; failed HD insomnia RCT (higher AEs); long-term CKD link"
+        ],
+        [
+          "Venlafaxine",
+          "1-10% (+30% active)",
+          "GFR 30-90: reduce 25-50%; GFR <30: reduce >=50% & consider alt-day dosing; rare rhabdomyolysis/ARF; HTN"
+        ]
+      ]
+    },
+    {
+      "title": "Tables 8.10 & 8.11 (Part A): Mood Stabilisers & Anxiolytics/Hypnotics Buspirone–Gabapentin (pp.775-776)",
+      "headers": [
+        "Drug",
+        "% Unchanged in Urine",
+        "Exact Renal Dosing & Safety Rules"
+      ],
+      "rows": [
+        [
+          "Carbamazepine",
+          "2-3%",
+          "No cut needed; metabolites may accumulate; rare ARF/AIN/SJS-TEN; BD maintenance linked to CKD"
+        ],
+        [
+          "Lamotrigine",
+          "<10%",
+          "GFR <=50: start low, titrate slowly (inactive metabolites accumulate; 100mg alt days suggested if <10); rare AIN/ARF"
+        ],
+        [
+          "Lithium",
+          "95%",
+          "CONTRAINDICATED IN SEVERE CKD. Once-daily dosing, 0.6-0.8mmol/L; GFR 10-50: avoid or 50-75%; <10: avoid or 25-50% (HD possible)"
+        ],
+        [
+          "Valproate",
+          "~2%",
+          "Normal dose; if GFR <10 adjust by FREE (unbound) valproate levels; rare Fanconi/RTA (bedbound, low carnitine/PO4)"
+        ],
+        [
+          "Buspirone",
+          "<1% (active metab)",
+          "SmPC CONTRAINDICATED <20mL/min; GFR 20-50: start low bd; anuric (if essential): reduce 25-50%"
+        ],
+        [
+          "Chlordiazepoxide",
+          "1-2% (long active)",
+          "GFR 10-50: normal; GFR <10: reduce 50%; watch sedation; long-term CKD link"
+        ],
+        [
+          "Clomethiazole / Clonazepam / Eszopiclone",
+          "<0.5-10%",
+          "No initial cut (clonazepam active metabolites accumulate long-term -> start low; watch sedation)"
+        ],
+        [
+          "Diazepam",
+          "<0.5% (long active)",
+          "GFR 20-50: normal; GFR <20: small doses; active metabolites cause excessive sedation & encephalopathy"
+        ],
+        [
+          "Gabapentin",
+          "100%",
+          "MANDATORY RENAL CUT (follow SmPC table)! GFR 15-60: start low; <15: 300mg alt days or 100mg nocte; myoclonus/altered mental status/falls/fractures in HD"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Serum lithium (12h trough), free (unbound) valproate (GFR <10), nortriptyline TDM (>100mg/d), ECG/K+ gradient (citalopram/escitalopram in HD) & renal/neurotoxicity check",
+      "when": "Close monitoring on initiation, dose changes and any GFR shift",
+      "action_threshold": "Maintain lithium 0.6-0.8mmol/L (once-daily); stop duloxetine if GFR <30 or buspirone if <20; cut gabapentin immediately for myoclonus/confusion; avoid citalopram/escitalopram + PPI in HD."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Nortriptyline linked to worsening GFR in elderly; heightened anticholinergic delirium/urinary retention risk with TCAs & sedation/falls with gabapentinoids and benzodiazepines.",
+    "children": "",
+    "renal": "Complete Antidepressants (Table 8.9), Mood Stabilisers (Table 8.10) & Anxiolytics/Hypnotics Part A (Table 8.11).",
+    "hepatic": "",
+    "cardiac": "Citalopram & escitalopram increase sudden cardiac death vs other SSRIs in haemodialysis (aHR 1.18, 95% CI 1.05-1.31), aggravated by PPIs and high serum-to-dialysate K+ gradients; high-dose venlafaxine causes hypertension.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CONTRAINDICATED in renal impairment: DULOXETINE (GFR <30mL/min), BUSPIRONE (GFR <20mL/min), LITHIUM (severe CKD), LOFEPRAMINE (severe CKD) & AVOID BREXANOLONE (<15mL/min) / CITALOPRAM (<20mL/min per SmPC).",
+    "HAEMODIALYSIS SUDDEN CARDIAC DEATH: Citalopram & escitalopram carry higher SCD risk vs fluoxetine/fluvoxamine/paroxetine/sertraline (aHR 1.18), amplified by concurrent PPIs and steep serum-to-dialysate K+ gradients.",
+    "GABAPENTIN is 100% renally excreted — unadjusted doses in CKD/HD cause severe toxicity (myoclonus, altered mental status, falls, fractures); ALWAYS use SmPC renal dosing.",
+    "BUPROPION active metabolites accumulate in CKD -> increased SEIZURE RISK (reduce to 150mg od or 150mg q3d in HD)."
+  ],
+  "notes": [
+    "In severe CKD (GFR <10mL/min), total valproate levels can appear deceptively low while FREE (unbound) valproate rises — measure unbound valproate to guide dosing.",
+    "See Part 3 (pp.777-781) for Anxiolytics/Hypnotics Part B (Lorazepam–Zopiclone), Anti-Dementia (Table 8.12), Other/ADHD Drugs (Tables 8.13–8.14) & Summary Table 8.15."
+  ],
+  "verify_flags": [
+    "PK error in source table (Book p.773 | PDF p.797, Table 8.9 Mirtazapine): Prints '75% excreted unchanged in urine' — in fact ~75% of a mirtazapine dose is excreted in urine primarily AS METABOLITES, with <4% excreted unchanged as parent drug (still, total clearance falls 30% at GFR 11-39 and 50% at GFR <10mL/min per SmPC).",
+    "Garbled GFR range typography (Book pp.774-775 | PDF pp.798-799, Table 8.9 Paroxetine & Table 8.10 Lamotrigine): Prints 'GFR <10–30mL/min' (Paroxetine) and 'GFR <10–50mL/min' (Lamotrigine) — intended meanings are GFR <30mL/min and GFR <=50mL/min respectively.",
+    "Mismatched hepatic citation (Book pp.776 & 784 | PDF pp.800 & 808, Table 8.11 Clomethiazole Ref 160): Cites Pentikainen et al. (1980) on clomethiazole pharmacokinetics in 'cirrhosis of the liver' inside the renal impairment table."
+  ],
+  "status": "approved"
+}

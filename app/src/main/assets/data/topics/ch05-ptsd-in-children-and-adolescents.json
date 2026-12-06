@@ -1,0 +1,132 @@
+{
+  "id": "ch05-ptsd-in-children-and-adolescents",
+  "title": "Post-Traumatic Stress Disorder (PTSD) in Children and Adolescents: TF-CBT, EMDR & Role of Pharmacotherapy",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-anxiety-ocd-ptsd"
+  ],
+  "drug_tags": [
+    "fluoxetine",
+    "ketamine",
+    "paroxetine",
+    "prazosin",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "fluoxetine": "Adult PTSD context only (one of best-supported adult agents) — NOT routinely used or recommended for paediatric PTSD itself",
+    "ketamine": "Emerging adult PTSD research context only — NOT currently used to any extent in children and adolescents",
+    "paroxetine": "Adult PTSD context only (one of best-supported adult agents) — NOT routinely used or recommended for paediatric PTSD itself",
+    "prazosin": "Appears effective in reducing PTSD-related nightmares in children aged 4–18 years (Hudson et al. 2021), though not currently used to any extent in routine youth practice",
+    "venlafaxine": "Adult PTSD context only (one of best-supported adult agents) — NOT routinely used or recommended for paediatric PTSD itself"
+  },
+  "synonyms": [
+    "paediatric PTSD",
+    "PTSD in children",
+    "adolescent PTSD",
+    "TF-CBT",
+    "EMDR",
+    "trauma-focused CBT",
+    "prazosin nightmares"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Post-traumatic stress disorder (PTSD) in children and adolescents",
+    "book_pages": "595-596",
+    "pdf_pages": "619-620",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Trauma-Focused CBT (TF-CBT) or EMDR — Pharmacotherapy NOT Recommended for Paediatric PTSD",
+      "drug_id": "",
+      "dose": "12 sessions of TF-CBT for single-event trauma (longer for chronic/recurrent trauma); consider EMDR if TF-CBT ineffective or by youth preference. Reserve medication strictly for comorbid psychiatric disorders (>75% comorbidity)",
+      "evidence": "Maudsley 15e (pp.595–596): UK NICE NG116, AACAP, and ISTSS guidelines all advise against pharmacotherapy for primary PTSD in children and adolescents."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSTIC & RISK ASSESSMENT IN TRAUMA-EXPOSED YOUTH (p.595): One in three children experiences trauma and ~1 in 13 develops PTSD before age 18 (much higher in ED, forensic, and refugee/asylum-seeking populations). Youth with PTSD face severe risks: nearly 50% self-harm, 20% attempt suicide, and >25% are NEET (not in education, employment, or training). Assess the core triad — intrusive re-experiencing (nightmares or distressing 'here and now' memories, often WITHOUT frank dissociation or flashbacks), overt/covert avoidance, and physiological hyper-arousal (vigilance, irritability, poor concentration) — using clinicians skilled in developmental trauma presentations. Screen thoroughly for comorbidity: >3 in 4 (>75%) have comorbid disorders (depression, conduct disorder, alcohol dependence, GAD), which are actually more prevalent than PTSD itself after trauma.",
+      "drug": "Specialist developmental trauma assessment + active screening for self-harm (~50%), suicide risk (20%) & comorbid disorders (>75%)",
+      "drug_id": "",
+      "dose": "Recognise non-dissociative paediatric re-experiencing and treatable comorbidities (depression, GAD, conduct disorder, alcohol dependence)",
+      "duration": "At baseline and throughout recovery",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PSYCHOLOGICAL FIRST-LINE & PHARMACOTHERAPY RESTRAINT (pp.595–596): UK NICE NG116 recommends psychotherapy as first-line treatment: 12 sessions of TRAUMA-FOCUSED CBT (TF-CBT) for single-event PTSD, or a longer course for chronic/recurrent trauma. If TF-CBT is ineffective or according to the young person's preference, offer EMDR. NICE, AACAP, and ISTSS guidelines ALL state that PHARMACOTHERAPY IS NOT RECOMMENDED for the treatment of PTSD in young people (even adult SSRI/SGA evidence is limited). Medication may still be required to treat co-occurring psychiatric disorders (e.g. major depression). In adults, fluoxetine, paroxetine, and venlafaxine are best supported, while MDMA, ketamine, and psychedelics show promise; in youth aged 4–18 years, low-dose PRAZOSIN appears effective for PTSD-related nightmares, though none of these agents is currently used to any extent in children and adolescents.",
+      "drug": "Deliver TF-CBT (≥12 sessions) or EMDR; avoid routine PTSD medication; target comorbidities per disorder-specific protocols",
+      "drug_id": "prazosin",
+      "dose": "No routine PTSD pharmacotherapy (prazosin has preliminary data for PTSD nightmares in ages 4–18y but is rarely used in practice)",
+      "duration": "12 sessions of TF-CBT for single-event trauma; longer for chronic/recurrent trauma",
+      "if_no_response": "Offer EMDR if TF-CBT is ineffective or preferred; reassess for untreated comorbid depression, anxiety, or substance use"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Young person with PTSD has severe comorbid depression, GAD, or alcohol dependence (>75% of cases)",
+      "action": "Treat the comorbid disorder using its dedicated paediatric evidence-based protocol alongside trauma-focused psychotherapy."
+    },
+    {
+      "condition": "TF-CBT is ineffective or declined by the young person",
+      "action": "Offer eye movement desensitisation and reprocessing (EMDR) rather than defaulting to pharmacotherapy."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Summary of Paediatric PTSD Risk Profile & Evidence-Based Management (pp.595–596)",
+      "headers": [
+        "Clinical Domain",
+        "Key Evidence & Guidance"
+      ],
+      "rows": [
+        [
+          "Epidemiology & risks",
+          "1 in 3 exposed to trauma; ~1 in 13 develops PTSD before age 18; ~50% self-harm, 20% suicide attempt, >25% NEET, >75% psychiatric comorbidity"
+        ],
+        [
+          "First-line treatment",
+          "12 sessions TF-CBT (single trauma) or longer course (chronic/recurrent trauma); EMDR if ineffective or preferred (NICE NG116)"
+        ],
+        [
+          "Pharmacotherapy stance",
+          "NOT recommended for primary paediatric PTSD (NICE, AACAP, ISTSS); treat comorbid depression/anxiety separately"
+        ],
+        [
+          "Emerging / adult-extrapolated agents",
+          "Adult evidence: fluoxetine, paroxetine, venlafaxine; emerging: MDMA, ketamine, psychedelics. Youth nightmares (ages 4–18y): low-dose prazosin appears effective — none widely used in youth"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Self-harm and suicidality assessment, educational/functional impairment (NEET risk), and comorbid mood/anxiety/substance screening",
+      "when": "At initial assessment and regularly during psychological therapy",
+      "action_threshold": "Nearly 50% self-harm and 20% suicide-attempt rates mandate proactive safety planning; emergent comorbid depression or alcohol dependence requires targeted management."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Pharmacotherapy is NOT recommended by NICE, AACAP, or ISTSS for primary PTSD in children and adolescents; prioritise TF-CBT (≥12 sessions) or EMDR.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Alcohol dependence is among the most common psychiatric comorbidities in young people with PTSD and requires concurrent assessment."
+  },
+  "warnings": [
+    "EXTREME SELF-HARM & SUICIDE RISK: Young people with PTSD have nearly 50% self-harm risk, 20% suicide-attempt risk, and >25% NEET rate — prioritise active risk management.",
+    "DO NOT ROUTINELY PRESCRIBE MEDICATION FOR PAEDIATRIC PTSD: NICE, AACAP, and ISTSS advise against pharmacotherapy for primary PTSD in youth; restrict drugs to verified comorbidities."
+  ],
+  "notes": [
+    "High-risk groups needing proactive PTSD screening include adolescents presenting to emergency departments, youth in forensic settings, and refugees/asylum seekers."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

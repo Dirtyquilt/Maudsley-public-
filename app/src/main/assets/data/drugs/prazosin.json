@@ -1,0 +1,21 @@
+{
+  "id": "prazosin",
+  "generic_name": "Prazosin",
+  "drug_class": "Alpha-1 Antagonist (PTSD Nightmares)",
+  "brands": [
+    "Hypovase",
+    "Minipress"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-anxiety-spectrum-disorders-p3",
+    "ch05-ptsd-in-children-and-adolescents",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p3",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

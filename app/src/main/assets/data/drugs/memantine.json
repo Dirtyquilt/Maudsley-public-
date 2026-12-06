@@ -1,0 +1,42 @@
+{
+  "id": "memantine",
+  "generic_name": "Memantine",
+  "drug_class": "NMDA Receptor Antagonist (Dementia)",
+  "brands": [
+    "Ebixa",
+    "Namenda"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-alternatives-to-clozapine-p2",
+    "ch01-catatonia-p2",
+    "ch01-negative-symptoms",
+    "ch01-optimising-clozapine-treatment",
+    "ch02-treatment-of-acute-mania-or-hypomania",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-anxiety-spectrum-disorders-p3",
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch04-gambling-disorder",
+    "ch05-ocd-and-bdd-in-children-and-adolescents-p2",
+    "ch06-dementia-p1",
+    "ch06-dementia-p2",
+    "ch06-dementia-p3",
+    "ch06-dementia-p4",
+    "ch06-dementia-p5",
+    "ch06-depression-in-older-adults",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p1",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch10-atrial-fibrillation",
+    "ch10-multiple-sclerosis",
+    "ch10-parkinsons-disease",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

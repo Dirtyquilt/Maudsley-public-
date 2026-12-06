@@ -1,0 +1,315 @@
+{
+  "id": "ch08-hepatic-impairment-p1",
+  "title": "Hepatic Impairment (Part 1 of 3): 11 General Prescribing Principles, Antipsychotics (Table 8.1) & Antidepressants Agomelatine–Milnacipran (Table 8.2)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "hepatic-impairment"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "chlorpromazine",
+    "citalopram",
+    "clozapine",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "flupentixol",
+    "fluvoxamine",
+    "gabapentin",
+    "haloperidol",
+    "iloperidone",
+    "levomilnacipran",
+    "lithium",
+    "lumateperone",
+    "lurasidone",
+    "milnacipran",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "trazodone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 8.2 CONTRAINDICATED in hepatic impairment (incl. cirrhosis & active liver disease): liver failure, >10x ULN & hepatitis reported; LFTs baseline, 3, 6, 12 & 24w & at dose rise; STOP if >3x ULN",
+    "amisulpride": "Table 8.1 PREFERRED: predominantly renally excreted -> NO dose reduction needed if renal function normal; rare transaminase rise/hepatocellular injury",
+    "aripiprazole": "Table 8.1: No dose reduction in mild-moderate impairment; caution in severe impairment; rare hepatotoxicity/hepatitis/jaundice",
+    "asenapine": "Table 8.1: No dose adjustment in mild-moderate disease (watch higher levels in moderate); AVOID in severe hepatic disease (7-fold exposure increase!); transient asymptomatic AST/ALT rises common",
+    "brexpiprazole": "Table 8.1: Moderate or severe hepatic failure -> MAX 3mg/day (schizophrenia) or MAX 2mg/day (depression or AD agitation); long t1/2 (~90h)",
+    "cariprazine": "Table 8.1: No adjustment in mild-moderate; NOT advised in severe hepatic disease (unevaluated); long t1/2 (~2-4d); hepatitis reported",
+    "chlorpromazine": "Table 8.1 Phenothiazines — AVOID COMPLETELY (actively contraindicated in many cases): sedative, constipating & particularly hepatotoxic (rare immune-mediated obstructive jaundice progressing to liver disease, cholestasis, fulminant cirrhosis)",
+    "citalopram": "Table 8.2: Hepatically metabolised & accumulates (2x steady-state exposure) -> RESTRICT MAX DAILY DOSE TO 20mg in hepatic impairment; watch QT prolongation & SSRI GI bleeding (source typo says 'renal' — see verify_flags!)",
+    "clozapine": "Table 8.1: Very sedative & constipating; CONTRAINDICATED in active liver disease (nausea/anorexia/jaundice), progressive liver disease or hepatic failure. In less severe disease start 12.5mg, titrate slowly using TDM; transient >2x AST/ALT/GGT in up to 1/3 (resolves 6-12w); STOP if hepatitis/jaundice/cholestasis",
+    "duloxetine": "Table 8.2 CONTRAINDICATED in hepatic impairment: markedly reduced clearance even in mild disease; hepatocellular injury (>10x ULN), jaundice & fatal hepatic failure reported",
+    "escitalopram": "Table 8.2: 60% higher exposure in mild-moderate impairment -> start 5mg daily x2w, MAX 10mg daily; careful titration in severe impairment; watch bleeding & QT prolongation",
+    "fluoxetine": "Table 8.2: Long t1/2 further prolonged, accumulates in compensated cirrhosis -> reduce dose by >=50% OR use alternate-day dosing; delayed steady state; rare hepatitis",
+    "flupentixol": "Table 8.1: Extensively metabolised -> reduce dose by 50% in compromised liver function; AVOID depot preparations (difficult adjustment/accumulation); rare jaundice/hepatitis",
+    "fluvoxamine": "Table 8.2: Hepatically metabolised & accumulates -> dose adjustments necessary; low hepatotoxicity risk (rare raised LFTs rarely require stopping); watch GI bleeding",
+    "gabapentin": "Principle 3: Undergoes no or minimal hepatic metabolism (largely renally excreted; see Part 2 Table 8.6)",
+    "haloperidol": "Table 8.1: Extensive first-pass & hepatic metabolism -> HALVE initial doses, use smaller increments at longer intervals; transient LFT rises in 20%; isolated cholestasis/hepatitis/acute failure",
+    "iloperidone": "Table 8.1: No adjustment in mild; reduce dose in moderate (2-fold active metabolite rise); AVOID COMPLETELY in severe impairment; infrequent cholelithiasis",
+    "levomilnacipran": "Table 8.2: No dose adjustment required in hepatic impairment",
+    "lithium": "Principle 3: Not hepatically metabolised (no dose reduction if renal function normal; monitor closely if ascites changes Vd — see Part 2 Table 8.3)",
+    "lumateperone": "Table 8.1: No adjustment in mild impairment; moderate or severe impairment -> reduce to 21mg daily; transaminase rises in licensing trials",
+    "lurasidone": "Table 8.1: No adjustment in mild; moderate/severe -> start 18.5mg (20mg), MAX 74mg (80mg)/day in moderate (1.7x exposure) & MAX 37mg (40mg)/day in severe (3x exposure)",
+    "milnacipran": "Table 8.2: No PK dose adjustment, BUT manufacturers advise AVOIDING in chronic liver disease, alcohol use or severe hepatic dysfunction; hepatitis reported -> stop if jaundice/dysfunction",
+    "olanzapine": "Table 8.1: PK changes little in severe impairment, BUT sedative/constipating -> start 5mg/day in moderate-severe impairment & consider TDM (aim 20-40mcg/L); frequent early asymptomatic ALT/AST rises; along with clozapine more often linked to DILI",
+    "paliperidone": "Table 8.1 GOOD CHOICE (esp. if depot needed): mainly excreted unchanged -> no adjustment in mild-moderate impairment (caution in severe — no data); rare transaminases/jaundice/steatosis & cross-hepatotoxicity w/ risperidone",
+    "pimavanserin": "Table 8.1: Very long active-metabolite t1/2 (200h), but hepatic impairment does not appear to affect levels -> no dose adjustment advised; no hepatotoxicity reported",
+    "quetiapine": "Table 8.1: Clearance reduced ~30% -> start 25mg/d IR or 50mg/d XL, +25-50mg/d increments; sedative/constipating; severe hepatotoxicity possibly more common (1.65%) than other SGAs (fatal failure reported), though studies show safe use in alcohol dependence",
+    "risperidone": "Table 8.1: Extensively metabolised & highly protein bound -> severe impairment: start 0.5mg bd, +0.5mg bd max weekly above 1.5mg bd; LAI starts: Risperdal Consta 12.5mg (or 25mg q2w if 2mg oral tolerated), Okedi 75mg (3mg oral), Perseris 90mg (3mg oral), Uzedy 50mg (2mg oral); cross-hepatotoxicity w/ paliperidone",
+    "sulpiride": "Table 8.1 PREFERRED: almost completely renally excreted, low sedation/constipation -> NO dose reduction required if renal function normal; common enzyme rises, isolated cholestatic jaundice/PBC",
+    "trazodone": "Principle 2: Highly protein bound -> increased free plasma levels in hypoalbuminaemia (not reflected in total levels) -> use lower starting doses",
+    "zuclopenthixol": "Table 8.1: Extensively metabolised -> reduce dose by 50% in compromised liver function; AVOID depot preparations; transient transaminases/cholestatic hepatitis/jaundice reported"
+  },
+  "synonyms": [
+    "Table 8.1",
+    "Table 8.2",
+    "cirrhosis prescribing",
+    "antipsychotics liver disease",
+    "antidepressants liver disease",
+    "agomelatine LFT schedule"
+  ],
+  "source": {
+    "chapter": 8,
+    "section": "Hepatic impairment",
+    "book_pages": "753-757",
+    "pdf_pages": "777-781",
+    "tables_figures": [
+      "Table 8.1 Antipsychotics in hepatic impairment (pp.755-756)",
+      "Table 8.2 Antidepressants in hepatic impairment — Agomelatine to Milnacipran (p.757)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Amisulpride, Sulpiride or Paliperidone (preferred antipsychotics — predominantly renally excreted)",
+      "drug_id": "amisulpride",
+      "dose": "No hepatic dose reduction for amisulpride/sulpiride (normal renal function) or paliperidone in mild-moderate impairment (caution in severe)",
+      "evidence": "Minimal hepatic metabolism, low risk of sedation/constipation precipitating hepatic encephalopathy, and predictable clearance (Table 8.1 & Table 8.7)."
+    },
+    {
+      "drug": "Escitalopram or Citalopram (low-dose SSRIs — AVOID Duloxetine & Agomelatine!)",
+      "drug_id": "escitalopram",
+      "dose": "Escitalopram 5mg daily x2w -> max 10mg daily; Citalopram max 20mg daily (watch SSRI GI bleeding with varices/coagulopathy & QT prolongation)",
+      "evidence": "Duloxetine and agomelatine are CONTRAINDICATED in hepatic impairment; SSRIs increase bleeding risk in liver disease (reduced vitamin K clotting factors & varices)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PATHOPHYSIOLOGY & 11 GENERAL PRESCRIBING PRINCIPLES IN HEPATIC IMPAIRMENT (pp.753-754): Hepatic impairment reduces (a) metabolic clearance (risking hepatic encephalopathy & dose-related AEs), (b) protein/clotting-factor synthesis (hypoalbuminaemia -> higher FREE fraction of protein-bound drugs NOT seen in total levels; ascites -> larger Vd for water-soluble drugs; bleeding risk w/ SSRIs & GI irritants), and (c) hepatic blood flow (varices; spikes in high first-pass drugs like TCAs & haloperidol). Remember LFTs reflect liver DAMAGE, not metabolising capacity! Follow all 11 rules (mandatory in severe disease — low albumin, prolonged INR, ascites, jaundice, encephalopathy): (1) Prescribe as few drugs as possible; (2) Lower starting doses for highly protein-bound (TCAs, SSRIs except citalopram, trazodone, antipsychotics) & high first-pass drugs (TCAs, haloperidol); (3) Caution with hepatically metabolised drugs — exceptions with minimal hepatic metabolism: SULPIRIDE, AMISULPRIDE, LITHIUM, GABAPENTIN; (4) Longer intervals between dose increases (prolonged t1/2 & steady state); (5) Adjust for hypoalbuminaemia & ascites; (6) Avoid very long-t1/2 drugs & pro-drugs; (7) Monitor for delayed AEs; (8) AVOID very sedative drugs (precipitate hepatic encephalopathy); (9) AVOID very constipating drugs (precipitate hepatic encephalopathy); (10) AVOID intrinsically hepatotoxic drugs (MAOIs, chlorpromazine); (11) Choose low-risk drug & monitor LFTs WEEKLY initially (watch cross-hepatotoxicity between structurally related drugs).",
+      "drug": "Apply 11 hepatic prescribing principles (low start, slow titration, weekly initial LFTs)",
+      "drug_id": "",
+      "dose": "Prefer renally cleared, non-sedating, non-constipating agents; monitor LFTs weekly initially",
+      "duration": "Especially mandatory in severe liver disease (ascites, jaundice, coagulopathy, low albumin, encephalopathy)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANTIPSYCHOTICS IN HEPATIC IMPAIRMENT (pp.754-756, Table 8.1): 1/3 of patients on antipsychotics have >=1 abnormal LFT and 4% exceed 3x ULN (typically weeks 1-6; clinically significant damage rare; later metabolic syndrome drives NAFLD). PREFERRED: AMISULPRIDE & SULPIRIDE (renal, no dose cut), PALIPERIDONE (mainly unchanged; no cut mild-moderate; good depot option). SPECIFIC DOSE CAPS: ASENAPINE avoid severe (7x exposure); BREXPIPRAZOLE mod-severe max 3mg (schiz) / 2mg (MDD/AD); CARIPRAZINE avoid severe; CLOZAPINE CONTRAINDICATED in active/progressive liver disease or failure (less severe: start 12.5mg + TDM; >2x AST/ALT/GGT in 1/3 resolving 6-12w); FLUPENTIXOL/ZUCLOPENTHIXOL halve dose, AVOID depots; HALOPERIDOL halve start, smaller/slower steps; ILOPERIDONE cut in moderate, AVOID severe; LUMATEPERONE mod-severe 21mg/d; LURASIDONE mod-severe start 18.5mg, max 74mg mod / 37mg severe; OLANZAPINE start 5mg mod-severe + aim TDM 20-40mcg/L (higher DILI link w/ clozapine); QUETIAPINE start 25mg IR / 50mg XL (+25-50mg; 30% lower clearance; severe hepatotoxicity ~1.65%); RISPERIDONE severe start 0.5mg bd (+0.5mg bd max weekly >1.5mg bd; cross-hepatotoxicity w/ paliperidone); PHENOTHIAZINES/CHLORPROMAZINE AVOID COMPLETELY.",
+      "drug": "Amisulpride / Sulpiride / Paliperidone (AVOID Phenothiazines & active-disease Clozapine)",
+      "drug_id": "paliperidone",
+      "dose": "See Table 1 below for exact mild, moderate & severe hepatic dose caps",
+      "duration": "Weekly LFTs initially; stop immediately if jaundice, cholestasis or hepatitis",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIDEPRESSANTS IN HEPATIC IMPAIRMENT — PART A (p.757, Table 8.2): 0.5-3% of antidepressant patients develop mild asymptomatic transaminase rises (onset days to 6m; elderly more vulnerable; frank liver injury rare & idiosyncratic; within-class cross-toxicity occurs). CONTRAINDICATED: AGOMELATINE (contraindicated in any hepatic impairment/cirrhosis/active disease; LFTs at 0, 3, 6, 12 & 24w; STOP if >3x ULN) and DULOXETINE (contraindicated in hepatic impairment — fatal liver failure reported). AVOID MILNACIPRAN in chronic liver disease/alcohol/severe dysfunction (levomilnacipran needs no adjustment). DOSE-REDUCED SSRIs (remember increased GI bleeding risk in coagulopathy/varices!): CITALOPRAM max 20mg/day (2x steady-state exposure; QT risk); ESCITALOPRAM start 5mg x2w, max 10mg/day (60% higher exposure; QT risk); FLUOXETINE reduce >=50% or alternate-day dosing (accumulates in cirrhosis); FLUVOXAMINE reduce dose (low hepatotoxicity). See Part 2 for MAOIs–Vortioxetine & Table 8.7.",
+      "drug": "Escitalopram / Citalopram (CONTRAINDICATED: Agomelatine & Duloxetine)",
+      "drug_id": "citalopram",
+      "dose": "Escitalopram 5mg -> max 10mg/d; Citalopram max 20mg/d; Fluoxetine >=50% cut or alt-day",
+      "duration": "Monitor LFTs & GI bleeding closely",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with severe hepatic impairment needs a depot/LAI antipsychotic",
+      "action": "Avoid conventional depots (flupentixol/zuclopenthixol) due to unpredictable accumulation. Paliperidone LAI is preferred (Table 8.7; mainly unchanged renal excretion, caution in severe due to limited data), or low-dose risperidone LAI after confirming oral tolerability (Consta 12.5-25mg q2w after 2mg oral; Okedi 75mg / Perseris 90mg after 3mg oral; Uzedy 50mg after 2mg oral)."
+    },
+    {
+      "condition": "Patient with oesophageal varices or coagulopathy requires an antidepressant",
+      "action": "Strictly avoid duloxetine & agomelatine (contraindicated). Remember ALL SSRIs increase GI bleeding risk (compounding vitamin K clotting-factor deficiency and varices) — use lowest effective dose and consider gastroprotection / non-SSRI alternatives."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 8.1: Antipsychotics in Hepatic Impairment — Exact Dose Rules (pp.755-756)",
+      "headers": [
+        "Antipsychotic",
+        "Mild-Moderate Hepatic Impairment",
+        "Severe Hepatic Impairment & Hepatotoxicity Profile"
+      ],
+      "rows": [
+        [
+          "Amisulpride / Sulpiride",
+          "No dose reduction (if renal function normal)",
+          "Preferred (renal excretion, low sedation/constipation); rare transaminase rise/cholestasis"
+        ],
+        [
+          "Paliperidone",
+          "No dose reduction (mainly unchanged)",
+          "Good choice (incl. depot); caution in severe (no data); cross-hepatotoxicity w/ risperidone"
+        ],
+        [
+          "Aripiprazole",
+          "No dose reduction",
+          "Caution in severe; rare hepatitis/jaundice"
+        ],
+        [
+          "Asenapine",
+          "No change mild; watch higher levels in moderate",
+          "AVOID in severe (7-fold exposure increase!); common transient AST/ALT rises"
+        ],
+        [
+          "Brexpiprazole",
+          "Moderate: MAX 3mg/d (schiz) or 2mg/d (MDD/AD)",
+          "Severe: MAX 3mg/d (schiz) or 2mg/d (MDD/AD); long t1/2 (~90h)"
+        ],
+        [
+          "Cariprazine",
+          "No adjustment in mild-moderate",
+          "NOT advised in severe (unevaluated); long t1/2 (~2-4d); hepatitis reported"
+        ],
+        [
+          "Clozapine",
+          "Less severe: start 12.5mg, slow titration + TDM",
+          "CONTRAINDICATED in active/progressive liver disease or hepatic failure; very sedative/constipating; transient >2x LFTs in up to 1/3"
+        ],
+        [
+          "Flupentixol / Zuclopenthixol",
+          "Reduce oral dose by 50%; AVOID depots",
+          "Reduce by 50%; AVOID depots; rare jaundice/hepatitis"
+        ],
+        [
+          "Haloperidol",
+          "Halve initial dose; smaller increments, longer intervals",
+          "Halve start; transient LFT rise in 20%; isolated cholestasis/acute failure"
+        ],
+        [
+          "Iloperidone",
+          "Mild: no cut; Moderate: reduce dose (2x active metabolites)",
+          "AVOID COMPLETELY in severe; infrequent cholelithiasis"
+        ],
+        [
+          "Lumateperone",
+          "Mild: no cut; Moderate: 21mg daily",
+          "Severe: 21mg daily; transaminase rises in trials"
+        ],
+        [
+          "Lurasidone",
+          "Mild: no cut; Moderate: start 18.5mg, MAX 74mg/d (1.7x)",
+          "Severe: start 18.5mg, MAX 37mg/d (3x exposure)"
+        ],
+        [
+          "Olanzapine",
+          "Moderate-severe: start 5mg/d; aim TDM 20-40mcg/L",
+          "Sedative/constipating; frequent early AST/ALT rises; higher DILI link (w/ clozapine)"
+        ],
+        [
+          "Phenothiazines (Chlorpromazine)",
+          "AVOID COMPLETELY",
+          "Actively contraindicated; immune obstructive jaundice, cholestasis, fulminant cirrhosis"
+        ],
+        [
+          "Pimavanserin",
+          "No dose adjustment advised",
+          "No adjustment advised (despite 200h metabolite t1/2); no hepatotoxicity reported"
+        ],
+        [
+          "Quetiapine",
+          "Start 25mg/d IR or 50mg/d XL; +25-50mg/d (clearance -30%)",
+          "Sedative/constipating; severe hepatotoxicity ~1.65% (fatal cases), though safe studies in alcohol dependence"
+        ],
+        [
+          "Risperidone",
+          "Severe: start 0.5mg bd, +0.5mg bd max weekly >1.5mg bd",
+          "LAI starts post-oral check: Consta 12.5-25mg, Okedi 75mg, Perseris 90mg, Uzedy 50mg; cross-hepatotoxicity w/ paliperidone"
+        ]
+      ]
+    },
+    {
+      "title": "Table 8.2 (Part A): Antidepressants in Hepatic Impairment — Agomelatine to Milnacipran (p.757)",
+      "headers": [
+        "Antidepressant",
+        "Hepatic Dosing & Contraindication Rule"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "CONTRAINDICATED in hepatic impairment/cirrhosis/active liver disease; LFTs at 0, 3, 6, 12 & 24w (+ dose rises); STOP if >3x ULN"
+        ],
+        [
+          "Brexanolone",
+          "No dose adjustment required; limited experience, no hepatotoxicity signal"
+        ],
+        [
+          "Citalopram",
+          "2x steady-state exposure -> MAX 20mg/day in hepatic impairment; watch QT & SSRI GI bleeding"
+        ],
+        [
+          "Duloxetine",
+          "CONTRAINDICATED in hepatic impairment (marked clearance drop even in mild disease; fatal hepatic failure reported)"
+        ],
+        [
+          "Escitalopram",
+          "60% higher exposure in mild-moderate -> start 5mg daily x2w, MAX 10mg/day; careful titration in severe; watch QT & bleeding"
+        ],
+        [
+          "Fluoxetine",
+          "Accumulates in compensated cirrhosis -> reduce dose by >=50% or alternate-day dosing; delayed steady state"
+        ],
+        [
+          "Fluvoxamine",
+          "Dose adjustments necessary; low hepatotoxicity risk; watch bleeding"
+        ],
+        [
+          "Levomilnacipran / Milnacipran",
+          "No PK adjustment, BUT manufacturers advise AVOIDING milnacipran in chronic liver disease, alcohol use or severe dysfunction (stop if jaundice)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Baseline & weekly LFTs + clinical signs of encephalopathy/bleeding",
+      "when": "Baseline and WEEKLY initially when starting psychotropics in liver disease (Agomelatine: 0, 3, 6, 12 & 24w)",
+      "action_threshold": "Consider switching if LFTs deteriorate (stop agomelatine if >3x ULN; stop clozapine/milnacipran if jaundice/hepatitis); monitor for sedation/constipation precipitating encephalopathy."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Older adults are more vulnerable to antidepressant-induced transaminase elevations.",
+    "children": "",
+    "renal": "Amisulpride, sulpiride, paliperidone, lithium & gabapentin rely on normal renal function as their hepatic-sparing advantage.",
+    "hepatic": "Full 11 general prescribing principles plus Antipsychotics (Table 8.1) and Antidepressants Part A (Table 8.2).",
+    "cardiac": "Higher citalopram & escitalopram plasma exposure in hepatic impairment increases QTc prolongation risk.",
+    "substance_use": "Avoid milnacipran in alcohol use/chronic liver disease; note quetiapine has studies showing safe use in alcohol dependence despite general hepatotoxicity reports."
+  },
+  "warnings": [
+    "CONTRAINDICATED in hepatic impairment: AGOMELATINE, DULOXETINE, PHENOTHIAZINES/CHLORPROMAZINE, and CLOZAPINE (in active/progressive liver disease or failure).",
+    "AVOID very sedative or constipating psychotropics in severe liver disease — both precipitate HEPATIC ENCEPHALOPATHY.",
+    "AVOID asenapine (7x exposure), iloperidone, cariprazine & conventional antipsychotic depots in severe hepatic impairment.",
+    "Hypoalbuminaemia raises the FREE fraction of highly protein-bound drugs (TCAs, SSRIs, antipsychotics) without changing total plasma levels; ALL SSRIs raise GI bleeding risk in coagulopathy/varices."
+  ],
+  "notes": [
+    "LFTs measure liver DAMAGE, not hepatic metabolising capacity; severe liver disease is defined clinically by low albumin, prolonged INR, ascites, jaundice or encephalopathy.",
+    "See Part 2 (pp.758-761) for Antidepressants MAOIs–Vortioxetine, Mood Stabilisers (Table 8.3), Stimulants (Table 8.4), Sedatives/Z-drugs (Table 8.5), Other psychotropics (Table 8.6) & Summary Table 8.7."
+  ],
+  "verify_flags": [
+    "CRITICAL copy-paste error in source table (Book p.757 | PDF p.781, Table 8.2 Citalopram row): Inside the HEPATIC impairment table, sentence 2 mistakenly writes 'renal' THREE times: 'Dosage reduction required in RENAL impairment because of the extended half-life of citalopram in RENAL impairment which results in steady-state concentrations... twice as high as those found in patients with normal RENAL function.' — MUST be HEPATIC impairment in all three places (confirmed by the very next sentence capping dose at 20mg in hepatic impairment and Ref 51 SmPC)."
+  ],
+  "status": "approved"
+}

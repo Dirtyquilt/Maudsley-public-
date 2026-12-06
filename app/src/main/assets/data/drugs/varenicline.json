@@ -1,0 +1,16 @@
+{
+  "id": "varenicline",
+  "generic_name": "Varenicline",
+  "drug_class": "Smoking Cessation",
+  "brands": [
+    "Champix",
+    "Chantix"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch04-nicotine-and-smoking-cessation-p1",
+    "ch04-nicotine-and-smoking-cessation-p2",
+    "ch04-substance-misuse-in-pregnancy"
+  ],
+  "is_example": false
+}

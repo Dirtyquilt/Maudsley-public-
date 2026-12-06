@@ -1,0 +1,20 @@
+{
+  "id": "pipotiazine",
+  "generic_name": "Pipotiazine",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Piportil"
+  ],
+  "synonyms": [
+    "pipotiazine palmitate"
+  ],
+  "topic_ids": [
+    "ch01-antipsychotic-depots-long-acting-injections-p2",
+    "ch01-depot-antipsychotics-summary-of-pharmacokinetics",
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-general-introduction",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p2",
+    "ch14-site-of-administration-of-intramuscular-injections"
+  ],
+  "is_example": false
+}

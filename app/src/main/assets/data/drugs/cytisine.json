@@ -1,0 +1,14 @@
+{
+  "id": "cytisine",
+  "generic_name": "Cytisine",
+  "drug_class": "Smoking Cessation",
+  "brands": [
+    "Cytisinicline"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch04-nicotine-and-smoking-cessation-p1",
+    "ch04-nicotine-and-smoking-cessation-p2"
+  ],
+  "is_example": false
+}

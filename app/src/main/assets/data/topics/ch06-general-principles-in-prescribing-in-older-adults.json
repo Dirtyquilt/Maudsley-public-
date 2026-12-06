@@ -1,0 +1,163 @@
+{
+  "id": "ch06-general-principles-in-prescribing-in-older-adults",
+  "title": "General Principles in Prescribing in Older Adults: Box 6.1 Risk Reduction, Altered PK/PD & Covert-Use Safeguards",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "older-adults-depression-dosing",
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "clozapine",
+    "diazepam",
+    "lithium",
+    "sulpiride"
+  ],
+  "drug_roles": {
+    "carbamazepine": "Key hepatic enzyme inducer causing pharmacokinetic interactions in older adults (alongside enzyme-inhibiting SSRIs and erythromycin)",
+    "clozapine": "Older adults are more prone to serious adverse effects including clozapine-induced agranulocytosis and neutropenia",
+    "diazepam": "Fat-soluble drug example: increased body fat in older adults expands volume of distribution and prolongs duration of action",
+    "lithium": "Renally excreted without biotransformation AND narrow therapeutic index -> accumulates in age-related renal decline (use eGFR, reduce dose, monitor plasma levels)",
+    "sulpiride": "Renally excreted without biotransformation -> accumulates in older adults, requiring dosage reduction"
+  },
+  "synonyms": [
+    "older adults prescribing",
+    "elderly pharmacokinetics",
+    "elderly pharmacodynamics",
+    "Box 6.1",
+    "geriatric psychiatry",
+    "eGFR elderly"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "General principles in prescribing in older adults",
+    "book_pages": "627-629",
+    "pdf_pages": "651-653",
+    "tables_figures": [
+      "Box 6.1 Reducing drug-related risk in older people (p.627)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Apply Box 6.1 Geriatric Risk-Reduction Rules (Start Low, Go Slow — Without Undertreating)",
+      "drug_id": "",
+      "dose": "Use drugs only when necessary; avoid α1-blockers, anticholinergics, heavy sedatives, long half-life drugs & potent hepatic inhibitors; start low & titrate slowly (full adult dose may still be needed); avoid prescribing cascades; keep regimens once daily where possible",
+      "evidence": "Maudsley 15e (pp.627–629, Box 6.1): Assume all drugs are more likely to cause adverse effects in older people due to altered PK/PD and multimorbidity."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BOX 6.1 REDUCING DRUG-RELATED RISK IN OLDER PEOPLE (p.627): Multimorbidity and polypharmacy drive drug interactions and drug-induced morbidity. Follow 5 core rules: (1) Use drugs ONLY when absolutely necessary; (2) Avoid where possible drugs that block α1-adrenoceptors, have anticholinergic adverse effects, are heavily sedative, have long half-lives, or potently inhibit hepatic metabolising enzymes; (3) Start with a low dose and increase slowly — BUT DO NOT UNDERTREAT (some drugs still require the full adult dose); (4) Try not to treat adverse effects of one drug with another drug (avoid prescribing cascades — switch to a better-tolerated alternative); (5) Keep therapy simple (once-daily administration whenever possible).",
+      "drug": "Follow all 5 Box 6.1 principles before initiating or escalating any psychotropic in older adults",
+      "drug_id": "",
+      "dose": "Start low and titrate slowly, yet titrate to therapeutic efficacy (do not undertreat)",
+      "duration": "Review medication burden regularly to minimise polypharmacy",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ALTERED PHARMACODYNAMICS IN AGEING (pp.627–628): Impaired autonomic reflexes (BP, temperature regulation) and heightened receptor sensitivity increase adverse effects: anticholinergics/opioids -> constipation; TCAs/diuretics -> orthostatic hypotension and falls. Older people show exaggerated CNS responses to benzodiazepines and opioids (age-related CNS decline + increased BBB permeability). Therapeutic response can also be DELAYED (e.g. antidepressants take longer to work in older adults). Serious adverse-effect risks are amplified: CLOZAPINE agranulocytosis and neutropenia, antipsychotic-associated STROKE, and SSRI GI BLEEDING.",
+      "drug": "Anticipate exaggerated CNS sensitivity, falls, constipation, delayed antidepressant response & heightened serious AE risks",
+      "drug_id": "clozapine",
+      "dose": "Allow longer antidepressant trial durations while monitoring closely for falls, GI bleeding, stroke risk & clozapine neutropenia",
+      "duration": "Ongoing vigilance across all psychotropic classes",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ALTERED PHARMACOKINETICS & DRUG INTERACTIONS (pp.628–629): (1) ABSORPTION: ↓gut motility & gastric acid -> slower onset (extent generally unchanged); (2) DISTRIBUTION: ↑body fat, ↓body water, ↓albumin -> larger Vd & prolonged duration of fat-soluble drugs (e.g. DIAZEPAM), higher concentrations of water-soluble drugs (digoxin), higher active 'free' fraction of albumin-bound drugs (warfarin, phenytoin); (3) METABOLISM: ↓liver size, but metabolic capacity is preserved unless liver disease or markedly reduced hepatic blood flow exists (PK interaction magnitude similar, PD consequences amplified); (4) EXCRETION: renal function declines — 35% LOST BY AGE 65 and 50% LOST BY AGE 80 (accelerated by heart disease, diabetes, hypertension). Serum creatinine/urea is misleading because muscle mass is reduced -> ALWAYS USE eGFR and assume all elderly patients have AT MOST two-thirds normal renal function. Unmetabolised renally cleared drugs (LITHIUM, SULPIRIDE) accumulate -> reduce dose! (5) INTERACTIONS: narrow therapeutic index drugs (LITHIUM, digoxin, warfarin, theophylline, phenytoin) require extra caution & blood-level monitoring; beware hepatic inhibitors/inducers (SSRIs, erythromycin, CARBAMAZEPINE).",
+      "drug": "Use eGFR (never raw creatinine), reduce doses of renally cleared drugs (lithium, sulpiride) & monitor narrow-index plasma concentrations",
+      "drug_id": "lithium",
+      "dose": "Assume ≤2/3 normal renal function in older adults; check plasma levels for lithium & other narrow-index drugs",
+      "duration": "Check eGFR and interaction profiles before prescribing and periodically thereafter",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "ADMINISTERING MEDICINES IN FOODSTUFFS (OVERVIEW) (p.629): When a patient refuses best-interests treatment, UK law directs using the Mental Health Act where mental illness and capacity apply; where the patient lacks capacity, MHA detention may be undesirable. Medicines must NEVER be administered covertly to older patients with dementia without a full discussion involving the multidisciplinary team (MDT) and the patient's relatives, thorough documentation in clinical notes, and the clear, express purpose of reducing patient suffering (see dedicated Covert Administration protocol).",
+      "drug": "Never administer medicines covertly without MDT + relatives consultation, clear documentation & best-interests intent to reduce suffering",
+      "drug_id": "",
+      "dose": "Follow legal capacity/best-interests frameworks and pharmaceutical suitability checks",
+      "duration": "Review covert administration plans frequently",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Older adult has normal-looking serum creatinine despite age ≥65–80 years",
+      "action": "Do not rely on raw serum creatinine (reduced muscle mass masks renal decline) — calculate eGFR, assume ≤2/3 normal renal function, and adjust doses of renally cleared drugs such as lithium and sulpiride."
+    },
+    {
+      "condition": "An adverse effect develops from a psychotropic in an older adult",
+      "action": "Avoid adding a second drug to treat the side effect (Box 6.1) — reduce the dose or switch to a better-tolerated alternative."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Age-Related Pharmacokinetic & Pharmacodynamic Changes in Older Adults (pp.627–629)",
+      "headers": [
+        "Domain",
+        "Physiological Change",
+        "Clinical Consequence & Key Examples"
+      ],
+      "rows": [
+        [
+          "Pharmacodynamics",
+          "Impaired BP/temperature reflexes, increased receptor sensitivity & BBB permeability",
+          "Exaggerated CNS response (benzodiazepines, opioids), falls (TCAs, diuretics), constipation (anticholinergics, opioids), delayed antidepressant response, ↑clozapine agranulocytosis/neutropenia, ↑antipsychotic stroke, ↑SSRI bleeding"
+        ],
+        [
+          "Absorption",
+          "↓Gut motility and gastric acid secretion",
+          "Slower rate of absorption and delayed onset (total amount absorbed generally unchanged)"
+        ],
+        [
+          "Distribution",
+          "↑Body fat, ↓body water, ↓serum albumin",
+          "↑Vd & prolonged half-life of lipophilic drugs (diazepam); ↑concentrations of water-soluble drugs (digoxin); ↑free fraction of albumin-bound drugs (warfarin, phenytoin)"
+        ],
+        [
+          "Metabolism",
+          "↓Liver size (metabolic capacity preserved unless hepatic disease or ↓hepatic blood flow)",
+          "PK interaction magnitude mostly unchanged, but PD consequences amplified; watch enzyme modifiers (SSRIs, erythromycin, carbamazepine)"
+        ],
+        [
+          "Renal excretion",
+          "35% renal function lost by age 65; 50% lost by age 80; ↓muscle mass masks creatinine",
+          "Always use eGFR; assume ≤2/3 normal renal function; renally cleared drugs (lithium, sulpiride) accumulate -> dose reduction & TDM"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "eGFR (not raw serum creatinine), plasma levels of narrow-therapeutic-index drugs (lithium, digoxin, phenytoin, theophylline, warfarin/INR), falls/orthostasis & polypharmacy review",
+      "when": "Before initiating therapy, during slow titration, and at regular geriatric medication reviews",
+      "action_threshold": "eGFR decline (assume ≤2/3 normal in all older adults) requires dose reduction for lithium/sulpiride; emergent adverse effects warrant switching rather than prescribing-cascade add-ons."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Core geriatric prescribing framework (Box 6.1): avoid α1-blockers, anticholinergics, heavy sedatives, long half-life agents, and potent hepatic inhibitors; start low, go slow without undertreating; assume ≤2/3 normal renal function and use eGFR.",
+    "children": "",
+    "renal": "35% of renal function is lost by age 65 and 50% by age 80 (more with heart disease, diabetes, hypertension); raw creatinine is misleading due to low muscle mass — always use eGFR and reduce doses of lithium and sulpiride.",
+    "hepatic": "Hepatic metabolic capacity is largely preserved in healthy ageing unless hepatic disease or markedly reduced hepatic blood flow is present.",
+    "cardiac": "Impaired blood-pressure reflexes heighten orthostatic hypotension and falls (TCAs, α1-blockers, diuretics); antipsychotic stroke risk is increased in older adults.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "RAW CREATININE IS MISLEADING IN OLDER ADULTS: Reduced muscle mass lowers creatinine production despite 35–50% GFR loss by ages 65–80 — ALWAYS use eGFR and assume ≤2/3 normal renal function.",
+    "AMPLIFIED SERIOUS ADVERSE EFFECTS: Older adults face heightened risk of clozapine agranulocytosis/neutropenia, antipsychotic stroke, SSRI GI bleeding, falls, and exaggerated benzodiazepine/opioid CNS depression.",
+    "NEVER COVERTLY ADMINISTER MEDICINES WITHOUT SAFEGUARDS: Requires MDT + relatives discussion, clear note documentation, and express purpose to reduce patient suffering."
+  ],
+  "notes": [
+    "Consult the Chapter 6 geriatric dosing table ('A guide to medication doses of commonly used psychotropics in older adults') and the dedicated Covert Administration protocol for operational specifics."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "ch01-stopping-antipsychotics-p2",
+  "title": "Stopping antipsychotics: eligibility, test reductions, managing relapse & depots (Part 2)",
+  "is_example": false,
+  "type": "discontinuation",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "switching-stopping-antipsychotics",
+    "schizophrenia",
+    "antipsychotic-lai-depots"
+  ],
+  "drug_tags": [
+    "olanzapine"
+  ],
+  "drug_roles": {
+    "olanzapine": "example final pre-cessation dose as small as 1/80th original therapeutic dose (e.g. 0.25mg olanzapine)"
+  },
+  "synonyms": [
+    "when to stop antipsychotics",
+    "antipsychotic discontinuation",
+    "test reduction",
+    "depot tapering",
+    "alternate-day dosing"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Stopping antipsychotics (Part 2 of 2: When to attempt discontinuation)",
+    "book_pages": "123-125",
+    "pdf_pages": "147-149",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Confirm minimum remission duration before considering discontinuation: >=6 months in remission after a first episode, or >=1 year in remission in multi-episode schizophrenia. (Discuss openly that fast tapers carry >90% relapse rates and a majority of people with schizophrenia may relapse regardless of tapering speed.)",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": ">=6 months remission (first episode) or >=1 year (multi-episode)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "Perform an initial test reduction scaled to duration of prior treatment: long-term users start with a 5–10% reduction; shorter-term users (<1 year) may tolerate up to a 25% reduction.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "5–10% reduction (long-term users) or up to 25% (treatment <1 year)",
+      "duration": "Monitor for several weeks",
+      "if_no_response": "Distinguish transitory withdrawal symptoms from true relapse."
+    },
+    {
+      "n": 3,
+      "action": "If the test reduction is tolerated with no significant deterioration (or only mild symptoms), continue serial reductions at a similar pace (e.g. 10–25% of current dose every 2–3 months) alongside increased psychosocial support.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "10–25% of most recent dose every 2–3 months",
+      "duration": "Every 2–3 months",
+      "if_no_response": "If significant withdrawal or worsening psychosis occurs -> step back up by 1–2 steps (or back to original dose), stabilise, then resume more slowly (some long-term users only tolerate <5% reductions per month)."
+    },
+    {
+      "n": 4,
+      "action": "Complete the final stage down to very small doses before stopping completely — as low as 1/80th of the original therapeutic dose (e.g. 0.25mg olanzapine or smaller) using tablet splitting or liquid formulations. Prefer pausing/slowing the taper over adding adjunctive drugs for withdrawal symptoms.",
+      "drug": "Olanzapine (example final dose 0.25mg)",
+      "drug_id": "olanzapine",
+      "dose": "Down to ~1/80th original dose before full cessation",
+      "duration": "",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Tapering depot / LAI antipsychotics",
+      "action": "Longer elimination half-lives help gradual tapering, but depots are NOT 'self-tapering' for long-term users (elimination may still be faster than neural adaptation). Switch from the lowest depot dose to an oral formulation to complete the final gradual taper."
+    },
+    {
+      "condition": "Every-other-day dosing during tapering",
+      "action": "AVOID every-other-day dosing for antipsychotics with elimination half-lives <24 hours (causes fluctuating plasma levels that precipitate withdrawal symptoms)."
+    },
+    {
+      "condition": "Significant withdrawal or emerging psychotic symptoms during taper",
+      "action": "Increase back 1–2 steps (or to original dose) until stable; does NOT permanently preclude future reduction, but future attempts should be slower (<5%/month if needed). Avoid accumulating extra adjunctive medications to mask withdrawal."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Practical antipsychotic discontinuation parameters (p.123)",
+      "headers": [
+        "Parameter",
+        "Guidance"
+      ],
+      "rows": [
+        ["Minimum remission before attempt", "6 months (first episode); 1 year (multi-episode)"],
+        ["Initial test reduction", "5–10% (long-term users); up to 25% (<1 year treatment)"],
+        ["Ongoing reduction pace (if tolerated)", "10–25% of current dose every 2–3 months (<5%/month if sensitive)"],
+        ["Final dose before full stop", "As small as 1/80th original therapeutic dose (e.g. 0.25mg olanzapine) via liquids/splitting"],
+        ["Managing depot/LAI cessation", "Not self-tapering for long-term users -> switch from lowest depot dose to oral for final steps"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical mental state & withdrawal symptom review",
+      "when": "For several weeks after each dose reduction",
+      "action_threshold": "Significant withdrawal or worsening psychosis -> increase back 1–2 steps or to original dose and stabilise"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Depots are NOT 'self-tapering' for long-term users — switch from the lowest depot dose to oral medication to complete very low-dose hyperbolic tapering.",
+    "AVOID every-other-day dosing for antipsychotics with half-lives <24 hours (plasma fluctuations trigger withdrawal).",
+    "Avoid adding adjunctive medications to treat withdrawal symptoms — pause or slow the taper instead.",
+    "Fast linear tapers result in >90% relapse rates in both first-episode and multi-episode schizophrenia."
+  ],
+  "notes": [
+    "See Part 1 (pp.119–122) for the 5 receptor withdrawal clusters (Figure 1.2) and worked olanzapine hyperbolic schedules (Table 1.27 & Box 1.1)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

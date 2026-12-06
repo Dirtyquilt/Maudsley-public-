@@ -1,0 +1,184 @@
+{
+  "id": "ch04-stimulant-use-disorder-sud",
+  "title": "Stimulant Use Disorder (SUD): Cocaine, Amfetamines, Methamphetamine Psychosis & Stimulant Depression",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "stimulant-use-disorder",
+    "acutely-disturbed-behaviour",
+    "ghb-gbl-dependence",
+    "opioid-dependence",
+    "adult-adhd"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "buprenorphine",
+    "diazepam",
+    "haloperidol",
+    "methadone",
+    "methylphenidate",
+    "mirtazapine",
+    "olanzapine"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Psychosis associated with stimulants: may be preferred for rapid tranquillisation (low EPS risk; unlike olanzapine, avoids parenteral co-administration restriction with benzodiazepines)",
+    "buprenorphine": "Polysubstance opioid + cocaine dependence: effective opioid substitution therapy can reduce concurrent cocaine use",
+    "diazepam": "Emergency acute methamphetamine psychosis/agitation: first-line simple sedation 5–10 mg PRN 4–6 hourly + therapeutic rest",
+    "haloperidol": "CONTRAINDICATED / AVOID in stimulant psychosis: high risk of acute dystonia (methamphetamine users have 4-fold increased odds of antipsychotic EPSEs)",
+    "methadone": "Polysubstance opioid + cocaine dependence: effective opioid substitution therapy can reduce concurrent cocaine use",
+    "methylphenidate": "Named synthetic stimulant class example (alongside amfetamine, methamphetamine, mephedrone); agonist replacement generally NOT supported for SUD",
+    "mirtazapine": "Methamphetamine use disorder: 2022 systematic review & meta-analysis observed reduction in methamphetamine consumption (off-label)",
+    "olanzapine": "Methamphetamine psychosis when antipsychotics are required: low-EPS agent with efficacy evidence — but CANNOT be co-administered parenterally with benzodiazepines"
+  },
+  "synonyms": [
+    "stimulant use disorder",
+    "SUD",
+    "cocaine",
+    "crack cocaine",
+    "amfetamine",
+    "methamphetamine",
+    "mephedrone",
+    "methamphetamine psychosis",
+    "crystal meth",
+    "contingency management"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Stimulant use disorder (SUD)",
+    "book_pages": "532-536",
+    "pdf_pages": "556-560",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Psychosocial Interventions (Especially Contingency Management), Harm Minimisation & Treating Co-occurring Dependencies — NO Approved Pharmacotherapy for SUD",
+      "drug_id": "",
+      "dose": "No licensed drugs for SUD and limited evidence for agonist replacement; treat comorbid opioid/alcohol/GBL dependence (e.g. methadone/buprenorphine reduces cocaine use). Acute stimulant psychosis: diazepam 5–10 mg PRN 4–6 hourly + rest",
+      "evidence": "Maudsley 15e (pp.532–535): Particularly strong evidence for contingency management and mutual aid; mirtazapine showed reduced methamphetamine consumption in a 2022 meta-analysis."
+    },
+    {
+      "drug": "Diazepam (Acute Stimulant-Induced Agitated Psychosis — First-Line Sedation)",
+      "drug_id": "diazepam",
+      "dose": "5–10 mg as needed every 4–6 hours for agitation alongside therapeutic rest; escalate only if antipsychotic is clinically required (prefer olanzapine or aripiprazole — avoid haloperidol)",
+      "evidence": "Maudsley 15e (pp.534–535): Most acute methamphetamine psychotic presentations resolve with intoxication (~1 day) and simple benzodiazepine sedation."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EPIDEMIOLOGY, PRESENTATION & NON-PHARMACOLOGICAL CORE TREATMENT (pp.532–533): Stimulants include synthetics (amfetamine, methamphetamine, methylphenidate, mephedrone) and natural derivatives (cocaine/crack, ephedrine, khat), acting via norepinephrine, serotonin, and dopamine release. Global prevalence: cocaine 0.4%, amfetamines 0.7%; dependence develops in 16% of cocaine users and 11% of amfetamine users. Complications include cardiovascular events, movement disorders, agitation, anxiety, paranoia, panic, psychosis, violence, high-risk sexual behaviour, and injecting harms (rising crack injection reported in England & Wales in 2023). Withdrawal lasts ~1 week (craving, fatigue, agitation, insomnia, increased appetite). NO pharmacological agents are licensed for SUD and agonist replacement therapy has limited evidence (do not routinely prescribe). Deliver harm minimisation, psychoeducation, comprehensive psychosocial care (especially CONTINGENCY MANAGEMENT), and mutual aid (Cocaine Anonymous, Crystal Meth Anonymous, Rational Recovery). Transcranial magnetic stimulation (tMS) remains early-stage without consensus on cortical target or frequency.",
+      "drug": "Deliver contingency management, harm minimisation, psychoeducation & mutual-aid referral; avoid routine stimulant substitution",
+      "drug_id": "",
+      "dose": "No approved SUD pharmacotherapy; assess comorbid ADHD carefully (limited guidance on stimulant vs non-stimulant risk–benefit in active SUD)",
+      "duration": "Ongoing psychosocial engagement; acute withdrawal is typically self-limiting (~1 week)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DETOXIFICATION, POLYSUBSTANCE USE & OFF-LABEL MIRTAZAPINE (pp.533–534): Cocaine withdrawal (depressed mood, agitation, insomnia) is usually self-limiting given cocaine's short half-life and binge pattern; substitution therapy should not usually be prescribed. Amfetamine/methamphetamine ('speed', 'meth'/'crystal'/'tina'/'ice', mephedrone 'drone'/'meow meow') withdrawal (low mood, listlessness, agitation, irritability, fatigue) is likewise short-lived and managed symptomatically. Short courses of hypnotics may help insomnia in cocaine or amfetamine withdrawal, but carry dependence risk. For methamphetamine use disorder, a 2022 systematic review and meta-analysis (Naji et al.) observed that MIRTAZAPINE may reduce the amount of methamphetamine consumed. In polysubstance dependence (opioids + cocaine, or stimulants with alcohol/GBL), effective treatment of the co-occurring dependency — specifically METHADONE or BUPRENORPHINE for opioid dependence — can reduce concurrent cocaine use and mitigate overdose risk.",
+      "drug": "Symptomatic withdrawal care (cautious short-term hypnotics); optimise methadone/buprenorphine in comorbid OUD; consider mirtazapine for methamphetamine use disorder",
+      "drug_id": "mirtazapine",
+      "dose": "Treat co-occurring opioid dependence with methadone or buprenorphine; avoid long-term hypnotic prescribing",
+      "duration": "Short-term symptomatic relief during 1-week withdrawal; review off-label mirtazapine response closely",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "PSYCHOSIS ASSOCIATED WITH STIMULANT DRUGS (pp.534–535): Methamphetamine psychosis correlates with frequency/severity of use and becomes progressive across binges (earlier onset, longer duration). Acute intoxication psychosis (persecutory delusions + tactile hallucinations) usually resolves over ~1 day with simple sedation (DIAZEPAM 5–10 mg PRN 4–6 hourly) and therapeutic rest. Always consider GBL WITHDRAWAL DELIRIUM as a critical differential in stimulant/GBL polysubstance users (overlapping autonomic hyperactivity, agitation, hallucinations — GBL withdrawal requires higher benzodiazepine doses and longer treatment). Persistent psychosis (persecutory delusions + auditory hallucinations, indistinguishable from schizophrenia) persists at 1 month in a median 25% of patients, and 16–38% initially diagnosed with methamphetamine psychosis are later diagnosed with schizophrenia. If antipsychotics are required, note the 4-FOLD INCREASED ODDS OF EPSEs in methamphetamine users: choose low-EPS agents — OLANZAPINE has efficacy evidence, while ARIPIPRAZOLE may be preferred for rapid tranquillisation because olanzapine and benzodiazepines cannot be co-administered parenterally. DO NOT USE HALOPERIDOL (high dystonia risk). Review early: most resolve within 2–3 weeks, and there is NO evidence for prophylactic antipsychotics.",
+      "drug": "Diazepam 5–10 mg PRN 4–6h first-line; if antipsychotic needed use olanzapine or aripiprazole (RT); NEVER haloperidol",
+      "drug_id": "olanzapine",
+      "dose": "Diazepam 5–10 mg PRN 4–6 hourly; use low-EPS antipsychotic only if sedation alone fails; avoid co-administering parenteral olanzapine with benzodiazepines",
+      "duration": "Early review at 2–3 weeks — do NOT prescribe prophylactic long-term antipsychotics once symptoms resolve",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "STIMULANT-ASSOCIATED DEPRESSION (p.535): Profound anhedonia is common in early abstinence and frequently improves with sustained abstinence and psychosocial support. For enduring depression, psychological therapies are effective (though institutional barriers may restrict access). Pharmacotherapy evidence is poor: TCAs have some evidence for reducing depressive symptoms but are NOT recommended during ongoing substance misuse due to CARDIOTOXICITY. SSRIs have NO evidence of benefit in stimulant-associated depression and are associated with significant interactions with stimulants and increased treatment disengagement.",
+      "drug": "Abstinence support and psychological therapy; avoid TCAs (cardiotoxicity) and SSRIs (no benefit, interactions & disengagement)",
+      "drug_id": "",
+      "dose": "Do not routinely initiate TCAs or SSRIs for early post-stimulant low mood/anhedonia",
+      "duration": "Reassess mood as abstinence continues before diagnosing persistent major depression",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Methamphetamine user presents acutely agitated/psychotic with autonomic hyperactivity and possible GBL polysubstance use",
+      "action": "Actively exclude GBL withdrawal delirium, which mimics stimulant intoxication closely but requires higher doses of benzodiazepines and more prolonged management (see GHB/GBL dependence protocol)."
+    },
+    {
+      "condition": "Rapid tranquillisation required in stimulant-induced psychosis after benzodiazepine administration",
+      "action": "Prefer aripiprazole over parenteral olanzapine (olanzapine and benzodiazepines cannot be co-administered) and strictly avoid haloperidol due to 4-fold elevated EPS/dystonia risk."
+    },
+    {
+      "condition": "Patient has co-occurring opioid dependence and cocaine misuse",
+      "action": "Optimise opioid agonist therapy with methadone or buprenorphine — effective OUD treatment reduces concurrent cocaine use and overdose risk."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Summary of Clinical Management Across Stimulant Use Disorder Scenarios (pp.532–535)",
+      "headers": [
+        "Clinical Scenario",
+        "Recommended Approach",
+        "Avoid / Key Cautions"
+      ],
+      "rows": [
+        [
+          "SUD maintenance / relapse prevention",
+          "Contingency management, psychoeducation, harm minimisation, mutual aid; treat comorbid OUD/alcohol/GBL; mirtazapine may reduce methamphetamine consumption (2022 meta-analysis)",
+          "No licensed drugs; do not routinely prescribe stimulant agonist replacement"
+        ],
+        [
+          "Cocaine / amfetamine withdrawal (~1 week)",
+          "Reassurance and symptomatic care (usually self-limiting); optional brief hypnotic for severe insomnia",
+          "Dependence potential of hypnotics; no substitution therapy for cocaine"
+        ],
+        [
+          "Acute stimulant-induced psychosis",
+          "First-line: diazepam 5–10 mg PRN 4–6h + rest. If antipsychotic needed: olanzapine (efficacy) or aripiprazole (RT). Review by 2–3 weeks",
+          "AVOID haloperidol (4x EPS / dystonia risk); do NOT co-administer parenteral olanzapine + benzodiazepines; exclude GBL withdrawal delirium; no prophylactic antipsychotics"
+        ],
+        [
+          "Stimulant-associated depression / anhedonia",
+          "Support sustained abstinence + psychosocial/psychological therapy",
+          "AVOID TCAs during ongoing misuse (cardiotoxicity); NO evidence for SSRIs (stimulant interactions & disengagement)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Cardiovascular status, autonomic signs (ruling out GBL withdrawal delirium), EPSEs/dystonia if antipsychotic used, and persistence of psychosis at 2–4 weeks",
+      "when": "Acutely in emergency/inpatient settings and at 2–3 weeks post-intoxication",
+      "action_threshold": "Ongoing psychosis beyond 2–3 weeks (~25% at 1 month; 16–38% later diagnosed with schizophrenia) warrants formal psychiatric reassessment; discontinue antipsychotics promptly once acute episode resolves."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Stimulants cause significant cardiovascular toxicity; TCAs are specifically NOT recommended for depression in ongoing stimulant misuse due to additive cardiotoxicity.",
+    "substance_use": "Polysubstance use is common: stimulant use impairs opioid agonist therapy engagement and increases overdose risk; effective methadone/buprenorphine reduces cocaine use; always differentiate stimulant psychosis from GBL withdrawal delirium."
+  },
+  "warnings": [
+    "4-FOLD INCREASED EPS RISK — AVOID HALOPERIDOL: Methamphetamine users have fourfold higher odds of antipsychotic EPSEs; do NOT use haloperidol due to acute dystonia risk.",
+    "OLANZAPINE + BENZODIAZEPINE RESTRICTION: Parenteral olanzapine and benzodiazepines cannot be co-administered — prefer aripiprazole if rapid tranquillisation is needed alongside benzodiazepines.",
+    "GBL WITHDRAWAL DELIRIUM MIMIC: Autonomic hyperactivity, agitation, and hallucinations in stimulant/GBL users may represent life-threatening GBL withdrawal requiring higher, prolonged benzodiazepine dosing.",
+    "AVOID TCAs & SSRIs IN STIMULANT DEPRESSION: TCAs carry unacceptable cardiotoxicity with ongoing substance misuse; SSRIs lack efficacy and increase stimulant interactions and disengagement.",
+    "NO PROPHYLACTIC ANTIPSYCHOTICS: Most acute methamphetamine psychoses resolve in 2–3 weeks; review early and avoid indefinite antipsychotic prescribing unless persistent primary psychosis emerges."
+  ],
+  "notes": [
+    "ADHD is more common in SUD populations, but current evidence provides limited guidance on definitive diagnosis or the risk–benefit balance of stimulant vs non-stimulant ADHD treatments in active SUD."
+  ],
+  "verify_flags": [
+    "WRONG CHAPTER CROSS-REFERENCE (Book p.534 | PDF p.558): States severe stimulant psychosis may need intensive treatment 'in line with the treatment of acute psychosis in Chapter 2' — Chapter 2 is Bipolar Disorder; acute psychosis/schizophrenia is in Chapter 1.",
+    "TYPO (Book p.534 | PDF p.558): Prints 'A 2022 systemic review and meta-analysis' instead of 'systematic review and meta-analysis'."
+  ],
+  "status": "approved"
+}

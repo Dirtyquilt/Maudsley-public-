@@ -1,0 +1,153 @@
+{
+  "id": "ch04-nicotine-and-smoking-cessation-p2",
+  "title": "Nicotine & smoking cessation (Part 2): vaping devices & e-liquids, full quit algorithms (Table 4.21) & temporary abstinence / reduction (Table 4.22)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "nicotine-smoking-cessation"
+  ],
+  "drug_tags": [
+    "bupropion",
+    "cytisine",
+    "nicotine-replacement-therapy",
+    "varenicline"
+  ],
+  "drug_roles": {
+    "bupropion": "Table 4.21 second-line quit regimen (quit date within 1-2w): 150mg PO OD Days 1-6 -> 150mg PO BD Days 7-49 (>=8h apart, avoid bedtime) -> Days 50-63 maintain (discontinue if not stopped)",
+    "cytisine": "Table 4.21 25-day quit regimen (quit <=Day 5): D1-3 1.5mg q2h (max 9mg) -> D4-12 1.5mg q2.5h (max 7.5mg) -> D13-16 1.5mg q3h (max 6mg) -> D17-20 1.5mg q5h (max 4.5mg) -> D21-25 1.5-3mg/day (max 3mg)",
+    "nicotine-replacement-therapy": "Table 4.21 & 4.22 first-line combination NRT (quit OR temporary abstinence/reduction): >20/d or <=30 min waking -> 21mg/24h or 25mg/16h patch + oral/nasal; <20/d -> 14mg/24h or 15mg/16h patch +/or oral/nasal (up to 12w, step down q4w); safe to combine WITH nicotine vaping; keep fingertip access & re-offer even after initial refusal",
+    "varenicline": "Table 4.21 first-line quit regimen (quit date 1-2w): D1-3 0.5mg PO OD -> D4-7 0.5mg PO BD -> D8-84 1mg PO BD (consider extra 12 weeks at 1mg PO BD to maintain abstinence)"
+  },
+  "synonyms": [
+    "Table 4.21",
+    "Table 4.22",
+    "vaping",
+    "e-cigarettes",
+    "nicotine salts",
+    "temporary abstinence",
+    "VG/PG ratio"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Nicotine and smoking cessation",
+    "book_pages": "528-531",
+    "pdf_pages": "552-555",
+    "tables_figures": [
+      "Table 4.21 Treatment algorithm for people making an attempt to stop smoking (p.529)",
+      "Table 4.22 Treatment algorithm for people not making an attempt to stop (temporary abstinence / reduction) (p.530)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Combination NRT (Table 4.21 / Table 4.22)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": ">20 cigs/d or <=30 min waking: 21mg/24h or 25mg/16h patch + oral/nasal NRT (<=12w, step down q4w). <20/d & >30 min: 14mg/24h or 15mg/16h patch +/or oral/nasal.",
+      "evidence": "First-line for both quitting and temporary abstinence; can be combined safely with a nicotine vaping device"
+    },
+    {
+      "drug": "Varenicline (Table 4.21)",
+      "drug_id": "varenicline",
+      "dose": "Days 1-3: 0.5mg OD | Days 4-7: 0.5mg BD | Days 8-84: 1mg BD (optional extra 12w at 1mg BD if quit)",
+      "evidence": "First-line quit therapy with weekly tobacco-dependence advisor support (>=4w post-discharge)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ELECTRONIC NICOTINE VAPING DEVICES IN MENTAL HEALTH SETTINGS (p.528): OHID, NHS England & CQC support vaping in mental health in-patient wards (no medically licensed vaping device exists to prescribe -> follow local smoke-free policies). High-certainty Cochrane evidence: nicotine vaping outperforms NRT (RR 1.59) and non-nicotine vaping (RR 1.46); small positive evidence base for smoking reduction in mental illness. UK/EU legal cap: 0-20mg/mL (0-2% w/v), sales restricted to >18yo. Nicotine salts (lower pH -> smoother throat-hit & higher nicotine uptake) aid switching from smoking; non-tobacco flavours increase adult quitting; VG/PG ratio (50/50 standard; PG 70/VG 30 stronger throat-hit; PG 30/VG 70 larger clouds). Much less harmful than tobacco for smokers & bystanders (mouth/throat irritation, cough, headache, nausea usually subside), BUT discourage dual use (switch completely) and discourage never-smokers from vaping.",
+      "drug": "Nicotine-containing vaping device (non-prescribed, local policy)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Rough guide: 20 tobacco cigs/day ≈ up to 20mg nicotine/day; start higher strength; NO contraindication to combining with NRT",
+      "duration": "Switch completely from cigarettes as soon as possible (or gradually over weeks)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "QUIT-ATTEMPT ALGORITHM — COMBINATION NRT, VARENICLINE & VAPING (Table 4.21, p.529): First-line = combination NRT, varenicline, or nicotine vaping device with weekly trained advisor support (continuing >=4 weeks post-hospital discharge). Combination NRT: >20/d or waking <=30 min -> 21mg/24h or 25mg/16h patch + oral/nasal; <20/d & >30 min -> 14mg/24h or 15mg/16h patch +/or oral/nasal; patch up to 12 weeks reducing every 4 weeks, continue fast-acting for cravings. Varenicline (quit date 1-2w): D1-3 0.5mg OD -> D4-7 0.5mg BD -> D8-84 1mg BD (consider extra 12w 1mg BD if successfully quit).",
+      "drug": "Varenicline or Combination NRT",
+      "drug_id": "varenicline",
+      "dose": "Varenicline: 0.5mg OD (D1-3) -> 0.5mg BD (D4-7) -> 1mg BD (D8-84)",
+      "duration": "12 weeks (+ optional 12w varenicline maintenance)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CYTISINE & SECOND-LINE BUPROPION QUIT REGIMENS (Table 4.21, p.529): Cytisine (quit <=Day 5; 25-day fixed taper): D1-3 1.5mg q2h (max 9mg/6 tabs); D4-12 1.5mg q2.5h (max 7.5mg/5); D13-16 1.5mg q3h (max 6mg/4); D17-20 1.5mg q5h (max 4.5mg/3); D21-25 1.5-3mg/d (max 3mg/2). Bupropion (2nd-line or patient preference; quit date 1-2w): D1-6 150mg PO OD -> D7-49 150mg PO BD (>=8h interval, avoid bedtime) -> D50-63 maintain dose (discontinue if person has not stopped).",
+      "drug": "Cytisine (25 days) or Bupropion (63 days)",
+      "drug_id": "cytisine",
+      "dose": "Cytisine 1.5mg q2h tapering over 25d | Bupropion 150mg OD (D1-6) -> 150mg BD (D7-49) -> D50-63",
+      "duration": "25 days (cytisine) / 63 days (bupropion)",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "TEMPORARY ABSTINENCE OR SMOKING REDUCTION ALGORITHM (Table 4.22, p.530): For smokers unwilling/unable to quit (e.g. smoke-free psychiatric wards), minimise harm with combination NRT or a vaping device. Match patch strength to >20/d (or <=30 min waking: 21mg/24h or 25mg/16h) vs <20/d (14mg/24h or 15mg/16h) + oral/nasal NRT. Continue offering NRT even after initial refusal; ensure smokers have FINGERTIP CONTROL over NRT/vaping devices at times of craving and encourage regular vaping between smoking episodes to promote smoke-free intervals.",
+      "drug": "Combination NRT or Vaping Device (harm reduction)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Same patch + oral/nasal NRT tiers as Table 4.21; fingertip access for cravings",
+      "duration": "Throughout temporary abstinence or reduction period",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient uses a nicotine vaping device alongside NRT",
+      "action": "There is NO contraindication to using NRT and a nicotine vaping device simultaneously if the patient finds this helpful."
+    },
+    {
+      "condition": "Patient has not stopped smoking by Day 49 on bupropion",
+      "action": "Discontinue bupropion (only continue Days 50-63 in those who have achieved smoking cessation)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.21: Smoking Cessation Dosing Regimens (p.529)",
+      "headers": [
+        "Agent",
+        "Target quit date",
+        "Dosing schedule",
+        "Duration / continuation"
+      ],
+      "rows": [
+        ["Combination NRT (>20/d or <=30 min waking)", "Quit day", "21mg (24h) or 25mg (16h) patch + oral/nasal NRT PRN", "Patch <=12w (step down q4w); oral/nasal while craving"],
+        ["Combination NRT (<20/d & >30 min waking)", "Quit day", "14mg (24h) or 15mg (16h) patch +/or oral/nasal NRT PRN", "Patch <=12w (step down q4w); oral/nasal while craving"],
+        ["Varenicline (1st-line)", "1-2 weeks after start", "D1-3: 0.5mg OD | D4-7: 0.5mg BD | D8-84: 1mg BD", "12w (+ optional extra 12w at 1mg BD if quit)"],
+        ["Cytisine", "<=Day 5 of treatment", "D1-3: 1.5mg q2h (max 9mg/6) | D4-12: q2.5h (7.5mg/5) | D13-16: q3h (6mg/4) | D17-20: q5h (4.5mg/3) | D21-25: 1.5-3mg/d (3mg/2)", "25 days total"],
+        ["Bupropion (2nd-line)", "1-2 weeks after start", "D1-6: 150mg OD | D7-49: 150mg BD (>=8h apart, avoid bedtime) | D50-63: maintain [VERIFY OD vs BD]", "63 days (stop if not quit)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Weekly tobacco-dependence advisor follow-up",
+      "when": "Weekly throughout quit attempt and for >=4 weeks after hospital discharge",
+      "action_threshold": "Re-offer NRT even after initial refusal; encourage complete switch away from dual smoking + vaping."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Notified nicotine vaping devices can only be sold to people >18 years in the UK.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Smokers in smoke-free psychiatric in-patient units should have fingertip access to NRT or permitted vaping devices per local smoke-free policy."
+  },
+  "warnings": [
+    "Concurrent smoking and vaping ('dual use') may NOT reduce adverse health risks — encourage complete transition off tobacco cigarettes.",
+    "Never-smokers should be discouraged from both smoking and vaping.",
+    "Bupropion doses during BD phase must be separated by at least 8 hours and bedtime dosing avoided (insomnia & seizure risk)."
+  ],
+  "notes": [
+    "References 1–24 for Nicotine & smoking cessation span pp.530-531 (PDF pp.554-555).",
+    "No medically licensed nicotine vaping devices are currently available to prescribe in most countries."
+  ],
+  "verify_flags": [
+    "Ambiguous frequency (Book p.529 | PDF p.553, Table 4.21 Bupropion bottom line): prints 'Maintain dose at 150mg PO bupropion on days 50–63' without specifying whether twice daily (standard UK SPC 150mg BD = 300mg/day for weeks 7-9) or once daily (150mg OD in elderly/organ impairment) — verify locally.",
+    "Missing word (Book p.529 | PDF p.553, Table 4.21 top sentence): prints 'nicotine-containing vaping device¹ weekly by a trained tobacco-dependence treatment advisor' (omits 'supported' before 'weekly')."
+  ],
+  "status": "approved"
+}

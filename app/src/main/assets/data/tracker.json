@@ -1,0 +1,2441 @@
+{
+  "schema_version": "1.0",
+  "phase": 2,
+  "book_title": "The Maudsley Prescribing Guidelines in Psychiatry",
+  "edition": "15th Edition (2025)",
+  "book_to_pdf_offset": 24,
+  "expected_pdf_pages": 1053,
+  "note": "Verified against 15th Edition PDF (1053 pages). Offset is +24 for Chapters 1-14 (Book pp. 1-958 -> PDF pp. 25-982). Chapter 15 (Book pp. 959-974) is located at PDF pp. 1010-1025 (offset +51) between two Index copies (PDF pp. 983-1009 and 1026-1052). All sections >6 pages split into <=6-page topics. Every item starts as todo.",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "title": "Schizophrenia and related psychoses",
+      "items": [
+        {
+          "id": "ch01-general-introduction",
+          "title": "General introduction",
+          "type": "drug_profile",
+          "book_pages": "1-6",
+          "pdf_pages": "25-30",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-general-principles-of-prescribing",
+          "title": "General principles of prescribing",
+          "type": "algorithm",
+          "book_pages": "7",
+          "pdf_pages": "31",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotics-minimum-effective-doses",
+          "title": "Antipsychotics – minimum effective doses",
+          "type": "dose_table",
+          "book_pages": "8-10",
+          "pdf_pages": "32-34",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-quick-reference-for-licensed-maximum-doses",
+          "title": "Quick reference for licensed maximum doses",
+          "type": "dose_table",
+          "book_pages": "11-13",
+          "pdf_pages": "35-37",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-equivalent-doses",
+          "title": "Equivalent doses",
+          "type": "dose_table",
+          "book_pages": "14-16",
+          "pdf_pages": "38-40",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-high-dose-antipsychotic-medication-prescribing-and-monitoring",
+          "title": "High-dose antipsychotic medication: prescribing and monitoring",
+          "type": "monitoring",
+          "book_pages": "17-21",
+          "pdf_pages": "41-45",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-combined-antipsychotics-antipsychotic-polypharmacy",
+          "title": "Combined antipsychotics (antipsychotic polypharmacy)",
+          "type": "algorithm",
+          "book_pages": "22-27",
+          "pdf_pages": "46-51",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotic-prophylaxis",
+          "title": "Antipsychotic prophylaxis",
+          "type": "algorithm",
+          "book_pages": "28-33",
+          "pdf_pages": "52-57",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-negative-symptoms",
+          "title": "Negative symptoms",
+          "type": "first_line_options",
+          "book_pages": "34-39",
+          "pdf_pages": "58-63",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-monitoring",
+          "title": "Monitoring",
+          "type": "monitoring",
+          "book_pages": "40-42",
+          "pdf_pages": "64-66",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-relative-adverse-effects-a-rough-guide",
+          "title": "Relative adverse effects – a rough guide",
+          "type": "adverse_effect",
+          "book_pages": "43-44",
+          "pdf_pages": "67-68",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-treatment-algorithms-for-schizophrenia",
+          "title": "Treatment algorithms for schizophrenia",
+          "type": "algorithm",
+          "book_pages": "45-48",
+          "pdf_pages": "69-72",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-first-generation-antipsychotics-place-in-therapy",
+          "title": "First-generation antipsychotics – place in therapy",
+          "type": "first_line_options",
+          "book_pages": "49-51",
+          "pdf_pages": "73-75",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-nice-guidelines-for-the-treatment-of-schizophrenia",
+          "title": "NICE guidelines for the treatment of schizophrenia",
+          "type": "algorithm",
+          "book_pages": "52-54",
+          "pdf_pages": "76-78",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotic-response-to-increase-the-dose-to-switch-to-add-or-p1",
+          "title": "Antipsychotic response – to increase the dose, to switch, to add or just wait (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "55-58",
+          "pdf_pages": "79-82",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotic-response-to-increase-the-dose-to-switch-to-add-or-p2",
+          "title": "Antipsychotic response – to increase the dose, to switch, to add or just wait (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "59-61",
+          "pdf_pages": "83-85",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-acutely-disturbed-or-violent-behaviour-p1",
+          "title": "Acutely disturbed or violent behaviour (Part 1 of 3)",
+          "type": "algorithm",
+          "book_pages": "62-65",
+          "pdf_pages": "86-89",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-acutely-disturbed-or-violent-behaviour-p2",
+          "title": "Acutely disturbed or violent behaviour (Part 2 of 3)",
+          "type": "algorithm",
+          "book_pages": "66-69",
+          "pdf_pages": "90-93",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-acutely-disturbed-or-violent-behaviour-p3",
+          "title": "Acutely disturbed or violent behaviour (Part 3 of 3)",
+          "type": "algorithm",
+          "book_pages": "70-73",
+          "pdf_pages": "94-97",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotic-depots-long-acting-injections-p1",
+          "title": "Antipsychotic depots/long-acting injections (Part 1 of 2)",
+          "type": "first_line_options",
+          "book_pages": "74-77",
+          "pdf_pages": "98-101",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotic-depots-long-acting-injections-p2",
+          "title": "Antipsychotic depots/long-acting injections (Part 2 of 2)",
+          "type": "first_line_options",
+          "book_pages": "78-80",
+          "pdf_pages": "102-104",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-depot-antipsychotics-summary-of-pharmacokinetics",
+          "title": "Depot antipsychotics – summary of pharmacokinetics",
+          "type": "dose_table",
+          "book_pages": "81-82",
+          "pdf_pages": "105-106",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-management-of-patients-on-long-term-treatment-with-lai-antipsych",
+          "title": "Management of patients on long-term treatment with LAI antipsychotics",
+          "type": "monitoring",
+          "book_pages": "83-84",
+          "pdf_pages": "107-108",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-aripiprazole-long-acting-injection",
+          "title": "Aripiprazole long-acting injection",
+          "type": "titration",
+          "book_pages": "85-89",
+          "pdf_pages": "109-113",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-olanzapine-long-acting-injection",
+          "title": "Olanzapine long-acting injection",
+          "type": "titration",
+          "book_pages": "90-92",
+          "pdf_pages": "114-116",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-paliperidone-palmitate-long-acting-injection",
+          "title": "Paliperidone palmitate long-acting injection",
+          "type": "titration",
+          "book_pages": "93-98",
+          "pdf_pages": "117-122",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-risperidone-long-acting-injection-p1",
+          "title": "Risperidone long-acting injection (Part 1 of 2)",
+          "type": "titration",
+          "book_pages": "99-102",
+          "pdf_pages": "123-126",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-risperidone-long-acting-injection-p2",
+          "title": "Risperidone long-acting injection (Part 2 of 2)",
+          "type": "titration",
+          "book_pages": "103-105",
+          "pdf_pages": "127-129",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-penfluridol-weekly",
+          "title": "Penfluridol weekly",
+          "type": "drug_profile",
+          "book_pages": "106-107",
+          "pdf_pages": "130-131",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-electroconvulsive-therapy-and-psychosis",
+          "title": "Electroconvulsive therapy and psychosis",
+          "type": "algorithm",
+          "book_pages": "108-110",
+          "pdf_pages": "132-134",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-omega-3-fatty-acid-fish-oils-in-schizophrenia",
+          "title": "Omega-3 fatty acid (fish oils) in schizophrenia",
+          "type": "drug_profile",
+          "book_pages": "111-114",
+          "pdf_pages": "135-138",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-alternative-routes-of-administration",
+          "title": "Alternative routes of administration",
+          "type": "dose_table",
+          "book_pages": "115-118",
+          "pdf_pages": "139-142",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-stopping-antipsychotics-p1",
+          "title": "Stopping antipsychotics (Part 1 of 2)",
+          "type": "discontinuation",
+          "book_pages": "119-122",
+          "pdf_pages": "143-146",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-stopping-antipsychotics-p2",
+          "title": "Stopping antipsychotics (Part 2 of 2)",
+          "type": "discontinuation",
+          "book_pages": "123-125",
+          "pdf_pages": "147-149",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-extrapyramidal-symptoms",
+          "title": "Extrapyramidal symptoms",
+          "type": "adverse_effect",
+          "book_pages": "126-130",
+          "pdf_pages": "150-154",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-akathisia",
+          "title": "Akathisia",
+          "type": "adverse_effect",
+          "book_pages": "131-134",
+          "pdf_pages": "155-158",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-treatment-of-tardive-dyskinesia",
+          "title": "Treatment of tardive dyskinesia",
+          "type": "adverse_effect",
+          "book_pages": "135-140",
+          "pdf_pages": "159-164",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotic-induced-weight-gain",
+          "title": "Antipsychotic-induced weight gain",
+          "type": "adverse_effect",
+          "book_pages": "141-143",
+          "pdf_pages": "165-167",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-treatment-of-antipsychotic-induced-weight-gain",
+          "title": "Treatment of antipsychotic-induced weight gain",
+          "type": "adverse_effect",
+          "book_pages": "144-149",
+          "pdf_pages": "168-173",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-neuroleptic-malignant-syndrome",
+          "title": "Neuroleptic malignant syndrome",
+          "type": "adverse_effect",
+          "book_pages": "150-153",
+          "pdf_pages": "174-177",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-catatonia-p1",
+          "title": "Catatonia (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "154-157",
+          "pdf_pages": "178-181",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-catatonia-p2",
+          "title": "Catatonia (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "158-160",
+          "pdf_pages": "182-184",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-ecg-changes-qt-prolongation-p1",
+          "title": "ECG changes – QT prolongation (Part 1 of 2)",
+          "type": "monitoring",
+          "book_pages": "161-164",
+          "pdf_pages": "185-188",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-ecg-changes-qt-prolongation-p2",
+          "title": "ECG changes – QT prolongation (Part 2 of 2)",
+          "type": "monitoring",
+          "book_pages": "165-168",
+          "pdf_pages": "189-192",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-effects-of-antipsychotic-medications-on-plasma-lipids",
+          "title": "Effects of antipsychotic medications on plasma lipids",
+          "type": "adverse_effect",
+          "book_pages": "169-173",
+          "pdf_pages": "193-197",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-diabetes-and-impaired-glucose-tolerance-p1",
+          "title": "Diabetes and impaired glucose tolerance (Part 1 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "174-177",
+          "pdf_pages": "198-201",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-diabetes-and-impaired-glucose-tolerance-p2",
+          "title": "Diabetes and impaired glucose tolerance (Part 2 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "178-181",
+          "pdf_pages": "202-205",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-blood-pressure-changes-with-antipsychotics",
+          "title": "Blood pressure changes with antipsychotics",
+          "type": "adverse_effect",
+          "book_pages": "182-185",
+          "pdf_pages": "206-209",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-antipsychotic-associated-hyponatraemia",
+          "title": "Antipsychotic-associated hyponatraemia",
+          "type": "adverse_effect",
+          "book_pages": "186-189",
+          "pdf_pages": "210-213",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-hyperprolactinaemia",
+          "title": "Hyperprolactinaemia",
+          "type": "adverse_effect",
+          "book_pages": "190-194",
+          "pdf_pages": "214-218",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-sexual-dysfunction-and-antipsychotics-p1",
+          "title": "Sexual dysfunction and antipsychotics (Part 1 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "195-199",
+          "pdf_pages": "219-223",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-sexual-dysfunction-and-antipsychotics-p2",
+          "title": "Sexual dysfunction and antipsychotics (Part 2 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "200-203",
+          "pdf_pages": "224-227",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-pneumonia",
+          "title": "Pneumonia",
+          "type": "adverse_effect",
+          "book_pages": "204-206",
+          "pdf_pages": "228-230",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-switching-antipsychotics",
+          "title": "Switching antipsychotics",
+          "type": "switching",
+          "book_pages": "207-210",
+          "pdf_pages": "231-234",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-venous-thromboembolism",
+          "title": "Venous thromboembolism",
+          "type": "adverse_effect",
+          "book_pages": "211-213",
+          "pdf_pages": "235-237",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-initiation-schedules",
+          "title": "Clozapine initiation schedules",
+          "type": "titration",
+          "book_pages": "214-218",
+          "pdf_pages": "238-242",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-intramuscular-clozapine",
+          "title": "Intramuscular clozapine",
+          "type": "dose_table",
+          "book_pages": "219",
+          "pdf_pages": "243",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-optimising-clozapine-treatment",
+          "title": "Optimising clozapine treatment",
+          "type": "algorithm",
+          "book_pages": "220-225",
+          "pdf_pages": "244-249",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-alternatives-to-clozapine-p1",
+          "title": "Alternatives to clozapine (Part 1 of 2)",
+          "type": "first_line_options",
+          "book_pages": "226-229",
+          "pdf_pages": "250-253",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-alternatives-to-clozapine-p2",
+          "title": "Alternatives to clozapine (Part 2 of 2)",
+          "type": "first_line_options",
+          "book_pages": "230-233",
+          "pdf_pages": "254-257",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-restarting-clozapine-after-a-break-in-treatment",
+          "title": "Restarting clozapine after a break in treatment",
+          "type": "titration",
+          "book_pages": "234-235",
+          "pdf_pages": "258-259",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-initiation-of-clozapine-in-the-community",
+          "title": "Initiation of clozapine in the community",
+          "type": "monitoring",
+          "book_pages": "236-240",
+          "pdf_pages": "260-264",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-common-adverse-effects",
+          "title": "Clozapine: common adverse effects",
+          "type": "adverse_effect",
+          "book_pages": "241-244",
+          "pdf_pages": "265-268",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-uncommon-or-unusual-adverse-effects",
+          "title": "Clozapine: uncommon or unusual adverse effects",
+          "type": "adverse_effect",
+          "book_pages": "245-250",
+          "pdf_pages": "269-274",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-serious-haematological-adverse-effects",
+          "title": "Clozapine: serious haematological adverse effects",
+          "type": "adverse_effect",
+          "book_pages": "251-252",
+          "pdf_pages": "275-276",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-serious-cardiovascular-adverse-effects",
+          "title": "Clozapine: serious cardiovascular adverse effects",
+          "type": "adverse_effect",
+          "book_pages": "253-257",
+          "pdf_pages": "277-281",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-induced-hypersalivation",
+          "title": "Clozapine-induced hypersalivation",
+          "type": "adverse_effect",
+          "book_pages": "258-262",
+          "pdf_pages": "282-286",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-induced-gastrointestinal-hypomotility",
+          "title": "Clozapine-induced gastrointestinal hypomotility",
+          "type": "adverse_effect",
+          "book_pages": "263-266",
+          "pdf_pages": "287-290",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-neutropenia-and-lithium",
+          "title": "Clozapine, neutropenia and lithium",
+          "type": "adverse_effect",
+          "book_pages": "267-272",
+          "pdf_pages": "291-296",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch01-clozapine-and-chemotherapy",
+          "title": "Clozapine and chemotherapy",
+          "type": "special_population",
+          "book_pages": "273-274",
+          "pdf_pages": "297-298",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch01-genetic-testing-for-clozapine-treatment",
+          "title": "Genetic testing for clozapine treatment",
+          "type": "monitoring",
+          "book_pages": "275-278",
+          "pdf_pages": "299-302",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "title": "Bipolar disorder",
+      "items": [
+        {
+          "id": "ch02-lithium-p1",
+          "title": "Lithium (Part 1 of 2)",
+          "type": "drug_profile",
+          "book_pages": "279-283",
+          "pdf_pages": "303-307",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-lithium-p2",
+          "title": "Lithium (Part 2 of 2)",
+          "type": "drug_profile",
+          "book_pages": "284-288",
+          "pdf_pages": "308-312",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-valproate",
+          "title": "Valproate",
+          "type": "drug_profile",
+          "book_pages": "289-294",
+          "pdf_pages": "313-318",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-carbamazepine",
+          "title": "Carbamazepine",
+          "type": "drug_profile",
+          "book_pages": "295-299",
+          "pdf_pages": "319-323",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-antipsychotic-drugs-in-bipolar-disorder",
+          "title": "Antipsychotic drugs in bipolar disorder",
+          "type": "first_line_options",
+          "book_pages": "300-304",
+          "pdf_pages": "324-328",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-antipsychotic-long-acting-injections-in-bipolar-disorder",
+          "title": "Antipsychotic long-acting injections in bipolar disorder",
+          "type": "first_line_options",
+          "book_pages": "305-307",
+          "pdf_pages": "329-331",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch02-physical-monitoring-for-people-with-bipolar-disorder",
+          "title": "Physical monitoring for people with bipolar disorder",
+          "type": "monitoring",
+          "book_pages": "308-309",
+          "pdf_pages": "332-333",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-treatment-of-acute-mania-or-hypomania",
+          "title": "Treatment of acute mania or hypomania",
+          "type": "algorithm",
+          "book_pages": "310-315",
+          "pdf_pages": "334-339",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-rapid-cycling-bipolar-affective-disorder",
+          "title": "Rapid-cycling bipolar affective disorder",
+          "type": "algorithm",
+          "book_pages": "316-318",
+          "pdf_pages": "340-342",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-bipolar-depression-p1",
+          "title": "Bipolar depression (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "319-322",
+          "pdf_pages": "343-346",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-bipolar-depression-p2",
+          "title": "Bipolar depression (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "323-325",
+          "pdf_pages": "347-349",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-prophylaxis-in-bipolar-disorder",
+          "title": "Prophylaxis in bipolar disorder",
+          "type": "algorithm",
+          "book_pages": "326-330",
+          "pdf_pages": "350-354",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch02-stopping-lithium-and-mood-stabilisers",
+          "title": "Stopping lithium and mood stabilisers",
+          "type": "discontinuation",
+          "book_pages": "331-334",
+          "pdf_pages": "355-358",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "title": "Depression and anxiety disorders",
+      "items": [
+        {
+          "id": "ch03-introduction-to-depression",
+          "title": "Introduction to depression",
+          "type": "drug_profile",
+          "book_pages": "335-336",
+          "pdf_pages": "359-360",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressants-general-overview",
+          "title": "Antidepressants – general overview",
+          "type": "drug_profile",
+          "book_pages": "337-341",
+          "pdf_pages": "361-365",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-recognised-minimum-effective-doses-of-antidepressants",
+          "title": "Recognised minimum effective doses of antidepressants",
+          "type": "dose_table",
+          "book_pages": "342-343",
+          "pdf_pages": "366-367",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-drug-treatment-of-depression",
+          "title": "Drug treatment of depression",
+          "type": "algorithm",
+          "book_pages": "344-347",
+          "pdf_pages": "368-371",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-management-of-treatment-resistant-depression-commonly-used-treat",
+          "title": "Management of treatment-resistant depression – commonly used treatments",
+          "type": "algorithm",
+          "book_pages": "348-350",
+          "pdf_pages": "372-374",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-management-of-treatment-resistant-depression-other-well-supporte",
+          "title": "Management of treatment-resistant depression – other well-supported treatments",
+          "type": "algorithm",
+          "book_pages": "351-352",
+          "pdf_pages": "375-376",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-treatment-resistant-depression-other-reported-treatments",
+          "title": "Treatment-resistant depression – other reported treatments",
+          "type": "first_line_options",
+          "book_pages": "353-356",
+          "pdf_pages": "377-380",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-ketamine",
+          "title": "Ketamine",
+          "type": "drug_profile",
+          "book_pages": "357-361",
+          "pdf_pages": "381-385",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-psychotic-depression",
+          "title": "Psychotic depression",
+          "type": "algorithm",
+          "book_pages": "362-365",
+          "pdf_pages": "386-389",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-switching-antidepressants-p1",
+          "title": "Switching antidepressants (Part 1 of 2)",
+          "type": "switching",
+          "book_pages": "366-369",
+          "pdf_pages": "390-393",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-switching-antidepressants-p2",
+          "title": "Switching antidepressants (Part 2 of 2)",
+          "type": "switching",
+          "book_pages": "370-372",
+          "pdf_pages": "394-396",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressant-withdrawal-symptoms",
+          "title": "Antidepressant withdrawal symptoms",
+          "type": "discontinuation",
+          "book_pages": "373-377",
+          "pdf_pages": "397-401",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-stopping-antidepressants",
+          "title": "Stopping antidepressants",
+          "type": "discontinuation",
+          "book_pages": "378-383",
+          "pdf_pages": "402-407",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+          "title": "Electroconvulsive therapy and psychotropic drugs",
+          "type": "interaction",
+          "book_pages": "384-387",
+          "pdf_pages": "408-411",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-psychostimulants-in-depression",
+          "title": "Psychostimulants in depression",
+          "type": "first_line_options",
+          "book_pages": "388-392",
+          "pdf_pages": "412-416",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-post-stroke-depression",
+          "title": "Post-stroke depression",
+          "type": "special_population",
+          "book_pages": "393-396",
+          "pdf_pages": "417-420",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressant-prophylaxis",
+          "title": "Antidepressant prophylaxis",
+          "type": "algorithm",
+          "book_pages": "397-400",
+          "pdf_pages": "421-424",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-drug-interactions-with-antidepressants",
+          "title": "Drug interactions with antidepressants",
+          "type": "interaction",
+          "book_pages": "401-405",
+          "pdf_pages": "425-429",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-cardiac-effects-of-antidepressants-summary",
+          "title": "Cardiac effects of antidepressants – summary",
+          "type": "adverse_effect",
+          "book_pages": "406-410",
+          "pdf_pages": "430-434",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressant-induced-arrhythmia",
+          "title": "Antidepressant-induced arrhythmia",
+          "type": "adverse_effect",
+          "book_pages": "411-415",
+          "pdf_pages": "435-439",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressant-induced-hyponatraemia",
+          "title": "Antidepressant-induced hyponatraemia",
+          "type": "adverse_effect",
+          "book_pages": "416-419",
+          "pdf_pages": "440-443",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressants-and-hyperprolactinaemia",
+          "title": "Antidepressants and hyperprolactinaemia",
+          "type": "adverse_effect",
+          "book_pages": "420-422",
+          "pdf_pages": "444-446",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressants-and-diabetes-mellitus",
+          "title": "Antidepressants and diabetes mellitus",
+          "type": "adverse_effect",
+          "book_pages": "423-425",
+          "pdf_pages": "447-449",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressants-and-sexual-dysfunction",
+          "title": "Antidepressants and sexual dysfunction",
+          "type": "adverse_effect",
+          "book_pages": "426-431",
+          "pdf_pages": "450-455",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-ssris-and-bleeding-p1",
+          "title": "SSRIs and bleeding (Part 1 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "432-435",
+          "pdf_pages": "456-459",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-ssris-and-bleeding-p2",
+          "title": "SSRIs and bleeding (Part 2 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "436-439",
+          "pdf_pages": "460-463",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-st-johns-wort",
+          "title": "St John's wort",
+          "type": "interaction",
+          "book_pages": "440-443",
+          "pdf_pages": "464-467",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+          "title": "Antidepressants: relative adverse effects – a rough guide",
+          "type": "adverse_effect",
+          "book_pages": "444-445",
+          "pdf_pages": "468-469",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-anxiety-spectrum-disorders-p1",
+          "title": "Anxiety spectrum disorders (Part 1 of 3)",
+          "type": "algorithm",
+          "book_pages": "446-450",
+          "pdf_pages": "470-474",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-anxiety-spectrum-disorders-p2",
+          "title": "Anxiety spectrum disorders (Part 2 of 3)",
+          "type": "algorithm",
+          "book_pages": "451-455",
+          "pdf_pages": "475-479",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-anxiety-spectrum-disorders-p3",
+          "title": "Anxiety spectrum disorders (Part 3 of 3)",
+          "type": "algorithm",
+          "book_pages": "456-459",
+          "pdf_pages": "480-483",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+          "title": "Benzodiazepines in the treatment of psychiatric disorders",
+          "type": "first_line_options",
+          "book_pages": "460-463",
+          "pdf_pages": "484-487",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p1",
+          "title": "Benzodiazepines, z-drugs and gabapentinoids: dependence, withdrawal and discontinuation (Part 1 of 2)",
+          "type": "discontinuation",
+          "book_pages": "464-467",
+          "pdf_pages": "488-491",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p2",
+          "title": "Benzodiazepines, z-drugs and gabapentinoids: dependence, withdrawal and discontinuation (Part 2 of 2)",
+          "type": "discontinuation",
+          "book_pages": "468-470",
+          "pdf_pages": "492-494",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch03-benzodiazepines-and-disinhibition",
+          "title": "Benzodiazepines and disinhibition",
+          "type": "adverse_effect",
+          "book_pages": "471-473",
+          "pdf_pages": "495-497",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch03-premenstrual-syndrome",
+          "title": "Premenstrual syndrome",
+          "type": "first_line_options",
+          "book_pages": "474-476",
+          "pdf_pages": "498-500",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "title": "Addictions and substance misuse",
+      "items": [
+        {
+          "id": "ch04-introduction-to-addictions-and-substance-misuse",
+          "title": "Introduction to addictions and substance misuse",
+          "type": "drug_profile",
+          "book_pages": "477-478",
+          "pdf_pages": "501-502",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch04-alcohol-dependence-p1",
+          "title": "Alcohol dependence (Part 1 of 4)",
+          "type": "algorithm",
+          "book_pages": "479-483",
+          "pdf_pages": "503-507",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-alcohol-dependence-p2",
+          "title": "Alcohol dependence (Part 2 of 4)",
+          "type": "algorithm",
+          "book_pages": "484-488",
+          "pdf_pages": "508-512",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-alcohol-dependence-p3",
+          "title": "Alcohol dependence (Part 3 of 4)",
+          "type": "algorithm",
+          "book_pages": "489-493",
+          "pdf_pages": "513-517",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-alcohol-dependence-p4",
+          "title": "Alcohol dependence (Part 4 of 4)",
+          "type": "algorithm",
+          "book_pages": "494-497",
+          "pdf_pages": "518-521",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-opioid-dependence-p1",
+          "title": "Opioid dependence (Part 1 of 5)",
+          "type": "algorithm",
+          "book_pages": "498-502",
+          "pdf_pages": "522-526",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-opioid-dependence-p2",
+          "title": "Opioid dependence (Part 2 of 5)",
+          "type": "algorithm",
+          "book_pages": "503-507",
+          "pdf_pages": "527-531",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-opioid-dependence-p3",
+          "title": "Opioid dependence (Part 3 of 5)",
+          "type": "algorithm",
+          "book_pages": "508-512",
+          "pdf_pages": "532-536",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-opioid-dependence-p4",
+          "title": "Opioid dependence (Part 4 of 5)",
+          "type": "algorithm",
+          "book_pages": "513-517",
+          "pdf_pages": "537-541",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-opioid-dependence-p5",
+          "title": "Opioid dependence (Part 5 of 5)",
+          "type": "algorithm",
+          "book_pages": "518-522",
+          "pdf_pages": "542-546",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-nicotine-and-smoking-cessation-p1",
+          "title": "Nicotine and smoking cessation (Part 1 of 2)",
+          "type": "first_line_options",
+          "book_pages": "523-527",
+          "pdf_pages": "547-551",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-nicotine-and-smoking-cessation-p2",
+          "title": "Nicotine and smoking cessation (Part 2 of 2)",
+          "type": "first_line_options",
+          "book_pages": "528-531",
+          "pdf_pages": "552-555",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-stimulant-use-disorder-sud",
+          "title": "Stimulant use disorder (SUD)",
+          "type": "first_line_options",
+          "book_pages": "532-536",
+          "pdf_pages": "556-560",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch04-ghb-and-gbl-dependence",
+          "title": "GHB and GBL dependence",
+          "type": "algorithm",
+          "book_pages": "537-539",
+          "pdf_pages": "561-563",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-benzodiazepine-misuse",
+          "title": "Benzodiazepine misuse",
+          "type": "algorithm",
+          "book_pages": "540-542",
+          "pdf_pages": "564-566",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-drug-induced-excited-state",
+          "title": "Drug-induced excited state",
+          "type": "algorithm",
+          "book_pages": "543-544",
+          "pdf_pages": "567-568",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-interactions-between-illicit-drugs-and-prescribed-psychotropic-d",
+          "title": "Interactions between illicit drugs and prescribed psychotropic drugs",
+          "type": "interaction",
+          "book_pages": "545-548",
+          "pdf_pages": "569-572",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-drugs-of-misuse-a-summary",
+          "title": "Drugs of misuse – a summary",
+          "type": "drug_profile",
+          "book_pages": "549-553",
+          "pdf_pages": "573-577",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch04-substance-misuse-in-pregnancy",
+          "title": "Substance misuse in pregnancy",
+          "type": "special_population",
+          "book_pages": "554-559",
+          "pdf_pages": "578-583",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch04-gambling-disorder",
+          "title": "Gambling disorder",
+          "type": "first_line_options",
+          "book_pages": "560",
+          "pdf_pages": "584",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "title": "Prescribing in children and adolescents",
+      "items": [
+        {
+          "id": "ch05-principles-of-prescribing-practice-in-childhood-and-adolescence",
+          "title": "Principles of prescribing practice in childhood and adolescence",
+          "type": "special_population",
+          "book_pages": "561-565",
+          "pdf_pages": "585-589",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch05-depression-in-children-and-adolescents-p1",
+          "title": "Depression in children and adolescents (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "566-569",
+          "pdf_pages": "590-593",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-depression-in-children-and-adolescents-p2",
+          "title": "Depression in children and adolescents (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "570-572",
+          "pdf_pages": "594-596",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-bipolar-disorder-in-children-and-adolescents-p1",
+          "title": "Bipolar disorder in children and adolescents (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "573-576",
+          "pdf_pages": "597-600",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-bipolar-disorder-in-children-and-adolescents-p2",
+          "title": "Bipolar disorder in children and adolescents (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "577-579",
+          "pdf_pages": "601-603",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-psychosis-in-children-and-adolescents",
+          "title": "Psychosis in children and adolescents",
+          "type": "algorithm",
+          "book_pages": "580-581",
+          "pdf_pages": "604-605",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-anxiety-disorders-in-children-and-adolescents",
+          "title": "Anxiety disorders in children and adolescents",
+          "type": "algorithm",
+          "book_pages": "582-586",
+          "pdf_pages": "606-610",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-ocd-and-bdd-in-children-and-adolescents-p1",
+          "title": "OCD and BDD in children and adolescents (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "587-590",
+          "pdf_pages": "611-614",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-ocd-and-bdd-in-children-and-adolescents-p2",
+          "title": "OCD and BDD in children and adolescents (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "591-594",
+          "pdf_pages": "615-618",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-ptsd-in-children-and-adolescents",
+          "title": "PTSD in children and adolescents",
+          "type": "first_line_options",
+          "book_pages": "595-596",
+          "pdf_pages": "619-620",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch05-adhd-in-children-and-adolescents-p1",
+          "title": "ADHD in children and adolescents (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "597-600",
+          "pdf_pages": "621-624",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-adhd-in-children-and-adolescents-p2",
+          "title": "ADHD in children and adolescents (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "601-604",
+          "pdf_pages": "625-628",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p1",
+          "title": "Autism spectrum disorder (ASD) in children and adolescents (Part 1 of 2)",
+          "type": "first_line_options",
+          "book_pages": "605-609",
+          "pdf_pages": "629-633",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p2",
+          "title": "Autism spectrum disorder (ASD) in children and adolescents (Part 2 of 2)",
+          "type": "first_line_options",
+          "book_pages": "610-613",
+          "pdf_pages": "634-637",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch05-tics-and-tourettes-syndrome-in-children-and-adolescents",
+          "title": "Tics and Tourette's syndrome in children and adolescents",
+          "type": "first_line_options",
+          "book_pages": "614-619",
+          "pdf_pages": "638-643",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch05-melatonin-in-the-treatment-of-insomnia-in-children-and-adolescen",
+          "title": "Melatonin in the treatment of insomnia in children and adolescents",
+          "type": "dose_table",
+          "book_pages": "620-622",
+          "pdf_pages": "644-646",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-rapid-tranquillisation-rt-in-children-and-adolescents",
+          "title": "Rapid tranquillisation (RT) in children and adolescents",
+          "type": "algorithm",
+          "book_pages": "623-625",
+          "pdf_pages": "647-649",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch05-doses-of-commonly-used-psychotropic-drugs-in-children-and-adoles",
+          "title": "Doses of commonly used psychotropic drugs in children and adolescents",
+          "type": "dose_table",
+          "book_pages": "626",
+          "pdf_pages": "650",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "title": "Prescribing in older people",
+      "items": [
+        {
+          "id": "ch06-general-principles-in-prescribing-in-older-adults",
+          "title": "General principles in prescribing in older adults",
+          "type": "special_population",
+          "book_pages": "627-629",
+          "pdf_pages": "651-653",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch06-dementia-p1",
+          "title": "Dementia (Part 1 of 5)",
+          "type": "algorithm",
+          "book_pages": "630-634",
+          "pdf_pages": "654-658",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-dementia-p2",
+          "title": "Dementia (Part 2 of 5)",
+          "type": "algorithm",
+          "book_pages": "635-639",
+          "pdf_pages": "659-663",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-dementia-p3",
+          "title": "Dementia (Part 3 of 5)",
+          "type": "algorithm",
+          "book_pages": "640-644",
+          "pdf_pages": "664-668",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-dementia-p4",
+          "title": "Dementia (Part 4 of 5)",
+          "type": "algorithm",
+          "book_pages": "645-649",
+          "pdf_pages": "669-673",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-dementia-p5",
+          "title": "Dementia (Part 5 of 5)",
+          "type": "algorithm",
+          "book_pages": "650-653",
+          "pdf_pages": "674-677",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+          "title": "Safer prescribing for physical conditions in dementia (Part 1 of 3)",
+          "type": "special_population",
+          "book_pages": "654-658",
+          "pdf_pages": "678-682",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+          "title": "Safer prescribing for physical conditions in dementia (Part 2 of 3)",
+          "type": "special_population",
+          "book_pages": "659-662",
+          "pdf_pages": "683-686",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3",
+          "title": "Safer prescribing for physical conditions in dementia (Part 3 of 3)",
+          "type": "special_population",
+          "book_pages": "663-666",
+          "pdf_pages": "687-690",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p1",
+          "title": "Management of behavioural and psychological symptoms of dementia (BPSD) (Part 1 of 3)",
+          "type": "algorithm",
+          "book_pages": "667-671",
+          "pdf_pages": "691-695",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+          "title": "Management of behavioural and psychological symptoms of dementia (BPSD) (Part 2 of 3)",
+          "type": "algorithm",
+          "book_pages": "672-675",
+          "pdf_pages": "696-699",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p3",
+          "title": "Management of behavioural and psychological symptoms of dementia (BPSD) (Part 3 of 3)",
+          "type": "algorithm",
+          "book_pages": "676-679",
+          "pdf_pages": "700-703",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p1",
+          "title": "Management of inappropriate sexual behaviour in older adults (Part 1 of 2)",
+          "type": "first_line_options",
+          "book_pages": "680-683",
+          "pdf_pages": "704-707",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p2",
+          "title": "Management of inappropriate sexual behaviour in older adults (Part 2 of 2)",
+          "type": "first_line_options",
+          "book_pages": "684-687",
+          "pdf_pages": "708-711",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch06-depression-in-older-adults",
+          "title": "Depression in older adults",
+          "type": "algorithm",
+          "book_pages": "688-693",
+          "pdf_pages": "712-717",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-covert-administration-of-medicines-within-food-and-drink",
+          "title": "Covert administration of medicines within food and drink",
+          "type": "special_population",
+          "book_pages": "694-699",
+          "pdf_pages": "718-723",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p1",
+          "title": "A guide to medication doses of commonly used psychotropics in older adults (Part 1 of 3)",
+          "type": "dose_table",
+          "book_pages": "700-704",
+          "pdf_pages": "724-728",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p2",
+          "title": "A guide to medication doses of commonly used psychotropics in older adults (Part 2 of 3)",
+          "type": "dose_table",
+          "book_pages": "705-708",
+          "pdf_pages": "729-732",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p3",
+          "title": "A guide to medication doses of commonly used psychotropics in older adults (Part 3 of 3)",
+          "type": "dose_table",
+          "book_pages": "709-712",
+          "pdf_pages": "733-736",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "title": "Prescribing in pregnancy and breastfeeding",
+      "items": [
+        {
+          "id": "ch07-drug-choice-in-pregnancy-p1",
+          "title": "Drug choice in pregnancy (Part 1 of 4)",
+          "type": "special_population",
+          "book_pages": "713-718",
+          "pdf_pages": "737-742",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch07-drug-choice-in-pregnancy-p2",
+          "title": "Drug choice in pregnancy (Part 2 of 4)",
+          "type": "special_population",
+          "book_pages": "719-723",
+          "pdf_pages": "743-747",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch07-drug-choice-in-pregnancy-p3",
+          "title": "Drug choice in pregnancy (Part 3 of 4)",
+          "type": "special_population",
+          "book_pages": "724-728",
+          "pdf_pages": "748-752",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch07-drug-choice-in-pregnancy-p4",
+          "title": "Drug choice in pregnancy (Part 4 of 4)",
+          "type": "special_population",
+          "book_pages": "729-733",
+          "pdf_pages": "753-757",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch07-drug-choice-in-breastfeeding-p1",
+          "title": "Drug choice in breastfeeding (Part 1 of 4)",
+          "type": "special_population",
+          "book_pages": "734-738",
+          "pdf_pages": "758-762",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch07-drug-choice-in-breastfeeding-p2",
+          "title": "Drug choice in breastfeeding (Part 2 of 4)",
+          "type": "special_population",
+          "book_pages": "739-743",
+          "pdf_pages": "763-767",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch07-drug-choice-in-breastfeeding-p3",
+          "title": "Drug choice in breastfeeding (Part 3 of 4)",
+          "type": "special_population",
+          "book_pages": "744-748",
+          "pdf_pages": "768-772",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch07-drug-choice-in-breastfeeding-p4",
+          "title": "Drug choice in breastfeeding (Part 4 of 4)",
+          "type": "special_population",
+          "book_pages": "749-752",
+          "pdf_pages": "773-776",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 8,
+      "title": "Prescribing in hepatic and renal impairment",
+      "items": [
+        {
+          "id": "ch08-hepatic-impairment-p1",
+          "title": "Hepatic impairment (Part 1 of 3)",
+          "type": "special_population",
+          "book_pages": "753-757",
+          "pdf_pages": "777-781",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch08-hepatic-impairment-p2",
+          "title": "Hepatic impairment (Part 2 of 3)",
+          "type": "special_population",
+          "book_pages": "758-761",
+          "pdf_pages": "782-785",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch08-hepatic-impairment-p3",
+          "title": "Hepatic impairment (Part 3 of 3)",
+          "type": "special_population",
+          "book_pages": "762-765",
+          "pdf_pages": "786-789",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch08-renal-impairment-p1",
+          "title": "Renal impairment (Part 1 of 4)",
+          "type": "special_population",
+          "book_pages": "766-771",
+          "pdf_pages": "790-795",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch08-renal-impairment-p2",
+          "title": "Renal impairment (Part 2 of 4)",
+          "type": "special_population",
+          "book_pages": "772-776",
+          "pdf_pages": "796-800",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch08-renal-impairment-p3",
+          "title": "Renal impairment (Part 3 of 4)",
+          "type": "special_population",
+          "book_pages": "777-781",
+          "pdf_pages": "801-805",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch08-renal-impairment-p4",
+          "title": "Renal impairment (Part 4 of 4)",
+          "type": "special_population",
+          "book_pages": "782-786",
+          "pdf_pages": "806-810",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "title": "Drug treatment of other psychiatric conditions",
+      "items": [
+        {
+          "id": "ch09-borderline-personality-disorder-bpd",
+          "title": "Borderline personality disorder (BPD)",
+          "type": "first_line_options",
+          "book_pages": "787-791",
+          "pdf_pages": "811-815",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch09-eating-disorders",
+          "title": "Eating disorders",
+          "type": "first_line_options",
+          "book_pages": "792-797",
+          "pdf_pages": "816-821",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch09-attention-deficit-hyperactivity-disorder-adhd-in-adults",
+          "title": "Attention deficit hyperactivity disorder (ADHD) in adults",
+          "type": "algorithm",
+          "book_pages": "798-802",
+          "pdf_pages": "822-826",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 10,
+      "title": "Drug treatment of psychiatric symptoms occurring in the context of other conditions",
+      "items": [
+        {
+          "id": "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+          "title": "Prescribing in human immunodeficiency virus (HIV) (Part 1 of 2)",
+          "type": "special_population",
+          "book_pages": "803-806",
+          "pdf_pages": "827-830",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p2",
+          "title": "Prescribing in human immunodeficiency virus (HIV) (Part 2 of 2)",
+          "type": "special_population",
+          "book_pages": "807-810",
+          "pdf_pages": "831-834",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-epilepsy-p1",
+          "title": "Epilepsy (Part 1 of 2)",
+          "type": "special_population",
+          "book_pages": "811-815",
+          "pdf_pages": "835-839",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-epilepsy-p2",
+          "title": "Epilepsy (Part 2 of 2)",
+          "type": "special_population",
+          "book_pages": "816-819",
+          "pdf_pages": "840-843",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-22q11-2-deletion-syndrome",
+          "title": "22q11.2 deletion syndrome",
+          "type": "special_population",
+          "book_pages": "820-823",
+          "pdf_pages": "844-847",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch10-learning-disabilities",
+          "title": "Learning disabilities",
+          "type": "special_population",
+          "book_pages": "824-829",
+          "pdf_pages": "848-853",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch10-huntingtons-disease",
+          "title": "Huntington's disease",
+          "type": "special_population",
+          "book_pages": "830-834",
+          "pdf_pages": "854-858",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch10-multiple-sclerosis",
+          "title": "Multiple sclerosis",
+          "type": "special_population",
+          "book_pages": "835-839",
+          "pdf_pages": "859-863",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch10-parkinsons-disease",
+          "title": "Parkinson's disease",
+          "type": "special_population",
+          "book_pages": "840-844",
+          "pdf_pages": "864-868",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-atrial-fibrillation",
+          "title": "Atrial fibrillation",
+          "type": "special_population",
+          "book_pages": "845-848",
+          "pdf_pages": "869-872",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-bariatric-surgery-p1",
+          "title": "Bariatric surgery (Part 1 of 2)",
+          "type": "special_population",
+          "book_pages": "849-852",
+          "pdf_pages": "873-876",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-bariatric-surgery-p2",
+          "title": "Bariatric surgery (Part 2 of 2)",
+          "type": "special_population",
+          "book_pages": "853-856",
+          "pdf_pages": "877-880",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch10-menopause-p1",
+          "title": "Menopause (Part 1 of 2)",
+          "type": "special_population",
+          "book_pages": "857-860",
+          "pdf_pages": "881-884",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch10-menopause-p2",
+          "title": "Menopause (Part 2 of 2)",
+          "type": "special_population",
+          "book_pages": "861-864",
+          "pdf_pages": "885-888",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 11,
+      "title": "Pharmacokinetics",
+      "items": [
+        {
+          "id": "ch11-plasma-level-monitoring-of-psychotropic-drugs-p1",
+          "title": "Plasma level monitoring of psychotropic drugs (Part 1 of 3)",
+          "type": "monitoring",
+          "book_pages": "865-869",
+          "pdf_pages": "889-893",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch11-plasma-level-monitoring-of-psychotropic-drugs-p2",
+          "title": "Plasma level monitoring of psychotropic drugs (Part 2 of 3)",
+          "type": "monitoring",
+          "book_pages": "870-874",
+          "pdf_pages": "894-898",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+          "title": "Plasma level monitoring of psychotropic drugs (Part 3 of 3)",
+          "type": "monitoring",
+          "book_pages": "875-878",
+          "pdf_pages": "899-902",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch11-interpreting-postmortem-blood-concentrations",
+          "title": "Interpreting postmortem blood concentrations",
+          "type": "monitoring",
+          "book_pages": "879-880",
+          "pdf_pages": "903-904",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch11-acting-on-clozapine-plasma-concentration-results",
+          "title": "Acting on clozapine plasma concentration results",
+          "type": "algorithm",
+          "book_pages": "881-882",
+          "pdf_pages": "905-906",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+          "title": "Psychotropic drugs and cytochrome (CYP) function (Part 1 of 2)",
+          "type": "interaction",
+          "book_pages": "883-887",
+          "pdf_pages": "907-911",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p2",
+          "title": "Psychotropic drugs and cytochrome (CYP) function (Part 2 of 2)",
+          "type": "interaction",
+          "book_pages": "888-891",
+          "pdf_pages": "912-915",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch11-smoking-and-psychotropic-drugs",
+          "title": "Smoking and psychotropic drugs",
+          "type": "interaction",
+          "book_pages": "892-894",
+          "pdf_pages": "916-918",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch11-drug-interactions-with-alcohol",
+          "title": "Drug interactions with alcohol",
+          "type": "interaction",
+          "book_pages": "895-900",
+          "pdf_pages": "919-924",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 12,
+      "title": "Other substances",
+      "items": [
+        {
+          "id": "ch12-caffeine-p1",
+          "title": "Caffeine (Part 1 of 2)",
+          "type": "interaction",
+          "book_pages": "901-904",
+          "pdf_pages": "925-928",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch12-caffeine-p2",
+          "title": "Caffeine (Part 2 of 2)",
+          "type": "interaction",
+          "book_pages": "905-907",
+          "pdf_pages": "929-931",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch12-nicotine",
+          "title": "Nicotine",
+          "type": "interaction",
+          "book_pages": "908-912",
+          "pdf_pages": "932-936",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 13,
+      "title": "Psychotropic drugs in special conditions",
+      "items": [
+        {
+          "id": "ch13-psychotropics-in-overdose-p1",
+          "title": "Psychotropics in overdose (Part 1 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "913-916",
+          "pdf_pages": "937-940",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch13-psychotropics-in-overdose-p2",
+          "title": "Psychotropics in overdose (Part 2 of 2)",
+          "type": "adverse_effect",
+          "book_pages": "917-920",
+          "pdf_pages": "941-944",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch13-driving-and-psychotropic-medicines",
+          "title": "Driving and psychotropic medicines",
+          "type": "special_population",
+          "book_pages": "921-926",
+          "pdf_pages": "945-950",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 14,
+      "title": "Prescribing psychotropics",
+      "items": [
+        {
+          "id": "ch14-working-towards-adherence-p1",
+          "title": "Working towards adherence (Part 1 of 2)",
+          "type": "algorithm",
+          "book_pages": "927-931",
+          "pdf_pages": "951-955",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch14-working-towards-adherence-p2",
+          "title": "Working towards adherence (Part 2 of 2)",
+          "type": "algorithm",
+          "book_pages": "932-936",
+          "pdf_pages": "956-960",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+          "title": "Restarting psychotropic medications after a period of non-compliance",
+          "type": "titration",
+          "book_pages": "937-938",
+          "pdf_pages": "961-962",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        },
+        {
+          "id": "ch14-relational-aspects-of-prescribing-practice",
+          "title": "Relational aspects of prescribing practice",
+          "type": "drug_profile",
+          "book_pages": "939-944",
+          "pdf_pages": "963-968",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch14-prescribing-drugs-outside-their-licensed-indications-off-label-p",
+          "title": "Prescribing drugs outside their licensed indications ('off-label' prescribing)",
+          "type": "special_population",
+          "book_pages": "945-948",
+          "pdf_pages": "969-972",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch14-the-mental-health-act-in-england-and-wales",
+          "title": "The Mental Health Act in England and Wales",
+          "type": "special_population",
+          "book_pages": "949-953",
+          "pdf_pages": "973-977",
+          "status": "approved",
+          "priority": false,
+          "notes": ""
+        },
+        {
+          "id": "ch14-site-of-administration-of-intramuscular-injections",
+          "title": "Site of administration of intramuscular injections",
+          "type": "dose_table",
+          "book_pages": "954-958",
+          "pdf_pages": "978-982",
+          "status": "approved",
+          "priority": true,
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "chapter_number": 15,
+      "title": "Miscellany",
+      "items": [
+        {
+          "id": "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+          "title": "Biochemical and haematological effects of psychotropics (Part 1 of 2)",
+          "type": "monitoring",
+          "book_pages": "959-963",
+          "pdf_pages": "1010-1014",
+          "status": "approved",
+          "priority": true,
+          "notes": "PDF offset +51 (Chapter 15 appears after first Index copy in this PDF)"
+        },
+        {
+          "id": "ch15-biochemical-and-haematological-effects-of-psychotropics-p2",
+          "title": "Biochemical and haematological effects of psychotropics (Part 2 of 2)",
+          "type": "monitoring",
+          "book_pages": "964-968",
+          "pdf_pages": "1015-1019",
+          "status": "approved",
+          "priority": true,
+          "notes": "PDF offset +51 (Chapter 15 appears after first Index copy in this PDF)"
+        },
+        {
+          "id": "ch15-summary-of-psychiatric-adverse-effects-of-non-psychotropics",
+          "title": "Summary of psychiatric adverse effects of non-psychotropics",
+          "type": "adverse_effect",
+          "book_pages": "969-974",
+          "pdf_pages": "1020-1025",
+          "status": "approved",
+          "priority": false,
+          "notes": "PDF offset +51 (Chapter 15 appears after first Index copy in this PDF)"
+        }
+      ]
+    }
+  ]
+}

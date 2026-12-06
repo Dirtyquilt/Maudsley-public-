@@ -1,0 +1,241 @@
+{
+  "id": "ch01-alternatives-to-clozapine-p1",
+  "title": "Alternatives to Clozapine (Part 1 of 2): TRS Principles, Non-Clozapine Antipsychotics, High-Dose Olanzapine & Polypharmacy (Table 1.53)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "blonanserin",
+    "cariprazine",
+    "chlorpromazine",
+    "clozapine",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "quetiapine",
+    "risperidone",
+    "sertindole",
+    "vortioxetine",
+    "xanomeline-trospium",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Single small open study up to 1,200 mg/day in TRS; frequently used as a second antipsychotic add-on (e.g. to olanzapine or quetiapine) if monotherapy fails",
+    "aripiprazole": "15–30 mg/day (up to 60 mg/day used): single RCT showed moderate effect in patients resistant to risperidone/olanzapine; also combined with olanzapine in polypharmacy",
+    "asenapine": "Post-hoc analysis of phase III extension study suggested add-on asenapine may benefit some patients with TRS",
+    "blonanserin": "SGA licensed in Japan/Korea: retrospective cohort (n = 69) showed improved PANSS scores with add-on blonanserin",
+    "cariprazine": "Case reports of successful use as monotherapy or add-on in TRS / clozapine-resistant schizophrenia",
+    "chlorpromazine": "Comparator in refractory schizophrenia RCT where ziprasidone (80–160 mg/day) showed superior efficacy",
+    "clozapine": "GOLD STANDARD FOR TRS (strongest evidence; ~3/4 of TRS patients are resistant from illness onset) — MUST NOT be delayed or withheld; after clozapine discontinuation, ONLY clozapine reintroduction and olanzapine are effective",
+    "lurasidone": "Up to 240 mg/day: one RCT showed comparable TRS improvements for standard vs high-dose lurasidone over 24 weeks (well tolerated); adding vortioxetine to lurasidone effective in small case series",
+    "olanzapine": "MOST COMMONLY USED NON-CLOZAPINE MONOTHERAPY IN TRS (and only effective non-clozapine drug after stopping clozapine): standard 5–25 mg/day gives moderate/disappointing clinical response; HIGH-DOSE 30–60 mg/day is MORE EFFECTIVE than other non-clozapine antipsychotics, BUT LOSES ATYPICALITY and causes poor tolerability & GROSS METABOLIC CHANGES",
+    "paliperidone": "Paliperidone LAI 3-monthly: small cohort switched from clozapine showed improved endocrine/hepatic parameters and lower exposure, but NO data on clinical psychiatric outcomes",
+    "pimavanserin": "5-HT2A inverse agonist (alone or adjunct to clozapine/other antipsychotics): clinical improvement in 10 patients (6 clozapine-nonresponsive); emerging non-dopaminergic research area",
+    "quetiapine": "Very limited evidence and discouraging clinical experience in TRS; high doses (>1,200 mg/day) offer NO additional efficacy",
+    "risperidone": "Oral 4–8 mg/day has doubtful efficacy in true TRS (sometimes combined with glycine, lamotrigine, or SGAs); RISPERIDONE LAI 50/100 mg every 2 weeks showed good response in one TRS RCT (100 mg LAI ≈ 6–8 mg/day oral plasma levels)",
+    "sertindole": "12–24 mg/day: one large RCT (1996–98, published 2011) showed good effect equivalent to risperidone (~50% response), but another RCT showed NO effect added to clozapine; little clinical experience",
+    "vortioxetine": "Added to lurasidone was effective in a small TRS case series",
+    "xanomeline-trospium": "Muscarinic receptor agonist (xanomeline) highlighted as a promising emerging non-dopaminergic research direction for TRS",
+    "ziprasidone": "80–160 mg/day: two good RCTs (superior to chlorpromazine; equivalent to clozapine in intolerant/resistant patients), but disappointing in practice; supratherapeutic doses offer NO advantage"
+  },
+  "synonyms": [
+    "alternatives to clozapine",
+    "clozapine refusal",
+    "clozapine intolerance",
+    "high-dose olanzapine TRS",
+    "Table 1.53",
+    "non-clozapine TRS"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Alternatives to clozapine (Part 1 of 2)",
+    "book_pages": "226-229",
+    "pdf_pages": "250-253",
+    "tables_figures": [
+      "Table 1.53 Alternatives to clozapine — Antipsychotic Monotherapy & Combinations (pp.226-229)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Do NOT Delay Clozapine in TRS; Where Clozapine Is Truly Impossible (Toxicity/Refusal), Try Single-Agent Antipsychotic First — Primarily Olanzapine (Standard or High-Dose 30–60 mg/day) — Before Rational Polypharmacy (e.g. + Amisulpride)",
+      "drug_id": "olanzapine",
+      "dose": "Olanzapine 5–25 mg/day (high-dose 30–60 mg/day is more effective than other non-clozapine antipsychotics, but loses atypicality with gross metabolic toxicity); after stopping clozapine, ONLY clozapine reintroduction & olanzapine are effective",
+      "evidence": "Maudsley 15e (pp.226–229, Table 1.53): ~3/4 of TRS patients are treatment-resistant from onset; cycling successive antipsychotics instead of clozapine is unsupported; outcomes without clozapine are usually disappointing."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CORE PRINCIPLE — NEVER SUBSTITUTE ROUTINE ANTIPSYCHOTIC CYCLING FOR CLOZAPINE (p.226): Clozapine has by far the strongest evidence in treatment-resistant schizophrenia (TRS), and ~75% of TRS patients are resistant from illness onset. Once treatment resistance is established, CLOZAPINE MUST NOT BE DELAYED OR WITHHELD — the widespread habit of trying successive antipsychotics (or the newest licensed agent) instead of clozapine has NO supporting research. Only consider alternatives when clozapine genuinely cannot be used due to severe toxicity, patient refusal, or inability to comply with mandatory blood monitoring — and warn patients that outcomes are usually disappointing and many regimens are off-label or experimental.",
+      "drug": "Offer clozapine promptly once TRS is established; reserve alternatives strictly for true clozapine toxicity, refusal, or monitoring inability, with explicit off-label informed consent",
+      "drug_id": "clozapine",
+      "dose": "Review primary literature and obtain informed consent for off-label/experimental regimens",
+      "duration": "Whenever TRS is diagnosed",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "STEP 1 IF CLOZAPINE CANNOT BE USED — NON-CLOZAPINE MONOTHERAPY (OLANZAPINE FIRST) (pp.226–229, Table 1.53): Available data do not clearly separate most non-clozapine regimens, but it is wise to try SINGLE-DRUG MONOTHERAPY before polypharmacy. (1) OLANZAPINE is the most commonly used monotherapy — and in patients who have STOPPED CLOZAPINE, clozapine reintroduction and olanzapine are the ONLY effective treatments. Standard doses (5–25 mg/day) yield modest/disappointing clinical outcomes; HIGH-DOSE OLANZAPINE (30–60 mg/day) is MORE EFFECTIVE than other non-clozapine antipsychotics, BUT is NOT atypical (↑EPS) and is poorly tolerated with GROSS METABOLIC CHANGES. (2) OTHER MONOTHERAPY OPTIONS (weak evidence): ARIPIPRAZOLE 15–30 mg/day (up to 60 mg/day used; 1 RCT moderate effect), RISPERIDONE LAI 50/100 mg q2w (1 RCT good TRS response; oral risperidone 4–8 mg/day doubtful in true TRS), LURASIDONE up to 240 mg/day (well tolerated; + vortioxetine in case series), ZIPRASIDONE 80–160 mg/day (2 positive RCTs vs chlorpromazine/clozapine, disappointing in practice; supratherapeutic doses add NO benefit), AMISULPRIDE up to 1,200 mg/day (1 small open study), SERTINDOLE 12–24 mg/day (1 large RCT equivalent to risperidone, little practical experience), ZOTEPINE ≥300 mg/day (maintained stability after clozapine switch in 1 study). QUETIAPINE has discouraging evidence and >1,200 mg/day is NO more effective.",
+      "drug": "Trial olanzapine monotherapy first (considering off-label high-dose 30–60 mg/day with strict metabolic/EPS monitoring if standard doses fail), or aripiprazole / risperidone LAI / lurasidone",
+      "drug_id": "olanzapine",
+      "dose": "Olanzapine 5–25 mg/day (high-dose 30–60 mg/day off-label); avoid supratherapeutic quetiapine (>1,200 mg/day) and supratherapeutic ziprasidone (no added efficacy)",
+      "duration": "Adequate monitored trial before escalating to polypharmacy",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "STEP 2 — NON-CLOZAPINE ANTIPSYCHOTIC POLYPHARMACY & EMERGING NON-DOPAMINERGIC AGENTS (pp.226–229, Table 1.53): If monotherapy fails, adding a SECOND ANTIPSYCHOTIC (e.g. AMISULPRIDE added to olanzapine or quetiapine, or ARIPIPRAZOLE + olanzapine; add-on asenapine, blonanserin, cariprazine, or pimavanserin also reported) is a possible next step — although RCTs show NO advantage for antipsychotic polypharmacy over monotherapy, risk–benefit balance remains unclear, and adverse effect burden increases. EMERGING NON-DOPAMINERGIC RESEARCH: Glutamatergic modulators such as EVENAMIDE (bitopertin was inactive), 5-HT2A inverse agonists (PIMAVANSERIN), TAAR1 agonists, and muscarinic receptor agonists (XANOMELINE) show promise for TRS. See Part 2 (ch01-alternatives-to-clozapine-p2) for all adjunctive non-antipsychotic agents, ECT/rTMS/DBS/CBT, and the Table 1.54 evidence hierarchy.",
+      "drug": "Consider rational antipsychotic combination (e.g. olanzapine + amisulpride) only after monotherapy failure, monitoring closely for cumulative toxicity",
+      "drug_id": "amisulpride",
+      "dose": "Amisulpride add-on (or aripiprazole + olanzapine); discontinue if no clear objective response (PANSS/CGI) to avoid pointless polypharmacy",
+      "duration": "Time-limited trial with objective response review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with TRS had to discontinue clozapine (e.g. serious toxicity or non-adherence to blood tests)",
+      "action": "Re-evaluate whether clozapine reintroduction is feasible (e.g. haematology/cardiology support); if impossible, olanzapine is the ONLY other treatment shown to be effective after clozapine discontinuation."
+    },
+    {
+      "condition": "Clinician considers off-label high-dose olanzapine (30–60 mg/day) for clozapine-ineligible TRS",
+      "action": "Obtain informed consent, follow high-dose antipsychotic monitoring protocols (ECG, lipids, glucose, weight, EPS — high-dose olanzapine loses atypicality and causes gross metabolic harm), and discontinue high-dose therapy if no clear benefit."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.53 Alternatives to Clozapine — Antipsychotic Monotherapy & Antipsychotic Combinations (Alphabetical, pp.226–229)",
+      "headers": [
+        "Antipsychotic / Regimen",
+        "Dose Studied",
+        "Clinical Evidence & Practical Caveats"
+      ],
+      "rows": [
+        [
+          "Amisulpride",
+          "Up to 1,200 mg/day",
+          "Single small open study; commonly used as a second antipsychotic add-on (e.g. to olanzapine)."
+        ],
+        [
+          "Antipsychotic polypharmacy",
+          "Various combinations (e.g. amisulpride + olanzapine/quetiapine, aripiprazole + olanzapine)",
+          "Case reports, open & naturalistic studies only; RCTs show NO advantage over monotherapy and adverse effect burden increases."
+        ],
+        [
+          "Aripiprazole",
+          "15–30 mg/day (up to 60 mg/day used)",
+          "Single RCT showed moderate effect in risperidone/olanzapine-resistant patients."
+        ],
+        [
+          "Asenapine (+ antipsychotic)",
+          "Add-on",
+          "Post-hoc phase III extension analysis suggests possible benefit in some TRS patients."
+        ],
+        [
+          "Blonanserin (+ antipsychotic)",
+          "Add-on (Japan/Korea)",
+          "Retrospective cohort (n = 69) showed improved PANSS scores."
+        ],
+        [
+          "Cariprazine (mono or add-on)",
+          "Standard doses",
+          "Case reports of successful monotherapy or augmentation."
+        ],
+        [
+          "Lurasidone (± vortioxetine)",
+          "Up to 240 mg/day",
+          "1 RCT: comparable TRS improvements for standard vs high dose up to 24 weeks (well tolerated); + vortioxetine effective in small case series."
+        ],
+        [
+          "Olanzapine (standard dose)",
+          "5–25 mg/day",
+          "Supported by some well-conducted trials, but real-world clinical response is often moderate/disappointing."
+        ],
+        [
+          "Olanzapine (high dose)",
+          "30–60 mg/day",
+          "MORE EFFECTIVE than other non-clozapine antipsychotics (and olanzapine/clozapine reintroduction are the only effective options post-clozapine); LOSES ATYPICALITY, poorly tolerated, GROSS METABOLIC CHANGES."
+        ],
+        [
+          "Paliperidone LAI (3-monthly)",
+          "PP3M switch from clozapine",
+          "Improved endocrine/hepatic parameters and lower exposure in a small cohort; NO clinical psychiatric outcome data."
+        ],
+        [
+          "Pimavanserin (mono or adjunct)",
+          "Add-on or monotherapy",
+          "Clinical improvement in 10 patients (6 clozapine-nonresponsive)."
+        ],
+        [
+          "Quetiapine",
+          "Standard or >1,200 mg/day",
+          "Very limited evidence, discouraging clinical experience; >1,200 mg/day is NO more effective."
+        ],
+        [
+          "Risperidone (oral)",
+          "4–8 mg/day",
+          "Doubtful efficacy in true TRS; sometimes combined with glycine, lamotrigine, or other SGAs."
+        ],
+        [
+          "Risperidone LAI",
+          "50 or 100 mg every 2 weeks",
+          "1 RCT showed good response at both doses in refractory schizophrenia (100 mg LAI plasma levels ≈ 6–8 mg/day oral)."
+        ],
+        [
+          "Sertindole",
+          "12–24 mg/day",
+          "1 large RCT (1996–98, published 2011) showed ~50% response equivalent to risperidone; another RCT showed NO effect added to clozapine; little practical experience."
+        ],
+        [
+          "Ziprasidone",
+          "80–160 mg/day",
+          "2 good RCTs (superior to chlorpromazine; equivalent to clozapine in resistant/intolerant patients), but disappointing in practice; supratherapeutic doses add NO advantage."
+        ],
+        [
+          "Zotepine",
+          "≥300 mg/day",
+          "1 study showed some patients did not deteriorate when switched from clozapine to zotepine."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Objective symptom rating (PANSS/CGI) + high-dose antipsychotic safety monitoring (ECG/QTc, fasting lipids, glucose/HbA1c, weight, EPS)",
+      "when": "Baseline and regularly during any off-label high-dose monotherapy (especially olanzapine 30–60 mg/day) or antipsychotic polypharmacy trial",
+      "action_threshold": "No clear objective improvement -> discontinue high-dose or combination regimen and re-address barriers to clozapine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "High-dose olanzapine, sertindole, ziprasidone, and antipsychotic polypharmacy require careful ECG/QTc and cardiometabolic monitoring.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "DO NOT DELAY CLOZAPINE BY CYCLING ANTIPSYCHOTICS: Trying successive non-clozapine antipsychotics in established TRS is unsupported by research and worsens long-term outcomes.",
+    "HIGH-DOSE OLANZAPINE (30–60 mg/day) LOSES ATYPICALITY: Causes extrapyramidal symptoms, poor tolerability, and gross metabolic adverse effects; use only with explicit off-label consent and strict physical monitoring.",
+    "SUPRATHERAPEUTIC QUETIAPINE (>1,200 mg/day) & ZIPRASIDONE ADD NO BENEFIT: Avoid escalating quetiapine or ziprasidone above licensed ceilings."
+  ],
+  "notes": [
+    "See Part 2 (ch01-alternatives-to-clozapine-p2) for all non-antipsychotic adjuncts in Table 1.53 (minocycline, ondansetron, estradiol, raloxifene, allopurinol, NAC, memantine, mirtazapine, lamotrigine, topiramate, etc.), physical/psychological treatments (ECT, rTMS, DBS, CBT), and the complete Table 1.54 strength-of-evidence summary.",
+    "Emerging non-dopaminergic agents under active investigation for TRS include evenamide (glutamatergic; bitopertin failed), 5-HT2A inverse agonists, TAAR1 agonists, and muscarinic agonists (xanomeline)."
+  ],
+  "verify_flags": [
+    "DATE TYPO IN SERTINDOLE ENTRY & MISCITED GLYCINE REF IN OLANZAPINE+LAMOTRIGINE (Book pp.228, 232 | PDF pp.252, 256): Table 1.53 (p.228, Sertindole) prints 'conducted in 1996–68 but published in 2011' (typo for 1996–98). Also on p.228, 'Olanzapine + lamotrigine' cites Refs 68,69, whereas Ref 68 (Heresco-Levy 2004) studies high-dose GLYCINE (not lamotrigine)."
+  ],
+  "status": "approved"
+}

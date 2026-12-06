@@ -1,0 +1,149 @@
+{
+  "id": "ch04-drug-induced-excited-state",
+  "title": "Drug-induced excited state: pathophysiology, avoiding restraint, emergency sedation (IM ketamine / BZDs / antipsychotics), physical cooling & ED transfer",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "drug-induced-excited-state",
+    "acutely-disturbed-behaviour"
+  ],
+  "drug_tags": [
+    "chlorpromazine",
+    "droperidol",
+    "haloperidol",
+    "ketamine",
+    "lorazepam",
+    "midazolam",
+    "olanzapine"
+  ],
+  "drug_roles": {
+    "chlorpromazine": "IM antipsychotic with evidence in acute severe agitation/excited state (use caution: acute dystonia & NMS risk)",
+    "droperidol": "IM antipsychotic with RCT evidence (DORM study) for acute severe agitation/drug-induced excited state (caution: acute dystonia, NMS & QT risk)",
+    "haloperidol": "IM antipsychotic with evidence in drug-induced excited state (use caution: acute dystonia & NMS risk)",
+    "ketamine": "PREFERRED sedative in the Emergency Department for drug-induced excited state: IM ketamine 2-4mg/kg provides a predictable dose-response effect",
+    "lorazepam": "IM benzodiazepine with evidence to calm aggression, reduce heat generation & attenuate catecholamine surge",
+    "midazolam": "IM benzodiazepine with RCT evidence (DORM study) for acute agitation/drug-induced excited state",
+    "olanzapine": "IM antipsychotic with evidence in drug-induced excited state (use caution: acute dystonia & NMS risk)"
+  },
+  "synonyms": [
+    "acute behavioural disturbance",
+    "excited delirium",
+    "hyperthermia",
+    "rhabdomyolysis",
+    "IM ketamine",
+    "mephedrone",
+    "cocaine excited state",
+    "SCRA"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Drug-induced excited state",
+    "book_pages": "543-544",
+    "pdf_pages": "567-568",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "IM Ketamine (preferred in Emergency Department)",
+      "drug_id": "ketamine",
+      "dose": "2-4mg/kg IM (predictable dose-response effect in ED)",
+      "evidence": "Preferred ED sedative for drug-induced excited state (p.544)"
+    },
+    {
+      "drug": "IM Benzodiazepine (Lorazepam or Midazolam) ± IM Antipsychotic (Droperidol, Haloperidol, Olanzapine, Chlorpromazine)",
+      "drug_id": "midazolam",
+      "dose": "Rapid sedation to halt heat generation & catecholamine release (use caution with antipsychotics: acute dystonia & NMS risk)",
+      "evidence": "Evidence supports IM BZDs, IM antipsychotics, and combinations (p.544)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RECOGNISE A LIFE-THREATENING PHYSIOLOGICAL EMERGENCY (p.543): Triggered most commonly by cocaine or New Psychoactive Substances (synthetic cannabinoids, stimulants e.g. mephedrone). Clinical red flags: violent/agitated behaviour, increased pain tolerance, constant activity without fatigue, rapid breathing (tachypnoea heralds metabolic acidosis & pending cardiovascular collapse!), hyperpyrexia / tactile hyperthermia. Pathophysiology: 'fight or flight' exertion -> hyperthermia -> rhabdomyolysis (raised CK) & worsening delirium; excess catecholamines -> QT prolongation & myocardial dysfunction; lactic acidosis + CO2 -> cardiovascular collapse. (Note: Maudsley avoids the controversial non-diagnostic terms 'acute behavioural disturbance' and 'excited delirium'.)",
+      "drug": "Immediate medical emergency recognition & verbal de-escalation",
+      "drug_id": "",
+      "dose": "Ensure environmental safety; call urgent ambulance for ED transfer",
+      "duration": "Immediate",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "STRICTLY AVOID PHYSICAL RESTRAINT WHENEVER POSSIBLE (p.543): Physical restraint carries a SUBSTANTIAL RISK TO LIFE by grossly exacerbating fear, protracted physical struggle, hypoxia, hyperthermia, catecholamine release, and lactic acidosis. If restraint is genuinely unavoidable, NEVER use the prone position and limit duration to the BRIEFEST POSSIBLE TIME (SECONDS, NOT MINUTES).",
+      "drug": "Zero restraint (or non-prone, seconds only if unavoidable)",
+      "drug_id": "",
+      "dose": "NEVER prone; seconds not minutes",
+      "duration": "Absolute minimum",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SEDATE RAPIDLY TO HALT HEAT & CATECHOLAMINE SURGE + TRANSFER URGENTLY TO ED (pp.543-544): Sedation calms aggression and halts metabolic/catecholamine cascade. Evidence supports IM benzodiazepines (LORAZEPAM, MIDAZOLAM), IM antipsychotics (HALOPERIDOL, DROPERIDOL, OLANZAPINE, CHLORPROMAZINE — use caution due to acute dystonia and NMS risk), and their combination. Arrange URGENT ambulance transfer to an Emergency Department (psychiatric nursing staff may support containment). In the ED, IM KETAMINE 2-4mg/kg is the PREFERRED sedative (predictable dose-response).",
+      "drug": "IM Ketamine (ED preferred) or IM Lorazepam / Midazolam ± Antipsychotic",
+      "drug_id": "ketamine",
+      "dose": "ED preferred: Ketamine 2-4mg/kg IM",
+      "duration": "Rapid acute control; most non-fatal cases resolve within 48h",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "AGGRESSIVE PHYSICAL COOLING & POST-SEDATION MONITORING (p.544): Antipyretics are INEFFECTIVE cooling agents — use COOLED IV FLUIDS, WATER SPRAYS, and WHOLE-BODY ICE! Measure pulse, BP & core temperature as soon as safe; obtain ECG once sedated (catecholamine QT prolongation/myocardial injury). Standard UDS has limited validity for NPS (specialist lab confirmation has time lag). Prognosis: death correlates with hyperthermia duration & peak temperature (>42°C carries very poor prognosis; BMI >25 kg/m² worsens outcome); monitor for delayed cardiac, renal (rhabdomyolysis) & hepatic injury.",
+      "drug": "Physical cooling (cooled IV fluids, water sprays, whole-body ice) — NO antipyretics",
+      "drug_id": "",
+      "dose": "Aggressive cooling targeting rapid reversal of hyperthermia (<42°C critical threshold)",
+      "duration": "Acute resuscitation through 48h stabilisation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient exhibits tachypnoea, tactile hyperthermia or temperature >42°C",
+      "action": "Treat as imminent cardiovascular collapse: zero prolonged/prone restraint, immediate sedation (ED preferred: IM ketamine 2-4mg/kg), urgent ambulance to ED, and aggressive physical cooling (cooled IV fluids, water spray, whole-body ice; antipyretics do NOT work)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Emergency Management Priorities in Drug-Induced Excited State (pp.543-544)",
+      "headers": [
+        "Domain",
+        "Action / Clinical rule"
+      ],
+      "rows": [
+        ["Restraint", "AVOID whenever possible (substantial risk to life); if unavoidable: NEVER prone, duration SECONDS not minutes"],
+        ["Pre-ED / psychiatric sedation", "IM benzodiazepines (lorazepam, midazolam), IM antipsychotics (haloperidol, droperidol, olanzapine, chlorpromazine — caution dystonia/NMS), or combinations"],
+        ["ED preferred sedation", "IM KETAMINE 2-4mg/kg (predictable dose-response)"],
+        ["Cooling", "Antipyretics are INEFFECTIVE — use cooled IV fluids, water sprays & whole-body ice"],
+        ["High-risk prognostic markers", "Tachypnoea (acidosis / pending CV collapse); temperature >42°C (very poor outcome); BMI >25 kg/m²; raised CK/rhabdomyolysis; QT prolongation"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Pulse, BP, core temperature, ECG (once sedated), CK & renal/hepatic function",
+      "when": "As soon as safe, immediately post-sedation, and through 48h recovery",
+      "action_threshold": "Temp >42°C = very poor prognosis; tachypnoea = acidosis/pending collapse; monitor for rhabdomyolysis, QT prolongation & lasting cardiac/renal/hepatic injury."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Rhabdomyolysis (high CK) can cause acute or longer-term renal damage.",
+    "hepatic": "Longer-term hepatic damage can occasionally occur.",
+    "cardiac": "Excess catecholamines prolong QT and impair myocardial function; longer-term cardiac damage can occur; obtain ECG once sedated.",
+    "substance_use": "Commonly triggered by cocaine, synthetic cannabinoids (SCRAs) & stimulants (mephedrone); standard UDS often misses NPS; BMI >25 kg/m² associated with worse outcomes."
+  },
+  "warnings": [
+    "AVOID physical restraint whenever possible — restraint carries a substantial risk to life (never prone; seconds, not minutes).",
+    "Tachypnoea reflects metabolic acidosis/CO2 production and may herald pending CARDIOVASCULAR COLLAPSE; body temperature >42°C carries a very poor prognosis.",
+    "Antipyretics are INEFFECTIVE for hyperthermia in drug-induced excited state — use cooled IV fluids, water sprays and whole-body ice.",
+    "Antipsychotics carry risks of acute dystonia and neuroleptic malignant syndrome — urgent ambulance transfer to ED (where IM ketamine 2-4mg/kg is preferred) is essential."
+  ],
+  "notes": [
+    "In non-fatal instances, most cases of drug-induced excited state are brief and fully resolve within 48 hours."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

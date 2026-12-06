@@ -1,0 +1,167 @@
+{
+  "id": "ch12-nicotine",
+  "title": "Nicotine: Psychotropic Effects, Psychiatric Disorders, Vaping, CYP1A2 Interactions & Withdrawal",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "caffeine-and-nicotine",
+    "nicotine-smoking-cessation",
+    "cyp-smoking-alcohol-interactions",
+    "schizophrenia",
+    "major-depressive-disorder",
+    "anxiety-spectrum-disorders",
+    "adult-adhd",
+    "neurological-conditions-psychiatry"
+  ],
+  "drug_tags": [
+    "chlorpromazine",
+    "clozapine",
+    "fluphenazine",
+    "fluvoxamine",
+    "haloperidol",
+    "mirtazapine",
+    "nicotine-replacement-therapy",
+    "olanzapine",
+    "propranolol"
+  ],
+  "drug_roles": {
+    "chlorpromazine": "p.910 Drug interactions: Plasma levels markedly lowered (>50%) by polycyclic hydrocarbons in tobacco smoke (not vaping)",
+    "clozapine": "p.909 Weak D2 antagonist -> smoking cessation more achievable than on FGAs; p.910 CYP1A2 substrate lowered >50% by tobacco smoke (toxicity risk on stopping!)",
+    "fluphenazine": "p.910 Drug interactions: Plasma levels markedly lowered by tobacco smoke",
+    "fluvoxamine": "p.910 Drug interactions: CYP1A2 substrate whose plasma levels are markedly lowered by tobacco smoke",
+    "haloperidol": "p.910 Drug interactions: Plasma levels markedly lowered by tobacco smoke",
+    "mirtazapine": "p.910 Drug interactions: CYP1A2 substrate whose plasma levels are markedly lowered by tobacco smoke",
+    "nicotine-replacement-therapy": "p.909 Schizophrenia: Switching from tobacco smoking to NRT or vaping may be preferred option due to severe withdrawal intolerance",
+    "olanzapine": "p.910 Drug interactions: CYP1A2 substrate whose plasma levels are markedly lowered (>50%) by tobacco smoke",
+    "propranolol": "p.910 Drug interactions: Plasma levels markedly lowered by tobacco smoke"
+  },
+  "synonyms": [
+    "nicotine",
+    "tobacco smoking",
+    "vaping",
+    "e-cigarettes",
+    "nicotine withdrawal",
+    "smoking schizophrenia",
+    "CYP1A2 tobacco smoke"
+  ],
+  "source": {
+    "chapter": 12,
+    "section": "Nicotine",
+    "book_pages": "908-912",
+    "pdf_pages": "932-936",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Distinguish Tobacco Smoke (Tar + CYP1A2 Induction) from Nicotine/Vaping & NRT — Anticipate Withdrawal & Psychotropic Level Surges",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Tobacco hydrocarbons induce CYP1A2 and cut blood levels of clozapine, olanzapine, haloperidol, chlorpromazine, fluphenazine, TCAs, mirtazapine, fluvoxamine & propranolol by >50%; VAPING & NRT have NO effect on CYP1A2",
+      "evidence": "Maudsley 15e (pp.908–911): People with mental illness have 2–3× higher nicotine addiction rates (70–80% in schizophrenia); switching from smoking to NRT or vaping is well tolerated even in severe mental illness."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PHARMACOLOGY, CARDIOMETABOLIC HARMS & VAPING VS TOBACCO (p.908): Nicotine (highly lipid-soluble, rapidly enters brain on inhalation) causes peripheral vasoconstriction, tachycardia and raised BP. Cigarettes additionally contain carcinogenic tar causing respiratory tract cancers, chronic bronchitis and emphysema, and smokers with schizophrenia have higher metabolic syndrome rates. E-cigarettes/vaping deliver nicotine (plus excipients) with very limited toxicity and are not thought carcinogenic — thus vaping is preferred over smoking for all smokers (though not risk-free: increases cardiovascular disease risk, p.909, with reservations over quality control and re-normalisation). People with mental illness are 2–3× more likely to develop/maintain nicotine addiction (genetic vulnerability; potential gateway drug). Nicotinic receptors on dopaminergic cell bodies stimulate dopamine release (reducing craving; used as 'self-medication' for negative symptoms, antipsychotic dysphoria or anxiety) and improve concentration/vigilance (via glutamate, acetylcholine, serotonin).",
+      "drug": "Encourage smoking cessation or harm-reduction switch to NRT or vaping in all smokers with mental illness",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Explain that switching from cigarettes to vaping/NRT removes tar AND reverses CYP1A2 induction",
+      "duration": "Cross-reference Chapter 4 (Nicotine & smoking cessation) and Chapter 11 (Smoking & psychotropic drugs)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "EFFECTS ACROSS PSYCHIATRIC & NEUROLOGICAL DISORDERS (pp.908–910): (1) SCHIZOPHRENIA: Historically 70–80% smoked; in 2023–2024 US data, 28% in first-episode psychosis (2× controls) and ~70–80% in longer-standing psychosis used nicotine (~>40% tobacco). Increased use predates psychosis onset and smoking may be causal. Proposed reasons: dopamine release/well-being/reduced negative symptoms; relief of antipsychotic sedation, EPSEs & cognitive slowing; behavioural filler; familial vulnerability; relief of auditory gating deficits; improved working memory/attention. Higher striatal D2 occupancy correlates with more smoking -> cessation may be easier on CLOZAPINE (weak D2 antagonist) than FGAs. Switching to NRT or vaping is well tolerated even in SMI (note: cholinergic agonists like galantamine may exacerbate nicotine dependence). (2) DEPRESSION & ANXIETY: Moderate nicotine lowers anxiety/anger; depressed/anxious people smoke more and struggle to quit. Withdrawal can precipitate/worsen depression, yet smoking itself may raise depression risk and quitting ultimately improves mood/anxiety. Both smoking and vaping raise CVD risk in depression. (3) ADHD: Higher nicotine use; tobacco smoke contains MAOIs that may benefit ADHD; complex pharmacodynamic interactions with stimulants. (4) MOVEMENT DISORDERS / PARKINSON'S: Lower antipsychotic EPSEs, lower anticholinergic use, and lower/delayed Parkinson's disease in smokers (may reflect inverse sensation-seeking trait or non-nicotine smoke compounds).",
+      "drug": "Recognise high striatal D2 occupancy drives smoking; clozapine & NRT/vaping facilitate harm reduction in schizophrenia",
+      "drug_id": "clozapine",
+      "dose": "Monitor for emerging EPSEs, depressive relapse, or clozapine/olanzapine toxicity when patients stop tobacco",
+      "duration": "Support sustained cessation (mood & anxiety typically improve long-term after quitting)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DRUG INTERACTIONS & WITHDRAWAL SYNDROME (p.910): Polycyclic aromatic hydrocarbons in TOBACCO SMOKE induce hepatic microsomal enzymes — especially CYP1A2 — lowering plasma concentrations of some drugs by >50%. Most affected: CLOZAPINE, fluphenazine, haloperidol, chlorpromazine, OLANZAPINE, many TCAs, mirtazapine, fluvoxamine and propranolol. VAPING HAS NO EFFECT ON HEPATIC ENZYME FUNCTION (so switching from cigarettes to vaping or NRT causes the SAME de-induction rise in drug levels as quitting cold turkey!). Withdrawal begins within 6–12 hours of stopping smoking: intense craving, depressed mood, insomnia, anxiety, restlessness, irritability, poor concentration and increased appetite — easily misdiagnosed as depression, anxiety, sleep disorder or MANIA, and can exacerbate schizophrenia symptoms.",
+      "drug": "Proactively reduce doses & monitor plasma levels of CYP1A2 substrates (esp. clozapine, olanzapine) whenever smoking stops or switches to vaping/NRT",
+      "drug_id": "olanzapine",
+      "dose": "Expect >50% lower levels while smoking -> major plasma level SURGE after stopping tobacco smoke",
+      "duration": "Withdrawal starts within 6–12 hours; treat promptly to prevent psychiatric exacerbation or misdiagnosis",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on clozapine, olanzapine, chlorpromazine, haloperidol, fluphenazine, mirtazapine, fluvoxamine or TCAs stops smoking OR switches from cigarettes to vaping/NRT",
+      "action": "Vaping and NRT do NOT induce CYP1A2 — anticipate a steep rise in drug plasma concentrations (historically lowered >50% by tobacco smoke), reduce dose proactively and measure plasma levels (see Chapter 11 'Smoking and psychotropic drugs')."
+    },
+    {
+      "condition": "Hospitalised smoker develops acute agitation, insomnia, dysphoria, irritability or apparent mania within 6–12 hours of admission",
+      "action": "Evaluate for NICOTINE WITHDRAWAL (often misdiagnosed as depression, anxiety, sleep disorder or mania, and can exacerbate schizophrenia) and offer immediate NRT or vaping where permitted."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Nicotine & Tobacco Effects by Clinical Domain (pp.908–910)",
+      "headers": [
+        "Domain",
+        "Key Clinical Findings & Prescribing Implications"
+      ],
+      "rows": [
+        [
+          "Tobacco smoke vs Vaping / NRT",
+          "Tobacco contains carcinogenic tar + CYP1A2-inducing hydrocarbons; vaping/NRT contain no tar and have NO effect on CYP1A2 (vaping still increases CVD risk but has far lower toxicity than smoking)"
+        ],
+        [
+          "Schizophrenia",
+          "70–80% prevalence (~28% in FEP); higher D2 occupancy increases smoking (cessation easier on clozapine); switching to NRT/vaping well tolerated; cholinergic agonists may worsen nicotine dependence"
+        ],
+        [
+          "Depression & Anxiety",
+          "Higher smoking & harder cessation; withdrawal can precipitate depression, but quitting ultimately improves mood & anxiety; both smoking & vaping increase CVD risk"
+        ],
+        [
+          "ADHD & Movement Disorders",
+          "ADHD: higher nicotine use, tobacco MAOIs & stimulant interactions | Parkinson's/EPSE: smokers have fewer EPSEs, less anticholinergic use & delayed/lower Parkinson's (possibly non-nicotine or trait effect)"
+        ],
+        [
+          "Key CYP1A2 / Smoking Drug Interactions (>50% drop)",
+          "Clozapine, olanzapine, chlorpromazine, haloperidol, fluphenazine, many TCAs, mirtazapine, fluvoxamine, propranolol"
+        ],
+        [
+          "Nicotine Withdrawal (onset 6–12 hours)",
+          "Intense craving, depressed mood, insomnia, anxiety, restlessness, irritability, poor concentration, increased appetite — can mimic depression/anxiety/insomnia/mania & worsen schizophrenia"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Smoking/vaping status + plasma drug levels (clozapine, olanzapine) & withdrawal symptoms",
+      "when": "At every admission/discharge, smoking cessation attempt, or switch from cigarettes to vaping/NRT",
+      "action_threshold": "Tobacco hydrocarbons cut CYP1A2 drug levels by >50%; withdrawal begins within 6–12 hours of stopping."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Polycyclic hydrocarbons in tobacco smoke induce hepatic CYP1A2; vaping and NRT have no effect on hepatic enzymes.",
+    "cardiac": "Nicotine acutely causes peripheral vasoconstriction, tachycardia and raised BP; tobacco smoking is a major independent CVD risk factor, and vaping also increases CVD risk.",
+    "substance_use": "Nicotine is highly addictive (2–3× rate in mental illness), may act as a gateway drug, and shows complex pharmacodynamic interactions with stimulants in ADHD."
+  },
+  "warnings": [
+    "VAPING & NRT DO NOT INDUCE CYP1A2: Switching from tobacco cigarettes to vaping or NRT causes the SAME de-induction surge in clozapine, olanzapine, chlorpromazine, haloperidol, fluphenazine, TCAs, mirtazapine, fluvoxamine and propranolol as stopping nicotine completely!",
+    "WITHDRAWAL MIMICS PSYCHIATRIC RELAPSE: Nicotine withdrawal begins within 6–12 hours and is frequently misdiagnosed as depression, anxiety, sleep disorder or mania, and can exacerbate schizophrenia.",
+    "CARDIOVASCULAR RISK EVEN WITH VAPING: While vaping is non-carcinogenic and preferred over smoking for harm reduction, it still increases cardiovascular disease risk."
+  ],
+  "notes": [
+    "Page 912 (PDF p.936) is a blank chapter-end separator page. Cross-reference Chapter 4 ('Nicotine and smoking cessation') and Chapter 11 ('Smoking and psychotropic drugs')."
+  ],
+  "verify_flags": [
+    "Publication year mismatch & typo (Book p.909 | PDF p.933, Nicotine): (1) Under 'Depression and anxiety', the text refers to 'A 2020 Cochrane review^39' on smoking cessation in depressed smokers, whereas Ref 39 (p.911) is Van der Meer et al., Cochrane Database Syst Rev 2013 (not 2020); (2) Under 'Schizophrenia', item (v) contains the spelling typo 'auditory gaiting' (should be 'auditory gating') and cites Ref 19 (McEvoy et al. 1999 on smoking and clozapine response rather than an auditory gating study)."
+  ],
+  "status": "approved"
+}

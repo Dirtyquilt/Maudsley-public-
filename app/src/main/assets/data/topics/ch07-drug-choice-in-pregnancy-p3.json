@@ -1,0 +1,235 @@
+{
+  "id": "ch07-drug-choice-in-pregnancy-p3",
+  "title": "Drug Choice in Pregnancy (Part 3 of 4): Anticonvulsants (Valproate, Carbamazepine, Lamotrigine, Topiramate, Oxcarbazepine, Pregabalin), Bipolar Box 7.4, Sedatives/Z-Drugs & ADHD/Modafinil",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "pregnancy-prescribing",
+    "bipolar-prophylaxis-monitoring",
+    "anxiety-spectrum-disorders",
+    "adult-adhd"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "dexamfetamine",
+    "lamotrigine",
+    "lithium",
+    "methylphenidate",
+    "modafinil",
+    "oxcarbazepine",
+    "pregabalin",
+    "promethazine",
+    "topiramate",
+    "valproate",
+    "zolpidem"
+  ],
+  "drug_roles": {
+    "carbamazepine": "Teratogenic (NTDs, dose-related, lower Apgar): NICE advises NOT offering in women planning pregnancy, pregnant or breastfeeding. If continued as essential, use low-dose monotherapy & give prophylactic VITAMIN K to mother & neonate after delivery (3rd-trimester maternal vitamin K may be needed)",
+    "dexamfetamine": "Amfetamines are probably NOT major teratogens and show NO increased cardiac malformation risk (unlike small methylphenidate signal), though small increased risk of preterm birth & LBW; no increased child neurodevelopmental disorders",
+    "lamotrigine": "Safer in pregnancy than carbamazepine or valproate (major malformation rate within unexposed range; neurodevelopmental effect appears non-significant despite isolated parent behaviour/autism reports). Clearance rises RADICALLY in pregnancy & drops postpartum -> check plasma levels FREQUENTLY (NICE); option for bipolar depression in pregnancy",
+    "lithium": "Box 7.4 NICE protocol: if well, consider stopping over 4w; if high relapse risk, switch gradually to antipsychotic, stop & restart in 2nd trimester (if not breastfeeding), or continue with levels EVERY 4 WEEKS -> WEEKLY FROM 36 WEEKS, stop DURING LABOUR, check level 12h after last dose, hospital delivery & fetal echo/US (13w or 18-20w COPE; 2nd-tri ACOG)",
+    "methylphenidate": "Probably NOT a major teratogen; small increased risk of cardiac malformations & spontaneous abortion reported; no increased neurodevelopmental disorders in exposed children",
+    "modafinil": "AVOID IN PREGNANCY (UK MHRA): linked to congenital malformations (congenital heart defects, hypospadias, orofacial clefts); women of child-bearing age MUST use effective contraception during treatment AND for 2 MONTHS AFTER STOPPING",
+    "oxcarbazepine": "Unclear data: 2022 MA showed small non-significant malformation rise and 3 studies noted fetal/perinatal death link (methodological limitations preclude firm conclusions)",
+    "pregabalin": "UK MHRA & manufacturers warn of small increased risk of major malformations (Nordic cohort vs lamotrigine/duloxetine) -> inform women and advise EFFECTIVE CONTRACEPTION",
+    "promethazine": "Used in hyperemesis gravidarum and appears NOT to be teratogenic (limited data)",
+    "topiramate": "AVOID IN PREGNANCY (EMA): major malformations (specifically orofacial clefts — dose-dependent), small for gestational age, neurodevelopmental disorders & lower Apgar; women of child-bearing age must take precautions to avoid pregnancy",
+    "valproate": "STRONGLY CONTRAINDICATED (NICE/ACOG/COPE): ~10% major malformations (NTDs, ASD, cleft palate, hypospadias, polydactyly, craniosynostosis, microcephaly), up to 40% pre-school developmental delay, lower IQ, ASD, poor school performance & pre-eclampsia. UK MHRA: NEVER initiate <55y or continue in child-bearing potential unless TWO specialists agree & document no other effective/tolerated treatment. COPE: stop over 2-4w when planning conception + high-dose folic acid 5mg/day through 1st trimester",
+    "zolpidem": "Z-drugs probably NOT teratogenic, but linked to preterm birth, LBW & SGA (late pregnancy BZD/Z-drug use -> substantially higher stillbirth & preterm birth); zolpidem may increase caesarean section likelihood; no neurodevelopmental disorder link"
+  },
+  "synonyms": [
+    "Box 7.4",
+    "valproate two specialists",
+    "lamotrigine clearance pregnancy",
+    "lithium labour protocol",
+    "topiramate cleft",
+    "pregabalin pregnancy MHRA",
+    "modafinil 2 months contraception",
+    "floppy baby syndrome"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in pregnancy",
+    "book_pages": "724-728",
+    "pdf_pages": "748-752",
+    "tables_figures": [
+      "Box 7.4 Recommendations – bipolar disorder in pregnancy (pp.725-726)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Mood-stabilising antipsychotics preferred over mood stabilisers in bipolar pregnancy (NICE Box 7.4)",
+      "drug_id": "",
+      "dose": "Acute mania -> antipsychotic (or ECT if ineffective); Bipolar depression -> CBT (moderate) or SSRI (severe), with lamotrigine also an option",
+      "evidence": "No mood stabiliser is clearly safe; valproate, topiramate & carbamazepine are major teratogens. UK NICE recommends mood-stabilising antipsychotics as preferable alternatives."
+    },
+    {
+      "drug": "CBT & sleep hygiene — 1st-line for anxiety and insomnia in pregnancy (avoid routine BZDs/Z-drugs)",
+      "drug_id": "",
+      "dose": "NICE advises NOT offering benzodiazepines in pregnancy/postpartum EXCEPT short-term severe anxiety/agitation (taper gradually if planning/pregnant)",
+      "evidence": "3rd-trimester BZDs cause floppy baby syndrome; late-pregnancy BZD/Z-drug exposure substantially raises stillbirth & preterm birth risk."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "VALPROATE, CARBAMAZEPINE, TOPIRAMATE, PREGABALIN & OXCARBAZEPINE TERATOGENICITY (pp.724-725): (1) VALPROATE: ~10% major malformations (NTDs/spina bifida, ASD, cleft palate, hypospadias, polydactyly, craniosynostosis, reduced head circumference), UP TO 40% pre-school developmental delay (EMA: walking/talking/memory/speech/IQ/ASD, dose-related, lower school scores) & pre-eclampsia. UK MHRA rule: NEVER initiate in patients <55y or continue in child-bearing potential unless TWO SPECIALISTS agree & document no other effective/tolerated treatment. COPE: stop over 2-4 weeks pre-conception + FOLIC ACID 5mg/day through 1st trimester (folate does not prevent AED NTDs once pregnant, but supports early neurodevelopment). (2) CARBAMAZEPINE: dose-related teratogen (NTDs, lower Apgar); NICE advises NOT offering in women planning pregnancy, pregnant or breastfeeding -> if essential, use low-dose monotherapy + prophylactic VITAMIN K (3rd trimester maternal & mother/neonate after delivery). (3) TOPIRAMATE: DO NOT USE in pregnancy (orofacial clefts [dose-dependent], SGA, neurodevelopmental disorders, lower Apgar); effective contraception required. (4) PREGABALIN: Nordic study showed small malformation rise vs lamotrigine/duloxetine -> UK MHRA requires informing women & advising EFFECTIVE CONTRACEPTION. (5) OXCARBAZEPINE: unclear data (small non-significant malformation rise + 3 studies linked to fetal/perinatal death).",
+      "drug": "AVOID Valproate, Topiramate & Carbamazepine; counsel contraception on Pregabalin",
+      "drug_id": "valproate",
+      "dose": "Stop valproate over 2-4w pre-conception (or immediately if pregnant!) + folic acid 5mg/day through 1st trimester; Vitamin K if carbamazepine unavoidable",
+      "duration": "Strict MHRA/EMA pregnancy-prevention compliance",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "LAMOTRIGINE & LITHIUM MONITORING PROTOCOLS IN BIPOLAR PREGNANCY (pp.724-726, Box 7.4): (1) LAMOTRIGINE is safer than carbamazepine/valproate (major malformations within background range; neurodevelopmental effect appears non-significant). Because lamotrigine clearance increases RADICALLY during pregnancy and drops postpartum -> NICE advises checking lamotrigine levels FREQUENTLY during pregnancy & postnatally! (2) LITHIUM (Box 7.4 NICE protocol): if well, consider stopping over 4w; if unwell/high relapse risk, switch gradually to antipsychotic, stop & restart in 2nd trimester (if not breastfeeding), or continue lithium -> check plasma levels EVERY 4 WEEKS, then WEEKLY FROM 36 WEEKS, adjust dose to stay in therapeutic range, maintain fluid balance, deliver in hospital, STOP LITHIUM DURING LABOUR, check plasma level 12 HOURS after last dose; arrange fetal cardiac scan (ACOG 2nd-trimester detailed US; COPE 13w or 18-20w US for lithium/anticonvulsants). (3) ACUTE EPISODES (Box 7.4): acute mania -> antipsychotic (or ECT if ineffective); bipolar depression -> CBT (moderate), SSRI (severe), or lamotrigine.",
+      "drug": "Lithium (NICE 4-weekly -> 36w weekly -> stop in labour) & Lamotrigine (frequent TDM)",
+      "drug_id": "lamotrigine",
+      "dose": "Adjust lamotrigine & lithium doses dynamically per frequent plasma levels; stop lithium during labour & check level 12h post-dose",
+      "duration": "Antenatal through postnatal pharmacokinetic rebound",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANXIETY, INSOMNIA, BENZODIAZEPINES, Z-DRUGS & PROMETHAZINE (pp.726-727): CBT and sleep hygiene are 1st-line. BENZODIAZEPINES: conflicting oral cleft/malformation studies (may be a marker for cardiac/total malformation risk), linked to C-section, miscarriage, NICU admission, ventilatory support, LBW, preterm birth, small head/SGA, and 3rd-trimester FLOPPY BABY SYNDROME. Taiwanese confounded-adjusted cohort: early BZD/Z-drug use raised SGA; LATE pregnancy exposure SUBSTANTIALLY elevated STILLBIRTH & PRETERM BIRTH. NICE advises NOT offering BZDs in pregnancy/postpartum except short-term severe anxiety/agitation & gradually stopping if planning/pregnant; ACOG advises avoiding or sparing use. Z-DRUGS: probably not teratogenic, but preterm/LBW/SGA reported; ZOLPIDEM may increase C-section; no neurodevelopmental link for BZDs/Z-drugs. PROMETHAZINE: used in hyperemesis gravidarum, appears non-teratogenic (limited data).",
+      "drug": "CBT & sleep hygiene (avoid BZDs/Z-drugs esp. late pregnancy; Promethazine appears non-teratogenic)",
+      "drug_id": "promethazine",
+      "dose": "Gradually taper existing BZDs; avoid late-pregnancy BZD/Z-drug exposure",
+      "duration": "Short-term crisis use only if unavoidable",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "ADHD MEDICATIONS & MODAFINIL IN PREGNANCY (p.727): METHYLPHENIDATE & AMFETAMINES (e.g. dexamfetamine) are probably NOT major teratogens, and available data show NO increased risk of neurodevelopmental disorders in exposed children. Small signals: methylphenidate -> small rise in cardiac malformations & spontaneous abortion; amfetamines -> NO cardiac malformation increase, but small rise in preterm birth & LBW. MODAFINIL (UK MHRA WARNING): DO NOT USE IN PREGNANCY — associated with congenital malformations (congenital heart defects, hypospadias, orofacial clefts); women of child-bearing age MUST use effective contraception during modafinil treatment AND for 2 MONTHS AFTER DISCONTINUING.",
+      "drug": "Methylphenidate / Amfetamines (individualised risk-benefit) — AVOID Modafinil",
+      "drug_id": "modafinil",
+      "dose": "Stop modafinil & maintain contraception for 2 MONTHS post-discontinuation",
+      "duration": "Pre-conception & throughout pregnancy",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Woman on valproate decides to conceive (COPE recommendation)",
+      "action": "Taper and stop valproate over 2-4 weeks before conception while adding high-dose folic acid 5mg/day (continue through 1st trimester). If already pregnant, stop valproate immediately (Box 7.1) and switch to safer alternative."
+    },
+    {
+      "condition": "Woman taking lithium enters labour",
+      "action": "STOP lithium during labour, monitor fluid balance closely in hospital (dehydration precipitates lithium toxicity), and check plasma lithium level 12 HOURS after the mother's last dose."
+    },
+    {
+      "condition": "Woman taking carbamazepine continues through 3rd trimester & delivery",
+      "action": "Keep on low-dose effective monotherapy and administer prophylactic VITAMIN K to mother (consider in 3rd trimester) and to both mother and neonate after delivery."
+    },
+    {
+      "condition": "Woman of child-bearing age taking modafinil",
+      "action": "Do NOT use in pregnancy (UK MHRA); ensure effective contraception during treatment AND for 2 FULL MONTHS after stopping modafinil."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Mood Stabilisers, Sedatives & ADHD Drugs in Pregnancy: Regulatory Rules & Risks (pp.724-727)",
+      "headers": [
+        "Drug",
+        "Key Fetal / Neonatal Risks",
+        "Mandatory Prescribing & Monitoring Rule"
+      ],
+      "rows": [
+        [
+          "Valproate",
+          "~10% major malformations (NTDs, cleft, hypospadias, microcephaly), up to 40% dev delay, lower IQ, ASD, pre-eclampsia",
+          "AVOID — UK MHRA requires 2 specialists if <55y; COPE: stop over 2-4w + folic acid 5mg/d through 1st tri"
+        ],
+        [
+          "Carbamazepine",
+          "Dose-related NTDs/malformations, lower Apgar",
+          "NICE: do NOT offer; if essential -> low-dose monotherapy + prophylactic Vitamin K (mother & neonate)"
+        ],
+        [
+          "Lamotrigine",
+          "Malformations within unexposed range; clearance rises radically in pregnancy & drops postpartum",
+          "Safer option (also for bipolar depression); check plasma levels FREQUENTLY during & after pregnancy (NICE)"
+        ],
+        [
+          "Lithium",
+          "1st-tri cardiac anomalies (Ebstein's/ASD/VSD); 3rd-tri PK shift -> postpartum toxicity",
+          "Levels q4w -> weekly from 36w -> STOP IN LABOUR -> check level 12h post-dose; fetal echo/US; hospital birth"
+        ],
+        [
+          "Topiramate",
+          "Orofacial clefts (dose-related), SGA, neurodevelopmental disorders, lower Apgar",
+          "DO NOT USE in pregnancy (EMA); effective contraception required"
+        ],
+        [
+          "Pregabalin",
+          "Small increased major malformation risk (Nordic study vs lamotrigine/duloxetine)",
+          "UK MHRA: counsel on risk & advise EFFECTIVE CONTRACEPTION"
+        ],
+        [
+          "Benzodiazepines & Z-drugs",
+          "Floppy baby syndrome (3rd tri); late exposure -> substantially elevated STILLBIRTH & PRETERM BIRTH; zolpidem -> C-section; no neurodev link",
+          "CBT/sleep hygiene 1st-line; NICE: avoid BZDs except short-term severe agitation; taper gradually"
+        ],
+        [
+          "Promethazine",
+          "Appears non-teratogenic (hyperemesis data; limited)",
+          "Safer short-term sedative option than BZDs if needed"
+        ],
+        [
+          "Methylphenidate & Amfetamines",
+          "Not major teratogens; no child neurodev rise; small signals: MPH (cardiac/miscarriage), amfetamines (preterm/LBW)",
+          "Individualised risk-benefit discussion"
+        ],
+        [
+          "Modafinil",
+          "Congenital heart defects, hypospadias, orofacial clefts",
+          "AVOID in pregnancy (UK MHRA); effective contraception during use AND for 2 MONTHS AFTER STOPPING"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Lithium plasma levels & fluid balance (NICE Box 7.4)",
+      "when": "Every 4 weeks until 36w -> WEEKLY from 36w -> STOP in labour -> check level 12h after last dose",
+      "action_threshold": "Maintain therapeutic range & strict hydration; avoid intrapartum dehydration/toxicity."
+    },
+    {
+      "test": "Lamotrigine plasma levels (NICE Box 7.4)",
+      "when": "Frequently throughout pregnancy and into the postnatal period",
+      "action_threshold": "Clearance rises radically in pregnancy (risking relapse) and drops postpartum (risking toxicity) -> titrate per levels."
+    },
+    {
+      "test": "Fetal cardiac ultrasound (13w/18-20w COPE; 2nd-tri ACOG) & Vitamin K prophylaxis",
+      "when": "1st-trimester lithium/anticonvulsant exposure; 3rd-trimester/post-delivery if on carbamazepine",
+      "action_threshold": "Screen for Ebstein's anomaly/NTDs; administer Vitamin K to mother & neonate if carbamazepine used."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Comprehensive regulatory restrictions (UK MHRA, NICE, ACOG, COPE, EMA) for anticonvulsants, lithium, sedatives & ADHD treatments.",
+    "breastfeeding": "See Breastfeeding topics (pp.734-752); NICE advises avoiding carbamazepine & BZDs in breastfeeding.",
+    "elderly": "",
+    "children": "Neonate: monitor for floppy baby syndrome (3rd-tri BZDs), Vitamin K bleeding prophylaxis (carbamazepine), and long-term neurodevelopmental delay risk with valproate (up to 40%).",
+    "renal": "Monitor hydration and renal lithium clearance closely in late pregnancy and during labour.",
+    "hepatic": "",
+    "cardiac": "Detailed fetal echocardiography required for 1st-trimester lithium exposure; small cardiac defect signals with methylphenidate & modafinil.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "UK MHRA VALPROATE RULE: Must NOT be initiated in patients under 55 or continued in women of child-bearing potential unless TWO SPECIALISTS agree and document no other effective/tolerated treatment.",
+    "AVOID topiramate (orofacial clefts/neurodevelopmental disorders) and modafinil (heart defects/hypospadias/clefts — contraception required during treatment AND for 2 MONTHS AFTER STOPPING).",
+    "STOP lithium during labour, monitor fluid balance in hospital, and check plasma lithium level 12 hours after the last dose.",
+    "Late-pregnancy benzodiazepine or Z-drug exposure is associated with substantially elevated stillbirth and preterm birth plus 3rd-trimester floppy baby syndrome."
+  ],
+  "notes": [
+    "ACOG recommends against discontinuing mood stabilisers (except valproate) during pregnancy due to recurrence risk — contrast with NICE's preference for mood-stabilising antipsychotics.",
+    "Book pp.727-728 contain References 1-53; References 54-223 continue in Part 4 (pp.729-733)."
+  ],
+  "verify_flags": [
+    "Source typo (Book p.724 | PDF p.748, Oxcarbazepine bullet): Prints 'limitations in the studies incuded in this analysis' instead of 'included'.",
+    "Wrong citations in source (Book pp.724-725 & p.732 | PDF pp.748-749 & 756): (1) p.724 topiramate orofacial cleft sentence cites Ref 187 (Bromley 2016 school-age cognition study) instead of Ref 188 (Hernandez-Diaz 2018 topiramate oral clefts); (2) p.725 anticonvulsant placenta-mediated/preterm cohort sentence cites Ref 170 (Cohen MJ 2019 NEAD 6-year learning/memory study) instead of Ref 155 (Cohen JM 2019 anticonvulsant/lithium pregnancy outcomes — author surname Cohen mix-up!)."
+  ],
+  "status": "approved"
+}

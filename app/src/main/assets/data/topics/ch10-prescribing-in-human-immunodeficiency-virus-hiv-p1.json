@@ -1,0 +1,209 @@
+{
+  "id": "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+  "title": "Prescribing in HIV (Part 1 of 2): General Principles, Psychosis, Depression, Bipolar/HIV Mania, Anxiety, HAND, Delirium & SUD",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "hiv-psychiatry"
+  ],
+  "drug_tags": [
+    "acamprosate",
+    "aripiprazole",
+    "buprenorphine",
+    "bupropion",
+    "buspirone",
+    "carbamazepine",
+    "citalopram",
+    "clonazepam",
+    "clozapine",
+    "duloxetine",
+    "escitalopram",
+    "haloperidol",
+    "lithium",
+    "lorazepam",
+    "memantine",
+    "methadone",
+    "mirtazapine",
+    "modafinil",
+    "naltrexone",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "valproate",
+    "venlafaxine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "acamprosate": "Alcohol SUD in PLWH (p.806): Not studied in PLWH and carries high tablet burden (prefer naltrexone)",
+    "aripiprazole": "Bipolar & secondary HIV mania (p.805): Preferred mood-stabilising SGA option (check CYP interactions w/ boosted ART)",
+    "buprenorphine": "Opioid use disorder in PLWH (p.806): Evidence-based OST option; check ART PK interactions",
+    "bupropion": "Depression in PLWH (p.805): Effective with similar tolerability to SSRIs in small 6-week open-label HIV outpatient study",
+    "buspirone": "Anxiety in PLWH (p.806): May be helpful alongside/after first-line SSRIs",
+    "carbamazepine": "Bipolar in PLWH — AVOID (p.805): Avoid due to significant CYP-inducing drug interactions with ART and risk of blood dyscrasias",
+    "citalopram": "First-line SSRI for depression/anxiety in PLWH (p.805): Lower CYP interaction risk; MANDATORY ECG monitoring when co-administered with QTc-prolonging ART",
+    "clonazepam": "Acute anxiety in PLWH (p.806): Lacks active metabolites (cited as short-term option, BUT watch CYP3A4 boosting w/ ritonavir/cobicistat — see verify_flags)",
+    "clozapine": "TRS & HIV-associated psychosis w/ parkinsonism (p.804, Refs 10-14): Viable option requiring close MDT/pharmacy collaboration; do NOT erroneously stop clozapine for HIV/ART-induced neutropenia/cytopenias; watch additive haematological/metabolic/CV effects & PK interactions",
+    "duloxetine": "Depression in PLWH (p.805, Ref 26): SNRI shown as effective as SSRIs for depressive symptoms in PLWH",
+    "escitalopram": "First-line SSRI for depression/anxiety in PLWH (p.805): Lower CYP interaction risk (one RCT showed no separation vs high placebo response); MANDATORY ECG monitoring with QTc-prolonging ART",
+    "haloperidol": "Severe delirium in PLWH (p.806): Last resort ONLY after organic causes & non-drug measures fail; use LOWEST possible dose (e.g. palliative doses) due to very high EPS susceptibility in advanced HIV",
+    "lithium": "Primary bipolar disorder in PLWH (p.805): Renally excreted -> NO CYP interactions with ART, BUT HIV-related renal impairment is common -> use cautiously with close renal & serum level monitoring",
+    "lorazepam": "Acute anxiety in PLWH (p.806): Metabolised via non-CYP glucuronidation -> LOWER ART interaction risk (caution for misuse, sedation & neurocognitive AEs)",
+    "memantine": "HAND (p.806): Studied in HIV-associated neurocognitive disorders, though no licensed drug exists for HAND",
+    "methadone": "Opioid use disorder in PLWH (p.806): Evidence-based OST option; check ART PK interactions (e.g. enzyme inducers/inhibitors & QTc)",
+    "mirtazapine": "Depression in PLWH (p.805, Refs 22-25): Effective antidepressant; particularly useful in coexisting HIV WASTING + depression OR reducing active METHAMPHETAMINE use",
+    "modafinil": "HAND (p.806): Studied in HIV-associated neurocognitive disorders (no licensed drug exists)",
+    "naltrexone": "Alcohol use disorder in PLWH (p.806, Ref 39): Safe and effective for alcohol relapse prevention in PLWH (preferred over unstudied high-tablet-burden acamprosate)",
+    "olanzapine": "Psychosis, primary bipolar & secondary HIV mania (pp.804-805): Preferred SGA/mood-stabilising option (monitor additive ART metabolic/CV risk)",
+    "quetiapine": "Psychosis, primary bipolar & secondary HIV mania (pp.804-805): Preferred SGA/mood-stabilising option (check strong CYP3A4 inhibitors like ritonavir/cobicistat!)",
+    "risperidone": "Psychosis & primary bipolar in PLWH (pp.804-805): Preferred SGA option (watch EPS sensitivity & CYP2D6/3A4 ART interactions)",
+    "valproate": "Bipolar & HAND (pp.805-806): NEVER in women of childbearing potential (teratogen); AVOID with hepatotoxic drugs (nevirapine, rifampicin) or liver infections (HCV, MAC); studied in HAND (unlicensed)",
+    "venlafaxine": "Depression in PLWH (p.805, Ref 26): SNRI shown as effective as SSRIs for depressive symptoms in PLWH",
+    "ziprasidone": "Secondary HIV mania (p.805, Ref 31): Case-series benefit in HIV/AIDS secondary mania (not RCT-proven; watch QTc w/ ART)"
+  },
+  "synonyms": [
+    "HIV",
+    "PLWH",
+    "HAND",
+    "HIV mania",
+    "ART interactions",
+    "Box 10.1",
+    "antiretrovirals"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Prescribing in human immunodeficiency virus (HIV)",
+    "book_pages": "803-806",
+    "pdf_pages": "827-830",
+    "tables_figures": [
+      "Box 10.1 Factors contributing to the development of psychiatric symptoms in people living with HIV (p.803)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Psychosis & Bipolar in PLWH: Second-Generation Antipsychotics (SGAs — e.g. Risperidone, Quetiapine, Aripiprazole, Olanzapine) + Maintain Continuous ART",
+      "drug_id": "aripiprazole",
+      "dose": "Start low, titrate slowly (PLWH are highly susceptible to EPS due to HIV basal-ganglia dopaminergic loss); avoid carbamazepine & hepatotoxic valproate combinations",
+      "evidence": "SGAs are first-line for psychosis and preferred mood-stabilisers in PLWH; concurrent long-acting injectable ART (e.g. cabotegravir/rilpivirine) + LAI antipsychotics can be combined in high-relapse/poor-adherence patients (pp.804-805)."
+    },
+    {
+      "drug": "Depression & Anxiety in PLWH: SSRIs (Escitalopram / Citalopram — lower CYP risk) or Mirtazapine (if HIV wasting or methamphetamine use)",
+      "drug_id": "escitalopram",
+      "dose": "Simplest dosing regimen; perform ECG if citalopram/escitalopram co-prescribed with QTc-prolonging ART; SNRIs (duloxetine, venlafaxine) equally effective; AVOID MAOIs",
+      "evidence": "Untreated depression impairs viral suppression & speeds HIV progression; antidepressants outperform placebo & improve ART adherence (pp.804-806)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "GENERAL PRESCRIBING PRINCIPLES & ART CONTINUITY IN PLWH (pp.803-804, Box 10.1): Psychiatric symptoms arise from primary illness, HIV CNS neurobiology, opportunistic infections/CNS tumours, ART/medical drugs, chemsex/substances (crystal methamphetamine, GHB/GBL), stigma/isolation & chronic-adherence burden. Follow 4 core rules: (1) START LOW & titrate to tolerability/response (advanced HIV heightens adverse-effect sensitivity); (2) Choose the SIMPLEST regimen (ART regimens are already complex); (3) Pick the fewest AEs & check ALL drug interactions (`www.hiv-druginteractions.org`) + medical comorbidities/SUD; (4) Co-manage closely with HIV specialists & MDT. Continuous ART reduces psychiatric morbidity and prevents HIV-inflammatory cognitive decline; long-acting injectable ART (e.g. cabotegravir/rilpivirine) can be used alongside LAI antipsychotics when adherence is poor.",
+      "drug": "Start low, simplify regimen, check hiv-druginteractions.org & co-manage with HIV team",
+      "drug_id": "",
+      "dose": "Always maintain uninterrupted ART alongside psychiatric treatment",
+      "duration": "Ongoing HIV–psychiatry MDT collaboration",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PSYCHOSIS, BIPOLAR DISORDER & SECONDARY 'HIV MANIA' (pp.804-805): (1) PSYCHOSIS: PLWH are highly vulnerable to EPS (HIV replicates in basal ganglia causing dopaminergic neuronal loss), metabolic/CV disease (HIV + ART + SGAs) & QTc prolongation (HIV + ART + antipsychotics). SGAs are clearly first-line with intensive physical/ECG/PK monitoring. CLOZAPINE is viable for TRS and HIV psychosis w/ drug-induced parkinsonism — CAUTION: HIV & ART commonly cause leukopenia/neutropenia/cytopenias; do NOT erroneously halt clozapine without HIV/haematology input! (2) PRIMARY BIPOLAR: Mood-stabilising SGAs (risperidone, quetiapine, aripiprazole, olanzapine) may be preferred. LITHIUM has no CYP interactions but watch common HIV renal impairment. AVOID CARBAMAZEPINE (major ART induction & blood dyscrasias). AVOID VALPROATE in childbearing potential, with hepatotoxins (nevirapine, rifampicin) or liver infections (HCV, MAC). (3) SECONDARY 'HIV MANIA' (late-stage HAND/CNS infection): treat underlying cause FIRST (infections, substances, metabolic); quetiapine, olanzapine, aripiprazole or ziprasidone may help (no RCT proof).",
+      "drug": "SGAs (Risperidone, Quetiapine, Aripiprazole, Olanzapine) or MDT-managed Clozapine for TRS",
+      "drug_id": "clozapine",
+      "dose": "AVOID carbamazepine; monitor renal function on lithium & metabolic/QTc on SGAs",
+      "duration": "Close metabolic, CV, ECG & FBC surveillance",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DEPRESSION, ANXIETY, HAND, DELIRIUM & SUD (pp.804-806): (1) DEPRESSION (prevalence 14-78%; impairs viral suppression): SSRIs first-line — ESCITALOPRAM/CITALOPRAM have lower CYP interaction risk (ECG if QTc-prolonging ART); MIRTAZAPINE effective & uniquely helpful for HIV WASTING or active METHAMPHETAMINE use; SNRIs (duloxetine, venlafaxine) equal to SSRIs; bupropion effective in small open study; TCAs useful if comorbid insomnia/IBS/HIV-ART painful neuropathy (high constipation/dry mouth); AVOID MAOIs. (2) ANXIETY: SSRIs first-line; buspirone may help; short-term benzodiazepines carry misuse/neurocognitive risk — LORAZEPAM uses non-CYP glucuronidation (lower interaction risk). (3) HAND (ANI, MND, HAD; screen via MoCA or 3-item Cognitive Concerns Questionnaire): optimise high-CNS-penetration ART (e.g. raltegravir), cognitive rehab & treat depression/SUD (no licensed drug; stimulants/modafinil/memantine/lithium/valproate studied). (4) DELIRIUM: treat organic cause; avoid antipsychotics unless severe last resort -> LOWEST-dose HALOPERIDOL (palliative doses; high EPS risk); avoid benzodiazepines except alcohol/BZD withdrawal. (5) SUD: NALTREXONE safe & effective for alcohol relapse prevention (prefer over unstudied high-pill-burden acamprosate); METHADONE & BUPRENORPHINE effective for OUD (check ART PK interactions).",
+      "drug": "SSRIs / Mirtazapine (Depression) | Lorazepam (acute non-CYP BZD) | Naltrexone / OST (SUD)",
+      "drug_id": "mirtazapine",
+      "dose": "Lowest-dose haloperidol ONLY as last resort in severe HIV delirium",
+      "duration": "See Part 2 (pp.807-810) for ART pharmacodynamic interactions (Table 10.1) & psychiatric ADRs of ARTs (Table 10.2)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with HIV on clozapine develops neutropenia or leukopenia",
+      "action": "Do NOT automatically assume clozapine-induced agranulocytosis and abruptly stop clozapine — cytopenias are frequent complications of HIV itself and ART (e.g. zidovudine). Urgently collaborate with HIV physicians, haematology and specialist pharmacy to avoid unnecessary clozapine interruption and dual HIV/psychosis relapse."
+    },
+    {
+      "condition": "Patient with HIV has comorbid depression plus HIV wasting syndrome or active crystal methamphetamine use",
+      "action": "Consider mirtazapine — proven effective for HIV depression and supported by clinical trials for coexisting HIV wasting and reducing active methamphetamine use (Refs 24-25)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Psychiatric Prescribing by Syndrome in People Living with HIV (pp.804-806)",
+      "headers": [
+        "Psychiatric Condition",
+        "Preferred / Evidence-Based Options",
+        "Key Avoidances & HIV-Specific Precautions"
+      ],
+      "rows": [
+        [
+          "Psychosis / Schizophrenia",
+          "SGAs first-line (concurrent LAI ART + LAI SGA if poor adherence); Clozapine for TRS or HIV drug-induced parkinsonism",
+          "High EPS risk (HIV basal ganglia damage); additive metabolic/CV & QTc risk; distinguish HIV/ART cytopenias from clozapine neutropenia"
+        ],
+        [
+          "Depression (14-78%)",
+          "SSRIs first-line (escitalopram/citalopram lower CYP risk); Mirtazapine (wasting/methamphetamine); Duloxetine/Venlafaxine; Bupropion; TCAs if HIV neuropathy/IBS",
+          "AVOID MAOIs; mandatory ECG if citalopram/escitalopram + QTc-prolonging ART; untreated depression lowers viral suppression"
+        ],
+        [
+          "Bipolar / Secondary HIV Mania",
+          "Mood-stabilising SGAs (risperidone, quetiapine, aripiprazole, olanzapine; ziprasidone in secondary mania); Lithium cautiously (no CYP interactions)",
+          "AVOID Carbamazepine (ART induction + dyscrasias); AVOID Valproate w/ childbearing potential, nevirapine/rifampicin or HCV/MAC; watch HIV CKD on lithium"
+        ],
+        [
+          "Anxiety Disorders",
+          "SSRIs first-line; Buspirone; Lorazepam (non-CYP) short-term if needed",
+          "Benzodiazepines carry misuse, sedation & neurocognitive impairment risk in PLWH"
+        ],
+        [
+          "HAND & Delirium",
+          "HAND: high-CNS-penetration ART (e.g. raltegravir) + cognitive rehab (no licensed drug). Delirium: treat organic cause; last-resort lowest-dose Haloperidol",
+          "Avoid antipsychotics in delirium unless severe last resort (high EPS); avoid BZDs in delirium except alcohol/BZD withdrawal"
+        ],
+        [
+          "Substance Use Disorders",
+          "Alcohol: Naltrexone (safe & effective). Opioids: Methadone or Buprenorphine",
+          "Acamprosate unstudied & high tablet burden; check ALL ART–methadone/buprenorphine PK interactions"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (QTc), metabolic panel (lipids, glucose, weight), FBC (distinguish HIV/ART vs clozapine), renal function (lithium), MoCA (HAND) & HIV interaction check",
+      "when": "Baseline, upon any ART or psychotropic change, and regularly during maintenance",
+      "action_threshold": "Verify every regimen on www.hiv-druginteractions.org; liaise immediately with HIV team before altering ART or clozapine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Valproate is a known teratogen — NEVER prescribe in women of childbearing potential (UK MHRA Jan 2024 measures, Ref 29).",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Renal impairment is common in PLWH — monitor closely if using lithium.",
+    "hepatic": "Avoid valproate with hepatotoxic drugs (nevirapine, rifampicin) or liver infections (hepatitis C, Mycobacterium avium complex).",
+    "cardiac": "Additive QTc prolongation (HIV progression + ART + citalopram/escitalopram/antipsychotics) and elevated CV risk with SGAs + ART -> monitor ECG & CV risk factors.",
+    "substance_use": "High rates of crystal methamphetamine, GHB/GBL, cocaine, alcohol & opioids — screen interactions with recreational drugs; naltrexone for alcohol & mirtazapine for methamphetamine use."
+  },
+  "warnings": [
+    "AVOID CARBAMAZEPINE (major ART enzyme induction & blood dyscrasias) and MAOIs in PLWH; AVOID VALPROATE with nevirapine, rifampicin, HCV/MAC liver disease or childbearing potential.",
+    "HIGH EPS SUSCEPTIBILITY: HIV replicates in the basal ganglia — use SGAs first-line and lowest possible haloperidol doses if delirium drugs are unavoidable.",
+    "DO NOT ERRONEOUSLY STOP CLOZAPINE for HIV/ART-induced leukopenia or neutropenia without specialist HIV/haematology input.",
+    "MANDATORY ECG MONITORING when combining citalopram or escitalopram with QTc-prolonging ART."
+  ],
+  "notes": [
+    "Screen for HIV-associated neurocognitive disorders (HAND) using MoCA or the three-item Cognitive Concerns Questionnaire.",
+    "See Part 2 (pp.807-810) for ART–psychotropic pharmacodynamic interactions (Table 10.1) and psychiatric ADRs of antiretroviral drugs (Table 10.2)."
+  ],
+  "verify_flags": [
+    "CYP3A4 interaction caveat (Book p.806 | PDF p.830, Anxiety disorders): States 'Clonazepam has no active metabolites and so it may be a preferred short-term option for PLWH' — while clonazepam lacks active metabolites, it IS metabolised by CYP3A4 (unlike lorazepam/oxazepam/temazepam), so potent CYP3A4-inhibiting ART boosters (ritonavir, cobicistat) can significantly raise clonazepam levels; always verify on hiv-druginteractions.org."
+  ],
+  "status": "approved"
+}

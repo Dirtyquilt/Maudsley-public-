@@ -1,0 +1,209 @@
+{
+  "id": "ch01-switching-antipsychotics",
+  "title": "Switching antipsychotics because of poor tolerability (adverse-effect switch guide)",
+  "is_example": false,
+  "type": "switching",
+  "section_group": "second_line",
+  "condition_tags": [
+    "switching-stopping-antipsychotics",
+    "schizophrenia",
+    "extrapyramidal-symptoms",
+    "tardive-dyskinesia",
+    "antipsychotic-metabolic-adverse-effects",
+    "hyperprolactinaemia-sexual-dysfunction",
+    "qt-prolongation-ecg"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "clozapine",
+    "haloperidol",
+    "lumateperone",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "trifluoperazine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "suggested switch target for dyslipidaemia, impaired glucose tolerance, postural hypotension, sedation, and weight gain (Table 1.48)",
+    "aripiprazole": "suggested switch target for acute EPS, dyslipidaemia*, impaired glucose tolerance*, hyperprolactinaemia*, postural hypotension, sedation, sexual dysfunction, and weight gain*; alternative for TD (*co-prescription also improves weight, prolactin, lipids, glucose)",
+    "asenapine": "alternative switch target for dyslipidaemia and weight gain (Table 1.48)",
+    "brexpiprazole": "suggested switch target for acute EPS, hyperprolactinaemia, postural hypotension, QT prolongation, sedation, sexual dysfunction, and weight gain; alternative for akathisia, dyslipidaemia, impaired glucose tolerance",
+    "cariprazine": "suggested switch target for acute EPS, hyperprolactinaemia, postural hypotension, QT prolongation, sedation, sexual dysfunction, and weight gain; alternative for dyslipidaemia and impaired glucose tolerance",
+    "clozapine": "suggested switch target for tardive dyskinesia; alternative for acute EPS, akathisia, hyperprolactinaemia, and sexual dysfunction (Table 1.48)",
+    "haloperidol": "alternative switch target for impaired glucose tolerance, postural hypotension, sedation, and weight gain (Table 1.48)",
+    "lumateperone": "omitted from Table 1.48 due to limited availability; causes few/no EPS or akathisia, no prolactin/BP/ECG effect, minimal weight/metabolic disturbance",
+    "lurasidone": "suggested switch target for dyslipidaemia, impaired glucose tolerance, hyperprolactinaemia, postural hypotension, QT prolongation, sexual dysfunction, and weight gain; alternative for acute EPS",
+    "olanzapine": "suggested switch target for acute EPS and akathisia; alternative for hyperprolactinaemia and tardive dyskinesia (Table 1.48)",
+    "paliperidone": "suggested switch target for QT prolongation (Table 1.48)",
+    "pimavanserin": "omitted from Table 1.48 due to limited availability; causes few/no EPS or akathisia, no prolactin/BP effect, minimal weight/metabolic disturbance, BUT prolongs QT",
+    "quetiapine": "suggested switch target for acute EPS, akathisia, hyperprolactinaemia, and sexual dysfunction; alternative for tardive dyskinesia (Table 1.48)",
+    "risperidone": "suggested switch target for sedation (Table 1.48)",
+    "sulpiride": "suggested switch target for sedation; alternative for postural hypotension (Table 1.48)",
+    "trifluoperazine": "alternative switch target for postural hypotension, sedation, and weight gain (Table 1.48)",
+    "ziprasidone": "suggested switch target for dyslipidaemia, impaired glucose tolerance, and weight gain; alternative for acute EPS, hyperprolactinaemia, and sedation (Table 1.48)"
+  },
+  "synonyms": [
+    "Table 1.48",
+    "poor tolerability switch",
+    "adverse effect switch",
+    "Psymatik",
+    "antipsychotic switch chart"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Switching antipsychotics",
+    "book_pages": "207-210",
+    "pdf_pages": "231-234",
+    "tables_figures": [
+      "Table 1.48 (pp.207-208)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MATCH THE LIMITING ADVERSE EFFECT TO TARGET SWITCH AGENTS (Table 1.48): Select a suggested medication with a lower liability for the specific intolerable adverse effect (or an alternative if suggested agents are unsuitable). For broader multi-parameter comparisons across all antipsychotics, the guideline notes the Psymatik Treatment Optimizer.",
+      "drug": "See Table 1.48",
+      "drug_id": "",
+      "dose": "Cross-taper per pharmacodynamic profile & relapse risk",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CONSIDER ARIPIPRAZOLE CO-PRESCRIPTION WHERE SWITCHING CARRIES HIGH RELAPSE RISK: Evidence shows that BOTH switching to AND co-prescribing aripiprazole can reduce body weight and plasma prolactin levels, improve lipid profiles, and decrease plasma glucose levels (Table 1.48 footnote *).",
+      "drug": "Aripiprazole",
+      "drug_id": "aripiprazole",
+      "dose": "Switch or adjunct per indication",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CONSIDER LIMITED-AVAILABILITY OPTIONS WHERE LICENSED/AVAILABLE (p.208): Lumateperone and pimavanserin are omitted from Table 1.48 solely due to limited availability. Both cause few or no EPSEs or akathisia, no effect on prolactin or blood pressure, and minimal weight gain/metabolic disturbance. Crucial difference: Pimavanserin prolongs QT, whereas Lumateperone appears to have no ECG effect.",
+      "drug": "Lumateperone / Pimavanserin",
+      "drug_id": "lumateperone",
+      "dose": "",
+      "duration": "",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching for QT prolongation",
+      "action": "Suggested: Brexpiprazole, Cariprazine, Lurasidone, Paliperidone. Alternative: Low-dose monotherapy of any antipsychotic not formally contraindicated in QT prolongation, WITH ECG monitoring."
+    },
+    {
+      "condition": "Switching for Tardive Dyskinesia",
+      "action": "Suggested: Clozapine. Alternatives: Aripiprazole, Olanzapine, Quetiapine."
+    },
+    {
+      "condition": "Switching for Akathisia",
+      "action": "Suggested: Olanzapine, Quetiapine. Alternatives: Clozapine, Brexpiprazole."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.48 Switching antipsychotic medications because of poor tolerability – summary of recommendations (pp.207-208)",
+      "headers": [
+        "Adverse effect",
+        "Suggested medications",
+        "Alternative medications"
+      ],
+      "rows": [
+        [
+          "Acute EPS (dystonia, parkinsonism, bradykinesia)",
+          "Aripiprazole, Brexpiprazole, Cariprazine, Olanzapine, Quetiapine",
+          "Clozapine, Lurasidone, Ziprasidone"
+        ],
+        [
+          "Akathisia",
+          "Olanzapine, Quetiapine",
+          "Clozapine, Brexpiprazole"
+        ],
+        [
+          "Dyslipidaemia",
+          "Amisulpride, Aripiprazole*, Lurasidone, Ziprasidone",
+          "Asenapine, Brexpiprazole, Cariprazine"
+        ],
+        [
+          "Impaired glucose tolerance",
+          "Amisulpride, Aripiprazole*, Lurasidone, Ziprasidone",
+          "Brexpiprazole, Cariprazine, Haloperidol"
+        ],
+        [
+          "Hyperprolactinaemia",
+          "Aripiprazole*, Brexpiprazole, Cariprazine, Lurasidone, Quetiapine",
+          "Clozapine, Olanzapine, Ziprasidone"
+        ],
+        [
+          "Postural hypotension",
+          "Amisulpride, Aripiprazole, Brexpiprazole, Cariprazine, Lurasidone",
+          "Haloperidol, Sulpiride, Trifluoperazine"
+        ],
+        [
+          "QT prolongation",
+          "Brexpiprazole, Cariprazine, Lurasidone, Paliperidone",
+          "Low-dose monotherapy of any drug not formally contraindicated in QT prolongation (with ECG monitoring)"
+        ],
+        [
+          "Sedation",
+          "Amisulpride, Aripiprazole, Brexpiprazole, Cariprazine, Risperidone, Sulpiride",
+          "Haloperidol, Trifluoperazine, Ziprasidone"
+        ],
+        [
+          "Sexual dysfunction",
+          "Aripiprazole, Brexpiprazole, Cariprazine, Lurasidone, Quetiapine",
+          "Clozapine"
+        ],
+        [
+          "Tardive dyskinesia",
+          "Clozapine",
+          "Aripiprazole, Olanzapine, Quetiapine"
+        ],
+        [
+          "Weight gain",
+          "Amisulpride, Aripiprazole*, Brexpiprazole, Cariprazine, Lurasidone, Ziprasidone",
+          "Asenapine, Haloperidol, Trifluoperazine"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Target adverse-effect parameter & relapse symptoms during/after switch",
+      "when": "Before and after completing antipsychotic switch (plus ECG monitoring if switching for QT prolongation)",
+      "action_threshold": "Verify resolution of the index adverse effect without destabilising psychosis"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "For QT prolongation, prefer Brexpiprazole, Cariprazine, Lurasidone, or Paliperidone (note Pimavanserin prolongs QT whereas Lumateperone appears ECG-neutral).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Switching for QT prolongation to an alternative low-dose monotherapy MUST be accompanied by ECG monitoring and exclude drugs formally contraindicated in QT prolongation.",
+    "Pimavanserin prolongs the QT interval (do NOT confuse with Lumateperone, which appears ECG-neutral)."
+  ],
+  "notes": [
+    "*Table 1.48 footnote: Evidence shows that BOTH switching to and co-prescription of aripiprazole can reduce body weight and plasma prolactin levels, improve lipid profiles, and decrease plasma glucose levels.",
+    "Book pp.208-210 contain References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

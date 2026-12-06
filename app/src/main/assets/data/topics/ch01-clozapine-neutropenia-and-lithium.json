@@ -1,0 +1,165 @@
+{
+  "id": "ch01-clozapine-neutropenia-and-lithium",
+  "title": "Clozapine, neutropenia & lithium: BEN testing, monitoring thresholds, lithium & G-CSF",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "lithium",
+    "valproate",
+    "carbamazepine"
+  ],
+  "drug_roles": {
+    "clozapine": "mild neutropenia (<1.5x10^9/L) occurs in ~3.8% (mostly coincidental/BEN); agranulocytosis 0.4% (1 in 250, peak <=18 weeks); UK cessation ANC <1.5x10^9/L vs US FDA <1.0x10^9/L; never rechallenge after confirmed clozapine agranulocytosis",
+    "lithium": "400mg daily titrated to serum level >0.4mmol/L (often >0.6mmol/L in case reports; higher if affective component) to raise WCC/neutrophils (~+2x10^9/L) ONLY for non-clozapine/BEN/borderline neutropenia; does NOT protect against true agranulocytosis; adds neurotoxicity risk",
+    "valproate": "concurrent bone-marrow-suppressing anticonvulsant that may contribute to neutropenia — discontinue if possible before clozapine rechallenge",
+    "carbamazepine": "concurrent bone-marrow-suppressing anticonvulsant that may contribute to neutropenia — discontinue if possible before clozapine rechallenge"
+  },
+  "synonyms": [
+    "Figure 1.6",
+    "BEN",
+    "benign ethnic neutropenia",
+    "clozapine lithium",
+    "G-CSF",
+    "amber result",
+    "red result",
+    "ANC <1.0",
+    "ANC <1.5"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine, neutropenia and lithium",
+    "book_pages": "267-272",
+    "pdf_pages": "291-296",
+    "tables_figures": [
+      "Figure 1.6 (p.270)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lithium (adjunct for benign / non-clozapine neutropenia — Figure 1.6)",
+      "drug_id": "lithium",
+      "start_dose": "400mg daily (after baseline U&Es, TFTs, FBC and stopping other marrow-suppressing drugs)",
+      "usual_dose": "Titrate to serum lithium >0.4mmol/L (most published rechallenge cases achieved >0.6mmol/L; higher if affective illness present)",
+      "max_dose": "Guided by therapeutic lithium level & neurotoxicity monitoring",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "Indicated ONLY when prior neutropenia is strongly felt to be unrelated to clozapine (low baseline WCC <4x10^9/L or ANC <2.5x10^9/L; BEN [WCC <3x10^9/L or ANC <1.5x10^9/L]; recurrent amber results; or red result probably unrelated to clozapine). Lithium does NOT protect against true clozapine-induced agranulocytosis."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SCREEN ALL PATIENTS FOR BEN & STOP OTHER MARROW-SUPPRESSING DRUGS (Figure 1.6): Strongly recommended to genetically test ALL patients starting clozapine for benign ethnic neutropenia (BEN) regardless of ethnicity (high prevalence in African & Middle Eastern descent; BEN carries NO increased dyscrasia risk). Review and discontinue, if possible, concurrent drugs that suppress bone marrow (other antipsychotics, sodium valproate, carbamazepine, antibacterials, PPIs).",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "",
+      "duration": "Before clozapine initiation or rechallenge",
+      "if_no_response": "If BEN confirmed and WCC is within the appropriate BEN range, start/restart clozapine directly."
+    },
+    {
+      "n": 2,
+      "action": "EXCLUDE HIGH-RISK / TRUE CLOZAPINE AGRANULOCYTOSIS BEFORE ANY RECHALLENGE: NEVER rechallenge (with or without lithium or G-CSF) after confirmed clozapine-attributable agranulocytosis. Very high-risk features suggesting true clozapine dyscrasia: (a) inconsistent with prior WCCs (not repeated low counts); (b) occurred within first 18 weeks; (c) severe (ANC <0.5x10^9/L); or (d) prolonged.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Mandatory haematology & monitoring-service consultation",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "LITHIUM PROTOCOL FOR BORDERLINE / NON-CLOZAPINE NEUTROPENIA (Figure 1.6): Obtain baseline U&Es, TFTs, and FBC. Prescribe lithium 400mg daily and titrate to serum level >0.4mmol/L (most published cases >0.6mmol/L; higher if affective component) — raises neutrophils by ~2x10^9/L on average. Repeat WCC; if in normal range, start/restart clozapine with ongoing clozapine + lithium monitoring (heightened vigilance during first 18 weeks; watch for myoclonus, ataxia, seizures). If WCC continues falling despite lithium, consider stopping clozapine.",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Start 400mg/day -> target >0.4mmol/L (>0.6mmol/L in most case reports)",
+      "duration": "Ongoing dual monitoring (especially first 18 weeks)",
+      "if_no_response": "If lithium is contraindicated/inappropriate (or neurotoxicity is a concern), proceed to Step 4 (haematology/registry consultation for unlicensed US ANC criteria or specialist G-CSF plan)."
+    },
+    {
+      "n": 4,
+      "action": "ALTERNATIVES WHEN LITHIUM IS CONTRAINDICATED OR INSUFFICIENT: Consult haematology and the clozapine registry medical adviser regarding: (1) Off-licence US FDA monitoring criteria (ANC-only monitoring; cessation threshold ANC <1.0x10^9/L vs UK <1.5x10^9/L — avoids unnecessary stops for mild neutropenia 1.0-1.5x10^9/L); OR (2) Specialist G-CSF plan (76% rechallenge success over mean 1.9 years, or 'when-required' G-CSF; requires 2-3x/week FBC & immediate medical/G-CSF access; risks masking impending agranulocytosis, bone pain, neutrophil dysplasia; monitor bone density & spleen size long-term). NEVER use G-CSF to rechallenge true clozapine-related agranulocytosis.",
+      "drug": "Off-licence US monitoring criteria OR Specialist G-CSF",
+      "drug_id": "clozapine",
+      "dose": "Haematologist & registry-directed",
+      "duration": "Specialist unit supervision (2-3x/week FBC if PRN G-CSF)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Specific clinical indications for lithium with clozapine (p.271)",
+      "action": "Indicated in: (1) low initial WCC (<4x10^9/L) or neutrophils (<2.5x10^9/L); (2) leucopenia (WCC <3x10^9/L) or neutropenia (ANC <1.5x10^9/L) thought linked to BEN (African/Middle Eastern descent, no infection susceptibility, normal morphology); (3) recurrent 'amber' results on clozapine; (4) a 'red' result probably unrelated to clozapine."
+    },
+    {
+      "condition": "International variations in monitoring frequency (pp.267-268)",
+      "action": "US FDA (2015): ANC-only, stop at ANC <1.0x10^9/L (vs UK <1.5x10^9/L). Extended 3-monthly monitoring after >1 year without neutropenia showed no difference in severe neutropenia vs monthly monitoring. Netherlands Clozapine Collaboration Group allows competent patients to stop routine monitoring after 6 months (still advises low-frequency e.g. 4x/year testing)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 1.6 Stepwise pathway for using lithium with clozapine (p.270)",
+      "headers": [
+        "Stage",
+        "Action / Decision"
+      ],
+      "rows": [
+        ["1. Assess BEN & co-meds", "Genetic testing / haematologist referral for BEN (if WCC in BEN range -> start/restart clozapine). Discontinue other marrow-suppressing drugs if possible."],
+        ["2. Baseline bloods", "Check U&Es, TFTs, and FBC."],
+        ["3a. If lithium appropriate", "Prescribe lithium 400mg daily; titrate to plasma level >0.4mmol/L (higher if affective component); repeat WCC -> if normal range, start/restart clozapine."],
+        ["3b. If lithium contraindicated/inappropriate", "Refer to haematology / consult clozapine registry -> consider unlicensed US monitoring criteria (ANC <1.0x10^9/L stop) OR specialist G-CSF plan."],
+        ["4. Ongoing safety monitoring", "Monitor BOTH clozapine & lithium. Lithium does NOT protect against agranulocytosis — if WCC keeps falling despite lithium, consider stopping clozapine (peak vigilance first 18 weeks)."]
+      ]
+    },
+    {
+      "title": "Neutropenia vs agranulocytosis key thresholds & risks (pp.267-271)",
+      "headers": [
+        "Category",
+        "Key figures & risk factors"
+      ],
+      "rows": [
+        ["Mild neutropenia (ANC 1.0-1.5x10^9/L)", "~3.8% prevalence on clozapine (similar to healthy controls 0.4-4.5% & other antipsychotics); risks: Afro-Caribbean ancestry, younger age, low baseline WCC. Only 30% of true agranulocytosis passes through a neutropenic phase."],
+        ["Severe neutropenia / agranulocytosis (ANC <0.5x10^9/L)", "Incidence 0.4% (1 in 250); death risk 0.05% (p.267; 0.013% on p.251); peak within first 18 weeks (develops over <=10 days); risks: increasing age, Asian race, European > African ancestry, HLA variants."],
+        ["Stop thresholds (UK vs US)", "UK: ANC <1.5x10^9/L (1500/mm^3); US FDA: ANC <1.0x10^9/L (1000/mm^3)."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "FBC/ANC, U&Es, TFTs, serum lithium, neurological toxicity (myoclonus, ataxia, seizures)",
+      "when": "Baseline before lithium; repeat WCC before clozapine start/restart; ongoing clozapine & lithium monitoring (peak vigilance first 18 weeks; 2-3x/week FBC if PRN G-CSF)",
+      "action_threshold": "Target lithium >0.4mmol/L (>0.6mmol/L in most cases). If WCC continues falling despite lithium -> consider stopping clozapine immediately. Monitor bone density & spleen size if long-term G-CSF used."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Increasing age is a risk factor for clozapine-induced agranulocytosis.",
+    "children": "Younger age is a risk factor for mild neutropenia; paediatric lithium + clozapine case reports exist.",
+    "renal": "Check baseline and ongoing U&Es before and during lithium co-prescription.",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Lithium does NOT protect against true clozapine-induced agranulocytosis — fatal agranulocytosis and G-CSF-resistant agranulocytosis have occurred on clozapine + lithium.",
+    "NEVER rechallenge with clozapine (with lithium OR G-CSF) after a previous episode of true clozapine-attributable agranulocytosis.",
+    "Clozapine + lithium increases neurological adverse effects (myoclonus, ataxia, seizures) — where neurotoxicity is a concern, consider clozapine alone using off-licence US monitoring criteria.",
+    "Administering G-CSF in the face of a declining neutrophil count can MASK impending agranulocytosis with dire consequences — use only with haematologist & registry sign-off.",
+    "Always genetically test ALL patients starting clozapine for BEN regardless of ethnicity to prevent unnecessary clozapine cessation."
+  ],
+  "notes": [
+    "In a case series (n=25) rechallenged on clozapine with lithium after apparent dyscrasia, only 1 developed a subsequent dyscrasia (almost all had lithium >0.6mmol/L).",
+    "Book p.267 quotes agranulocytosis mortality risk as 0.05% (Li et al. 2020), whereas Book p.251 quotes 0.013% (Myles et al. 2018).",
+    "Book pp.271-272 contain References."
+  ],
+  "verify_flags": [
+    "Book p.268 | PDF p.292 prints US and UK neutrophil cessation thresholds as '1000/mm' and 'ANC <1500/mm' (missing superscript cubic unit '/mm^3', equivalent to 1.0x10^9/L and 1.5x10^9/L)."
+  ],
+  "status": "approved"
+}

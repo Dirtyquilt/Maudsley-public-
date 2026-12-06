@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "MaudsleyPrescribing"
+rootProject.name = "PsychRxGuide"
 
 include(":app")

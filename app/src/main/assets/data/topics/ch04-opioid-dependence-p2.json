@@ -1,0 +1,194 @@
+{
+  "id": "ch04-opioid-dependence-p2",
+  "title": "Opioid dependence (Part 2): methadone vs buprenorphine (Table 4.11), methadone titration by setting (Table 4.12), hepatic/renal & QTc/ECG monitoring (Table 4.13)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "opioid-dependence",
+    "qt-prolongation-ecg",
+    "renal-impairment",
+    "hepatic-impairment"
+  ],
+  "drug_tags": [
+    "buprenorphine",
+    "methadone",
+    "naloxone"
+  ],
+  "drug_roles": {
+    "buprenorphine": "Partial mu-agonist (therapeutic dose 12-24mg/day, reached in 2-3d): safer induction (no excess induction mortality, safer >45yo & in cardiorespiratory disease), milder withdrawal, less sedating, lower retention than methadone, risk of precipitated withdrawal (<1%); switch target if methadone causes persistent QTc >=500ms or >=550ms; Espranor placed ON tongue",
+    "methadone": "Full mu-agonist (therapeutic dose 60-100mg/day, gradual titration over weeks; steady state ~5 doses; 1mg/mL solution ONLY, NO tablets): higher retention than buprenorphine & widely used in pregnancy, but higher induction/take-home mortality, CYP3A4 interactions (e.g. cannabis inhibits), 50% dose reduction if GFR <15mL/min, and QTc prolongation risk (Table 4.13)",
+    "naloxone": "Administer per Figure 4.2 for methadone overdose; general hospitals can provide sustained naloxone reversal & respiratory support"
+  },
+  "synonyms": [
+    "Table 4.11",
+    "Table 4.12",
+    "Table 4.13",
+    "methadone titration",
+    "methadone QTc",
+    "Espranor",
+    "directly supervised consumption",
+    "DSC",
+    "CYP3A4 methadone"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Opioid dependence",
+    "book_pages": "503-507",
+    "pdf_pages": "527-531",
+    "tables_figures": [
+      "Table 4.11 Choosing between buprenorphine and methadone (p.503)",
+      "Table 4.12 Methadone titration where extent of prior use is unknown or unconfirmed (p.505)",
+      "Table 4.13 Recommended ECG monitoring for people taking methadone (p.507)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Methadone (1mg/mL oral solution ONLY)",
+      "drug_id": "methadone",
+      "dose": "Unconfirmed use (Table 4.12): General hospital 10-20mg + 5-10mg q6h PRN (max 40mg/24h -> split Day 2); Psych hospital 10-20mg Day 1; Community 10-30mg Day 1. Increase by 10mg q2d (max +30mg over Week 1). Therapeutic target: 60-100mg/day.",
+      "evidence": "Greater retention in treatment than buprenorphine; widely used in pregnancy; higher induction & cardiorespiratory mortality (Table 4.11)"
+    },
+    {
+      "drug": "Sublingual Buprenorphine (or Espranor on tongue)",
+      "drug_id": "buprenorphine",
+      "dose": "Reaches therapeutic range (12-16mg/day) within 2-3 days; maintenance 12-24mg/day (low doses e.g. 2mg act <=12h; 16-32mg act 48-72h allowing thrice-weekly dosing).",
+      "evidence": "Safer induction, no increased mortality with age (>45yo) or cardiorespiratory comorbidity, milder withdrawal, no QTc issue; lower retention (Table 4.11)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CHOOSE BETWEEN METHADONE AND BUPRENORPHINE (Table 4.11, p.503): Methadone (full mu-agonist, target 60-100mg/day) gives GREATER treatment retention, is widely used in pregnancy, and is preferred if diversion risk is high (e.g. prison; though LAI buprenorphine also has low diversion risk), BUT carries higher induction mortality, possible higher mortality >45yo and in cardiovascular/respiratory comorbidity, QT prolongation, and higher death rate when DSC is replaced by take-home. Buprenorphine (partial mu-agonist, target 12-24mg/day) has NO excess induction/age mortality, lower mortality in cardiorespiratory disease, reaches 12-16mg within 2-3 days, milder withdrawal, and less sedation, BUT higher drop-out, sublingual diversion/injection risk, precipitated withdrawal risk (<1%), and should NOT be initiated in pregnancy (fetal withdrawal risk). Both are CYP3A4 substrates (inhibited e.g. by cannabis).",
+      "drug": "Methadone vs Buprenorphine (Table 4.11)",
+      "drug_id": "methadone",
+      "dose": "Methadone 60-100mg/day vs Buprenorphine 12-24mg/day",
+      "duration": "Long-term maintenance or planned detox",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "INITIATE & TITRATE METHADONE SAFELY BY SETTING (pp.504-505, Table 4.12): Prescribe ONLY as 1mg/mL oral solution (NEVER tablets — crush/inject risk). NEVER prescribe/dispense to an intoxicated patient (alcohol, BZDs, opioids). Specify supervision accurately ('directly supervised consumption' vs 'take away 3x/week') and counsel on SAFE STORAGE (fatal paediatric ingestions have occurred). Steady state takes ~5 doses -> substantial accumulation risk during early titration! Titrate per Table 4.12 (general hospital allows 6-hourly top-ups up to 40mg/24h under close monitoring, slowed in head injury/respiratory compromise/hepatic-renal failure/sedatives; psychiatric hospitals use cautious 10-20mg Day 1 without withholding OST, as post-discharge death risk is very high; community starts 10-30mg Day 1). Maximum increase over Week 1 from Day 1 dose is 30mg across all settings.",
+      "drug": "Methadone 1mg/mL oral solution",
+      "drug_id": "methadone",
+      "dose": "Day 1: 10-20mg (hospital) or 10-30mg (community); +10mg every 2 days; max +30mg in Week 1",
+      "duration": "Gradual titration over several weeks to 60-100mg/day",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ADJUST METHADONE IN HEPATIC / RENAL FAILURE & MONITOR QTc (pp.505-507, Table 4.13): Advanced liver disease extends half-life -> adjust dose/interval & widen assessment intervals. Advanced renal failure (GFR <15mL/min or serum creatinine >700 µmol/L [NOTE: book prints 'mmol/L' — see verify flag!]): although biliary excretion compensates, patients are more sensitive to methadone sedation -> consider 50% dose reduction. QT/TdP risk: MHRA recommends baseline & regular ECG (at least annually if asymptomatic) if ANY risk factor: heart disease, liver disease, dose >100mg/day, electrolyte abnormalities, CYP3A4 inhibitors, QT-prolonging co-meds (antipsychotics, antidepressants, erythromycin), plus cocaine, SCRA, eating disorder/malnutrition, or HIV+. Act on QTc per Table 4.13 (>=500ms reduce dose & seek cardiology/addictions advice -> switch to buprenorphine if persistent; >=550ms urgent advice, reduce & re-evaluate within the week, switch to buprenorphine in-patient). If patient refuses ECG, weigh risk of stopping methadone vs continuing without QT data.",
+      "drug": "ECG / QTc monitoring & Methadone dose adjustment",
+      "drug_id": "methadone",
+      "dose": "Consider 50% reduction if GFR <15mL/min; ECG baseline & annually if risk factors (esp. >100mg/day)",
+      "duration": "Ongoing; regular ECGs until QTc normalises",
+      "if_no_response": "Switch to buprenorphine if QTc remains >=500ms despite dose reduction, or as in-patient if QTc >=550ms."
+    },
+    {
+      "n": 4,
+      "action": "UNDERSTAND BUPRENORPHINE FORMULATIONS & BLOCKADE (p.507): Sublingual buprenorphine takes ~5-10 minutes to disintegrate and absorb; prevents withdrawal/craving and 'blocks' additional opioids via high mu-affinity. Duration is dose-dependent: low doses (e.g. 2mg) act up to 12h; high doses (16-32mg) act 48-72h (allowing thrice-weekly dosing). Espranor (increasingly used in UK community services) is placed ON the tongue (not under it) and has different bioavailability (see Part 3 Table 4.14).",
+      "drug": "Buprenorphine (Sublingual or Espranor)",
+      "drug_id": "buprenorphine",
+      "dose": "Sublingual under tongue (5-10 min) OR Espranor ON tongue (not bioequivalent mg-for-mg — see Table 4.14)",
+      "duration": "Daily or thrice-weekly dosing (high doses 16-32mg)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on methadone has QTc >=500ms (prolonged) or >=550ms (very prolonged)",
+      "action": "QTc >=500ms: repeat ECG, check electrolytes, modify risk factors (cocaine/SCRA/psychotropics), seek cardiology & addictions advice, reduce methadone dose, and switch to buprenorphine if QTc stays prolonged. QTc >=550ms: URGENT cardiology & addictions advice, reduce methadone and re-evaluate within the week, switch to buprenorphine in an in-patient setting."
+    },
+    {
+      "condition": "Severe renal impairment (GFR <15mL/min or Cr >700 µmol/L) on methadone",
+      "action": "Consider a 50% reduction in methadone dose due to increased sensitivity to methadone-induced sedation."
+    },
+    {
+      "condition": "Patient intoxicated with alcohol, benzodiazepines or other CNS depressants",
+      "action": "Do NOT administer methadone — simultaneous respiratory depressants greatly heighten fatal overdose risk."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.11: Choosing Between Methadone and Sublingual Buprenorphine (p.503)",
+      "headers": [
+        "Domain",
+        "Methadone (full mu-agonist; 60-100mg/day)",
+        "Sublingual Buprenorphine (partial mu-agonist; 12-24mg/day)"
+      ],
+      "rows": [
+        ["Safety", "Reduces mortality vs out-of-treatment, BUT higher mortality during induction, possibly >45yo, in CV/respiratory comorbidity, and when switching DSC -> take-home", "No excess induction or age mortality; lower mortality than methadone in CV/respiratory disease; no excess death spike with take-home dosing"],
+        ["Withdrawal syndrome", "More marked and prolonged", "Milder withdrawal syndrome"],
+        ["Titration", "Higher titration mortality -> gradual over weeks to 60-100mg/day", "Reaches therapeutic dose (12-16mg/day) in 2-3 days; precipitated withdrawal risk (<1%, mitigable)"],
+        ["Retention", "Greater retention in treatment", "Higher drop-out (both high- and low-dose)"],
+        ["Adverse effects", "Risk of QT prolongation", "Less sedating (sometimes disliked by patients)"],
+        ["CYP3A4 interactions", "Largely CYP3A4-metabolised (inhibited e.g. by cannabis; affected by inducers)", "As for methadone (CYP3A4)"],
+        ["Pregnancy", "Widely used in pregnancy", "Less severe neonatal withdrawal & lower congenital abnormality incidence, BUT do NOT initiate in pregnancy (even switching from methadone — fetal withdrawal risk)"],
+        ["Diversion", "Preferred when high diversion risk (e.g. prison); LAI buprenorphine also low diversion risk", "Sublingual tablets more easily diverted & injected"]
+      ]
+    },
+    {
+      "title": "Table 4.12: Methadone Titration Where Prior Use Is Unknown or Unconfirmed (p.505)",
+      "headers": [
+        "Setting",
+        "Procedure"
+      ],
+      "rows": [
+        ["General hospital", "Initial 10-20mg + further 5-10mg q6h if withdrawal persists (per COWS/OOWS), max 40mg in first 24h. Second 24h: give Day 1 total as split dose. Increase by 10mg every 2 days monitoring withdrawal/sedation/respiration. Max increase from Day 1 over 1 week = 30mg. Consider split dosing."],
+        ["Psychiatric hospital", "Initial 10-20mg on Day 1. Increase by 10mg every 2 days monitoring withdrawal/sedation/respiration. Max increase from Day 1 over 1 week = 30mg. Consider split dosing."],
+        ["Community drug service", "Initial 10-30mg on Day 1. Increase by 10mg every couple of days monitoring withdrawal/sedation/respiration. Max increase from Day 1 over 1 week = 30mg."]
+      ]
+    },
+    {
+      "title": "Table 4.13: Recommended ECG / QTc Monitoring Actions on Methadone (p.507)",
+      "headers": [
+        "Category",
+        "QTc threshold",
+        "Recommended action"
+      ],
+      "rows": [
+        ["Borderline prolonged", "Females >=470ms | Males >=440ms", "Repeat ECG; check electrolytes; modify QT risk factors (cocaine, SCRA, methadone dose, psychotropics); regular ECG until normal"],
+        ["Prolonged", ">=500ms", "Repeat ECG; electrolytes; modify QT risk factors; seek cardiology & addictions advice; reduce methadone dose; if still prolonged, switch to buprenorphine; regular ECGs until normal"],
+        ["Very prolonged", ">=550ms", "URGENT cardiology & addictions advice; repeat ECG; electrolytes; modify QT risk factors; reduce methadone & re-evaluate within the week; switch to buprenorphine in IN-PATIENT setting"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Withdrawal (COWS/OOWS), sedation & respiratory depression",
+      "when": "Throughout methadone titration (steady state reached only after ~5 doses)",
+      "action_threshold": "Never exceed +30mg increase above Day 1 dose in Week 1; hold dose if intoxicated or sedated."
+    },
+    {
+      "test": "ECG (QTc) & electrolytes",
+      "when": "Baseline and at least annually (in patients with MHRA risk factors: heart/liver disease, >100mg/day, electrolyte abnormalities, CYP3A4 inhibitors, QT drugs, cocaine, SCRA, malnutrition, HIV)",
+      "action_threshold": "Act per Table 4.13: >=470ms (F) / >=440ms (M) repeat & modify risk factors; >=500ms reduce dose / consider buprenorphine; >=550ms urgent cardiology/addictions & in-patient switch to buprenorphine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Methadone is widely used in pregnancy. Buprenorphine has milder neonatal withdrawal & fewer congenital anomalies, but MUST NOT be initiated in pregnancy (even switching from methadone) due to risk of inducing fetal withdrawal.",
+    "breastfeeding": "",
+    "elderly": "Possible increased methadone-related mortality in those >45 years; buprenorphine shows no increased mortality with age.",
+    "children": "CRITICAL SAFE STORAGE WARNING: Fatal deaths have occurred when children accidentally ingested take-home methadone — always counsel and safeguard households with children.",
+    "renal": "Although ~20% is renally eliminated (biliary excretion compensates), advanced renal failure increases sensitivity to methadone sedation: consider 50% dose reduction if GFR <15mL/min or creatinine >700 µmol/L (book erroneously prints mmol/L).",
+    "hepatic": "Advanced liver disease impairs methadone metabolism & prolongs half-life: adjust dose/interval and extend intervals between early titration assessments; liver disease also mandates methadone ECG monitoring.",
+    "cardiac": "Increased methadone death risk in cardiovascular/respiratory disease (buprenorphine safer); methadone prolongs QTc / causes TdP (Table 4.13).",
+    "substance_use": "Cocaine, SCRA, cannabis (CYP3A4 inhibitor) & concurrent CNS depressants (alcohol, BZDs) heighten methadone toxicity/QTc risk."
+  },
+  "warnings": [
+    "CRITICAL SOURCE UNIT ERROR (p.505): Book prints 'creatinine >700 mmol/L' for 50% methadone reduction — this is a 1,000-fold unit error; clinical threshold is >700 µmol/L (alongside GFR <15mL/min).",
+    "Prescribe methadone ONLY as 1mg/mL oral solution — NEVER tablets (crush/injection risk) and NEVER dispense to an intoxicated patient.",
+    "Methadone accumulates substantially (steady state ~5 doses) — high mortality during titration; cap Week 1 increase at +30mg from Day 1.",
+    "Safe storage of take-home methadone is VITAL — fatal poisonings occur when children ingest methadone.",
+    "Hospital discharge carries a 4-fold (and self-discharge almost 8-fold) increased risk of drug-related death — do NOT inappropriately withhold OST in psychiatric hospitals."
+  ],
+  "notes": [
+    "Allergy to methadone, buprenorphine, or formulation excipients can occur rarely (p.504).",
+    "Both methadone and buprenorphine are metabolised largely by CYP3A4 — check all co-prescribed drugs (and cannabis) for CYP3A4 inhibition/induction."
+  ],
+  "verify_flags": [
+    "CRITICAL UNIT ERROR (Book p.505 | PDF p.529, Severe hepatic/renal dysfunction, final sentence): prints 'glomerular filtration rate (GFR) <15mL/min or creatinine >700 mmol/L' — serum creatinine is measured in µmol/L (micromol/L), NOT mmol/L (1,000-fold unit error; intended >700 µmol/L)."
+  ],
+  "status": "approved"
+}

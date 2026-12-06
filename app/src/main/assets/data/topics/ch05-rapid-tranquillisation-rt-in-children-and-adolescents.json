@@ -1,0 +1,203 @@
+{
+  "id": "ch05-rapid-tranquillisation-rt-in-children-and-adolescents",
+  "title": "Rapid tranquillisation (RT) in children and adolescents: de-escalation, oral first, IM lorazepam (NICE NG10 only drug), parenteral alternatives (Table 5.11) & paediatric EPS/disinhibition risks",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-insomnia-rt-doses",
+    "acutely-disturbed-behaviour"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "diazepam",
+    "flumazenil",
+    "haloperidol",
+    "lorazepam",
+    "loxapine",
+    "midazolam",
+    "olanzapine",
+    "promethazine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 5.11 IM option: 9.75mg IM (onset 15-30 min) — adult evidence only; NO clinical trial data in children & adolescents",
+    "diazepam": "Table 5.11 IV ONLY (NEVER give IM): 0.1mg/kg/dose by slow IV injection (max 40mg/day <12y; max 60mg/day >12y; onset 1-3 min); long t1/2 uncorrelated with sedation, accumulation & disinhibition risk",
+    "flumazenil": "Table 5.11 reversal agent for all benzodiazepines (lorazepam, midazolam, diazepam) in respiratory depression/over-sedation",
+    "haloperidol": "Table 5.11 IM option (use with EXTREME caution, esp. neuroleptic-naive): 0.025-0.075mg/kg/dose (max 2.5mg) IM; >12y can receive adult dose 2.5-5mg (onset 20-30 min); ECG ESSENTIAL; MUST have parenteral anticholinergic immediately available (high severe/laryngeal dystonia risk); adult data suggest co-administering promethazine reduces EPS",
+    "lorazepam": "ONLY drug recommended by UK NICE NG10 for paediatric RT (median effective dose 1mg; rare desaturation); Table 5.11 IM: <12y 0.5-1mg, >12y 0.5-2mg (onset 20-40 min; slower than midazolam; disinhibition risk; flumazenil reverses)",
+    "loxapine": "Inhaled loxapine not widely investigated in paediatric RT and limited availability",
+    "midazolam": "Table 5.11 IM/IV/buccal (onset 10-20 min IM, 1-3 min IV, 15-30 min buccal): 0.1-0.15mg/kg IM; buccal 300-500mcg/kg (or 6-10y 7.5mg; >10y 10mg; unlicensed for mental health); IV last resort ONLY with resuscitation facilities; faster/shorter than lorazepam/haloperidol; disinhibition risk",
+    "olanzapine": "Most frequently used SGA in paediatric RT reviews (safety/efficacy evidence); Table 5.11 IM: 2.5-10mg (onset 15-30 min) — SEPARATE from benzodiazepines by AT LEAST 1 HOUR (respiratory depression risk, esp. with alcohol)",
+    "promethazine": "Table 5.11 IM sedative: <12y 5-25mg (max 50mg/d); >12y 25-50mg (max 100mg/d); slow onset (up to 60 min); useful when cause of disturbance is unknown & antipsychotic avoided, or co-administered with haloperidol to reduce EPS",
+    "ziprasidone": "Table 5.11 IM option: 10-20mg IM (onset 15-30 min) — apparently effective, but QT prolongation concern makes ECG ESSENTIAL"
+  },
+  "synonyms": [
+    "Table 5.11",
+    "paediatric rapid tranquillisation",
+    "child RT",
+    "NICE NG10",
+    "buccal midazolam",
+    "acute dystonia"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Rapid tranquillisation (RT) in children and adolescents",
+    "book_pages": "623-625",
+    "pdf_pages": "647-649",
+    "tables_figures": [
+      "Table 5.11 Recommended drugs for rapid tranquillisation if the oral route is refused or has proven ineffective (pp.623-624)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Oral medication first -> IM Lorazepam (ONLY NICE NG10-recommended parenteral RT drug in youth)",
+      "drug_id": "lorazepam",
+      "dose": "<12 years: 0.5-1mg IM; >12 years: 0.5-2mg IM (median effective dose 1mg; onset 20-40 min)",
+      "evidence": "UK NICE NG10 recommends ONLY IM lorazepam (rare respiratory desaturation); reviews also support SGAs, most frequently IM olanzapine 2.5-10mg (separate >=1h from BZDs)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DE-ESCALATION, NEURODIVERSITY CHECK & ORAL MEDICATION FIRST (pp.623-624): Skilled de-escalation, comprehensive assessment, appropriate placement and legal clarity on restrictive practices are essential. Beware disproportionate RT use in neurodiverse/autistic youth where non-pharmacological strategies are safer and more predictable. ALWAYS offer oral medication first (and repeat if willing) before parenteral RT. Non-parenteral alternatives (buccal midazolam, inhaled loxapine) are poorly studied in paediatric RT.",
+      "drug": "De-escalation + Oral medication first",
+      "drug_id": "",
+      "dose": "Offer and repeat oral medication before resorting to parenteral RT",
+      "duration": "Immediate first step",
+      "if_no_response": "Proceed to parenteral RT (Step 2) if oral route refused or ineffective."
+    },
+    {
+      "n": 2,
+      "action": "1ST-LINE PARENTERAL RT — IM LORAZEPAM (NICE NG10) OR IM OLANZAPINE / PROMETHAZINE (pp.623-624, Table 5.11): UK NICE NG10 recommends ONLY IM LORAZEPAM (<12y: 0.5-1mg; >12y: 0.5-2mg; onset 20-40min; median effective dose 1mg; rarely causes oxygen desaturation; flumazenil reverses). Beware paradoxical disinhibition with ALL benzodiazepines in youth. Reviews support SGAs — most frequently IM OLANZAPINE 2.5-10mg (onset 15-30min; MUST separate from any benzodiazepine by >=1 hour due to respiratory depression risk, especially if alcohol consumed). IM PROMETHAZINE (<12y: 5-25mg, max 50mg/d; >12y: 25-50mg, max 100mg/d; slow onset up to 60min) is useful when the cause is unknown and antipsychotics are avoided. Adjust cautiously across wide paediatric body masses; older non-drug-naive adolescents failing low doses may require adult doses.",
+      "drug": "Lorazepam IM (NICE NG10) / Olanzapine IM / Promethazine IM",
+      "drug_id": "lorazepam",
+      "dose": "Lorazepam IM: <12y 0.5-1mg, >12y 0.5-2mg; Olanzapine IM: 2.5-10mg (>=1h from BZD); Promethazine IM: <12y 5-25mg, >12y 25-50mg",
+      "duration": "Single emergency dose; monitor post-RT per adult Chapter 1 protocol",
+      "if_no_response": "Reassess carefully; consider specialist alternatives in Table 5.11 (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "HIGH-CAUTION / SPECIALIST ALTERNATIVES — HALOPERIDOL, MIDAZOLAM, DIAZEPAM IV, ZIPRASIDONE, ARIPIPRAZOLE (pp.623-624, Table 5.11): Exercise EXTREME caution with high-potency FGAs (HALOPERIDOL IM 0.025-0.075mg/kg max 2.5mg; >12y adult 2.5-5mg) especially in neuroleptic-naive youth -> HIGH risk of severe acute dystonia / laryngeal spasm (MUST have parenteral anticholinergic immediately on hand; ECG ESSENTIAL; adult data support adding promethazine to cut EPS). MIDAZOLAM (0.1-0.15mg/kg IM; buccal 300-500mcg/kg or 6-10y 7.5mg, >10y 10mg [unlicensed]; IV last resort ONLY with resuscitation facilities). DIAZEPAM IV ONLY (NEVER IM): 0.1mg/kg slow IV (max 40mg/d <12y, 60mg/d >12y; accumulation risk). ZIPRASIDONE IM 10-20mg (ECG ESSENTIAL — QT risk). ARIPIPRAZOLE IM 9.75mg (adult data only — NO paediatric trials).",
+      "drug": "Haloperidol IM / Midazolam / Diazepam IV / Ziprasidone IM / Aripiprazole IM",
+      "drug_id": "haloperidol",
+      "dose": "See Table 5.11 exact age/weight caps; ECG essential for haloperidol & ziprasidone",
+      "duration": "Emergency use only with full post-RT physical monitoring",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient received IM olanzapine and remains agitated (or received benzodiazepine already)",
+      "action": "NEVER co-administer IM olanzapine and benzodiazepines within 1 hour of each other (respiratory depression risk, especially if alcohol consumed)."
+    },
+    {
+      "condition": "Haloperidol IM or Ziprasidone IM considered",
+      "action": "Baseline ECG is ESSENTIAL; for haloperidol, ensure parenteral anticholinergic is immediately at hand for laryngeal spasm/severe dystonia (and consider promethazine co-administration)."
+    },
+    {
+      "condition": "Benzodiazepine-induced respiratory depression or severe over-sedation",
+      "action": "Administer flumazenil (reversal agent for lorazepam, midazolam, diazepam) with full airway/resuscitation support."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.11: Recommended Parenteral Drugs for Paediatric Rapid Tranquillisation (pp.623-624)",
+      "headers": [
+        "Medication",
+        "Dose",
+        "Onset",
+        "Critical Safety & Clinical Comments"
+      ],
+      "rows": [
+        [
+          "Lorazepam* IM",
+          "<12y: 0.5-1mg; >12y: 0.5-2mg",
+          "20-40 min",
+          "ONLY drug recommended by UK NICE NG10 (median 1mg; rare desaturation). Slower than midazolam. Flumazenil reverses. *Disinhibition risk."
+        ],
+        [
+          "Olanzapine IM",
+          "2.5-10mg",
+          "15-30 min",
+          "Most frequently used SGA in youth RT. Separate from benzodiazepines by AT LEAST 1 HOUR (respiratory depression risk, esp. with alcohol)."
+        ],
+        [
+          "Promethazine IM",
+          "<12y: 5-25mg (max 50mg/d); >12y: 25-50mg (max 100mg/d)",
+          "Up to 60 min",
+          "Effective sedative (slow onset). Useful when cause unknown & antipsychotic avoided, or with haloperidol to reduce EPS."
+        ],
+        [
+          "Haloperidol IM",
+          "0.025-0.075mg/kg/dose (max 2.5mg) IM; >12y: adult 2.5-5mg",
+          "20-30 min",
+          "ECG ESSENTIAL. MUST have parenteral anticholinergic present (laryngeal spasm / severe dystonia risk in youth, esp. neuroleptic-naive). Co-administering promethazine may reduce EPS."
+        ],
+        [
+          "Midazolam* IM, IV or buccal",
+          "0.1-0.15mg/kg IM; buccal 300-500mcg/kg (6-10y = 7.5mg; >10y = 10mg)",
+          "10-20 min IM; 1-3 min IV; 15-30 min buccal",
+          "Quicker/shorter than lorazepam/haloperidol. IV last resort ONLY with resuscitation facilities. Buccal unlicensed in mental health. *Disinhibition risk."
+        ],
+        [
+          "Diazepam* IV (NEVER IM)",
+          "0.1mg/kg/dose slow IV; max 40mg/d (<12y) & 60mg/d (>12y)",
+          "1-3 min",
+          "NEVER give IM. Long t1/2 uncorrelated with sedation; accumulation risk. *Disinhibition risk."
+        ],
+        [
+          "Ziprasidone IM",
+          "10-20mg IM",
+          "15-30 min",
+          "ECG ESSENTIAL — QT prolongation concern in this group."
+        ],
+        [
+          "Aripiprazole IM",
+          "9.75mg IM",
+          "15-30 min",
+          "Adult effectiveness evidence ONLY — NO clinical trial data in children & adolescents."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Post-RT physical observations (vital signs, SpO2, sedation level, EPS/dystonia)",
+      "when": "Immediately post-administration and at standard adult RT intervals (Chapter 1, pp.135-147 — note source misprints 'Chapter 3')",
+      "action_threshold": "Have flumazenil ready for benzodiazepine respiratory depression and parenteral anticholinergic ready for acute dystonia/laryngeal spasm."
+    },
+    {
+      "test": "Baseline ECG",
+      "when": "ESSENTIAL before haloperidol IM or ziprasidone IM",
+      "action_threshold": "Do not administer haloperidol or ziprasidone if QTc prolonged or ECG unavailable."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Wide body mass variation (<10y to 18y) demands cautious dosing in younger children; youth are markedly more vulnerable to acute dystonia/EPS (haloperidol) and paradoxical disinhibition (benzodiazepines). Beware disproportionate RT in neurodiverse youth.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "ECG is ESSENTIAL before haloperidol IM or ziprasidone IM.",
+    "substance_use": "Increased respiratory depression risk when IM olanzapine and benzodiazepines are combined, particularly if alcohol has been consumed."
+  },
+  "warnings": [
+    "Separate IM olanzapine and benzodiazepines by AT LEAST 1 HOUR (respiratory depression risk, especially with alcohol).",
+    "NEVER give diazepam by IM injection; IV midazolam is last resort ONLY where full resuscitation facilities exist.",
+    "Haloperidol IM & ziprasidone IM require an ECG; parenteral anticholinergics MUST be immediately available when giving haloperidol IM due to high youth risk of laryngeal spasm/severe dystonia.",
+    "Young people are particularly vulnerable to paradoxical disinhibition with all benzodiazepines (*)."
+  ],
+  "notes": [
+    "References 1-20 appear on Book p.625 (PDF p.649)."
+  ],
+  "verify_flags": [
+    "Wrong chapter cross-reference (Book p.624 | PDF p.648): Final sentence states 'Monitoring after RT is the same as in adults (see Chapter 3)' — WRONG: adult rapid tranquillisation & post-RT monitoring are in Chapter 1 (pp.135-147), NOT Chapter 3 (Depression and anxiety disorders).",
+    "Table footnote symbol typo (Book p.623 | PDF p.647, Table 5.11): Prints 'Lorazepam^ IM' with a caret instead of the asterisk '*' used for Midazolam* and Diazepam* to link to the benzodiazepine disinhibition footnote.",
+    "Source wording slip (Book p.623 | PDF p.647): Prints 'acute extrapyramidal effects of psychotropic and physical medication' (meaning physical-health / non-psychotropic medication).",
+    "Omitted IV dose (Book p.624 | PDF p.648, Table 5.11 Midazolam): Lists IV onset (1-3 min) and IV warning but omits an explicit IV mg/kg dose in the Dose column."
+  ],
+  "status": "approved"
+}

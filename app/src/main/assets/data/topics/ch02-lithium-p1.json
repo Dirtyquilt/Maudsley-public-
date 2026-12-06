@@ -1,0 +1,194 @@
+{
+  "id": "ch02-lithium-p1",
+  "title": "Lithium (Part 1 of 2): indications, plasma levels, formulations, adverse effects & toxicity",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "first_line",
+  "condition_tags": [
+    "acute-mania-hypomania",
+    "bipolar-depression",
+    "bipolar-prophylaxis-monitoring",
+    "major-depressive-disorder",
+    "treatment-resistant-depression"
+  ],
+  "drug_tags": [
+    "lithium",
+    "valproate",
+    "quetiapine",
+    "ketamine",
+    "clozapine",
+    "propranolol"
+  ],
+  "drug_roles": {
+    "lithium": "gold-standard mood stabiliser for bipolar prophylaxis, acute mania (0.8-1.0mmol/L), unipolar depression augmentation (0.6-1.0mmol/L) & prophylaxis, and suicide reduction (80% reduction in attempted/completed suicide in bipolar disorder)",
+    "valproate": "add-on option (respecting reproductive-potential restrictions) if acute mania breaks through despite optimal plasma lithium level",
+    "quetiapine": "co-first-choice augmentation option alongside lithium in unipolar depression",
+    "ketamine": "alternative evidence-based augmentation option alongside lithium, quetiapine, and D2 partial agonists in unipolar depression",
+    "clozapine": "lithium can be used to raise white cell count in clozapine-treated patients",
+    "propranolol": "useful symptomatic treatment for lithium-induced fine tremor"
+  },
+  "synonyms": [
+    "Priadel",
+    "Camcolit",
+    "lithium carbonate",
+    "lithium citrate",
+    "Li-Liquid",
+    "lithium toxicity",
+    "nephrogenic diabetes insipidus",
+    "hyperparathyroidism",
+    "SILENT"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Lithium",
+    "book_pages": "279-283",
+    "pdf_pages": "303-307",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lithium (single bedtime prolonged-release carbonate)",
+      "drug_id": "lithium",
+      "start_dose": "400mg at night (200mg in elderly; see Part 2 / Table 2.1)",
+      "usual_dose": "Titrate to target 12-hour plasma level: 0.6-0.8mmol/L routine bipolar prophylaxis; 0.8-1.0mmol/L acute mania; 0.6-1.0mmol/L unipolar depression augmentation",
+      "max_dose": "Governed by 12-hour trough plasma level (avoid >1.0mmol/L routinely; toxicity reliably occurs >1.5mmol/L)",
+      "route": "PO",
+      "frequency": "Once daily at night (prolonged-release carbonate); liquids MUST be given 12-hourly",
+      "notes": "No clinically significant pharmacokinetic difference between UK Priadel and Camcolit. Always specify lithium citrate liquid strength clearly (5.4mmol/5mL = 200mg carbonate vs 10.8mmol/5mL = 400mg carbonate). Do NOT start unless clear intent to continue for years with likely adherence."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CONFIRM INDICATION & LONG-TERM COMMITMENT: Do NOT initiate lithium unless there is clear intent to continue for several years and reasonable likelihood of adherence — intermittent use worsens the natural course of bipolar disorder. Key indications: (1) Bipolar maintenance (gold standard, comparable to LAI antipsychotics); (2) Acute mania (best in non-psychotic, non-rapid-cycling mania; add/use an evidence-based antipsychotic if rapid onset required); (3) Unipolar depression augmentation (first-choice with quetiapine); (4) Unipolar depression prophylaxis (2 episodes in 5 years, 1 severe episode with high suicide risk, or indefinite especially if bipolar background suspected; RR 0.34 vs antidepressants for preventing hospitalisation); (5) Suicide risk reduction (80% reduction in attempted & completed suicide in bipolar disorder; protective in unipolar depression); (6) Other: aggression/self-mutilation, steroid-induced psychosis prevention/treatment, raising WCC on clozapine.",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Confirm pre-treatment labs & contraception first",
+      "duration": "Long-term / multi-year commitment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PRE-TREATMENT WORK-UP & FORMULATION CHOICE: Minimum baseline tests: eGFR, U&Es, TFTs (plus serum calcium helpful, ECG if CVD or risk factors, baseline weight desirable); confirm reliable contraception (putative human teratogen). Choose a single bedtime prolonged-release lithium carbonate preparation (less polyuria/polydipsia than twice-daily dosing; Priadel and Camcolit have no clinically significant PK difference). If prescribing lithium citrate liquid, ALWAYS state exact strength (5.4mmol/5mL = 200mg carbonate OR 10.8mmol/5mL = 400mg carbonate) and dose 12-hourly.",
+      "drug": "Lithium carbonate (prolonged-release) or Lithium citrate (12-hourly)",
+      "drug_id": "lithium",
+      "dose": "400mg lithium carbonate = 10.8mmol Li+",
+      "duration": "Baseline",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "TARGET PLASMA LEVEL & SAMPLING: Draw blood 10-14 hours (ideally 12 hours) post-dose. Minimum effective prophylactic level is ~0.4mmol/L. Routine bipolar maintenance: aim for highest tolerable level in 0.6-0.8mmol/L (reduce to 0.4-0.6mmol/L if good response but poor tolerance; increase to 0.8-1.0mmol/L if insufficient response with good tolerance — note levels >0.75mmol/L add protection against mania only and >0.8mmol/L carry higher renal risk). Acute mania: target 0.8-1.0mmol/L. Unipolar depression augmentation: 0.6-1.0mmol/L. Avoid abrupt level shifts in either direction (worsens relapse risk).",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Adjust dose to 12-hour post-dose target level",
+      "duration": "Ongoing maintenance",
+      "if_no_response": "If acute mania breaks through on established lithium: take urgent plasma level to check adherence/dose; if optimal level yet inadequate control, add a dopamine antagonist, dopamine partial agonist, or valproate (respecting reproductive-potential rules)."
+    },
+    {
+      "n": 4,
+      "action": "MONITOR & MANAGE ADVERSE EFFECTS: Check plasma lithium, eGFR, U&Es, and TFTs every 6 months (more frequently in elderly, CKD, or with interacting drugs) plus weight/BMI and long-term serum calcium. Manage fine tremor with propranolol; manage hypothyroidism (up to 20% of middle-aged women; consider baseline thyroid autoantibodies & more frequent TFTs in Year 1) with levothyroxine. Monitor for nephrogenic diabetes insipidus (reversible short/medium-term; may become irreversible after >15 years), CKD progression, and hyperparathyroidism/hypercalcaemia (~4%).",
+      "drug": "Propranolol (for fine tremor)",
+      "drug_id": "propranolol",
+      "dose": "Symptomatic tremor control",
+      "duration": "Every 6 months routine monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "RECOGNISE & MANAGE TOXICITY + SAFE DISCONTINUATION: Educate patients at initiation and repeatedly on toxicity precipitants (dehydration, low-salt diets, interacting drugs, Addison's disease) and warning signs. >1.5mmol/L reliably causes GI (anorexia, nausea, diarrhoea) and CNS (weakness, drowsiness, confusion, ataxia, coarse tremor, twitching) toxicity. >2.0mmol/L risks disorientation, seizures, coma, death (hospital osmotic or forced alkaline diuresis). >3.0mmol/L often requires peritoneal or haemodialysis. Neurotoxicity can occur even at normal plasma levels (including irreversible SILENT syndrome). When stopping, NEVER stop abruptly (triggers early manic relapse even after 5 years symptom-free): taper over at least 1 month (preferably 3 months) avoiding plasma drops >0.2mmol/L at a time.",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Slow taper >=1 month (preferably 3 months); max drop <=0.2mmol/L per step",
+      "duration": "Discontinuation phase",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Acute mania occurring while already on long-term lithium (BAP 2016)",
+      "action": "Check urgent plasma lithium level to assess adherence and adjust dose if sub-therapeutic. If plasma level is optimal with inadequate manic control, add a dopamine antagonist, dopamine partial agonist, or valproate (respecting reproductive-potential restrictions)."
+    },
+    {
+      "condition": "Bipolar depression",
+      "action": "Evidence for lithium in acute bipolar depression is unconvincing; its main antidepressant role in bipolar disorder is prevention of depressive relapse during maintenance."
+    },
+    {
+      "condition": "Lithium toxicity by plasma level",
+      "action": ">1.5mmol/L: reliable GI/CNS toxicity (withhold lithium, urgent medical review). >2.0mmol/L: disorientation, seizures, coma, death — hospital osmotic or forced alkaline diuresis. >3.0mmol/L: peritoneal dialysis or haemodialysis often required. Note: reversible or irreversible neurotoxicity can occur even at therapeutic plasma levels."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Lithium target plasma levels (10-14h, ideally 12h post-dose) & salt equivalents (pp.280-282)",
+      "headers": [
+        "Clinical scenario / formulation",
+        "Target or equivalence",
+        "Key prescribing note"
+      ],
+      "rows": [
+        ["Routine bipolar maintenance", "0.6-0.8mmol/L", "Aim for highest tolerable level in range; min effective ~0.4mmol/L"],
+        ["Good response / poor tolerance (maintenance)", "0.4-0.6mmol/L", "Option to reduce cautiously; avoid sharp drops"],
+        ["Insufficient response / good tolerance (maintenance)", "0.8-1.0mmol/L", "Levels >0.75mmol/L add mania protection only; >0.8mmol/L higher renal risk"],
+        ["Acute mania", "0.8-1.0mmol/L", "Add/use antipsychotic if rapid onset needed; best in non-psychotic, non-rapid-cycling mania"],
+        ["Unipolar depression augmentation", "0.6-1.0mmol/L", "First-choice alongside quetiapine (plus D2 partial agonists, ketamine)"],
+        ["Lithium carbonate 400mg tablet", "10.8mmol elemental lithium", "Single bedtime prolonged-release dose preferred (Priadel & Camcolit PK equivalent)"],
+        ["Lithium citrate liquid (low strength)", "5.4mmol/5mL (= 200mg carbonate)", "MUST state strength explicitly; administer 12-hourly"],
+        ["Lithium citrate liquid (high strength)", "10.8mmol/5mL (= 400mg carbonate)", "MUST state strength explicitly; administer 12-hourly (prescribing errors cause toxicity/relapse)"]
+      ]
+    },
+    {
+      "title": "Lithium toxicity thresholds & clinical features (pp.282-283)",
+      "headers": [
+        "Plasma lithium level",
+        "Clinical presentation",
+        "Emergency management"
+      ],
+      "rows": [
+        ["Normal / therapeutic level", "Rare reversible or irreversible neurotoxicity (SILENT)", "Maintain clinical vigilance even with normal [Li]"],
+        [">1.5mmol/L", "GI: anorexia, nausea, diarrhoea. CNS: muscle weakness, drowsiness, confusion, ataxia, coarse tremor, twitching", "Stop lithium immediately; urgent medical assessment & hydration"],
+        [">2.0mmol/L", "Disorientation, seizures, coma, death", "Hospital admission; osmotic or forced alkaline diuresis"],
+        [">3.0mmol/L", "Life-threatening severe toxicity", "Peritoneal dialysis or haemodialysis frequently required"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Baseline work-up: eGFR, U&Es, TFTs (plus calcium, ECG if CVD/risk factors, weight)",
+      "when": "Pre-treatment before initiating lithium",
+      "action_threshold": "Verify renal/thyroid/parathyroid baseline and reliable contraception before first dose."
+    },
+    {
+      "test": "Plasma lithium (10-14h, ideally 12h post-dose), eGFR, U&Es, TFTs, weight/BMI & long-term serum calcium",
+      "when": "Every 6 months routinely (more frequently in Year 1 for TFTs if autoantibodies/high risk, elderly, CKD, or interacting drugs)",
+      "action_threshold": "Maintain target range; monitor eGFR trend (levels >0.8mmol/L increase renal risk), hypothyroidism (treat with thyroxine), and hypercalcaemia (~4% from hyperparathyroidism — renal stones, osteoporosis, dyspepsia, hypertension, renal impairment)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Putative human teratogen — ensure reliable contraception in people of childbearing potential before initiating (see Chapter 7).",
+    "breastfeeding": "",
+    "elderly": "Start at 200mg at night (see Part 2 / Table 2.1) and monitor plasma lithium, eGFR, U&Es, and TFTs more frequently than 6-monthly.",
+    "children": "Children and adolescents may require higher plasma lithium concentrations to achieve adequate CNS levels.",
+    "renal": "Monitor eGFR and U&Es at least 6-monthly (more often in CKD). Nephrogenic DI may become irreversible after >15 years; levels >0.8mmol/L, hypertension, and bipolar diagnosis itself increase CKD risk.",
+    "hepatic": "",
+    "cardiac": "Obtain baseline ECG if cardiovascular disease or cardiac risk factors are present.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER start lithium unless there is clear intent to continue for years and likely adherence — intermittent use worsens the natural course of bipolar illness.",
+    "NEVER stop lithium abruptly — even after 5 years symptom-free, abrupt cessation triggers early manic relapse; taper over >=1 month (preferably 3 months) with drops <=0.2mmol/L.",
+    "Lithium citrate liquids come in TWO strengths (5.4mmol/5mL and 10.8mmol/5mL) — ALWAYS specify strength explicitly and prescribe 12-hourly to prevent toxic or sub-therapeutic dosing errors.",
+    "Educate patients at initiation and repeatedly about toxicity signs and precipitants (dehydration, low-salt diets, drug interactions, Addison's disease).",
+    "Hyperparathyroidism causes hypercalcaemia in ~4% of long-term lithium patients — check serum calcium long-term to prevent renal stones, osteoporosis, and renal impairment."
+  ],
+  "notes": [
+    "Mechanism of action involves multiple targets: reduces intracellular Na+ and Ca2+, inhibits GSK3, modulates CREB and Na+/K+ ATPase, and promotes hippocampal neurogenesis.",
+    "Predictors of better response to lithium augmentation in unipolar depression: greater symptom severity, psychomotor retardation, significant weight loss, family history of MDD, >3 personal depressive episodes, and good adherence.",
+    "Around 15% of people with bipolar disorder die by suicide; meta-analyses show lithium reduces attempted and completed suicide by 80% in bipolar disorder.",
+    "Drinking-water lithium levels show inverse ecological links with suicide and dementia, though the largest study found no benefit for cognitive disorders.",
+    "Common dose-related adverse effects: GI upset, fine tremor (responds to propranolol), polyuria/polydipsia (worse with BD dosing), psoriasis/acne exacerbation, metallic taste, ankle oedema, weight gain."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

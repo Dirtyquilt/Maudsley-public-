@@ -1,0 +1,118 @@
+{
+  "id": "ch01-antipsychotic-response-to-increase-the-dose-to-switch-to-add-or-p2",
+  "title": "When antipsychotic treatment fails: summary pathway & stepping down polypharmacy (Part 2)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "olanzapine",
+    "risperidone",
+    "clozapine"
+  ],
+  "drug_roles": {
+    "olanzapine": "switch option if not already tried after dose optimisation/escalation fails",
+    "risperidone": "switch option if not already tried after dose optimisation/escalation fails",
+    "clozapine": "very strong evidence when prior switch fails; use time-limited augmentation if clozapine fails"
+  },
+  "synonyms": [
+    "when treatment fails",
+    "watchful waiting",
+    "step down polypharmacy",
+    "switch to monotherapy",
+    "clozapine augmentation"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotic response – to increase the dose, to switch, to add or just wait – what is the right move? (Part 2 of 2)",
+    "book_pages": "59-61",
+    "pdf_pages": "83-85",
+    "tables_figures": [
+      "Summary box: When treatment fails (p.59)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "If the dose of antipsychotic medication has been optimised, consider watchful waiting while focusing on non-pharmacological interventions (case management, targeted psychological treatments, vocational rehabilitation) — staying on the current regimen often causes less harm than aimless switching or dose increments.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Maintain optimised dose",
+      "duration": "",
+      "if_no_response": "Proceed to Step 2."
+    },
+    {
+      "n": 2,
+      "action": "Consider increasing the antipsychotic dose according to tolerability and plasma drug levels (recognising there is little supporting evidence for most drugs unless plasma levels are low).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Guided by tolerability & plasma levels",
+      "duration": "",
+      "if_no_response": "If this fails -> proceed to Step 3."
+    },
+    {
+      "n": 3,
+      "action": "Consider switching to Olanzapine or Risperidone (if not already used).",
+      "drug": "Olanzapine or Risperidone",
+      "drug_id": "olanzapine",
+      "dose": "Standard therapeutic dose",
+      "duration": "",
+      "if_no_response": "If this fails -> proceed to Step 4."
+    },
+    {
+      "n": 4,
+      "action": "Use Clozapine (supporting evidence is very strong).",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Dedicated clozapine initiation & titration",
+      "duration": "",
+      "if_no_response": "If clozapine fails -> proceed to Step 5."
+    },
+    {
+      "n": 5,
+      "action": "If clozapine fails, use time-limited augmentation strategies (supporting evidence is variable; discontinue if ineffective).",
+      "drug": "Clozapine (augmented)",
+      "drug_id": "clozapine",
+      "dose": "Time-limited augmentation trial",
+      "duration": "Time-limited review",
+      "if_no_response": "Stop ineffective augmentation rather than leaving patient on unhelpful polypharmacy."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient inherited on stable antipsychotic polypharmacy",
+      "action": "Consider gradual switch back to antipsychotic monotherapy: RCT evidence (Essock et al., n=127, 12 months) shows ~two-thirds succeed without symptom exacerbation, with reduced medication burden and some weight loss. If symptoms return, resuming the original polypharmacy restores stability without lasting worsening."
+    },
+    {
+      "condition": "When each manoeuvre IS most likely to help",
+      "action": "Increase dose ONLY if plasma levels are low; switch specifically to olanzapine if not yet tried; augment specifically when there is insufficient response to clozapine."
+    }
+  ],
+  "tables": [],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Avoid aimless antipsychotic switching and repeated dosage increments when plasma levels are already adequate — focus on clozapine (if eligible) or psychosocial interventions.",
+    "Non-clozapine antipsychotic augmentation should generally be avoided outside selected acute agitation/exacerbation situations, and inherited polypharmacy should be reviewed for safe simplification to monotherapy."
+  ],
+  "notes": [
+    "At a population level, antipsychotic polypharmacy does not appear to increase hospitalisation rates for physical or specifically cardiovascular illness, though individual adverse-effect burden and high-dose risk are higher."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

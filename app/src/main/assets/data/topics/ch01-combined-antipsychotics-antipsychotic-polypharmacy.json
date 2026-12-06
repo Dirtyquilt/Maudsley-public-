@@ -1,0 +1,144 @@
+{
+  "id": "ch01-combined-antipsychotics-antipsychotic-polypharmacy",
+  "title": "Combined Antipsychotics (Antipsychotic Polypharmacy): Evidence, Harms, Switching to Monotherapy & Valid Exceptions",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "chlorpromazine",
+    "clozapine",
+    "haloperidol",
+    "olanzapine",
+    "quetiapine"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Potentially valid evidence-based adjunct to reduce weight gain on clozapine or normalise antipsychotic-induced hyperprolactinaemia (clear tolerability benefit, though switching to aripiprazole monotherapy may be more logical in some cases)",
+    "chlorpromazine": "Frequently implicated in antipsychotic polypharmacy via PRN prescribing alongside regular antipsychotics",
+    "clozapine": "Exhaust clozapine monotherapy BEFORE routine non-clozapine polypharmacy; clozapine augmentation with a second antipsychotic (for refractory efficacy) or aripiprazole (for weight loss) is a potentially supportable exception; Finnish 20y cohort noted lower rehospitalisation with clozapine/LAI combinations",
+    "haloperidol": "Frequently implicated in antipsychotic polypharmacy via PRN prescribing alongside regular antipsychotics",
+    "olanzapine": "Sometimes added to clozapine/LAI for agitation, anxiety, or sleep disturbance, though routine non-clozapine polypharmacy lacks robust efficacy support and increases metabolic/medical morbidity",
+    "quetiapine": "Commonly combined with other antipsychotics (often for sedation/anxiety/sleep); increases overall adverse-effect and high-dose burden"
+  },
+  "synonyms": [
+    "antipsychotic polypharmacy",
+    "combined antipsychotics",
+    "dual antipsychotics",
+    "deprescribing antipsychotic polypharmacy",
+    "aripiprazole augmentation prolactin weight"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Combined antipsychotics (antipsychotic polypharmacy)",
+    "book_pages": "22-27",
+    "pdf_pages": "46-51",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Avoid Routine Non-Clozapine Antipsychotic Polypharmacy; Exhaust Monotherapy & Clozapine First",
+      "drug_id": "clozapine",
+      "dose": "Switch to antipsychotic monotherapy where feasible; reserve combined regimens for documented exceptions (clozapine augmentation for TRS, or adjunctive aripiprazole for clozapine weight gain / hyperprolactinaemia)",
+      "evidence": "Maudsley 15e (pp.22–25): Meta-analysis of 16 RCTs found a lack of double-blind/high-quality efficacy evidence for combined antipsychotics, while evidence of serious medical harm (usually high-dose prescribing) is much more convincing."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "AUDIT WHY POLYPHARMACY OCCURS & WEIGH EFFICACY EVIDENCE (pp.22–23): Combined antipsychotics are common and often long-term (commonly involving LAIs, quetiapine, and PRN FGAs such as haloperidol and chlorpromazine). In a 2022 UK national clinical audit, the #1 recorded reason was insufficient response to monotherapy (associated with younger age, male sex, greater severity/chronicity, poorer functioning, inpatient status, schizophrenia). YET: (1) A 16-RCT meta-analysis found NO high-quality double-blind proof that combining antipsychotics beats monotherapy; (2) Real-world observational studies (Hungary 1-yr; Finland 20-yr within-individual cohort n=62,250) found lower rehospitalisation/mortality with some combinations — especially CLOZAPINE and LAI combinations — but these are confounded by indication and may partly reflect adherence/tolerability support rather than true additive efficacy.",
+      "drug": "Review all regular and PRN co-prescribed antipsychotics; confirm total combined dose (% BNF max) and exhaust clozapine before non-clozapine polypharmacy",
+      "drug_id": "clozapine",
+      "dose": "Check if PRN haloperidol/chlorpromazine or low-dose quetiapine is creating inadvertent high-dose polypharmacy",
+      "duration": "At every medication review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "RECOGNISE HARMS & CONSIDER SWITCHING BACK TO MONOTHERAPY (pp.22–24): Evidence of harm is far more convincing than evidence of benefit (polypharmacy is commonly high-dose): increased EPS, metabolic syndrome/diabetes, sexual dysfunction, hip fracture, paralytic ileus, grand mal seizures, prolonged QTc, hypertension, arrhythmias, drug–drug interactions, poorer adherence, and inability to attribute response. Mortality evidence is mixed (no excess in 2 case–control/1 database study, weak association in n=10,945 UK database, substantial excess in 10-yr n=88 cohort, 2x mortality with 3 concurrent antipsychotics over 25 yrs in n=99). SWITCHING TO MONOTHERAPY: Two randomised studies and an inpatient open-label trial (SwAP) showed MOST patients can safely switch to monotherapy WITHOUT relapse — AND switching to monotherapy produces worthwhile IMPROVEMENTS IN COGNITIVE FUNCTIONING! (One outpatient RCT showed greater symptom increase at 6 months, though exacerbations are generally manageable).",
+      "drug": "Attempt careful, monitored deprescribing from non-clozapine polypharmacy to monotherapy where clinically safe",
+      "drug_id": "quetiapine",
+      "dose": "Taper the redundant/secondary antipsychotic gradually while monitoring mental state for 6 months",
+      "duration": "Review cognition, adverse effects, and symptom stability during and after taper",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "VALID EXCEPTIONS & MANDATORY DOCUMENTATION / MONITORING (pp.24–25): Potentially supportable rationales for combined antipsychotics include: (1) CLOZAPINE AUGMENTATION with a second antipsychotic for clozapine-refractory schizophrenia; (2) ADJUNCTIVE ARIPIPRAZOLE to reduce body weight on clozapine OR to normalise antipsychotic-induced hyperprolactinaemia (clear tolerability benefits, not efficacy — though switching to aripiprazole monotherapy may be more logical in some cases); (3) Short-term cross-titration. MINIMUM CLINICAL GOVERNANCE REQUIREMENT: Whenever combined antipsychotics ARE prescribed, document the explicit rationale, expected benefits, and actual trial outcome in clinical notes (medicolegally prudent) AND systematically monitor for adverse effects INCLUDING AN ECG.",
+      "drug": "Where valid polypharmacy is used (e.g. clozapine + aripiprazole for weight, or clozapine augmentation), document rationale/outcomes and perform mandatory ECG & adverse-effect monitoring",
+      "drug_id": "aripiprazole",
+      "dose": "Time-limited therapeutic trial with objective efficacy/tolerability endpoints; discontinue if no documented benefit",
+      "duration": "Ongoing ECG & physical health monitoring for duration of polypharmacy",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient is on two non-clozapine antipsychotics due to inadequate response to monotherapy",
+      "action": "Review whether treatment-resistant schizophrenia criteria are met and prioritise a trial of clozapine monotherapy rather than persisting with unvalidated non-clozapine polypharmacy."
+    },
+    {
+      "condition": "Patient on clozapine has troublesome weight gain, or patient on a prolactin-raising antipsychotic has hyperprolactinaemia",
+      "action": "Adjunctive aripiprazole is a recognised, evidence-based tolerability strategy (though consider whether switching to aripiprazole monotherapy is a simpler option for prolactin elevation)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antipsychotic Polypharmacy — Risks vs Valid Clinical Rationales (pp.22–25)",
+      "headers": [
+        "Category",
+        "Key Evidence & Clinical Action"
+      ],
+      "rows": [
+        [
+          "Routine non-clozapine polypharmacy for poor response",
+          "Avoid: 16-RCT meta-analysis lacks double-blind efficacy proof; exhaust monotherapy and clozapine first"
+        ],
+        [
+          "Documented harms of polypharmacy",
+          "↑EPS, metabolic dysfunction/diabetes, sexual dysfunction, hip fracture, paralytic ileus, grand mal seizures, QTc prolongation, hypertension, arrhythmias; switching to monotherapy improves cognition"
+        ],
+        [
+          "Potentially supportable rationales",
+          "Clozapine augmentation in clozapine-refractory TRS; adjunctive aripiprazole for clozapine weight gain or antipsychotic hyperprolactinaemia (tolerability benefit, not efficacy); temporary cross-titration"
+        ],
+        [
+          "Mandatory governance if combined",
+          "Record clear rationale, benefits, and adverse effects of an individual trial; systematic adverse-effect monitoring INCLUDING ECG"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (QTc/arrhythmias), blood pressure, metabolic panel (glucose/lipids/weight), EPS, bowel function (ileus), seizure risk & documented target-symptom response",
+      "when": "Baseline before combining antipsychotics and systematically throughout combined treatment (mandatory minimum standard)",
+      "action_threshold": "QTc prolongation, significant physical/metabolic morbidity, or lack of documented clinical benefit -> taper back to monotherapy."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Increased hip fracture, paralytic ileus, QTc prolongation, and cognitive burden make polypharmacy particularly hazardous in older adults.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "ECG monitoring is a MINIMUM REQUIREMENT for all patients prescribed combined antipsychotics due to prolonged QTc, hypertension, and arrhythmia risks.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID ROUTINE NON-CLOZAPINE POLYPHARMACY: Usually constitutes high-dose prescribing with proven risks of EPS, diabetes, hip fracture, paralytic ileus, seizures, QTc prolongation, hypertension, and arrhythmias.",
+    "MANDATORY ECG & DOCUMENTATION: All patients on combined antipsychotics MUST have systematic adverse-effect monitoring (including an ECG) and clear documentation of rationale and clinical outcome.",
+    "WATCH HIDDEN PRN POLYPHARMACY: Frequent PRN haloperidol or chlorpromazine alongside regular SGAs/LAIs often creates unmonitored high-dose polypharmacy."
+  ],
+  "notes": [
+    "Switching from antipsychotic polypharmacy to monotherapy has been shown to produce worthwhile improvements in cognitive functioning.",
+    "Most patients can be switched to monotherapy without relapse, though close monitoring over the first 6 months is advisable."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

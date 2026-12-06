@@ -1,0 +1,157 @@
+{
+  "id": "ch01-antipsychotic-prophylaxis",
+  "title": "Antipsychotic Prophylaxis: First-Episode vs Multi-Episode Maintenance, Optimal Dose, Adherence, Stopping & Supersensitivity",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "schizophrenia",
+    "switching-stopping-antipsychotics",
+    "antipsychotic-lai-depots"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "chlorpromazine",
+    "clozapine",
+    "haloperidol",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "First-episode OPTiMiSE study: gave good outcomes, and continuing amisulpride after non-remission was as effective as switching to olanzapine",
+    "chlorpromazine": "First-episode RCT (9-year): clozapine showed no medium-term advantage over chlorpromazine in non-refractory FEP",
+    "clozapine": "Large naturalistic first-admission study: clozapine and olanzapine prevented readmission better than other oral antipsychotics (though no RCT advantage over chlorpromazine in non-refractory FEP)",
+    "haloperidol": "Lower older-drug maintenance doses (~8 mg/day haloperidol equivalent) yield fewer side effects and better community adjustment than higher doses",
+    "olanzapine": "Prevented readmission better than other oral drugs in naturalistic FEP cohort; highest 6-month CATIE remission rate (12% vs 8% quetiapine, 6% risperidone) and consistent acute/long-term meta-analysis advantages",
+    "paliperidone": "Paliperidone LAI outperformed oral antipsychotics in recently diagnosed schizophrenia; 3-monthly paliperidone produced much longer time to relapse (and lower overall relapse %) after placebo switch than 1-monthly or oral paliperidone",
+    "quetiapine": "CATIE 6-month remission rate in multi-episode schizophrenia: 8% (vs 12% olanzapine, 6% risperidone)",
+    "risperidone": "Optimal prophylactic maintenance dose benchmark is ~5 mg/day risperidone equivalents (efficacy begins to fall below ~5 mg/day; higher doses add harm not benefit); risperidone LAI beat oral risperidone in FEP (yet 94% relapsed within 2 years / 97% at 3 years of stopping risperidone LAI); CATIE 6-month remission 6%"
+  },
+  "synonyms": [
+    "relapse prevention schizophrenia",
+    "maintenance antipsychotic duration",
+    "guided antipsychotic dose reduction",
+    "hyperbolic tapering antipsychotic",
+    "supersensitivity psychosis",
+    "Wunderink study",
+    "RADAR trial"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotic prophylaxis",
+    "book_pages": "28-33",
+    "pdf_pages": "52-57",
+    "tables_figures": [
+      "Summary box (p.29)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Maintain Continuous Antipsychotic Prophylaxis (~5 mg/day Risperidone Equivalents); Strongly Prefer LAIs Over Oral Medication",
+      "drug_id": "risperidone",
+      "dose": "Continue acutely effective dose (optimal relapse-prevention benchmark ~5 mg/day risperidone equivalents — efficacy drops below ~5 mg/day, while higher doses only worsen tolerability); maintain ≥1–2 years after FEP and long-term/life-long in multi-episode illness",
+      "evidence": "Maudsley 15e (pp.28–31, Summary): Relapse rates after stopping antipsychotics are extremely high (61%–98% in FEP); continuous prophylaxis cuts relapse, readmission, and violence/aggression; depot LAIs reduce relapse by 30% relative / 10% absolute vs oral."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "FIRST-EPISODE PSYCHOSIS (FEP) PROPHYLAXIS (pp.28–29): Maintenance antipsychotics markedly cut short/medium-term relapse (meta-analysis: 26% relapsed at 6–12 months vs 61% on placebo; 2018 8-RCT meta-analysis at 18–24 months: 35% treated vs 61% discontinued). Current consensus is 1–2 YEARS of maintenance after FEP, yet withdrawing even after 1–2 years produced ~80% relapse at 1 year / 98% at 2 years (94% at 2 yrs / 97% at 3 yrs after stopping risperidone LAI); 2019 Swedish cohort showed 5 years' treatment halved hospitalisation vs <6 months. Although ~18–30% of FEP patients may stay well without long-term medication (and 5-yr follow-up of Wunderink 2-yr RCT showed better functioning with dose-reduction/discontinuation, heavily criticised), no reliable predictors of safe stopping exist EXCEPT CANNABIS USE (increases relapse). Overall evidence strongly favours CONTINUATION (plus psychosocial/psychological interventions); if stopping is attempted, use very prolonged HYPERBOLIC TAPERING (or LAI washout), inform family/staff, and agree relapse-warning plans. Drug choice: LAIs (risperidone LAI, paliperidone LAI) and olanzapine/clozapine/amisulpride show strong naturalistic/trial relapse-prevention outcomes.",
+      "drug": "Continue maintenance antipsychotic for at least 1–2 years after first-episode psychosis (longer if residual symptoms, cannabis use, or severe episode); consider LAIs early",
+      "drug_id": "paliperidone",
+      "dose": "Use lowest effective dose; if careful dose reduction is chosen after FEP remission, reduce very slowly (hyperbolic taper) with carer/team involvement",
+      "duration": "At least 1–2 years post-FEP (longer reduces hospitalisation further)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MULTI-EPISODE SCHIZOPHRENIA, ADHERENCE & OPTIMAL DOSE (pp.29–30): Baseline functioning deteriorates with each relapse (mostly in the first decade, when 10% suicide risk is also concentrated). TARGETED/INTERMITTENT treatment (only restarting when symptoms re-emerge) gives WORSE outcomes and potentially HIGHER TD risk than continuous prophylaxis. Non-adherence to oral drugs is massive: up to 25% by 10 days post-discharge, 50% at 1 year, 75% at 2 years — increasing relapse severity, hospital stay, and SUICIDE ATTEMPTS 4-FOLD. Depot/LAI maintenance cuts relapse by 30% relative / 10% absolute vs oral (making oral maintenance hard to justify when adherence is poor). OPTIMAL DOSE: ~5 mg/day RISPERIDONE EQUIVALENTS (largest meta-analysis shows prophylactic efficacy drops below ~5 mg/day; higher doses add NO benefit and worsen tolerability; for older drugs ~8 mg/day haloperidol equivalent gives better tolerability/adjustment than higher doses). Note CATIE 6-month remission was modest (olanzapine 12%, quetiapine 8%, risperidone 6%). Guided dose reduction (RADAR/GARMED) substantially raises relapse risk vs continuation, though a small minority can reduce/stop without relapsing.",
+      "drug": "Use continuous maintenance at ~5 mg/day risperidone equivalents (avoid intermittent/targeted therapy and avoid sub-therapeutic or excessive doses); prefer LAIs to defeat oral non-adherence",
+      "drug_id": "olanzapine",
+      "dose": "Target ~5 mg/day risperidone equivalents (continue acutely effective dose; consider 3-monthly paliperidone or other LAIs for longest relapse protection)",
+      "duration": "Long-term; consider LIFE-LONG treatment for prior aggression, serious suicide attempts, or persistent residual symptoms",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "HOW & WHEN TO STOP + SUPERSENSITIVITY PSYCHOSIS PERSPECTIVE (pp.30–31): Conduct a thorough individual risk–benefit review across 7 key questions: (1) symptom-free duration? (2) adverse-effect burden (EPS, TD, sedation, obesity)? (3) previous illness speed/severity/risk to self or others? (4) prior reduction attempts? (5) current social stability/stressors? (6) social cost of relapse (e.g. sole breadwinner)? (7) patient/carer capacity to monitor & seek help? CONSIDER LIFE-LONG TREATMENT for prior aggressive behaviour, serious suicide attempts, or residual psychotic symptoms. TAPERING: Abrupt withdrawal DOUBLES 6-month relapse risk vs gradual withdrawal (defined historically as ≥3 weeks for oral or stopping depot; hyperbolic tapering over much longer periods is now favoured) and causes withdrawal symptoms (headache, nausea, insomnia). Note 3-monthly paliperidone yields far longer time to relapse after stopping than 1-monthly/oral. ALTERNATIVE VIEW (Dopamine Supersensitivity Psychosis): Some evidence suggests antipsychotics may sensitise D2 receptors so abrupt withdrawal triggers rebound psychosis; while this does NOT alter maintenance guidelines, it reinforces using the LOWEST EFFECTIVE DOSE and weighing benefits against long-term harms (e.g. possible structural brain changes).",
+      "drug": "Never withdraw antipsychotics abruptly (doubles 6-month relapse); use gradual/hyperbolic tapering only after structured 7-point risk–benefit assessment",
+      "drug_id": "haloperidol",
+      "dose": "Gradual/hyperbolic taper (never abrupt cessation); establish explicit early-warning relapse plan with patient, family, and keyworker",
+      "duration": "Close clinical monitoring during taper and for ≥1–2 years post-discontinuation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient has a history of aggressive behaviour, serious suicide attempts, or persistent residual psychotic symptoms",
+      "action": "Strongly consider LIFE-LONG continuous antipsychotic prophylaxis (preferring an LAI if adherence is uncertain) — do not recommend routine discontinuation."
+    },
+    {
+      "condition": "Patient remitted after a first episode requests dose reduction or stopping",
+      "action": "Advise that relapse rates after stopping are very high (61%–98%, especially with cannabis use); if reduction/stopping is mutually agreed after 1–2+ years, reduce very slowly via prolonged hyperbolic tapering with active carer/team monitoring."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antipsychotic Prophylaxis — Key Quantitative Benchmarks (pp.28–31)",
+      "headers": [
+        "Parameter",
+        "Key Evidence Benchmark"
+      ],
+      "rows": [
+        [
+          "FEP relapse (maintenance vs placebo/stop)",
+          "6–12 mo: 26% vs 61%; 18–24 mo: 35% vs 61%; withdrawal after 1–2 yr: ~80% at 1 yr / 98% at 2 yr (risperidone LAI stop: 94% at 2 yr / 97% at 3 yr)"
+        ],
+        [
+          "Oral non-adherence trajectory",
+          "Up to 25% at 10 days post-discharge -> 50% at 1 year -> 75% at 2 years (suicide attempts increase 4-fold)"
+        ],
+        [
+          "Depot / LAI advantage over oral",
+          "30% relative reduction and 10% absolute reduction in relapse; 3-monthly paliperidone gives longest relapse-free buffer after stopping"
+        ],
+        [
+          "Optimal maintenance dose",
+          "~5 mg/day risperidone equivalents (efficacy lost below ~5 mg/day; higher doses give no extra benefit & worse tolerability)"
+        ],
+        [
+          "Abrupt vs gradual withdrawal",
+          "Abrupt withdrawal DOUBLES 6-month relapse risk and triggers somatic withdrawal symptoms (headache, nausea, insomnia)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Adherence tracking, early relapse warning signs, adverse-effect burden (EPS, TD, metabolic), cannabis/substance use & psychosocial stressors",
+      "when": "Continuously during maintenance and intensively during any dose reduction or taper",
+      "action_threshold": "Emergent early warning signs, missed oral/LAI doses, or cannabis relapse require rapid clinical intervention and restoration of effective prophylactic dosing."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Cannabis use is the one reliable patient factor linked to poor outcome/relapse following antipsychotic discontinuation in first-episode psychosis."
+  },
+  "warnings": [
+    "EXTREMELY HIGH RELAPSE AFTER STOPPING: Up to 80–98% of remitted FEP patients relapse within 1–2 years of withdrawal, and abrupt withdrawal doubles 6-month relapse risk.",
+    "AVOID TARGETED / INTERMITTENT ANTIPSYCHOTIC STRATEGY: Giving antipsychotics only when symptoms re-emerge yields worse outcomes and potentially higher tardive dyskinesia risk than continuous maintenance.",
+    "ORAL NON-ADHERENCE TRIPLES–QUADRUPLES SUICIDE RISK: Oral non-adherence reaches 75% by 2 years and increases suicide attempts 4-fold — offer LAIs proactively."
+  ],
+  "notes": [
+    "Relapse definitions focus on positive symptoms, yet cognitive and negative symptoms have a greater overall impact on quality of life.",
+    "Evidence-based psychosocial and psychological interventions remain essential alongside pharmacological prophylaxis."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

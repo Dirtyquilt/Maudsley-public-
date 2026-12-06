@@ -1,0 +1,198 @@
+{
+  "id": "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p2",
+  "title": "Management of Inappropriate Sexual Behaviour in Older Adults (Part 2 of 2): Table 6.7 Continued (Antipsychotics, Hormonal/GnRH Agents, Rivastigmine & Adjuncts)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "second_line",
+  "condition_tags": [
+    "bpsd-inappropriate-sexual-behaviour",
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "buspirone",
+    "donepezil",
+    "haloperidol",
+    "naltrexone",
+    "olanzapine",
+    "quetiapine",
+    "rivastigmine",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "buspirone": "Table 6.7: 10–60 mg/day (unknown mechanism; AEs include confusion, depression, dizziness, drowsiness, movement disorders, tachycardia)",
+    "donepezil": "Table 6.7 Rivastigmine row caution: Unlike rivastigmine, donepezil may EXACERBATE sexual disinhibition symptoms in dementia",
+    "haloperidol": "Table 6.7 Antipsychotics: 1.5–3 mg/day (first-line ONLY if pathological irritability/unstable mood present; ↑stroke, mortality, EPSEs, QT, delirium, falls)",
+    "naltrexone": "Table 6.7: 100–150 mg/day (unknown mechanism; use ONLY after establishing normal liver and kidney function tests)",
+    "olanzapine": "Table 6.7 Antipsychotics: 2.5–15 mg/day (↑stroke/mortality in dementia, arrhythmias, hyperglycaemia, weight gain, drowsiness, ED)",
+    "quetiapine": "Table 6.7 Antipsychotics: 25–75 mg/day (↑stroke/mortality in dementia, asthenia, headache, palpitations, peripheral oedema)",
+    "rivastigmine": "Table 6.7: Up to 4.5 mg BD oral or 4.6–9.5 mg/day patch (conflicting evidence, but shown to help many patients with sexual disinhibition — unlike donepezil)",
+    "zuclopenthixol": "Table 6.7 Antipsychotics: 50 mg IM monthly (↑stroke/mortality in dementia, TD, delirium, QT prolongation, ↑UTI/respiratory infections, EPSEs)"
+  },
+  "synonyms": [
+    "inappropriate sexual behaviour",
+    "Table 6.7",
+    "triptorelin hypersexuality",
+    "leuprolide dementia",
+    "rivastigmine sexual disinhibition",
+    "cimetidine hypersexuality"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Management of inappropriate sexual behaviour in older adults (Part 2 of 2)",
+    "book_pages": "684-687",
+    "pdf_pages": "708-711",
+    "tables_figures": [
+      "Table 6.7 Pharmacological options in inappropriate sexual behaviour in older adults (Continued, pp.684-686)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Reserve Second/Third-Line Antipsychotics & Hormonal Modulators for Severe Refractory ISB After Non-Pharmacological & SSRI Trials",
+      "drug_id": "quetiapine",
+      "dose": "Antipsychotics (haloperidol 1.5–3 mg, olanzapine 2.5–15 mg, quetiapine 25–75 mg, zuclopenthixol 50 mg IM monthly) carry stroke/mortality risk (first-line only if pathological irritability/mood instability). UK-licensed male hypersexuality GnRH agonist: triptorelin 11.25 mg IM q12w",
+      "evidence": "Maudsley 15e (pp.684–686, Table 6.7): Evidence relies largely on small open studies and case series; weigh serious dementia-specific harms carefully."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIPSYCHOTICS FOR REFRACTORY ISB OR PATHOLOGICAL IRRITABILITY (Table 6.7, p.684): Block dopamine receptors to decrease libido, but carry major risks of STROKE AND MORTALITY IN DEMENTIA, EPSEs, cognitive decline, delirium, QT prolongation, falls, and increased UTI/respiratory infections. Considered first-line ONLY when patients present with accompanying pathological irritability or unstable mood. Options: HALOPERIDOL 1.5–3 mg/day, OLANZAPINE 2.5–15 mg/day (arrhythmias, hyperglycaemia, weight gain, gynaecomastia), QUETIAPINE 25–75 mg/day (asthenia, palpitations, peripheral oedema), and ZUCLOPENTHIXOL 50 mg IM monthly (TD, delirium, QT prolongation, infections).",
+      "drug": "Use antipsychotics (haloperidol, olanzapine, quetiapine, zuclopenthixol) only when essential or alongside pathological irritability/mood instability",
+      "drug_id": "haloperidol",
+      "dose": "Haloperidol 1.5–3 mg/day; Olanzapine 2.5–15 mg/day; Quetiapine 25–75 mg/day; Zuclopenthixol 50 mg IM monthly",
+      "duration": "Short-term with strict stroke/QT/EPS monitoring and regular discontinuation review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HORMONAL MODULATORS — GnRH/LHRH AGONISTS & OESTROGENS (THIRD-LINE) (Table 6.7, pp.685–686): Reserved third-line owing to cost and adverse effects. (1) GnRH / LHRH AGONISTS: LEUPROLIDE 7.5 mg IM monthly; TRIPTORELIN is LICENSED IN THE UK for male hypersexuality at 11.25 mg IM every 12 weeks. Reduce testosterone and libido -> cause hot flushes, erectile dysfunction (printed typo 'decreased erectile dysfunction' — see verify_flags), and OSTEOPOROSIS (assess bone risk factors). (2) OESTROGENS: conjugated oestrogens 0.625 mg OD or 0.05–0.1 mg/day transdermal patch; diethylstilbestrol 1 mg OD–BD -> reduce testosterone/libido, but carry major risks of VENOUS THROMBOEMBOLISM (VTE), cardiovascular adverse effects, fluid retention, gynaecomastia, and weight gain.",
+      "drug": "Triptorelin 11.25 mg IM q12w (UK-licensed male hypersexuality) or leuprolide 7.5 mg IM monthly; avoid oestrogens if VTE/CV risk",
+      "drug_id": "",
+      "dose": "Triptorelin 11.25 mg IM every 12 weeks; screen bone density/osteoporosis risk before GnRH agonists and VTE/CV risk before oestrogens",
+      "duration": "Specialist supervision with periodic review of ongoing necessity",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "NON-HORMONAL ADJUNCTS & CHOLINESTERASE INHIBITOR DISTINCTION (Table 6.7, pp.684–686): (1) RIVASTIGMINE (up to 4.5 mg BD oral or 4.6–9.5 mg/day patch): conflicting evidence overall, but shown to HELP many patients with sexual disinhibition — whereas DONEPEZIL may EXACERBATE sexual disinhibition! (2) CIMETIDINE 600–1600 mg/day (antiandrogen; small dementia study n=20: 14 improved alone, 6 with ketoconazole or spironolactone; beware worsening cognition & CYP interactions), KETOCONAZOLE 100–200 mg/day (hepatotoxicity), SPIRONOLACTONE 12.5–75 mg/day (hyperkalaemia, gynaecomastia, GI ulcers). (3) PINDOLOL 5–40 mg/day (↓adrenergic drive), BUSPIRONE 10–60 mg/day (confusion, dizziness, movement disorders), NALTREXONE 100–150 mg/day (ONLY after normal LFTs and U&Es), and L-TRYPTOPHAN (↑glucose, bladder cancer risk, eosinophilia-myalgia syndrome).",
+      "drug": "Consider switching donepezil -> rivastigmine if AChEI-related disinhibition occurs; verify LFTs/U&Es before naltrexone & K+ on spironolactone",
+      "drug_id": "rivastigmine",
+      "dose": "Rivastigmine up to 4.5 mg BD oral or 4.6–9.5 mg/day patch; Buspirone 10–60 mg/day; Naltrexone 100–150 mg/day",
+      "duration": "Individualised off-label specialist trials with close toxicity surveillance",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with Alzheimer's disease develops new or worsened sexual disinhibition while taking donepezil",
+      "action": "Note that donepezil may exacerbate sexual disinhibition whereas rivastigmine has helped many patients — consider switching from donepezil to rivastigmine."
+    },
+    {
+      "condition": "Off-label naltrexone (100–150 mg/day) is considered for refractory compulsive sexual behaviour",
+      "action": "Confirm normal baseline liver and kidney function tests prior to initiation."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.7 Pharmacological Options in Older-Adult ISB — Part 2: Antipsychotics, Hormonal & Other Agents (pp.684–686)",
+      "headers": [
+        "Class & Drug",
+        "Dose",
+        "Mechanism",
+        "Key Adverse Effects & Cautions"
+      ],
+      "rows": [
+        [
+          "Antipsychotic: Haloperidol",
+          "1.5–3 mg/day",
+          "D2 blockade -> ↓libido",
+          "↑Stroke & mortality in dementia, EPSEs, cognitive decline, falls, TD, delirium, QT prolongation, ↑UTI/respiratory infections (1st-line only if irritability/mood instability)"
+        ],
+        [
+          "Antipsychotic: Olanzapine / Quetiapine / Zuclopenthixol",
+          "Olanzapine 2.5–15 mg/day; Quetiapine 25–75 mg/day; Zuclopenthixol 50 mg IM monthly",
+          "D2 blockade -> ↓libido",
+          "↑Stroke/mortality in dementia; olanzapine arrhythmias/hyperglycaemia/weight; quetiapine oedema/asthenia; zuclopenthixol TD/QT/infections"
+        ],
+        [
+          "Beta blocker: Pindolol",
+          "5–40 mg/day",
+          "↓Adrenergic drive",
+          "Dizziness, sleep disturbance, headache, weakness, fatigue, GI upset"
+        ],
+        [
+          "Anxiolytic: Buspirone",
+          "10–60 mg/day",
+          "Unknown",
+          "Confusion, depression, dizziness, drowsiness, dry mouth, movement disorders, paraesthesia, tachycardia"
+        ],
+        [
+          "Antiandrogen adjuncts: Cimetidine / Ketoconazole / Spironolactone",
+          "Cimetidine 600–1600 mg/day; Ketoconazole 100–200 mg/day; Spironolactone 12.5–75 mg/day",
+          "Antiandrogen actions",
+          "Cimetidine: cognitive worsening (n=20 dementia study 14 alone + 6 combined). Ketoconazole: hepatotoxicity. Spironolactone: hyperkalaemia, GI ulcers, gynaecomastia"
+        ],
+        [
+          "GnRH / LHRH agonists: Leuprolide / Triptorelin",
+          "Leuprolide 7.5 mg IM monthly; Triptorelin 11.25 mg IM q12w (UK male hypersexuality licence)",
+          "↓Testosterone & ↓libido",
+          "Hot flushes, erectile dysfunction (printed typo 'decreased erectile dysfunction'), osteoporosis risk"
+        ],
+        [
+          "L-tryptophan supplementation",
+          "Dose not specified",
+          "↑Brain 5HT synthesis/release",
+          "Hyperglycaemia, ↑bladder cancer risk, eosinophilia-myalgia syndrome"
+        ],
+        [
+          "Opioid antagonist: Naltrexone",
+          "100–150 mg/day",
+          "Unknown",
+          "Use ONLY after normal LFTs and renal function; dizziness, nausea, sleep disorders, tachycardia, chest pain"
+        ],
+        [
+          "Oestrogens: Conjugated oestrogens / Diethylstilbestrol",
+          "Conjugated 0.625 mg OD or 0.05–0.1 mg/day patch; Diethylstilbestrol 1 mg OD–BD",
+          "↓Testosterone & ↓libido",
+          "Venous thromboembolism (VTE), cardiovascular events, fluid retention, weight gain, gynaecomastia, GI AEs"
+        ],
+        [
+          "Cholinesterase inhibitor: Rivastigmine",
+          "Up to 4.5 mg BD (oral) or 4.6–9.5 mg/day (patch)",
+          "Improves cognition -> ↓behavioural symptoms",
+          "Nausea, diarrhoea, urinary incontinence, syncope; conflicting data, but rivastigmine helps many whereas DONEPEZIL may exacerbate sexual disinhibition"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "LFTs/U&Es (naltrexone, ketoconazole), serum potassium (spironolactone), ECG/metabolic/EPS/stroke risk (antipsychotics), bone health (GnRH agonists) & VTE/CV risk (oestrogens)",
+      "when": "Baseline before initiation and periodically during treatment",
+      "action_threshold": "Abnormal LFTs/renal function contraindicates naltrexone/ketoconazole; hyperkalaemia, QTc prolongation, VTE, or cognitive decline requires immediate cessation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "High risk of antipsychotic stroke/mortality, oestrogen VTE/CV events, cimetidine cognitive worsening, and GnRH osteoporosis in frail older adults.",
+    "children": "",
+    "renal": "Confirm normal renal function before starting naltrexone; monitor potassium/renal function on spironolactone.",
+    "hepatic": "Confirm normal liver function before naltrexone; ketoconazole carries significant hepatotoxicity risk.",
+    "cardiac": "Antipsychotics prolong QT and raise stroke/mortality risk; oestrogens increase cardiovascular and VTE risk; rivastigmine can cause syncope.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ANTIPSYCHOTIC STROKE & MORTALITY RISK IN DEMENTIA: Reserve antipsychotics for severe refractory cases or concurrent pathological irritability/mood instability.",
+    "DONEPEZIL MAY WORSEN SEXUAL DISINHIBITION: Unlike rivastigmine (which can help), donepezil may exacerbate hypersexual behaviours in dementia.",
+    "SEVERE SYSTEMIC TOXICITIES OF THIRD-LINE AGENTS: Oestrogens carry high VTE/cardiovascular risk; GnRH agonists increase osteoporosis risk; ketoconazole causes hepatotoxicity; cimetidine worsens cognition; L-tryptophan carries eosinophilia-myalgia & bladder cancer risks."
+  ],
+  "notes": [
+    "See Part 1 (pp.680–683) for epidemiology, Box 6.3 non-pharmacological first-line strategies, and Table 6.7 antiandrogens, SSRIs, and anticonvulsants."
+  ],
+  "verify_flags": [
+    "ADVERSE-EFFECT WORDING ERROR IN TABLE 6.7 (Book p.685 | PDF p.709): Under GnRH and LHRH agonists (Leuprolide/Triptorelin), Adverse effects prints 'Hot flushes, decreased erectile dysfunction' — GnRH agonists CAUSE erectile dysfunction (likely conflated 'decreased libido' and 'erectile dysfunction')."
+  ],
+  "status": "approved"
+}

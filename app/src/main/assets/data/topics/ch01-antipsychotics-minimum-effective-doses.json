@@ -1,0 +1,156 @@
+{
+  "id": "ch01-antipsychotics-minimum-effective-doses",
+  "title": "Antipsychotics: minimum effective doses (oral)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "chlorpromazine",
+    "haloperidol",
+    "sulpiride",
+    "trifluoperazine",
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "blonanserin",
+    "brexpiprazole",
+    "cariprazine",
+    "clotiapine",
+    "iloperidone",
+    "lumateperone",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "quetiapine",
+    "risperidone",
+    "xanomeline-trospium",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "chlorpromazine": "minimum effective oral dose (FGA)",
+    "haloperidol": "minimum effective oral dose (FGA)",
+    "sulpiride": "minimum effective oral dose (FGA)",
+    "trifluoperazine": "minimum effective oral dose (FGA)",
+    "amisulpride": "minimum effective oral dose (SGA)",
+    "aripiprazole": "minimum effective oral dose (SGA)",
+    "asenapine": "minimum effective oral dose (SGA)",
+    "blonanserin": "minimum effective oral dose (SGA)",
+    "brexpiprazole": "minimum effective oral dose (SGA)",
+    "cariprazine": "minimum effective oral dose (SGA)",
+    "clotiapine": "minimum effective oral dose (listed under SGA in Table 1.1)",
+    "iloperidone": "minimum effective oral dose (SGA)",
+    "lumateperone": "minimum effective oral dose (SGA)",
+    "lurasidone": "minimum effective oral dose (SGA)",
+    "olanzapine": "minimum effective oral dose (SGA)",
+    "paliperidone": "minimum effective oral dose (SGA)",
+    "pimavanserin": "minimum effective oral dose (FDA-approved for Parkinson's disease psychosis; schizophrenia dose not clear)",
+    "quetiapine": "minimum effective oral dose (SGA — IR vs MR)",
+    "risperidone": "minimum effective oral dose (SGA)",
+    "xanomeline-trospium": "minimum effective oral dose (Table 1.1 lists 'Xanomeline' 200mg*)",
+    "ziprasidone": "minimum effective oral dose (SGA)"
+  },
+  "synonyms": [
+    "minimum effective dose",
+    "MED",
+    "first-episode dose",
+    "multi-episode dose",
+    "Table 1.1",
+    "oral antipsychotic dose"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotics – minimum effective doses",
+    "book_pages": "8-10",
+    "pdf_pages": "32-34",
+    "tables_figures": [
+      "Table 1.1"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use Table 1.1 to identify the approximate minimum oral daily dose likely to be effective in first-episode or multi-episode schizophrenia.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "See Table 1.1 (oral route only; values are minimum effective daily doses, not starting or maximum doses)",
+      "duration": "",
+      "if_no_response": "Most patients respond to the suggested minimum effective dose, although some require higher doses due to variation in individual response."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "First-episode vs multi-episode schizophrenia",
+      "action": "First-episode schizophrenia generally requires lower minimum effective doses than multi-episode schizophrenia (e.g. haloperidol 2mg vs 4mg, risperidone 2mg vs 4mg, olanzapine 5mg vs 7.5mg, quetiapine 150mg* vs 300mg IR / 500mg MR)."
+    },
+    {
+      "condition": "Quetiapine formulation",
+      "action": "In multi-episode schizophrenia, minimum effective dose differs by formulation: 300mg IR/day vs 500mg MR/day. In first-episode schizophrenia, 150mg*/day is suggested, though higher doses are often used."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.1 Minimum effective dose/day – antipsychotics (oral)",
+      "headers": [
+        "Class",
+        "Drug",
+        "First episode",
+        "Multi-episode"
+      ],
+      "rows": [
+        ["First-generation", "Chlorpromazine", "200mg*", "300mg"],
+        ["First-generation", "Haloperidol", "2mg", "4mg"],
+        ["First-generation", "Sulpiride", "400mg*", "800mg"],
+        ["First-generation", "Trifluoperazine", "10mg*", "15mg"],
+        ["Second-generation", "Amisulpride", "300mg*", "400mg*"],
+        ["Second-generation", "Aripiprazole", "10mg", "10mg"],
+        ["Second-generation", "Asenapine", "5mg*", "10mg"],
+        ["Second-generation", "Blonanserin", "Not known", "8mg"],
+        ["Second-generation", "Brexpiprazole", "2mg*", "4mg"],
+        ["Second-generation", "Cariprazine", "1.5mg*", "1.5mg"],
+        ["Second-generation", "Clotiapine", "Not known", "120mg"],
+        ["Second-generation", "Iloperidone", "4mg*", "8mg"],
+        ["Second-generation", "Lumateperone", "Not known", "42mg*"],
+        ["Second-generation", "Lurasidone", "40mg HCl/37mg base*", "40mg HCl/37mg base"],
+        ["Second-generation", "Olanzapine", "5mg", "7.5mg"],
+        ["Second-generation", "Paliperidone", "3mg*", "3mg"],
+        ["Second-generation", "Pimavanserin", "Not known", "34mg**"],
+        ["Second-generation", "Quetiapine", "150mg* (but higher doses often used)", "300mg IR / 500mg MR"],
+        ["Second-generation", "Risperidone", "2mg", "4mg"],
+        ["Second-generation", "Xanomeline", "200mg*", "200mg*"],
+        ["Second-generation", "Ziprasidone", "40mg*", "80mg"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "All doses in Table 1.1 are approximate minimum effective oral daily doses; do not confuse with initial titration doses or licensed maximum doses.",
+    "Pimavanserin (34mg**): US FDA-approved for Parkinson's disease psychosis; dose in schizophrenia is not clear.",
+    "Lurasidone dose depends on salt vs free base: 40mg HCl = 37mg base."
+  ],
+  "notes": [
+    "* Estimate – too few data available.",
+    "** US Food and Drug Administration-approved for Parkinson's disease psychosis; dose in schizophrenia not clear.",
+    "Covers oral treatment with commonly used drugs only; combines primary references where available with consensus opinion."
+  ],
+  "verify_flags": [
+    "Table 1.1 (book p.8, PDF p.32): Lists 'Xanomeline' at 200mg* (first- and multi-episode) referencing KarXT (xanomeline-trospium) trials without stating the trospium chloride dose on p.8.",
+    "Table 1.1 (book p.8, PDF p.32): Lists 'Clotiapine' under the Second-generation subheading (preserved verbatim from Table 1.1)."
+  ],
+  "status": "approved"
+}

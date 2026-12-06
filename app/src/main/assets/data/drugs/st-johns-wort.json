@@ -1,0 +1,18 @@
+{
+  "id": "st-johns-wort",
+  "generic_name": "St John's wort",
+  "drug_class": "Herbal Antidepressant",
+  "brands": [
+    "Hypericum perforatum"
+  ],
+  "synonyms": [
+    "SJW"
+  ],
+  "topic_ids": [
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-st-johns-wort",
+    "ch05-depression-in-children-and-adolescents-p1",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1"
+  ],
+  "is_example": false
+}

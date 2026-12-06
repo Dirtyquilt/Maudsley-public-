@@ -1,0 +1,208 @@
+{
+  "id": "ch01-aripiprazole-long-acting-injection",
+  "title": "Aripiprazole long-acting injection (1-monthly, 2-monthly & Aristada)",
+  "is_example": false,
+  "type": "titration",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia",
+    "bipolar-prophylaxis-monitoring",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "1-monthly LAI (Abilify Maintena 400mg/300mg/200mg), 2-monthly LAI (Ari2MRTU 960mg/720mg), and aripiprazole lauroxil (Aristada + Aristada Initio): initiation, switching, missed-dose recovery",
+    "risperidone": "switching from Risperidone Consta requires starting oral aripiprazole 4–5 weeks after the last Consta injection"
+  },
+  "synonyms": [
+    "ALAI",
+    "Abilify Maintena",
+    "Ari2MRTU",
+    "Abilify Asimtufii",
+    "Aristada",
+    "Aristada Initio",
+    "aripiprazole lauroxil",
+    "Table 1.10",
+    "Table 1.11",
+    "Table 1.12",
+    "Table 1.13",
+    "Table 1.14",
+    "Table 1.15"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Aripiprazole long-acting injection",
+    "book_pages": "85-89",
+    "pdf_pages": "109-113",
+    "tables_figures": [
+      "Table 1.10",
+      "Table 1.11",
+      "Table 1.12",
+      "Table 1.13",
+      "Table 1.14",
+      "Table 1.15"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Aripiprazole 1-monthly LAI (Abilify Maintena)",
+      "drug_id": "aripiprazole",
+      "start_dose": "One-injection start: 400mg IM + oral 10–20mg/day x 14 days (after 14-day oral run-in) OR Two-injection start: two 400mg IM injections at 2 different sites + single 20mg oral dose (stop oral after)",
+      "usual_dose": "400mg IM every month (every 28 days) — equivalent to 15–20mg/day oral",
+      "max_dose": "400mg/month (reduce to 300mg/month for intolerance or CYP2D6 poor metabolisers; 200mg/month only with certain enzyme inhibitors)",
+      "route": "IM (deltoid or gluteal)",
+      "frequency": "Monthly (every 28 days); steady state after 4th injection",
+      "notes": "Low metabolic and prolactin risk. Licensed for bipolar I maintenance in USA (off-label in UK/some countries)."
+    },
+    {
+      "drug": "Aripiprazole 2-monthly LAI (Ari2MRTU / Abilify Maintena 960mg / Asimtufii)",
+      "drug_id": "aripiprazole",
+      "start_dose": "One-injection: 960mg gluteal IM + oral 10–20mg/day x 14 days | Two-injection: 960mg + 400mg at 2 different sites + single 20mg oral | From 400mg 1-monthly: give 960mg >=26 days after last 400mg dose",
+      "usual_dose": "960mg IM every 56 days (gluteal ONLY; equivalent to 10–20mg/day oral)",
+      "max_dose": "960mg/2 months (use 720mg/2 months for adverse reactions, CYP2D6 poor metabolisers, or CYP2D6/CYP3A4 inhibitors)",
+      "route": "IM — GLUTEAL muscle ONLY",
+      "frequency": "Every 56 days (window: up to 2 weeks early or 2 weeks late)",
+      "notes": "Licensed for schizophrenia maintenance (and bipolar I maintenance monotherapy in USA)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Establish tolerability and response with oral aripiprazole 10–20mg/day for 14 days (also vital for loading; if switching from another oral antipsychotic, continue current antipsychotic for 14 days after first ALAI if prior aripiprazole tolerability is already established).",
+      "drug": "Aripiprazole (oral)",
+      "drug_id": "aripiprazole",
+      "dose": "10–20mg/day oral",
+      "duration": "14 days",
+      "if_no_response": "If oral aripiprazole cannot be taken at all (e.g. refusal), ALWAYS use the 1-monthly two-injection start (800mg total sustains therapeutic levels without prior oral treatment)."
+    },
+    {
+      "n": 2,
+      "action": "Initiate 1-monthly ALAI using either One-injection start (400mg IM + 14 more days oral 10–20mg/day = 28 days total oral) OR Two-injection start (two 400mg IM injections in two different muscles + single 20mg oral dose, then stop oral).",
+      "drug": "Aripiprazole 1-monthly LAI",
+      "drug_id": "aripiprazole",
+      "dose": "400mg IM (+ 14d oral) OR 2 x 400mg IM (different sites) + 20mg PO once",
+      "duration": "Day 1; next 400mg dose 1 month (28 days) later",
+      "if_no_response": "If not tolerated or CYP2D6 poor metaboliser -> reduce maintenance to 300mg/month (200mg/month only with enzyme inhibitors)."
+    },
+    {
+      "n": 3,
+      "action": "For 2-monthly Ari2MRTU (960mg or 720mg, GLUTEAL ONLY): follow Table 1.12 (from oral: 960mg + 14d oral OR 960mg + 400mg at two sites + 20mg PO; from 400mg 1-monthly ALAI: start 960mg no sooner than 26 days after last 400mg ALAI).",
+      "drug": "Aripiprazole 2-monthly LAI",
+      "drug_id": "aripiprazole",
+      "dose": "960mg IM every 56 days (gluteal only); 720mg if AEs / CYP2D6 PM / CYP2D6 or CYP3A4 inhibitors",
+      "duration": "Every 56 days (allow +/- 2 weeks)",
+      "if_no_response": "Manage delayed doses strictly per Table 1.13."
+    },
+    {
+      "n": 4,
+      "action": "For US FDA-licensed Aripiprazole lauroxil (Aristada + Aristada Initio): establish oral tolerability first, then use either 1-day initiation (675mg IM Aristada Initio gluteal + single 30mg oral aripiprazole + IM Aristada same day or within 10 days into a DIFFERENT muscle) OR second option (IM Aristada Day 1 + oral aripiprazole for 21 days).",
+      "drug": "Aripiprazole lauroxil (Aristada / Aristada Initio)",
+      "drug_id": "aripiprazole",
+      "dose": "See Table 1.15 (441mg/mo, 662mg/mo, 882mg/mo, 882mg q6wk, or 1064mg q2mo)",
+      "duration": "1-monthly, 6-weekly, or 2-monthly",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching from another depot (not Risperidone Consta) to 1-monthly ALAI",
+      "action": "Start oral aripiprazole on the day the last depot was due. One-injection: give ALAI after 2 weeks, stop oral 2 weeks later. Two-injection: give two-injection ALAI after 2 weeks oral, then stop oral."
+    },
+    {
+      "condition": "Switching from Risperidone Consta to 1-monthly ALAI",
+      "action": "Start oral aripiprazole 4–5 weeks after the last Risperidone Consta injection. One-injection: give ALAI 2 weeks later, stop oral 2 weeks after that. Two-injection: give two-injection ALAI after 2 weeks oral, then stop oral."
+    },
+    {
+      "condition": "Aristada injection site rules (Table 1.15)",
+      "action": "ONLY the 441mg dose may be injected into the deltoid (or gluteal); 662mg, 882mg, and 1064mg MUST be given into the gluteal muscle. Never inject Aristada Initio and Aristada into the same muscle."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.10 Delayed doses of 1-monthly aripiprazole LAI",
+      "headers": [
+        "ALAI dose missed",
+        "Regimen"
+      ],
+      "rows": [
+        ["2nd or 3rd ALAI missed; time since last injection >4 weeks and <5 weeks", "Administer as soon as possible"],
+        ["2nd or 3rd ALAI missed; time since last injection >5 weeks", "Give oral aripiprazole for 14 days + one ALAI dose OR give two ALAI injections at different sites + single 20mg oral aripiprazole"],
+        [">=4th ALAI missed; time since last injection >4 weeks and <6 weeks", "Administer as soon as possible"],
+        [">=4th ALAI missed; time since last injection >6 weeks", "Give oral aripiprazole for 14 days + one ALAI dose OR give two ALAI injections at different sites + single 20mg oral aripiprazole"]
+      ]
+    },
+    {
+      "title": "Table 1.11 Switching to 1-monthly aripiprazole LAI",
+      "headers": [
+        "Switching from",
+        "One-injection start",
+        "Two-injection start"
+      ],
+      "rows": [
+        ["Oral antipsychotics", "Cross-taper with oral aripiprazole over 2 weeks -> start ALAI -> continue oral 2 more weeks then stop", "Cross-taper with oral aripiprazole over 2 weeks -> start two-injection ALAI -> stop oral (if oral refused, use two-injection start)"],
+        ["Depot antipsychotics (not Risperidone Consta)", "Start oral aripiprazole when last depot due -> start ALAI after 2 weeks -> stop oral 2 weeks later", "Start oral aripiprazole when last depot due -> start two-injection ALAI after 2 weeks -> stop oral"],
+        ["Risperidone Consta", "Start oral aripiprazole 4–5 weeks after last Consta -> start ALAI 2 weeks later -> stop oral 2 weeks later", "Start oral aripiprazole 4–5 weeks after last Consta -> start two-injection ALAI after 2 weeks -> stop oral"]
+      ]
+    },
+    {
+      "title": "Table 1.12 & Table 1.13 Aripiprazole 2-monthly (Ari2MRTU) initiation & delayed doses",
+      "headers": [
+        "Scenario",
+        "Regimen (GLUTEAL muscle only)"
+      ],
+      "rows": [
+        ["Initiation from oral (One-injection)", "960mg IM + oral aripiprazole 10–20mg/day for 14 consecutive days"],
+        ["Initiation from oral (Two-injection)", "960mg IM + 400mg IM at two different injection sites + single 20mg oral aripiprazole"],
+        ["Switch from 400mg 1-monthly ALAI", "Give 960mg IM no sooner than 26 days after last 400mg ALAI"],
+        ["Delayed maintenance: >8 weeks and <14 weeks since last dose", "Administer 960mg or 720mg as soon as possible"],
+        ["Delayed maintenance: >14 weeks since last dose (960mg regimen)", "960mg + 14 days oral aripiprazole OR 960mg + 400mg + single 20mg oral; resume 2-monthly schedule"],
+        ["Delayed maintenance: >14 weeks since last dose (720mg regimen)", "720mg + 14 days oral aripiprazole OR 720mg + 300mg + single 20mg oral; resume 2-monthly schedule"]
+      ]
+    },
+    {
+      "title": "Table 1.14 & Table 1.15 Aristada (aripiprazole lauroxil) initiation, oral equivalents & sites",
+      "headers": [
+        "Oral aripiprazole (mg/day)",
+        "Aristada dose (aripiprazole delivered)",
+        "Dosing interval",
+        "IM site"
+      ],
+      "rows": [
+        ["10", "441mg (delivers 300mg aripiprazole)", "Monthly", "Deltoid or gluteal"],
+        ["15", "662mg (delivers 450mg aripiprazole)", "Monthly", "Gluteal ONLY"],
+        [">=20", "882mg (delivers 600mg aripiprazole)", "Monthly", "Gluteal ONLY"],
+        ["15", "882mg (delivers 600mg aripiprazole)", "Every 6 weeks", "Gluteal ONLY"],
+        ["15", "1064mg (delivers 724mg aripiprazole)", "Every 2 months", "Gluteal ONLY"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Ari2MRTU (960mg / 720mg) MUST ONLY be administered into the gluteal muscle.",
+    "For Aristada, ONLY 441mg can be given deltoid; 662mg, 882mg, and 1064mg MUST be gluteal. Never inject Aristada Initio and Aristada into the same muscle.",
+    "CYP2D6 poor metabolisers or patients on CYP2D6/CYP3A4 inhibitors require dose reductions (1-monthly: 300mg or 200mg/month; 2-monthly: 720mg/2 months).",
+    "Most common AEs: increased weight, akathisia, insomnia, injection-site pain (most Aristada AEs occur in the first 4 weeks)."
+  ],
+  "notes": [
+    "Two-injection 1-monthly start: two 400mg injections (=800mg) + single 20mg oral dose (Maudsley notes necessity of single 20mg oral dose is doubtful as it represents ~2.5% of total dose).",
+    "Peak after 1-monthly two-injection start: 4 days deltoid, 5–7 days gluteal; steady state after 4th IM injection.",
+    "Aristada 1064mg q2mo corresponds to 15mg/day oral aripiprazole; Ari2MRTU 960mg q2mo covers 10–20mg/day oral."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "gabapentin",
+  "generic_name": "Gabapentin",
+  "drug_class": "Gabapentinoid",
+  "brands": [
+    "Neurontin"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-clozapine-common-adverse-effects",
+    "ch01-treatment-of-tardive-dyskinesia",
+    "ch02-bipolar-depression-p2",
+    "ch02-treatment-of-acute-mania-or-hypomania",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p1",
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p2",
+    "ch04-alcohol-dependence-p3",
+    "ch04-interactions-between-illicit-drugs-and-prescribed-psychotropic-d",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p1",
+    "ch08-hepatic-impairment-p1",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p2",
+    "ch08-renal-impairment-p4",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch10-atrial-fibrillation",
+    "ch10-epilepsy-p1",
+    "ch10-multiple-sclerosis",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1"
+  ],
+  "is_example": false
+}

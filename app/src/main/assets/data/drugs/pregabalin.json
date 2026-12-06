@@ -1,0 +1,39 @@
+{
+  "id": "pregabalin",
+  "generic_name": "Pregabalin",
+  "drug_class": "Gabapentinoid",
+  "brands": [
+    "Lyrica"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch03-anxiety-spectrum-disorders-p1",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-anxiety-spectrum-disorders-p3",
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p1",
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p2",
+    "ch04-interactions-between-illicit-drugs-and-prescribed-psychotropic-d",
+    "ch04-opioid-dependence-p4",
+    "ch04-opioid-dependence-p5",
+    "ch05-ocd-and-bdd-in-children-and-adolescents-p2",
+    "ch05-tics-and-tourettes-syndrome-in-children-and-adolescents",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p3",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch07-drug-choice-in-pregnancy-p3",
+    "ch07-drug-choice-in-pregnancy-p4",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch10-atrial-fibrillation",
+    "ch10-bariatric-surgery-p2",
+    "ch10-epilepsy-p1",
+    "ch10-huntingtons-disease",
+    "ch10-multiple-sclerosis",
+    "ch13-psychotropics-in-overdose-p2",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

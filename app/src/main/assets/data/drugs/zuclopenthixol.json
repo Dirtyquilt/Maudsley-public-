@@ -1,0 +1,36 @@
+{
+  "id": "zuclopenthixol",
+  "generic_name": "Zuclopenthixol",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Clopixol",
+    "Clopixol Acuphase"
+  ],
+  "synonyms": [
+    "zuclopenthixol acetate",
+    "ZA",
+    "zuclopenthixol decanoate"
+  ],
+  "topic_ids": [
+    "ch01-acutely-disturbed-or-violent-behaviour-p2",
+    "ch01-antipsychotic-depots-long-acting-injections-p2",
+    "ch01-depot-antipsychotics-summary-of-pharmacokinetics",
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-equivalent-doses",
+    "ch01-first-generation-antipsychotics-place-in-therapy",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p2",
+    "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p2",
+    "ch07-drug-choice-in-breastfeeding-p2",
+    "ch08-hepatic-impairment-p1",
+    "ch08-renal-impairment-p1",
+    "ch10-learning-disabilities",
+    "ch10-menopause-p1",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch11-smoking-and-psychotropic-drugs",
+    "ch14-site-of-administration-of-intramuscular-injections"
+  ],
+  "is_example": false
+}

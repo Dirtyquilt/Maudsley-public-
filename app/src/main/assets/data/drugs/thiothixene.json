@@ -1,0 +1,15 @@
+{
+  "id": "thiothixene",
+  "generic_name": "Thiothixene",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Navane"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

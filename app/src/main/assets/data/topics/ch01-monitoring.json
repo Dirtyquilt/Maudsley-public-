@@ -1,0 +1,293 @@
+{
+  "id": "ch01-monitoring",
+  "title": "Antipsychotic physical health & laboratory monitoring",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia",
+    "qt-prolongation-ecg",
+    "antipsychotic-metabolic-adverse-effects",
+    "hyperprolactinaemia-sexual-dysfunction",
+    "neuroleptic-malignant-syndrome",
+    "antipsychotic-hyponatraemia-bp-vte"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "sulpiride",
+    "clozapine",
+    "olanzapine",
+    "aripiprazole",
+    "brexpiprazole",
+    "cariprazine",
+    "lurasidone",
+    "ziprasidone",
+    "chlorpromazine",
+    "haloperidol",
+    "pimozide",
+    "sertindole",
+    "pimavanserin",
+    "quetiapine",
+    "lumateperone",
+    "trifluoperazine",
+    "risperidone",
+    "paliperidone",
+    "asenapine",
+    "xanomeline-trospium"
+  ],
+  "drug_roles": {
+    "amisulpride": "renally excreted (check U&Es/eGFR, reduce dose if eGFR reduced); high prolactin risk; LFT/BP monitoring not specifically required",
+    "sulpiride": "renally excreted (check U&Es/eGFR, reduce dose if eGFR reduced); high prolactin risk; LFT/BP monitoring not specifically required",
+    "clozapine": "intensive FBC (weekly x18wk, 2-weekly to 1yr, then monthly), 3-monthly lipids/weight (yr 1), glucose at baseline/1mo/4-6mo, postural hypotension/hypertension, hepatic failure risk, consider EEG",
+    "olanzapine": "3-monthly lipids & weight in yr 1; glucose at baseline, 1 month, then 4–6 monthly; low dose does not usually raise prolactin",
+    "aripiprazole": "low metabolic/prolactin/hypotension risk (monitoring still recommended for lipids/weight)",
+    "brexpiprazole": "low metabolic/prolactin/hypotension risk (monitoring still recommended for lipids/weight)",
+    "cariprazine": "low metabolic/prolactin/hypotension risk (monitoring still recommended for lipids/weight)",
+    "lurasidone": "low metabolic/prolactin/hypotension risk (monitoring still recommended for lipids/weight)",
+    "ziprasidone": "ECG mandatory in some situations; low weight/prolactin risk",
+    "chlorpromazine": "glucose at baseline, 1 month, then 4–6 monthly; high postural hypotension risk; hepatic failure risk",
+    "haloperidol": "ECG mandatory",
+    "pimozide": "ECG mandatory",
+    "sertindole": "ECG mandatory",
+    "pimavanserin": "ECG strongly recommended",
+    "quetiapine": "high postural hypotension risk; yearly thyroid function tests recommended; low prolactin risk",
+    "lumateperone": "BP/prolactin monitoring not usually required unless symptomatic",
+    "trifluoperazine": "BP monitoring not specifically required",
+    "risperidone": "particularly associated with hyperprolactinaemia",
+    "paliperidone": "particularly associated with hyperprolactinaemia",
+    "asenapine": "does not usually elevate plasma prolactin (measure if symptoms arise)",
+    "xanomeline-trospium": "does not usually elevate plasma prolactin (listed as 'xanomeline' in Table 1.6; measure if symptoms arise)"
+  },
+  "synonyms": [
+    "antipsychotic monitoring",
+    "physical health monitoring",
+    "Table 1.6",
+    "baseline bloods",
+    "ECG monitoring",
+    "prolactin monitoring",
+    "metabolic monitoring",
+    "FBC",
+    "LFT",
+    "CPK"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Monitoring",
+    "book_pages": "40-42",
+    "pdf_pages": "64-66",
+    "tables_figures": [
+      "Table 1.6"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Perform full baseline physical health and laboratory screening before or at antipsychotic initiation: U&Es/eGFR, FBC, lipids, weight/waist/BMI, plasma glucose, ECG, blood pressure, prolactin, LFTs, and CPK.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Baseline",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "Follow drug-specific intensified schedules where applicable (clozapine FBC/lipids/weight/glucose/BP/EEG; olanzapine lipids/weight/glucose; chlorpromazine glucose/BP/LFTs; haloperidol/pimozide/sertindole/ziprasidone/pimavanserin ECG; quetiapine yearly TFTs).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Ongoing per Table 1.6",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Neutrophils < 1.5 x 10^9/L (without benign ethnic neutropenia)",
+      "action": "Stop suspect medication immediately. If neutrophils < 0.5 x 10^9/L, refer urgently to specialist medical care."
+    },
+    {
+      "condition": "LFTs indicate hepatitis (transaminases >= 3x normal) or functional liver damage (PT/albumin change)",
+      "action": "Stop suspect medication."
+    },
+    {
+      "condition": "Severe hypotension or hypertension (clozapine) during titration",
+      "action": "Slow rate of titration. Consider switching antipsychotic if symptomatic postural hypotension; treat hypertension per national guidelines."
+    },
+    {
+      "condition": "Confirmed symptomatic hyperprolactinaemia",
+      "action": "Switch medications; consider bone mineral density testing (e.g. DEXA) for chronically raised prolactin."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.6 Suggested monitoring for people receiving antipsychotic medication",
+      "headers": [
+        "Parameter/test",
+        "Suggested frequency",
+        "Action if outside reference range",
+        "Medications with special precautions",
+        "Monitoring not required / low risk notes"
+      ],
+      "rows": [
+        [
+          "Urea and electrolytes (including creatinine or eGFR)",
+          "Baseline, then yearly as part of a routine physical health check",
+          "Investigate all abnormalities detected",
+          "Amisulpride and sulpiride renally excreted – consider reducing dose if eGFR reduced",
+          "None"
+        ],
+        [
+          "Full blood count",
+          "Baseline, then yearly as part of a routine physical health check and to detect chronic bone marrow suppression",
+          "Stop suspect medication if neutrophils < 1.5×10^9/L (unless diagnosed with BEN). Refer to specialist medical care if neutrophils < 0.5×10^9/L.",
+          "Clozapine FBC weekly for 18 weeks, then 2-weekly up to 1 year, then monthly (schedule varies by country)",
+          "None"
+        ],
+        [
+          "Blood lipids (cholesterol, triglycerides; fasting sample if possible)",
+          "Baseline, at 3 months, then yearly",
+          "Offer lifestyle advice. Consider changing antipsychotic medication and/or initiating statin therapy.",
+          "Clozapine, olanzapine: 3-monthly for first year, then yearly",
+          "Aripiprazole, brexpiprazole, cariprazine, lurasidone not clearly associated with dyslipidaemia, but baseline prevalence is high so all patients should be monitored"
+        ],
+        [
+          "Weight (include waist size and BMI if possible)",
+          "Baseline, frequently for 3 months, then yearly",
+          "Offer lifestyle advice. Consider changing antipsychotic medication and/or dietary/pharmacological intervention.",
+          "Clozapine, olanzapine: frequently for 3 months, then 3-monthly for first year, then yearly",
+          "Aripiprazole, ziprasidone, brexpiprazole, cariprazine, lurasidone not clearly associated with weight gain, but monitoring strongly recommended"
+        ],
+        [
+          "Plasma glucose (fasting sample if possible)",
+          "Baseline, at 4–6 months, then yearly",
+          "Offer lifestyle advice. Obtain fasting sample or non-fasting and HbA1c. Refer to GP or specialist.",
+          "Clozapine, olanzapine, chlorpromazine: test at baseline, 1 month, then 4–6 monthly",
+          "Some antipsychotics not clearly associated with IFG, but prevalence is high so all patients should be monitored"
+        ],
+        [
+          "ECG",
+          "Baseline, when target dose is reached, on admission to hospital, if cardiac symptoms, or when medication changed (e.g. high-dose or combined antipsychotics)",
+          "Discuss with/refer to cardiologist if abnormality detected",
+          "Haloperidol, pimozide, sertindole – ECG mandatory; Ziprasidone – ECG mandatory in some situations; Pimavanserin – ECG strongly recommended",
+          "Sudden cardiac death risk increased with most antipsychotics. Ideally offer ECG at least yearly to all patients."
+        ],
+        [
+          "Blood pressure",
+          "Baseline, then frequently during dose titration and after dosage changes",
+          "If severe hypotension or hypertension (clozapine), slow titration. Consider switching if symptomatic postural hypotension. Treat hypertension per national guidelines.",
+          "Clozapine, chlorpromazine, quetiapine most likely to cause postural hypotension",
+          "Amisulpride, aripiprazole, brexpiprazole, cariprazine, lumateperone, lurasidone, trifluoperazine, sulpiride"
+        ],
+        [
+          "Prolactin",
+          "Baseline, at 6 months, then yearly",
+          "Switch medications if hyperprolactinaemia confirmed and symptomatic. Consider bone mineral density (e.g. DEXA) for chronically raised prolactin.",
+          "Amisulpride, sulpiride, risperidone, paliperidone particularly associated with hyperprolactinaemia",
+          "Asenapine, aripiprazole, brexpiprazole, cariprazine, clozapine, lumateperone, lurasidone, quetiapine, olanzapine (low dose), xanomeline, ziprasidone do not usually elevate prolactin, but measure if symptoms arise"
+        ],
+        [
+          "Liver function tests",
+          "Baseline, then yearly as part of a routine physical health check",
+          "Stop suspect medication if LFTs indicate hepatitis (transaminases × 3 normal) or functional damage (PT/albumin change)",
+          "Clozapine and chlorpromazine associated with hepatic failure",
+          "Amisulpride, sulpiride"
+        ],
+        [
+          "Creatinine phosphokinase (CPK)",
+          "Baseline, then if NMS suspected",
+          "See section on NMS in this chapter",
+          "NMS most likely with high-potency FGAs, but can occur with any dopamine antagonist or partial agonist",
+          "None"
+        ],
+        [
+          "Other tests (EEG / TFTs)",
+          "Clozapine: consider EEG; Quetiapine: thyroid function tests yearly",
+          "EEG may help determine need for antiseizure treatment on clozapine; investigate abnormal TFTs",
+          "Clozapine (EEG); Quetiapine (yearly TFTs — risk of abnormality very small)",
+          "Not routinely required for other agents"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Urea and electrolytes (creatinine / eGFR)",
+      "when": "Baseline, then yearly",
+      "action_threshold": "Investigate all abnormalities; consider dose reduction of amisulpride or sulpiride if eGFR reduced"
+    },
+    {
+      "test": "Full blood count (FBC)",
+      "when": "Baseline, then yearly (Clozapine: weekly x18wk, 2-weekly to 1yr, then monthly)",
+      "action_threshold": "Stop suspect drug if neutrophils < 1.5×10^9/L (unless BEN); refer to specialist medical care if < 0.5×10^9/L"
+    },
+    {
+      "test": "Blood lipids (fasting if possible)",
+      "when": "Baseline, at 3 months, then yearly (Clozapine/olanzapine: 3-monthly for year 1, then yearly)",
+      "action_threshold": "Lifestyle advice; consider switching antipsychotic and/or starting statin"
+    },
+    {
+      "test": "Weight, waist circumference & BMI",
+      "when": "Baseline, frequently for 3 months, then yearly (Clozapine/olanzapine: 3-monthly in year 1)",
+      "action_threshold": "Lifestyle advice; consider switching antipsychotic and/or dietary/pharmacological intervention"
+    },
+    {
+      "test": "Plasma glucose (fasting if possible) / HbA1c",
+      "when": "Baseline, at 4–6 months, then yearly (Clozapine/olanzapine/chlorpromazine: baseline, 1 month, then 4–6 monthly)",
+      "action_threshold": "Lifestyle advice; obtain fasting glucose or non-fasting + HbA1c; refer to GP/specialist"
+    },
+    {
+      "test": "ECG",
+      "when": "Baseline, at target dose, on hospital admission, if cardiac symptoms, on high-dose/combined switches; ideally at least yearly (mandatory for haloperidol, pimozide, sertindole)",
+      "action_threshold": "Discuss with/refer to cardiologist if abnormality detected"
+    },
+    {
+      "test": "Blood pressure",
+      "when": "Baseline and frequently during dose titration and after dose changes",
+      "action_threshold": "Slow titration if severe hypotension or clozapine hypertension; consider switch for symptomatic postural hypotension"
+    },
+    {
+      "test": "Prolactin",
+      "when": "Baseline, at 6 months, then yearly (or if symptomatic)",
+      "action_threshold": "Switch if confirmed and symptomatic; consider DEXA bone density scan if chronically elevated"
+    },
+    {
+      "test": "Liver function tests (LFTs)",
+      "when": "Baseline, then yearly",
+      "action_threshold": "Stop suspect drug if transaminases >= 3x normal (hepatitis) or PT/albumin shows functional damage"
+    },
+    {
+      "test": "Creatine phosphokinase (CPK)",
+      "when": "Baseline, then if NMS suspected",
+      "action_threshold": "Follow NMS management protocol"
+    },
+    {
+      "test": "EEG (clozapine) / Thyroid function tests (quetiapine)",
+      "when": "Clozapine: as clinically indicated; Quetiapine: yearly TFTs",
+      "action_threshold": "EEG may guide antiseizure therapy on clozapine"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Amisulpride and sulpiride are renally excreted — consider reducing dose if eGFR is reduced.",
+    "hepatic": "Clozapine and chlorpromazine are associated with hepatic failure; stop suspect drug if transaminases >= 3x normal or PT/albumin indicates functional damage.",
+    "cardiac": "ECG mandatory for haloperidol, pimozide, sertindole (and ziprasidone in some situations); strongly recommended for pimavanserin. Ideally offer ECG at least yearly to all patients.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Stop suspect antipsychotic if neutrophils fall below 1.5×10^9/L (unless diagnosed with BEN); refer urgently to specialist medical care if neutrophils < 0.5×10^9/L.",
+    "Stop suspect antipsychotic if LFTs indicate hepatitis (transaminases >= 3x normal) or functional hepatic damage (PT/albumin change).",
+    "Clozapine can cause severe postural hypotension OR hypertension — monitor BP frequently during titration."
+  ],
+  "notes": [
+    "Abbreviations: BEN = benign ethnic neutropenia; BMI = body mass index; DEXA = dual-energy x-ray absorptiometry; eGFR = estimated glomerular filtration rate; HbA1c = glycated haemoglobin; IFG = impaired fasting glucose; NMS = neuroleptic malignant syndrome; PT = prothrombin time."
+  ],
+  "verify_flags": [
+    "Table 1.6 (book p.41, PDF p.65): Source prints 'Creatinine phosphokinase' (standard biochemical name is creatine phosphokinase / CPK)."
+  ],
+  "status": "approved"
+}

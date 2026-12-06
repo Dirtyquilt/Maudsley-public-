@@ -1,0 +1,192 @@
+{
+  "id": "ch06-dementia-p1",
+  "title": "Dementia (Part 1 of 5): Alzheimer's disease cognitive enhancers — AChE-Is & memantine characteristics/dosing (Table 6.1), efficacy, switching, patches, high-dose formulations & combination therapy",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "donepezil",
+    "galantamine",
+    "memantine",
+    "rivastigmine"
+  ],
+  "drug_roles": {
+    "donepezil": "Selective reversible AChE-I (t1/2 ~70h; CYP3A4/2D6; no food effect): start 5mg daily -> 10mg daily after >=4 weeks (US FDA 23mg SR caused >3x GI AEs [21% vs 5.9%] without global benefit; UK unapproved); withdrawal rates 4-16%; combine with memantine in moderate-severe AD",
+    "galantamine": "Selective competitive reversible AChE-I + nicotinic agonist (t1/2 7-10h; CYP3A4/2D6; food delays rate only): start 8mg XL daily (or 4mg BD solution; IR largely discontinued) -> 16-24mg XL daily at >=4-week steps; withdrawal rates 7-23%; more peripheral AEs (muscle cramps, urinary incontinence)",
+    "memantine": "Low-moderate affinity uncompetitive NMDA antagonist + 5-HT3 antagonist (t1/2 60-100h; primarily non-hepatic; no food effect): start 5mg daily, +5mg weekly to 20mg daily (or 10mg BD); NNT 3-8 in moderate-severe AD (NO benefit in mild AD); US ER 28mg rejected by EMA; combine with AChE-I (no PK/PD interaction)",
+    "rivastigmine": "Reversible non-competitive AChE + BuChE inhibitor (minimal CYP; t1/2 ~1h oral, 3.4h patch): oral 1.5mg BD -> 3-6mg BD (>=2w steps; food delays absorption); patch 4.6mg/24h -> 9.5mg/24h after >=4w (consider 13.3mg/24h after 6m); patch matches max capsule efficacy with far better GI tolerability (switch >6mg/d capsules directly to 9.5mg/24h patch; <=6mg/d to 4.6mg/24h); licensed for mild-moderate PD dementia"
+  },
+  "synonyms": [
+    "Table 6.1",
+    "Alzheimer's disease",
+    "AD",
+    "AChE-I",
+    "cholinesterase inhibitors",
+    "cognitive enhancers",
+    "rivastigmine patch"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Dementia",
+    "book_pages": "630-634",
+    "pdf_pages": "654-658",
+    "tables_figures": [
+      "Table 6.1 Characteristics of cognitive enhancers (p.631)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "AChE inhibitor (Donepezil, Rivastigmine, or Galantamine) for mild-to-moderate (and severe) AD",
+      "drug_id": "donepezil",
+      "dose": "Donepezil 5->10mg/d; Rivastigmine 1.5mg BD -> 3-6mg BD (or 4.6->9.5mg/24h patch); Galantamine 8->16-24mg XL/d (Table 6.1)",
+      "evidence": "Broadly comparable efficacy across all 3 AChE-Is (NNT 4-12 for >4-point ADAS-cog gain; real-world stabilisation in 68% for 2-5 months; evidence of reduced overall mortality)"
+    },
+    {
+      "drug": "Memantine (monotherapy in moderate AD if AChE-I intolerant/contraindicated, or severe AD; OR combined with AChE-I in moderate-to-severe AD)",
+      "drug_id": "memantine",
+      "dose": "Start 5mg daily, increase by 5mg weekly to 20mg daily (or 10mg BD)",
+      "evidence": "NNT 3-8 in moderate-severe AD (NO benefit in mild AD); NICE recommends AChE-I + memantine combination in moderate-to-severe AD (superior cognition, ADL, global & NPS outcomes; no PK/PD interaction)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "INITIATE AN AChE INHIBITOR IN MILD-TO-MODERATE (OR SEVERE) ALZHEIMER'S DISEASE (pp.630-632, Table 6.1): Dementia affects ~5% >65y and 20% >80y (~60% AD, remainder mostly VaD/DLB, plus 30-70% of Parkinson's disease). All three AChE-Is (DONEPEZIL, RIVASTIGMINE, GALANTAMINE) show broadly comparable cognitive, functional and global efficacy (NNT 4-12 for >4-pt ADAS-cog improvement; real-world cognitive stabilisation in 68%, attenuated by concurrent antipsychotics; possible overall mortality reduction). Titrate slowly to minimise GI/cholinergic AEs (NNH ~12 for AE withdrawal): Donepezil 5mg -> 10mg daily (>=4w); Rivastigmine oral 1.5mg BD -> 3-6mg BD (>=2w) or patch 4.6mg/24h -> 9.5mg/24h (>=4w; consider 13.3mg/24h after 6m); Galantamine 8mg XL -> 16-24mg XL daily (>=4w). Avoid US high-dose donepezil 23mg SR (unapproved in UK; >3x GI AEs [21% vs 5.9%] without global benefit).",
+      "drug": "Donepezil / Rivastigmine / Galantamine",
+      "drug_id": "donepezil",
+      "dose": "Donepezil 5->10mg/d; Rivastigmine patch 4.6->9.5mg/24h (or oral 1.5->6mg BD); Galantamine 8->16-24mg XL/d",
+      "duration": "Titrate over 4+ weeks; avoid interrupting therapy (benefits rapidly lost & may not fully recover on restart)",
+      "if_no_response": "If intolerant, switch AChE-I (Step 2); if progressing to moderate-severe AD, add memantine (Step 3)."
+    },
+    {
+      "n": 2,
+      "action": "SWITCHING BETWEEN AChE-Is & RIVASTIGMINE CAPSULE-TO-PATCH CONVERSION (pp.632-634): Up to 50% of patients intolerant of one AChE-I tolerate and benefit from another (BAP). Practical switch rules: (a) for INTOLERANCE -> stop initial agent and wait for COMPLETE resolution of side effects before starting the new AChE-I; (b) for LACK OF EFFICACY -> switch overnight with quicker titration (do NOT switch AChE-Is simply because benefit wanes several years after initiation); (c) switching oral rivastigmine to patch -> >6mg/day capsules switch directly to 9.5mg/24h patch; <=6mg/day capsules (or switching from another oral AChE-I) start 4.6mg/24h patch for 4 weeks -> 9.5mg/24h patch (see Part 2 for 1-week washout in sensitive/low-weight/bradycardic patients). Beware donepezil discontinuation syndrome — taper gradually where possible.",
+      "drug": "Switch AChE-I or convert to Rivastigmine transdermal patch",
+      "drug_id": "rivastigmine",
+      "dose": "Capsules >6mg/d -> 9.5mg/24h patch directly; <=6mg/d or other oral AChE-I -> 4.6mg/24h patch x4w -> 9.5mg/24h patch",
+      "duration": "Wait for full AE resolution if switching for intolerance; overnight if for lack of efficacy",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ADD MEMANTINE FOR MODERATE-TO-SEVERE AD (COMBINATION OR MONOTHERAPY) (pp.630-634, Table 6.1): NICE recommends adding MEMANTINE to an AChE-I in moderate-to-severe AD (network MA of 54 trials + Cochrane confirm superior cognition, global status, ADL & neuropsychiatric outcomes, though lower acceptability than monotherapy; no PK/PD interaction between AChE-Is and memantine). Start memantine 5mg daily, increasing by 5mg weekly to 20mg daily (or 10mg BD). Memantine has NO benefit in mild AD. Note US memantine ER 28mg was rejected by EMA and is unapproved in UK.",
+      "drug": "Memantine (add-on to AChE-I or monotherapy in moderate-severe AD)",
+      "drug_id": "memantine",
+      "dose": "5mg daily, increasing by 5mg weekly to 20mg daily (or 10mg BD)",
+      "duration": "4-week titration to target 20mg/day",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient intolerant of oral rivastigmine capsules or other oral AChE-I",
+      "action": "Convert to rivastigmine transdermal patch (4.6mg/24h -> 9.5mg/24h; or directly to 9.5mg/24h if already on >6mg/day capsules) — superior GI tolerability with equivalent efficacy to maximum capsule dose."
+    },
+    {
+      "condition": "Switching donepezil to memantine",
+      "action": "Gradual withdrawal is preferred where possible (donepezil discontinuation syndrome reported), though RCT comparison showed no clinically relevant difference despite more frequent AEs with abrupt vs stepwise stopping (46% vs 32%)."
+    },
+    {
+      "condition": "Patient with mild Alzheimer's disease",
+      "action": "Offer an AChE-I; do NOT prescribe memantine for mild AD (Cochrane confirmed no benefit in mild AD)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.1: Characteristics & Dosing of Cognitive Enhancers in AD (p.631)",
+      "headers": [
+        "Characteristic",
+        "Donepezil",
+        "Rivastigmine",
+        "Galantamine",
+        "Memantine"
+      ],
+      "rows": [
+        [
+          "Mechanism",
+          "Selective reversible AChE-I",
+          "Reversible non-competitive AChE-I + BuChE-I",
+          "Competitive reversible AChE-I + nicotinic agonist",
+          "NMDA glutamate antagonist + 5-HT3 antagonist"
+        ],
+        [
+          "Starting dose",
+          "5mg daily",
+          "1.5mg BD oral (or 4.6mg/24h patch)",
+          "8mg XL daily (or 4mg BD solution; IR largely discontinued)",
+          "5mg daily"
+        ],
+        [
+          "Usual treatment dose",
+          "10mg daily",
+          "3-6mg BD oral (or 9.5mg/24h patch; consider 13.3mg/24h after 6m)",
+          "16-24mg XL daily (or 8-12mg BD solution)",
+          "20mg daily (or 10mg BD)"
+        ],
+        [
+          "Minimum titration interval",
+          "4 weeks (+5mg/d)",
+          "2 weeks oral (+1.5mg BD); 4 weeks patch (->9.5mg/24h); >=6m for 13.3mg/24h",
+          "4 weeks (+8mg XL/d or +4mg BD solution)",
+          "1 week (+5mg weekly)"
+        ],
+        [
+          "Half-life (h) & Metabolism",
+          "~70h; CYP3A4, CYP2D6 (minor)",
+          "~1h oral, 3.4h patch; minimal CYP",
+          "7-8h solution, 8-10h XL; CYP3A4, CYP2D6",
+          "60-100h; primarily non-hepatic (renal)"
+        ],
+        [
+          "Food effect & DDIs",
+          "No food effect; DDIs yes (Table 6.2)",
+          "Food delays rate & extent; DDIs unlikely",
+          "Food delays rate only; DDIs yes (Table 6.2)",
+          "No food effect; DDIs yes (Table 6.2)"
+        ],
+        [
+          "Very common (*>=1/10) & key AEs",
+          "Diarrhoea*, nausea*, headache*, vivid dreams/nightmares, syncope, agitation, urinary incontinence, cramps, falls",
+          "Anorexia*, dizziness*, nausea*, vomiting*, diarrhoea*, tremor, sweating, weight loss (fewer GI AEs on patch)",
+          "Nausea*, vomiting*, bradycardia, syncope, hallucinations, muscle spasms, weight loss, falls",
+          "Hypersensitivity, somnolence, dizziness, balance disorders, hypertension, dyspnoea, constipation, raised LFTs, headache"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Tolerability during titration & cognitive/functional status (MMSE/MoCA/ADL)",
+      "when": "At each titration step (1-4 weekly) and regularly during maintenance",
+      "action_threshold": "Most AChE-I AEs occur during titration -> slow titration improves tolerability; avoid unnecessary treatment interruptions (cognitive gains rapidly lost)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Frail older adults with comorbidities tolerate high doses (e.g. US donepezil 23mg or memantine 28mg ER) poorly; age plus concurrent antipsychotics, antihypertensives or GI/metabolic drugs increases serious AChE-I ADRs.",
+    "children": "",
+    "renal": "Memantine is primarily renally eliminated (see Part 2 & BNF for renal dose adjustments).",
+    "hepatic": "Donepezil and galantamine undergo hepatic CYP3A4/2D6 metabolism; rivastigmine has minimal CYP involvement.",
+    "cardiac": "See Part 2 (pp.636-637, Figure 6.1) for AChE-I bradycardia/syncope pulse-check protocol.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Interrupting AChE-I therapy rapidly forfeits cognitive benefits that may not be fully regained on restarting.",
+    "Memantine has NO proven benefit in mild Alzheimer's disease — reserve for moderate-to-severe AD (monotherapy or combined with AChE-I).",
+    "Donepezil 23mg SR (US-only) triples first-month GI adverse effects (21% vs 5.9%) without improving global functioning."
+  ],
+  "notes": [
+    "Donepezil and rivastigmine show more central AEs (CNS, EPS, sleep, cardiorespiratory), whereas galantamine shows more peripheral AEs (muscle cramps/weakness, urinary incontinence).",
+    "See Part 2 (pp.635-639) for rivastigmine patch safety rules, AE ranking, cardiovascular pulse-check algorithm (Figure 6.1), and Table 6.2 drug interactions."
+  ],
+  "verify_flags": [
+    "CRITICAL 24-fold unit error (Book p.634 | PDF p.658, Drug tolerability): Bottom paragraph prints 'should start on 4.6mg/hour patch for 4 weeks before increasing to the 9.5mg/hour patch' — MUST be 4.6mg/24 hours and 9.5mg/24 hours (correctly written as '9.5mg/24 hours' in the first half of the exact same sentence!).",
+    "Source typos (Book pp.630-631 | PDF pp.654-655): p.630 prints '(and this excitotoxicity)' instead of 'thus'; Table 6.1 Donepezil row prints 'pruritis' instead of 'pruritus'."
+  ],
+  "status": "approved"
+}

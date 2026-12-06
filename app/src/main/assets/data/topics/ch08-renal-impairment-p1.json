@@ -1,0 +1,296 @@
+{
+  "id": "ch08-renal-impairment-p1",
+  "title": "Renal Impairment (Part 1 of 4): Assessment (CKD-EPI, Cockcroft–Gault, CKD Staging), General Prescribing Rules & Antipsychotics (Table 8.8)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "renal-impairment"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "chlorpromazine",
+    "clozapine",
+    "flupentixol",
+    "haloperidol",
+    "lithium",
+    "lumateperone",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "pimozide",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "trifluoperazine",
+    "ziprasidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 8.8 BEST AVOIDED IN ESTABLISHED RENAL FAILURE: 50% excreted unchanged in urine (>2x AUC/trough/peak at GFR 30); no data >50mg; GFR 30-60mL/min -> 50% dose; GFR 10-30mL/min -> 33% dose; GFR <10mL/min -> avoid",
+    "aripiprazole": "Table 8.8: <1% excreted unchanged; no dose adjustment required even in severe renal failure (case reports of 5mg oral & 400mg depot in HD, though avoid depot where possible)",
+    "asenapine": "Table 8.8: Extensively hepatically metabolised; manufacturer states no dose adjustment in renal impairment, but no experience if GFR <15mL/min",
+    "chlorpromazine": "Table 8.8: <1% unchanged; no adjustment if GFR >10mL/min; GFR <10mL/min -> start small doses & monitor for anticholinergic, sedative & hypotensive AEs",
+    "clozapine": "Table 8.8: Manufacturer CONTRAINDICATES in severe renal disease (only trace unchanged in urine); no adjustment if GFR >10mL/min, titrate cautiously in very severe impairment; higher anticholinergic/sedative/hypotensive AEs, nocturnal enuresis, urinary retention & diabetes; rare AIN/ARF (also successful post-transplant continuation)",
+    "flupentixol": "Table 8.8: Negligible renal excretion; GFR 10-50mL/min normal dose; GFR <10mL/min start 25-50% normal dose & titrate slowly (accumulation/cerebral sensitivity); AVOID depot preparations",
+    "haloperidol": "Table 8.8: <1% unchanged; GFR 10-50mL/min normal dose; GFR <10mL/min start lower dose & increase slowly (can accumulate; also used for uraemia-associated nausea); AVOID depot preparations",
+    "lithium": "General principles (pp.766, 768): Narrow-TI nephrotoxic drug extensively renally cleared -> MHRA advises using Cockcroft–Gault CrCl (not eGFR); avoid where renal reserve is limited (see Part 2 Table 8.10)",
+    "lumateperone": "Table 8.8: <1% excreted unchanged in urine; manufacturer advises no dose adjustment needed in renal impairment",
+    "lurasidone": "Table 8.8: 9% unchanged; serum levels 1.5x (mild), 1.9x (moderate), 2.0x (severe) -> if GFR <50mL/min start 18.75mg (20mg), MAX 74mg (80mg)/day; AVOID if GFR <15mL/min unless benefits outweigh risks; rare renal failure",
+    "olanzapine": "Table 8.8: 57% excreted in urine (7% unchanged); UK SmPC recommends GFR <50mL/min start 5mg/day & lower LAI start 150mg q4w (US requires no cut); avoid LAI unless oral well tolerated; aggravates diabetes; rare hypothermia & AKI link",
+    "paliperidone": "Table 8.8: 59% excreted unchanged in urine (71% lower clearance in severe CKD); GFR 50-80mL/min start 3mg/d max 6mg/d; GFR 10-50mL/min 3mg alt days (or 1.5mg/d) up to 3mg/d; oral CONTRAINDICATED <10mL/min; PP1M/PP3M/PP6M depots CONTRAINDICATED <50mL/min (reduced load/maint in 50-80mL/min; 2 HD case reports)",
+    "pimavanserin": "Table 8.8: <1% unchanged; no dose adjustment needed if GFR >=30mL/min; AVOID if GFR <30mL/min (lack of data)",
+    "pimozide": "Table 8.8: <1% unchanged; GFR 10-50mL/min normal dose; GFR <10mL/min start low & titrate to response (manufacturer cautions in renal failure; avoid QTc-prolonging antipsychotics in ESRD)",
+    "quetiapine": "Table 8.8: <5% unchanged; clearance -25% at GFR <30mL/min but manufacturer states no dose adjustment necessary; case reports of TTP, DRESS & non-NMS rhabdomyolysis causing ARF; possible AKI link",
+    "risperidone": "Table 8.8: Clearance of risperidone + 9-OH-risperidone reduced 60% in mod-severe CKD; GFR <50mL/min start 0.5mg bd >=1w, +0.5mg bd to 1-2mg bd; LAI only after oral check (Consta 25mg q2w if 2mg oral; Risvan 75mg / Perseris 90mg if 3mg oral; Uzedy 50mg if 2mg oral; Okedi NOT recommended <60mL/min); HD case reports",
+    "sulpiride": "Table 8.8 PROBABLY BEST AVOIDED IN RENAL IMPAIRMENT: 95% excreted unchanged; GFR 30-60mL/min -> 70% dose (or 1.5x interval); GFR 10-30mL/min -> 50% dose (or 2x interval); GFR <10mL/min -> 34% dose (or 3x interval); case report of DKA/rhabdomyolysis/ARF",
+    "trifluoperazine": "Table 8.8: <1% unchanged; very limited data — normal dose in moderate impairment, start low in severe (<10mL/min) (source range typo '<10-50mL/min' — see verify_flags)",
+    "ziprasidone": "Table 8.8: <1% unchanged; no dose adjustment for oral if GFR >10mL/min; CAUTION WITH IM INJECTION (contains renally eliminated cyclodextrin sodium excipient); HD case report of 80mg bd -> transient agranulocytosis",
+    "zuclopenthixol": "Table 8.8: 10-20% unchanged/metabolites in urine (can accumulate); GFR 10-50mL/min normal dose; GFR <10mL/min start 50% dose & titrate slowly; AVOID both IM acetate & decanoate depots (if essential, match oral cuts)"
+  },
+  "synonyms": [
+    "CKD-EPI",
+    "Cockcroft-Gault",
+    "eGFR",
+    "CrCl",
+    "Tangri score",
+    "Table 8.8",
+    "Figure 8.1",
+    "antipsychotics CKD"
+  ],
+  "source": {
+    "chapter": 8,
+    "section": "Renal impairment",
+    "book_pages": "766-771",
+    "pdf_pages": "790-795",
+    "tables_figures": [
+      "Box 8.1 Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI) formula (p.766)",
+      "Box 8.2 Cockcroft and Gault equation (p.767)",
+      "Figure 8.1 Classification of renal impairment — GFR G1-G5 & ACR A1-A3 (p.767)",
+      "Table 8.8 Antipsychotic medications in renal impairment (pp.769-771)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Haloperidol or Olanzapine (suggested FGA/SGA in renal impairment — see Table 8.15; AVOID Sulpiride & Amisulpride!)",
+      "drug_id": "olanzapine",
+      "dose": "Haloperidol 2-6mg/day (GFR <10mL/min: lower start, avoid depot); Olanzapine start 5mg/day if GFR <50mL/min (UK SmPC); Aripiprazole & Quetiapine also require no dose adjustment",
+      "evidence": "Minimal unchanged renal excretion (<1% haloperidol/aripiprazole, 7% olanzapine). Strictly avoid amisulpride (50% unchanged) and sulpiride (95% unchanged) in renal failure (Tables 8.8 & 8.15)."
+    },
+    {
+      "drug": "Use Cockcroft–Gault CrCl (NOT eGFR) for Lithium, DOACs, nephrotoxins, age >=75 or BMI <18 / >40",
+      "drug_id": "lithium",
+      "dose": "CrCl (mL/min) = F × (140 - age) × IBW (kg) / SCr (mcmol/L), where F = 1.23 (men) or 1.04 (women)",
+      "evidence": "MHRA & UK Kidney Association recommend CrCl over eGFR for narrow-therapeutic-index renally cleared drugs (e.g. lithium), DOACs, nephrotoxic agents, elderly >=75y and extremes of muscle mass (Box 8.2, pp.766-767)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ASSESSING RENAL FUNCTION & CKD STAGING (pp.766-768, Boxes 8.1–8.2 & Fig 8.1): (1) Use CKD-EPI eGFR (preferred over MDRD) for most average-build adults, AND measure urinary albumin:creatinine ratio (ACR — proteinuria strongly drives ESRD progression). (2) Use COCKCROFT–GAULT CrCl (Box 8.2, using Ideal Body Weight: men 50kg + 2.3kg/inch >5ft; women 45.5kg + 2.3kg/inch >5ft; F=1.23 men / 1.04 women) for: nephrotoxic drugs, age >=75y, BMI <18 or >40 kg/m2, DOACs, and narrow-TI renally excreted drugs (e.g. LITHIUM). Note Cockcroft–Gault is inaccurate in acute unstable creatinine, obesity, pregnancy, children & abnormal creatinine production. (3) Stage by GFR (G1 >=90, G2 60-89, G3a 45-59, G3b 30-44, G4 15-29, G5 <15 mL/min/1.73m2) and ACR (A1 <3, A2 3-30, A3 >30 mg/mmol). Refer to nephrology for G4/G5, ACR >=70 (unless treated diabetic nephropathy), haematuria, sustained >=25% GFR drop + category change (or >=15 drop in 12m), refractory HTN on >=4 drugs, rare/genetic CKD or suspected renal artery stenosis. (4) Track progression: >=30% GFR fall over 2 years = 5-fold ESRD risk; use the Tangri 4- or 8-variable Kidney Failure Risk Equation (age, sex, eGFR, ACR ± Ca, PO4, HCO3, albumin) for CKD G3-G5 2- & 5-year ESRD probability.",
+      "drug": "Calculate eGFR/CrCl + urinary ACR & classify CKD stage (G1–G5, A1–A3)",
+      "drug_id": "",
+      "dose": "Use IBW in Cockcroft–Gault; assume >=mild renal impairment in ALL adults >65y (even with normal SCr due to low muscle mass)",
+      "duration": "Monitor renal trajectory over time (CKD decline is often non-linear)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "GENERAL PRESCRIBING PRINCIPLES IN RENAL IMPAIRMENT (pp.768-769): (1) Renal impairment significantly alters elimination when >=30% of drug is excreted unchanged in urine — AND uraemia can also inhibit HEPATIC drug-metabolising enzymes! (2) Avoid nephrotoxins (lithium, NSAIDs) & use extreme caution with extensively renally cleared drugs (sulpiride, amisulpride, lithium). (3) START LOW, INCREASE SLOWLY (prolonged t1/2 & time to steady state; consider TDM) and prescribe as FEW drugs as possible. (4) AVOID long-acting depots where possible (hard to adjust if GFR shifts). (5) Watch heightened AEs (sedation, confusion, postural hypotension) — AVOID high anticholinergics (urinary retention) and QTc-prolonging antipsychotics (common electrolyte derangements in ESRD). (6) Monitor WEIGHT carefully (diabetes -> rhabdomyolysis & CKD) and stay vigilant for NMS, dystonia, serotonin syndrome & non-NMS antipsychotic rhabdomyolysis causing AKI. (7) Psychiatric epidemiology in CKD: both schizophrenia and bipolar disorder carry elevated CKD risk; mood-stabilising anticonvulsants link to higher CKD rates; olanzapine/quetiapine carry conflicting AKI signals (hypotension/urinary retention); depression in ESRD increases mortality (non-drug CBT/exercise/relaxation helps in HD; SSRIs carry hip fracture risk in HD: aOR 1.25, 95% CI 1.17-1.35).",
+      "drug": "Apply renal prescribing rules (start low, avoid depots/anticholinergics/QTc drugs & nephrotoxins)",
+      "drug_id": "",
+      "dose": "Seek specialist renal pharmacy advice for dialysis / renal replacement therapy (drug clearance unpredictable)",
+      "duration": "Ongoing review with nephrology",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIPSYCHOTICS IN RENAL IMPAIRMENT (pp.769-771, Table 8.8): AVOID / MAJOR RENAL CLEARANCE: AMISULPRIDE (50% unchanged; GFR 30-60 50%, 10-30 33%, <10 best avoided), SULPIRIDE (95% unchanged; GFR 30-60 70%, 10-30 50%, <10 34% — probably best avoided), PALIPERIDONE (59% unchanged, -71% clearance in severe CKD; oral 50-80 3-6mg, 10-50 3mg alt days/1.5-3mg/d, CONTRAINDICATED <10; ALL depots CONTRAINDICATED <50mL/min). MODERATE/SEVERE DOSE CUTS: RISPERIDONE (clearance -60%; GFR <50 start 0.5mg bd x1w -> 1-2mg bd; Okedi NOT rec <60; Consta 25mg/Risvan 75mg/Perseris 90mg/Uzedy 50mg only after oral check), LURASIDONE (GFR <50 start 18.75mg max 74mg; AVOID <15), OLANZAPINE (UK SmPC GFR <50 start 5mg, LAI 150mg q4w; US no cut), PIMAVANSERIN (AVOID <30). MINIMAL RENAL EXCRETION (<1-5%): ARIPIPRAZOLE, ASENAPINE (no data <15), LUMATEPERONE, QUETIAPINE (no cut; rare TTP/DRESS/rhabdo ARF), ZIPRASIDONE (oral no cut >10; CAUTION IM cyclodextrin excipient!). FGAs (HALOPERIDOL, CHLORPROMAZINE, FLUPENTIXOL, PIMOZIDE, TRIFLUOPERAZINE, ZUCLOPENTHIXOL): normal dose 10-50mL/min, start low/25-50% if <10mL/min, AVOID depots. CLOZAPINE: SmPC contraindicates severe CKD despite trace unchanged excretion (no cut >10mL/min, cautious titration <10; rare AIN/ARF).",
+      "drug": "Haloperidol / Olanzapine / Aripiprazole / Quetiapine (AVOID Amisulpride, Sulpiride & Paliperidone <10 or depots <50)",
+      "drug_id": "haloperidol",
+      "dose": "See Table 8.8 below for exact GFR cut-offs for all 19 antipsychotics",
+      "duration": "Monitor for sedation, hypotension, urinary retention, QTc & rhabdomyolysis",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient requires a long-acting injectable (depot) antipsychotic in renal impairment",
+      "action": "Avoid depots wherever possible (especially conventional depots flupentixol, haloperidol, zuclopenthixol, and ALL paliperidone depots PP1M/PP3M/PP6M if GFR <50 mL/min). If clinically essential after oral tolerability is proven: olanzapine LAI 150 mg q4w (UK SmPC), risperidone Consta 25 mg q2w (after 2 mg oral) / Uzedy 50 mg (after 2 mg oral) / Risvan 75 mg or Perseris 90 mg (after 3 mg oral; Okedi NOT recommended if GFR <60 mL/min), or case-report precedent for aripiprazole 400 mg LAI / paliperidone monthly LAI in haemodialysis."
+    },
+    {
+      "condition": "Acute IM antipsychotic needed in a patient with severe renal impairment",
+      "action": "Avoid IM ziprasidone (contains cyclodextrin sodium excipient which is renally eliminated and accumulates in renal failure) and avoid IM zuclopenthixol acetate. Prefer low-dose haloperidol or olanzapine with close haemodynamic/ECG monitoring."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 8.1: CKD Classification (GFR & ACR) & Specialist Nephrology Referral Triggers (p.767)",
+      "headers": [
+        "GFR Category (mL/min/1.73m2)",
+        "Description",
+        "Nephrology Referral Triggers (by ACR: A1 <3, A2 3-30, A3 >30 mg/mmol)"
+      ],
+      "rows": [
+        [
+          "G1 (>=90) / G2 (60-89)",
+          "Normal-high / Mild reduction",
+          "A1: No CKD without kidney damage markers; A2-A3: Manage in primary care unless referral criteria below met"
+        ],
+        [
+          "G3a (45-59) / G3b (30-44)",
+          "Mild-moderate / Moderate-severe reduction",
+          "Refer if: sustained >=25% GFR drop + category change (or >=15/12m); HTN uncontrolled on >=4 drugs; rare/genetic CKD; suspected renal artery stenosis; A3 with ACR >=70 (non-diabetic) or haematuria"
+        ],
+        [
+          "G4 (15-29) / G5 (<15)",
+          "Severe reduction / Kidney failure",
+          "ALWAYS refer for specialist nephrology assessment (regardless of ACR)"
+        ]
+      ]
+    },
+    {
+      "title": "Table 8.8: Antipsychotics in Renal Impairment — Exact GFR Rules (pp.769-771)",
+      "headers": [
+        "Antipsychotic",
+        "% Unchanged in Urine",
+        "Exact Renal Dosing & Safety Rules"
+      ],
+      "rows": [
+        [
+          "Amisulpride",
+          "50%",
+          "BEST AVOIDED IN ESTABLISHED RENAL FAILURE. GFR 30-60: 50% dose; GFR 10-30: 33% dose; <10: avoid (no data >50mg; >2x AUC at GFR 30)"
+        ],
+        [
+          "Aripiprazole",
+          "<1%",
+          "No dose adjustment required even in severe CKD (HD case reports 5mg oral & 400mg LAI); avoid depot where possible"
+        ],
+        [
+          "Asenapine",
+          "Extensively hepatic",
+          "No dose adjustment stated, but NO experience if GFR <15mL/min"
+        ],
+        [
+          "Chlorpromazine",
+          "<1%",
+          "GFR >10: no adjustment; GFR <10: start small doses & monitor anticholinergic/sedative/hypotensive AEs"
+        ],
+        [
+          "Clozapine",
+          "Trace",
+          "SmPC CONTRAINDICATES severe CKD; GFR >10: no cut; very severe: cautious titration; higher retention/enuresis/hypotension/diabetes; rare AIN/ARF"
+        ],
+        [
+          "Flupentixol",
+          "Negligible",
+          "GFR 10-50: normal dose; GFR <10: start 25-50% dose & titrate slowly; AVOID depots"
+        ],
+        [
+          "Haloperidol",
+          "<1%",
+          "GFR 10-50: normal dose; GFR <10: start lower dose & go slowly (used for uraemic nausea); AVOID depots"
+        ],
+        [
+          "Lumateperone",
+          "<1%",
+          "No dose adjustment needed in renal impairment"
+        ],
+        [
+          "Lurasidone",
+          "9%",
+          "Levels 1.5x/1.9x/2.0x in mild/mod/severe; GFR <50: start 18.75mg (20mg), MAX 74mg (80mg)/d; AVOID <15 unless benefit > risk"
+        ],
+        [
+          "Olanzapine",
+          "7% (57% total)",
+          "UK SmPC GFR <50: start 5mg/d (LAI 150mg q4w if oral tolerated); US: no cut; aggravates diabetes; rare hypothermia"
+        ],
+        [
+          "Paliperidone",
+          "59%",
+          "Clearance -71% severe CKD; GFR 50-80: 3mg/d max 6mg/d; GFR 10-50: 3mg alt days (or 1.5mg/d) max 3mg/d; oral CONTRAINDICATED <10; ALL depots CONTRAINDICATED <50"
+        ],
+        [
+          "Pimavanserin",
+          "<1%",
+          "GFR >=30: no adjustment; AVOID if GFR <30mL/min (lack of data)"
+        ],
+        [
+          "Pimozide",
+          "<1%",
+          "GFR 10-50: normal dose; GFR <10: start low & titrate (avoid high-QTc drugs in ESRD)"
+        ],
+        [
+          "Quetiapine",
+          "<5%",
+          "Clearance -25% if GFR <30, but no dose adjustment needed; rare TTP, DRESS & non-NMS rhabdomyolysis ARF"
+        ],
+        [
+          "Risperidone",
+          "Clearance -60%",
+          "GFR <50: start 0.5mg bd >=1w, +0.5mg bd to 1-2mg bd; LAI post-oral check: Consta 25mg q2w / Uzedy 50mg (2mg oral), Risvan 75mg / Perseris 90mg (3mg oral); Okedi NOT rec <60"
+        ],
+        [
+          "Sulpiride",
+          "95%",
+          "PROBABLY BEST AVOIDED. GFR 30-60: 70% dose (1.5x interval); 10-30: 50% (2x); <10: 34% (3x); rare DKA/rhabdo ARF"
+        ],
+        [
+          "Trifluoperazine",
+          "<1%",
+          "Very limited data; normal dose moderate CKD, start low in severe (<10mL/min)"
+        ],
+        [
+          "Ziprasidone",
+          "<1%",
+          "Oral GFR >10: no cut; CAUTION IM injection (renally cleared cyclodextrin sodium excipient); HD agranulocytosis case"
+        ],
+        [
+          "Zuclopenthixol",
+          "10-20%",
+          "GFR 10-50: normal dose; GFR <10: start 50% & titrate slowly; AVOID IM acetate & decanoate depots"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "eGFR (CKD-EPI), Cockcroft–Gault CrCl (when indicated), urinary ACR, electrolytes, weight & ECG (QTc)",
+      "when": "Baseline and regularly on trajectory (plus Tangri KFRE in CKD stages 3-5)",
+      "action_threshold": "Refer to nephrology at G4/G5, ACR >=70 (non-diabetic), haematuria or >=25% GFR drop + category change (>=15 in 12m); avoid QTc-prolonging antipsychotics & watch rhabdomyolysis/NMS."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Cockcroft–Gault equation is NOT accurate in pregnancy (Box 8.2).",
+    "breastfeeding": "",
+    "elderly": "Assume ALL older adults (>65y) have at least mild renal impairment even with normal serum creatinine (reduced muscle mass). Use Cockcroft–Gault CrCl (not eGFR) for all patients >=75 years.",
+    "children": "Cockcroft–Gault equation is NOT accurate in children (Box 8.2).",
+    "renal": "Core renal assessment (CKD-EPI, Cockcroft–Gault, CKD staging, Tangri score), general prescribing principles & all 19 antipsychotics (Table 8.8).",
+    "hepatic": "Uraemia in CKD can also inhibit hepatic drug-metabolising enzymes, slowing clearance of hepatically metabolised psychotropics.",
+    "cardiac": "Electrolyte abnormalities are common in established renal failure — avoid antipsychotics with high QTc-prolongation risk.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID AMISULPRIDE (50% unchanged), SULPIRIDE (95% unchanged), PALIPERIDONE (oral <10mL/min; ALL depots <50mL/min), LURASIDONE (<15mL/min), PIMAVANSERIN (<30mL/min) and CLOZAPINE (SmPC contraindication in severe CKD).",
+    "CAUTION WITH IM ZIPRASIDONE in renal impairment — contains renally eliminated cyclodextrin sodium excipient.",
+    "AVOID antipsychotic depots (flupentixol, haloperidol, zuclopenthixol, paliperidone <50mL/min), high-anticholinergic agents (urinary retention) and QTc-prolonging drugs in ESRD.",
+    "Watch for antipsychotic-induced rhabdomyolysis (with OR WITHOUT NMS), serotonin syndrome, dystonias, and weight-gain-driven diabetes precipitating acute/chronic renal failure."
+  ],
+  "notes": [
+    "In CKD, depression is common and linked to higher mortality in ESRD, yet antidepressant trial evidence is weak; non-drug interventions (CBT, exercise, relaxation) help dialysis patients, and SSRIs carry increased hip fracture risk in haemodialysis (aOR 1.25, 95% CI 1.17-1.35).",
+    "See Part 2 (pp.772-776) for Antidepressants (Table 8.9), Mood Stabilisers (Table 8.10) & Anxiolytics/Hypnotics Part A (Table 8.11)."
+  ],
+  "verify_flags": [
+    "Outdated race-adjusted formula (Book p.766 | PDF p.790, Box 8.1): Prints the legacy 2009 CKD-EPI equation including '× 1.159 [if black]' even though NICE NG203 (2021, cited as Ref 1 on the same page) and NKF-ASN removed ethnicity adjustment from CKD-EPI eGFR calculations. Also misspells 'Cockroft' (for Cockcroft) in Box 8.2 (pp.766-767).",
+    "Misleading depot GFR threshold (Book p.770 | PDF p.794, Table 8.8 Paliperidone): States depots are contraindicated if GFR <50mL/min '(reduced loading and maintenance doses if GFR >50mL/min)' — reduced Xeplion/PP1M loading (100mg/75mg) & maintenance doses apply specifically to MILD renal impairment (CrCl 50-80mL/min), NOT normal renal function (>80mL/min).",
+    "Garbled GFR threshold typography (Book p.771 | PDF p.795, Table 8.8 Trifluoperazine): Prints 'Dose GFR <10–50mL/min as for normal renal function – start with a low dose' — intended meaning is GFR 10-50mL/min normal dose and GFR <10mL/min start low (matching adjacent FGA rows).",
+    "Counter-intuitive observational citation (Book p.769 | PDF p.793, Note 2, Ref 12 Dev et al. BMC Nephrol 2014): States 'starting some antidepressants at a higher versus lower dose reduces mortality risk' — note this comes from a single retrospective observational cohort in moderate CKD (where higher starting dose also carried elevated 30-day delirium/hospitalisation risk) and should NOT override 'start low, go slow' clinical prescribing."
+  ],
+  "status": "approved"
+}

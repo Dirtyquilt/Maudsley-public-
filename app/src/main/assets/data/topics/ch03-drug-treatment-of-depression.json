@@ -1,0 +1,184 @@
+{
+  "id": "ch03-drug-treatment-of-depression",
+  "title": "Drug treatment of depression: stepwise algorithm (Figure 3.1), early review, switching & early-stage adjuncts",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "sertraline",
+    "citalopram",
+    "escitalopram",
+    "fluoxetine",
+    "paroxetine",
+    "mirtazapine",
+    "vortioxetine",
+    "agomelatine",
+    "venlafaxine",
+    "levomilnacipran",
+    "vilazodone",
+    "ketamine",
+    "esketamine",
+    "risperidone",
+    "lithium",
+    "aripiprazole"
+  ],
+  "drug_roles": {
+    "sertraline": "first-choice SSRI in major depressive disorder (lowest dropout rates alongside agomelatine)",
+    "citalopram": "first-choice SSRI in major depressive disorder",
+    "escitalopram": "first-choice SSRI; some evidence that dose escalation may be helpful",
+    "fluoxetine": "first-choice SSRI in major depressive disorder",
+    "paroxetine": "first-choice SSRI in major depressive disorder",
+    "mirtazapine": "first-choice where sedation is required; third-choice option if not already used; SSRI + mirtazapine has the most compelling antidepressant-combination evidence; NO efficacy gain above 30mg/day",
+    "vortioxetine": "third-choice option in Figure 3.1; probably the strongest evidence supporting switching after failure of one antidepressant (though 2018 NMA showed few clear advantages over older drugs)",
+    "agomelatine": "third-choice option in Figure 3.1; lowest dropout rates alongside SSRIs",
+    "venlafaxine": "dual-action SNRI (dual-action drugs ranked highest in efficacy in large NMA); dose escalation may yield small efficacy gains at cost of worse tolerability",
+    "levomilnacipran": "2018 NMA suggested few if any clear advantages over older antidepressants",
+    "vilazodone": "2018 NMA suggested few if any clear advantages over older antidepressants",
+    "ketamine": "effective adjunct in early-stage treatment resistance (after failure of ONLY ONE antidepressant)",
+    "esketamine": "effective adjunct in early-stage treatment resistance (after failure of ONLY ONE antidepressant)",
+    "risperidone": "effective SGA adjunct in early-stage treatment resistance (after failure of ONLY ONE antidepressant)",
+    "lithium": "effective adjunct in early-stage treatment resistance (after failure of ONLY ONE antidepressant)",
+    "aripiprazole": "effective SGA adjunct in early-stage treatment resistance (after failure of ONLY ONE antidepressant)"
+  },
+  "synonyms": [
+    "Figure 3.1",
+    "MDD algorithm",
+    "first-line depression",
+    "PHQ-9",
+    "MADRS",
+    "HAM-D",
+    "early non-response",
+    "early-stage treatment resistance"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Drug treatment of depression",
+    "book_pages": "344-347",
+    "pdf_pages": "368-371",
+    "tables_figures": [
+      "Figure 3.1 (p.344)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "SSRI (first choice)",
+      "drug_id": "sertraline",
+      "start_dose": "Standard starting dose -> titrate to Table 3.2 minimum effective dose",
+      "usual_dose": "Recognised therapeutic dose (Table 3.2)",
+      "max_dose": "Licensed maximum (limited evidence for routine dose escalation above minimum effective dose for most SSRIs)",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "First choice per most authorities; lowest dropout rates alongside agomelatine. Note dual-action drugs (serotonin + noradrenaline) ranked highest for efficacy (5 of top 6 in large NMA)."
+    },
+    {
+      "drug": "Mirtazapine (first choice if sedation required)",
+      "drug_id": "mirtazapine",
+      "start_dose": "15-30mg at night",
+      "usual_dose": "30mg at night",
+      "max_dose": "45mg/day (note: efficacy gains above 30mg/day appear non-existent while tolerability worsens)",
+      "route": "PO",
+      "frequency": "Once daily at night",
+      "notes": "First choice where sedation is desired, third-choice option if not yet used, and SSRI + mirtazapine has the most compelling evidence among antidepressant combinations."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SHARED DECISION-MAKING & DRUG SELECTION (Figure 3.1): Discuss potential therapeutic effects, adverse effects, likelihood of discontinuation symptoms, and likely time to respond (good therapeutic alliance predicts medication response). Suggest an SSRI as first choice, or mirtazapine if sedation is required. Track progress clinically (PHQ-9 is simple and recommended for symptom frequency; MADRS is best for severity & change; note scales are non-linear and unweighted — insomnia often outscores suicide attempts).",
+      "drug": "SSRI (or Mirtazapine if sedation required)",
+      "drug_id": "sertraline",
+      "dose": "Titrate to Table 3.2 recognised therapeutic dose",
+      "duration": "Assess after 2 weeks",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "REVIEW AT 2 WEEKS (Figure 3.1): (a) EFFECTIVE -> Continue at FULL treatment dose for 6-9 months (consider longer-term maintenance in recurrent depression). (b) POORLY TOLERATED -> Switch early (e.g. after 1-2 weeks) to a different antidepressant (across-class has strong theoretical basis, though many intolerant of one SSRI readily tolerate another); assess over 4 weeks (increase dose at 2 weeks if no effect). (c) NO EFFECT -> Only ~30% failing to reach improvement threshold at 2 weeks ultimately respond (even fewer if zero improvement or deterioration). If possible, increase dose (note: minimal gain for most SSRIs and none for mirtazapine >30mg/day, small gains possible for venlafaxine, escitalopram, and TCAs — always weigh tolerability) and assess over a further 2 weeks.",
+      "drug": "Optimise current antidepressant or switch if intolerant",
+      "drug_id": "escitalopram",
+      "dose": "Maintain full dose 6-9 months if effective; or cautious dose increase",
+      "duration": "2-4 weeks acute review; 6-9 months continuation",
+      "if_no_response": "Absence of ANY improvement at 2-3 weeks (BAP: 4 weeks) should normally prompt a treatment change; if partial improvement, continue & reassess in 2-3 weeks aiming for full remission."
+    },
+    {
+      "n": 3,
+      "action": "SWITCH TO A DIFFERENT ANTIDEPRESSANT OR CONSIDER EARLY ADJUNCT (Figure 3.1 & Notes): Switch to a different antidepressant (within-class has some evidence; across-class is most common; NICE 2022 notes weak evidence for switching and favours combining antidepressants [best evidence: SSRI + mirtazapine] or adding an SGA; strongest switching evidence is probably for vortioxetine). Titrate to therapeutic dose, assess over 3-4 weeks, and increase dose if necessary. Note: adjunctive options proven effective even after failure of ONLY ONE antidepressant (early-stage treatment resistance) include (es)ketamine, risperidone, lithium, and aripiprazole (dextromethorphan may also improve initial SSRI outcomes).",
+      "drug": "Switch antidepressant (e.g. Vortioxetine / SNRI) OR SSRI + Mirtazapine / SGA / Lithium",
+      "drug_id": "vortioxetine",
+      "dose": "Therapeutic dose",
+      "duration": "3-4 weeks",
+      "if_no_response": "If no effect -> proceed to Step 4 (Third-choice options)."
+    },
+    {
+      "n": 4,
+      "action": "THIRD-CHOICE OPTIONS & REFRACTORY ESCALATION (Figure 3.1): Consider mirtazapine (if not already used), vortioxetine, or agomelatine. If still no effect -> refer to suggested treatments for refractory / treatment-resistant depression (Tables 3.3 & 3.4).",
+      "drug": "Mirtazapine / Vortioxetine / Agomelatine",
+      "drug_id": "mirtazapine",
+      "dose": "Table 3.2 therapeutic doses",
+      "duration": "3-4 weeks",
+      "if_no_response": "Escalate to Treatment-Resistant Depression protocols (Tables 3.3 & 3.4)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Partial response (positive improvement falling short of remission)",
+      "action": "Aim for full remission rather than settling for partial response: try dose optimisation first (where evidence supports it) and, if unsuccessful, change or augment the antidepressant."
+    },
+    {
+      "condition": "Early-stage treatment resistance (failure of 1 antidepressant)",
+      "action": "Evidence-based adjuncts after failure of a single antidepressant include (es)ketamine, risperidone, lithium, and aripiprazole; combining SSRI + mirtazapine also has strong evidence."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 3.1 & Clinical Decision Milestones in Major Depressive Disorder (pp.344-346)",
+      "headers": [
+        "Stage / Outcome",
+        "Recommended action",
+        "Key evidence note"
+      ],
+      "rows": [
+        ["First-line initiation", "SSRI (or mirtazapine if sedation needed) at Table 3.2 therapeutic dose", "Dual-action drugs rank highest for efficacy; SSRIs & agomelatine have lowest dropout rates"],
+        ["2-week review: Effective", "Continue FULL dose for 6-9 months (longer in recurrent depression)", "Good therapeutic alliance predicts better medication response"],
+        ["2-week review: Poorly tolerated", "Switch early (1-2 weeks) to another antidepressant; assess over 4 weeks", "Many intolerant of one SSRI tolerate another; across-class switch also supported"],
+        ["2-week review: No effect", "Increase dose if appropriate & assess 2 more weeks (or switch if zero improvement at 2-3 weeks)", "Only ~30% non-improved at 2 weeks later respond; dose-escalation gains are small (SSRIs/venlafaxine) or nil (mirtazapine >30mg) while AEs rise sharply"],
+        ["Second-choice / Early resistance", "Switch antidepressant (strongest switch data: vortioxetine) OR combine (SSRI + mirtazapine) OR augment ((es)ketamine, risperidone, lithium, aripiprazole)", "NICE 2022 favours combination/SGA augmentation over simple switching"],
+        ["Third-choice options", "Mirtazapine (if unused), Vortioxetine, or Agomelatine -> else TRD pathway", "2018 NMA showed few clear advantages of levomilnacipran, vilazodone, or vortioxetine over older drugs"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Symptom response & tolerability review (PHQ-9 / MADRS) + suicide risk",
+      "when": "At 1-2 weeks for tolerability and at 2 weeks (and 3-4 weeks after any change) for efficacy",
+      "action_threshold": "Zero improvement or deterioration at 2-3 weeks strongly predicts overall non-response -> modify treatment promptly."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Continue effective antidepressants at FULL treatment dose for 6-9 months after recovery (and longer in recurrent depression) to prevent relapse.",
+    "Dose increases above minimum effective doses give small (SSRIs, venlafaxine) or no (mirtazapine >30mg/day) efficacy gains while starkly worsening tolerability.",
+    "Do not rely blindly on total depression rating scale scores — scales are non-linear and unweighted (insomnia items often carry more points than a suicide attempt)."
+  ],
+  "notes": [
+    "Dextromethorphan added to an SSRI may improve initial outcomes in mild-to-moderate MDD (2024 RCT).",
+    "Book pp.346-347 contain References."
+  ],
+  "verify_flags": [
+    "Mismatched citation in Notes (Book p.345 | PDF p.369): bullet 4 ('Switching between drug classes in cases of poor tolerability is supported by some studies') cites Ref 18, which on p.346 is Köhler-Forsberg et al. 2019 (meta-analysis of anti-inflammatory treatment in MDD) rather than an antidepressant-switching study."
+  ],
+  "status": "approved"
+}

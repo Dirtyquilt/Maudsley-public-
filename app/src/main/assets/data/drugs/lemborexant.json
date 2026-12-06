@@ -1,0 +1,20 @@
+{
+  "id": "lemborexant",
+  "generic_name": "Lemborexant",
+  "drug_class": "Hypnotic (Dual Orexin Receptor Antagonist)",
+  "brands": [
+    "Dayvigo"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p3",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-driving-and-psychotropic-medicines",
+    "ch13-psychotropics-in-overdose-p2"
+  ],
+  "is_example": false
+}

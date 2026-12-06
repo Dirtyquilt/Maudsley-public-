@@ -1,0 +1,165 @@
+{
+  "id": "ch02-stopping-lithium-and-mood-stabilisers",
+  "title": "Stopping lithium and mood stabilisers: withdrawal syndrome (Table 2.13) & hyperbolic tapering guide (Box 2.3)",
+  "is_example": false,
+  "type": "discontinuation",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "bipolar-prophylaxis-monitoring"
+  ],
+  "drug_tags": [
+    "lithium",
+    "valproate",
+    "carbamazepine",
+    "lamotrigine"
+  ],
+  "drug_roles": {
+    "lithium": "abrupt cessation causes a 7-fold spike in relapse rate (mean time to episode 1.7 months vs 11.6 months untreated), manic episodes in 13% of unipolar depressed patients, and physical/psychological withdrawal (Table 2.13) — taper hyperbolically over months (Box 2.3)",
+    "valproate": "mood stabiliser / antiseizure medication associated with withdrawal syndrome and rebound mood episodes if stopped abruptly — taper gradually (proportionate reductions)",
+    "carbamazepine": "mood stabiliser / antiseizure medication associated with withdrawal syndrome and rebound mood episodes if stopped abruptly — taper gradually",
+    "lamotrigine": "mood stabiliser / antiseizure medication — apply gradual proportionate tapering principles when discontinuing"
+  },
+  "synonyms": [
+    "Table 2.13",
+    "Box 2.3",
+    "lithium withdrawal",
+    "lithium rebound",
+    "hyperbolic tapering",
+    "mood stabiliser discontinuation",
+    "liquid lithium taper"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Stopping lithium and mood stabilisers",
+    "book_pages": "331-334",
+    "pdf_pages": "355-358",
+    "tables_figures": [
+      "Table 2.13 (p.331)",
+      "Box 2.3 (p.333)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lithium (Hyperbolic / proportionate slow reduction — Box 2.3)",
+      "drug_id": "lithium",
+      "start_dose": "Initial reduction of 10-25% of current dose; monitor >=4 weeks",
+      "usual_dose": "Box 2.3 step sizes: -200mg/month down to 800mg/day -> -100mg/month down to 400mg/day -> -50mg/month down to 100mg/day -> -25mg/month until stopped",
+      "max_dose": "Final step before complete cessation may be <10mg/day (~1% of therapeutic dose) using liquid lithium",
+      "route": "PO (tablets -> liquid preparation for very small final doses)",
+      "frequency": "Monthly steps (or slower until stability assured)",
+      "notes": "NEVER stop lithium abruptly unless a serious adverse effect occurs. Rapid stopping (1-14 days) carries much greater relapse risk than gradual tapering (>=15-30 days, and ideally >=3 months or slower)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "REVIEW RATIONALE & COUNSEL ON WITHDRAWAL VS RELAPSE: Common reasons to stop include adverse effects (cohort: 54% stopped lithium mostly for diarrhoea 13%, tremor 11%, polyuria/polydipsia/DI 9%, raised creatinine 9%, weight gain 7%), shifting risk-benefit balance, or lack of indication (e.g. personality disorders). Counsel patients explicitly that stopping quickly increases BOTH withdrawal symptoms (Table 2.13) and rebound affective relapse — abrupt lithium cessation reduces mean time to new episode from 11.6 months (untreated) to 1.7 months (~7-fold relapse spike; 50% of relapses occur in the first 3 months), and even provokes mania in 13% of depressed patients.",
+      "drug": "Lithium (or other mood stabiliser)",
+      "drug_id": "lithium",
+      "dose": "Shared decision-making & relapse-prevention planning",
+      "duration": "Pre-taper preparation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PLAN DURATION & HYPERBOLIC PATTERN: NEVER stop abruptly unless a serious adverse effect mandates urgent cessation. Rapid withdrawal (1-14 days) causes much higher and faster relapse than gradual withdrawal (15-30 days); because 50% of relapses occur within 3 months and higher relapse persisted even over 2-5 month tapers, taper over AT LEAST 1 month and preferably 3 months or longer (antiseizure drugs are tapered over 1 month to 4 years in non-psychiatric settings). Use a HYPERBOLIC (proportionately/exponentially reducing) dose pattern — smaller absolute reductions as total dose gets lower — to produce linear reductions at target receptors (e.g. GSK-3).",
+      "drug": "Lithium / Mood stabiliser",
+      "drug_id": "lithium",
+      "dose": "Initial reduction: 10-25% of current dose",
+      "duration": "Monitor >=4 weeks after first cut",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "EXECUTE BOX 2.3 SLOW REDUCTION SCHEDULE (LITHIUM): Titrate further reductions against tolerability using a fixed proportion (e.g. 10% or 25% of the most recent dose) every month or until stability is assured. Suggested Box 2.3 schedule: (1) Reduce by 200mg every month until dose is 800mg/day; (2) Reduce by 100mg every month until dose is 400mg/day; (3) Reduce by 50mg every month until dose is 100mg/day; (4) Reduce by 25mg every month until completely stopped.",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "-200mg/mo (>800) -> -100mg/mo (800->400) -> -50mg/mo (400->100) -> -25mg/mo (100->0)",
+      "duration": "Multi-month hyperbolic taper",
+      "if_no_response": "If withdrawal or relapse symptoms emerge at ANY point -> PAUSE reduction, make a small dose increase, or return to the previously effective dose (does not preclude trying again more gradually later)."
+    },
+    {
+      "n": 4,
+      "action": "HANDLE FINAL LOW DOSES & POST-CESSATION SUPPORT: For a small minority of patients, the final dose before complete cessation must be very small — as low as 1% of therapeutic doses (e.g. <10mg lithium) — requiring LIQUID lithium preparations. Extend withdrawal duration to help distinguish withdrawal rebound from true underlying relapse. Support tapering with psychosocial modalities (family therapy, interpersonal therapy, CBT, psychoeducation, social rhythm therapy, personalised coping strategies) and continue monitoring for SEVERAL MONTHS after complete cessation.",
+      "drug": "Lithium (liquid preparation if <25mg steps needed)",
+      "drug_id": "lithium",
+      "dose": "Final step down to <10mg if required",
+      "duration": "Monitor for several months post-cessation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Withdrawal symptoms or mood relapse emerge during tapering",
+      "action": "Pause the reduction, make a small dose increase, or return to the previously effective dose. Difficulty reducing does NOT preclude a future attempt using a slower, more gradual hyperbolic schedule."
+    },
+    {
+      "condition": "Distinguishing withdrawal-related rebound vs true relapse",
+      "action": "Extending the withdrawal period helps rule out transient withdrawal-related rebound (mediated by dopaminergic hypersensitivity and neuronal membrane/transport adaptations) versus true recurrence of underlying bipolar illness."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.13 Withdrawal effects of lithium (p.331)",
+      "headers": [
+        "Physical effects",
+        "Psychological effects"
+      ],
+      "rows": [
+        ["Tremor", "Anxiety"],
+        ["Polyuria", "Nervousness"],
+        ["Muscular weakness", "Irritability"],
+        ["Polydipsia", "Alertness"],
+        ["Dryness of mouth", "Sleep disturbances"],
+        ["—", "Elated mood / mania"],
+        ["—", "Depressed mood"]
+      ]
+    },
+    {
+      "title": "Box 2.3 Suggested slow hyperbolic reduction regimen for lithium (p.333)",
+      "headers": [
+        "Current daily lithium dose range",
+        "Monthly reduction step"
+      ],
+      "rows": [
+        ["Above 800mg/day -> down to 800mg/day", "Reduce by 200mg every month"],
+        ["800mg/day -> down to 400mg/day", "Reduce by 100mg every month"],
+        ["400mg/day -> down to 100mg/day", "Reduce by 50mg every month"],
+        ["100mg/day -> down to 0mg (completely stopped)", "Reduce by 25mg every month (for a few patients, use liquid lithium down to <10mg before stopping)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Withdrawal symptoms (Table 2.13), sleep disturbance & early mood relapse signs",
+      "when": "For at least 4 weeks after each dose reduction, and for several months after complete cessation",
+      "action_threshold": "Pause taper, step back slightly, or restore prior effective dose if withdrawal symptoms or affective destabilisation appear."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Creatinine increase (9%) and polyuria/polydipsia/DI (9%) are common tolerability reasons patients request stopping lithium.",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER stop lithium abruptly unless a serious adverse effect occurs — abrupt cessation spikes relapse rates ~7-fold (mean time to relapse 1.7 months vs 11.6 months untreated) and provoked mania in 13% of unipolar depressed patients.",
+    "Rapid tapering (1-14 days) causes markedly higher and earlier relapse than gradual tapering; 50% of relapses occur within the first 3 months after stopping.",
+    "Other mood stabilisers (valproate, carbamazepine, lamotrigine) can also cause withdrawal syndromes and rebound mood episodes if stopped abruptly.",
+    "Continue close clinical monitoring for SEVERAL MONTHS after complete cessation."
+  ],
+  "notes": [
+    "Withdrawal effects are thought to reflect dopaminergic hypersensitivity and adaptations in neuronal membranes, cell transport, and neurotransmitter systems.",
+    "In one cohort, 54% of patients discontinued lithium, mostly for tolerability issues: diarrhoea (13%), tremor (11%), polyuria/polydipsia/DI (9%), raised creatinine (9%), weight gain (7%).",
+    "Book pp.333-334 contain References."
+  ],
+  "verify_flags": [
+    "Mismatched inline reference numbers under 'Pattern of tapering' (Book p.332 | PDF p.356): sentences on hyperbolic mass-action pharmacology and GSK-3 dose-response cite Refs 12 and 13, which in the printed reference list (p.334) are clinical lithium-withdrawal studies (Faedda 2001 and Goodwin 1994) rather than pharmacological hyperbolic-binding papers."
+  ],
+  "status": "approved"
+}

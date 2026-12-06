@@ -1,0 +1,23 @@
+{
+  "id": "nicotine-replacement-therapy",
+  "generic_name": "Nicotine replacement therapy (NRT)",
+  "drug_class": "Smoking Cessation",
+  "brands": [
+    "NiQuitin",
+    "Nicorette"
+  ],
+  "synonyms": [
+    "NRT",
+    "nicotine"
+  ],
+  "topic_ids": [
+    "ch04-alcohol-dependence-p4",
+    "ch04-nicotine-and-smoking-cessation-p1",
+    "ch04-nicotine-and-smoking-cessation-p2",
+    "ch04-substance-misuse-in-pregnancy",
+    "ch05-tics-and-tourettes-syndrome-in-children-and-adolescents",
+    "ch11-smoking-and-psychotropic-drugs",
+    "ch12-nicotine"
+  ],
+  "is_example": false
+}

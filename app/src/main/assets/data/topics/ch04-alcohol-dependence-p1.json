@@ -1,0 +1,222 @@
+{
+  "id": "ch04-alcohol-dependence-p1",
+  "title": "Alcohol dependence (Part 1): UK units, assessment (AUDIT, SADQ), withdrawal & delirium tremens (Tables 4.1–4.2), detox setting & CIWA-Ar (Figure 4.1)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "alcohol-dependence"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "chlordiazepoxide",
+    "diazepam",
+    "thiamine"
+  ],
+  "drug_roles": {
+    "carbamazepine": "Used in some units as loading in untreated epilepsy or breakthrough alcohol withdrawal seizures despite adequate benzodiazepine loading; do NOT continue anticonvulsants long-term for withdrawal seizures",
+    "chlordiazepoxide": "Standard benzodiazepine cover for mild-to-moderate alcohol withdrawal (full regimens in Part 2, Tables 4.4–4.6)",
+    "diazepam": "Long-acting benzodiazepine that significantly reduces de novo alcohol withdrawal seizures and is recommended as prophylaxis in patients with prior seizure history; larger BZD doses required in delirium tremens",
+    "thiamine": "Deficiency is a key risk factor for delirium tremens and Wernicke's encephalopathy (see Part 2 for oral/IM/IV regimens)"
+  },
+  "synonyms": [
+    "AUDIT",
+    "SADQ",
+    "CIWA-Ar",
+    "FRAMES",
+    "delirium tremens",
+    "DT",
+    "alcohol withdrawal seizures",
+    "UK alcohol units",
+    "Table 4.1",
+    "Table 4.2",
+    "Figure 4.1"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Alcohol dependence",
+    "book_pages": "479-483",
+    "pdf_pages": "503-507",
+    "tables_figures": [
+      "Table 4.1 Features of mild alcohol withdrawal (p.480)",
+      "Table 4.2 Features of severe alcohol withdrawal (p.481)",
+      "Figure 4.1 Clinical Institute Withdrawal Assessment for Alcohol scale, revised (CIWA-Ar) (p.483)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Long-acting benzodiazepine cover (e.g. Diazepam or Chlordiazepoxide)",
+      "drug_id": "diazepam",
+      "dose": "Individualised per withdrawal severity & regimen (see Part 2 Tables 4.4–4.6); larger doses needed in delirium tremens",
+      "evidence": "Significantly reduces de novo seizures; prophylaxis recommended with prior seizure history (Table 4.2)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "QUANTIFY CONSUMPTION & DELIVER BRIEF INTERVENTION (pp.479-480): 1 UK unit = 10mL ethanol (1L of 1% alcohol; e.g. 250mL of 10% wine = 2.5 units); 1 US drink = 14g (17.7mL) ethanol = 1.77 UK units. UK Chief Medical Officers / DoH guidance: <=14 units/week regularly (men & women), spread across >=3 days; any volume raises throat/mouth/breast cancer risk; NO safe level in pregnancy. Use NICE brief structured advice via FRAMES (Feedback, Responsibility, Advice, Menu, Empathy, Self-efficacy).",
+      "drug": "FRAMES brief structured intervention",
+      "drug_id": "",
+      "dose": "Target <=14 UK units/week spread across >=3 days; 0 units in pregnancy",
+      "duration": "At every clinical contact",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "COMPREHENSIVE ASSESSMENT, BREATHALYSER & SCREENING SCALES (pp.479-480): Record daily intake/pattern, prior withdrawal/seizures/DT, time of last drink, collateral history, other illicit/prescribed drug use, coexisting medical/psychiatric illness, physical & cognitive exam. Breathalyser: measure absolute BAC and whether rising or falling — take >=20 minutes after last drink (avoid false high from mouth alcohol) and repeat 1 hour later. Labs: FBC, U&E, LFTs, INR, PT, urinary drug screen. Score AUDIT (max 40: >=8 hazardous/harmful; >20 likely needs assisted withdrawal) and SADQ (max 60: Mild <=15, Moderate 15-30, Severe >30).",
+      "drug": "AUDIT, SADQ, Breathalyser & baseline bloods",
+      "drug_id": "",
+      "dose": "Breathalyser >=20 min post-drink + repeat at 1h; FBC, U&E, LFTs, INR, PT, UDS",
+      "duration": "Baseline before initiating assisted withdrawal",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "IDENTIFY WITHDRAWAL SEVERITY, SEIZURES & DELIRIUM TREMENS (Tables 4.1–4.2, pp.480-481): Mild withdrawal starts 3-12h, peaks 24-48h, lasts up to 14 days (may begin BEFORE BAC reaches zero). Generalised withdrawal seizures occur at 12-18h (long-acting BZDs e.g. diazepam prevent de novo seizures; phenytoin is INEFFECTIVE; no evidence for prophylactic extra anticonvulsants; investigate first-ever seizure for organic disease/epilepsy). Delirium tremens (DT) starts at 3-4 days (72-96h) in 3-5% of hospitalised withdrawal patients — MEDICAL EMERGENCY with 10-20% untreated mortality; requires larger BZD doses, extreme caution with antipsychotics, and prompt transfer to general hospital / HDU.",
+      "drug": "Benzodiazepines (Diazepam / Chlordiazepoxide) + urgent medical transfer for DT",
+      "drug_id": "diazepam",
+      "dose": "Adequate BZD cover; avoid phenytoin; consider carbamazepine loading only in untreated epilepsy or BZD-refractory breakthrough seizures",
+      "duration": "Acute withdrawal (typically 5-10 days; prolonged in DT)",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "SELECT DETOX SETTING & MONITOR WITH CIWA-Ar (pp.482-483, Figure 4.1): Assisted withdrawal is likely needed if >15 units/day, AUDIT >20, prior significant withdrawal, CIWA-Ar >10, or SAWS >12. Community detox requires a supervising carer (ideally 24h/day), agreed contingency plans, daily medication pickup & regular review, and psychosocial support — STOP community detox if drinking resumes or engagement fails. Admit for IN-PATIENT detox if >30 units/day, SADQ >30, history of seizures or DT, minor or older adult, concurrent BZD or polysubstance misuse, comorbid medical/psychiatric illness or cognitive impairment/LD, pregnancy, homelessness/no support, or failed community detox.",
+      "drug": "CIWA-Ar monitoring (Figure 4.1, max score 67)",
+      "drug_id": "chlordiazepoxide",
+      "dose": "CIWA-Ar <=10 mild (no extra med needed); <=15 moderate; >15 severe",
+      "duration": "Regularly during detox (see Part 2 for SAWS & exact BZD tables)",
+      "if_no_response": "Escalate to in-patient medical unit if CIWA-Ar rises, DT/seizures emerge, or community detox fails."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "History of alcohol withdrawal seizures or first seizure during detox",
+      "action": "Use a long-acting benzodiazepine (e.g. diazepam) for prophylaxis. Do NOT use phenytoin (ineffective) and do NOT continue anticonvulsants long-term for withdrawal seizures. Work up any first-time seizure during detox for organic brain disease or epilepsy. Some units use carbamazepine loading in untreated epilepsy or breakthrough seizures despite adequate BZD loading."
+    },
+    {
+      "condition": "Suspected or established Delirium Tremens (72-96h post-cessation)",
+      "action": "Treat as a MEDICAL EMERGENCY (10-20% mortality if untreated). Transfer promptly to general hospital / high-dependency setting; administer larger doses of benzodiazepines, correct K+/Mg2+/thiamine deficiency, and exercise marked caution with antipsychotics."
+    },
+    {
+      "condition": "Patient undergoing community detox resumes drinking or fails to engage",
+      "action": "STOP community detoxification immediately and reassess for specialist in-patient management."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.1 & Table 4.2: Mild vs Severe Alcohol Withdrawal (pp.480-481)",
+      "headers": [
+        "Syndrome",
+        "Typical onset & course",
+        "Key clinical features",
+        "Management essentials"
+      ],
+      "rows": [
+        [
+          "Mild withdrawal (Table 4.1)",
+          "Onset 3-12h; peak 24-48h; duration up to 14 days (may start before BAC = 0)",
+          "Agitation, anxiety, irritability, tremor (hands/tongue/eyelids), sweating, N/V/diarrhoea, fever, tachycardia, systolic hypertension, general malaise",
+          "Adequate BZD cover (Tables 4.4-4.6), supportive care, vital signs, structured withdrawal scale"
+        ],
+        [
+          "Generalised withdrawal seizures (Table 4.2)",
+          "Onset 12-18h (may start before BAC = 0)",
+          "Generalised tonic-clonic seizures; first seizure needs workup for organic disease/epilepsy",
+          "Long-acting BZD (e.g. diazepam) prophylaxis; phenytoin INEFFECTIVE; no long-term anticonvulsants; carbamazepine loading only in untreated epilepsy or BZD-refractory breakthrough seizures"
+        ],
+        [
+          "Delirium tremens (Table 4.2)",
+          "Onset 3-4 days (72-96h); occurs in 3-5% of hospitalised withdrawal patients; mortality 10-20% if untreated",
+          "Prodrome: night-time insomnia, restlessness, fear, confusion. Established: clouding of consciousness, vivid visual/tactile hallucinations, marked tremor, autonomic hyperactivity (tachycardia, HTN, sweating, fever), paranoid delusions, agitation, insomnia",
+          "MEDICAL EMERGENCY -> prompt transfer to general hospital / HDU; larger BZD doses; caution with antipsychotics; correct low K+, low Mg2+ & thiamine deficiency"
+        ]
+      ]
+    },
+    {
+      "title": "Screening & Severity Thresholds: AUDIT, SADQ & CIWA-Ar (pp.480, 482-483)",
+      "headers": [
+        "Tool",
+        "Structure & max score",
+        "Key clinical cut-offs"
+      ],
+      "rows": [
+        [
+          "AUDIT (WHO)",
+          "10 items, 0-4 each (max 40): Q1-3 quantity, Q4-6 dependence, Q7-10 harmful use",
+          ">=8 hazardous/harmful drinking; >20 likely needs pharmacologically assisted withdrawal"
+        ],
+        [
+          "SADQ",
+          "20 items, 0-3 each (max 60)",
+          "Mild <=15; Moderate 15-30; Severe >30 (in-patient detox indicated)"
+        ],
+        [
+          "CIWA-Ar (Figure 4.1)",
+          "10 items (max 67): 9 items 0-7 (N/V, tremor, paroxysmal sweats, anxiety, agitation, tactile/auditory/visual disturbances, headache) + Orientation/clouding 0-4",
+          "<=10 mild (no additional med required); <=15 moderate; >15 severe"
+        ]
+      ]
+    },
+    {
+      "title": "In-Patient vs Community Detoxification Criteria (p.482)",
+      "headers": [
+        "Setting",
+        "Indications / Requirements"
+      ],
+      "rows": [
+        [
+          "Community detox possible",
+          "Supervising carer (ideally 24h/day); agreed treatment & contingency plans (patient, carer, GP); daily pickup & regular professional review; psychosocial support available. STOP if drinking resumes or non-engagement."
+        ],
+        [
+          "In-patient detox likely required",
+          ">30 units/day; SADQ >30; history of seizures or DT; minor or older adult; concurrent BZD or polysubstance misuse; comorbid physical/mental illness or LD/cognitive impairment; pregnancy; homelessness/no social support; previous failed community detox."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Breathalyser (BAC level & trend)",
+      "when": "At least 20 minutes after last drink and repeated 1 hour later",
+      "action_threshold": "Avoids false elevation from mouth alcohol; confirms whether BAC is rising or falling before starting BZD detox (never start while BAC is rising/intoxicated)."
+    },
+    {
+      "test": "Baseline bloods & UDS (FBC, U&E, LFTs, INR, PT, urinary drug screen)",
+      "when": "Prior to assisted withdrawal",
+      "action_threshold": "Correct hypokalaemia and hypomagnesaemia (DT risk factors); assess liver synthetic function to guide BZD choice and thiamine route."
+    },
+    {
+      "test": "CIWA-Ar & vital signs",
+      "when": "Baseline and regularly throughout acute withdrawal",
+      "action_threshold": "CIWA-Ar >10 warrants assisted withdrawal; >15 indicates severe withdrawal; any signs of DT/seizures -> urgent medical escalation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "No safe level of alcohol in pregnancy (precautionary avoidance); pregnant women needing detox require in-patient admission.",
+    "breastfeeding": "",
+    "elderly": "Older adults requiring alcohol withdrawal should be considered for in-patient detoxification.",
+    "children": "Minors requiring alcohol withdrawal should be considered for in-patient detoxification.",
+    "renal": "",
+    "hepatic": "Check LFTs, INR & PT at baseline (see Part 2 for oxazepam/lorazepam preference and parenteral thiamine in decompensated liver disease).",
+    "cardiac": "",
+    "substance_use": "Concurrent BZD dependence or polysubstance misuse is an indication for in-patient detoxification."
+  },
+  "warnings": [
+    "Delirium tremens (onset 72-96h) is a MEDICAL EMERGENCY with 10-20% mortality if untreated — transfer promptly to a general hospital / high-dependency setting.",
+    "Phenytoin does NOT prevent alcohol withdrawal seizures (alone or with benzodiazepines), and there is no evidence supporting prophylactic additional anticonvulsants.",
+    "Alcohol withdrawal and seizures can begin BEFORE blood alcohol concentration (BAC) reaches zero — absence of zero BAC does not exclude withdrawal.",
+    "Always wait at least 20 minutes after the last drink before taking a breathalyser reading to avoid falsely elevated readings from mouth alcohol."
+  ],
+  "notes": [
+    "Risk factors for delirium tremens: severe dependence, unassisted self-detox, multiple prior detox admissions, concurrent medical illness, prior DT or seizures, hypokalaemia, hypomagnesaemia, thiamine deficiency, and inadequate withdrawal treatment.",
+    "See Part 2 (pp.484-488) for SAWS, exact chlordiazepoxide fixed-dose & symptom-triggered tables, carbamazepine alternative, and Wernicke's/thiamine protocols."
+  ],
+  "verify_flags": [
+    "Wrong table cross-reference (Book p.480 | PDF p.504, Table 4.1 Management bullet 3): prints 'See Table 4.2 for the various benzodiazepine regimens recommended' — Table 4.2 is actually 'Features of severe alcohol withdrawal' (p.481); the benzodiazepine regimens appear in Tables 4.4-4.6 (pp.484-486).",
+    "Minor boundary overlap (Book p.480 | PDF p.504, SADQ scoring box): lists 'Mild = 15 or less' and 'Moderate = 15–30' (exact score 15 appears in both categories)."
+  ],
+  "status": "approved"
+}

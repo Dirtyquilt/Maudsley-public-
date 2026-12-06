@@ -1,0 +1,186 @@
+{
+  "id": "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p3",
+  "title": "Management of BPSD (Part 3 of 3): Monitoring, Deprescribing Protocols & Landmark Evidence Reference Index (Refs 1-106)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "bpsd-inappropriate-sexual-behaviour"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "brexpiprazole",
+    "citalopram",
+    "haloperidol",
+    "methylphenidate",
+    "mirtazapine",
+    "pimavanserin",
+    "prazosin",
+    "quetiapine",
+    "risperidone",
+    "trazodone",
+    "valproate"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Included in 2019 BPSD antipsychotic NMA (Ref 31) and observational mortality cohorts (Refs 42-45; intermediate mortality risk)",
+    "brexpiprazole": "Landmark 12-week AD agitation RCT (Lee et al. JAMA Neurol 2023, Ref 36) supporting US FDA approval (not UK-available)",
+    "citalopram": "CitAD RCT (Porsteinsson et al. JAMA 2014, Ref 69) — reduced AD agitation at 30mg/d but confirmed QT prolongation (caps older adults at 20mg/d)",
+    "haloperidol": "Observational mortality cohorts (Huybrechts/Kales/Maust, Refs 42-45) established highest mortality risk among dementia antipsychotics",
+    "methylphenidate": "ADMET 2 RCT (Mintzer et al. JAMA Neurol 2021, Ref 104) — confirmed efficacy for apathy in Alzheimer's disease",
+    "mirtazapine": "SYMBAD RCT (Banerjee et al. Lancet 2021, Ref 74) — no benefit for dementia agitation and potentially higher mortality",
+    "pimavanserin": "NEJM AD psychosis relapse-prevention RCT (Tariot et al. NEJM 2021, Ref 99)",
+    "prazosin": "Positive agitation/aggression RCT & 2022 systematic review (Ref 47 — mis-cited under ECT on p.675)",
+    "quetiapine": "Observational mortality cohorts (Refs 42-45) showed lowest relative mortality & flat dose-mortality curve, but failed BPSD efficacy at tolerable doses",
+    "risperidone": "Primary UK-licensed BPSD antipsychotic (note Ref 49 on p.677 erroneously cites Risperdal Consta LAI SmPC); deprescribing evidence in HALT/DART-AD/COSMOS (Refs 53-55)",
+    "trazodone": "Cochrane dementia sleep review (McCleery et al. 2016/2020, Refs 71 & 93) supporting 50mg ON for sleep in dementia",
+    "valproate": "2018 Cochrane review (Baillon et al., Ref 86) confirming inefficacy and excess harms in dementia agitation"
+  },
+  "synonyms": [
+    "BPSD references",
+    "HALT",
+    "DART-AD",
+    "COSMOS",
+    "CitAD",
+    "SYMBAD",
+    "ADMET 2",
+    "PrescQIPP",
+    "Banerjee report"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Management of behavioural and psychological symptoms of dementia (References 1-106)",
+    "book_pages": "676-679",
+    "pdf_pages": "700-703",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Structured antipsychotic deprescribing & AEC anticholinergic burden review",
+      "drug_id": "",
+      "dose": "Apply NICE NG97 (Ref 1), PrescQIPP T7 / Bjerre deprescribing guidelines (Refs 57-58) & AEC anticholinergic scale (Ref 95)",
+      "evidence": "HALT, DART-AD & COSMOS trials (Refs 53-55) demonstrate safe antipsychotic withdrawal improves ADL without worsening BPSD."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CORE GUIDELINES & ANTIPSYCHOTIC SAFETY / DEPRESCRIBING BENCHMARKS (Refs 1, 4, 42-45, 53-58, 95): Book pp.676-679 contain References 1-106 underpinning Parts 1 & 2. Key clinical governance anchors: NICE NG97 Dementia guideline (Ref 1) and Banerjee 'Time for Action' report (Ref 4) mandate non-drug first-line care and strict restriction of antipsychotics. Mortality cohorts (Huybrechts/Kales/Maust, Refs 42-45) quantify highest death risk with haloperidol, dose-dependent risk across agents (except quetiapine), and peak early hazard. Deprescribing trials (HALT, DART-AD, COSMOS, Refs 53-55) and guidelines (PrescQIPP T7 & Bjerre et al., Refs 57-58) anchor the 4-week Table 6.6 taper. Use the Anticholinergic Effect on Cognition (AEC) scale (Ref 95) to minimise anticholinergic load.",
+      "drug": "NICE NG97 / PrescQIPP / Bjerre Deprescribing & AEC Audit",
+      "drug_id": "",
+      "dose": "Review antipsychotics at 4-6w, 3m & 6-monthly; audit AEC anticholinergic burden at every medication review",
+      "duration": "Continuous clinical governance cycle",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "KEY LANDMARK BPSD PHARMACOTHERAPY TRIALS INDEX (Refs 20, 36, 69, 74, 86, 93, 99, 104): Use this rapid-reference trial index when justifying off-label decisions or resisting inappropriate prescribing requests: Husebo stepwise pain RCT (Ref 20 -> paracetamol reduces agitation); Brexpiprazole AD agitation RCT (Ref 36 -> FDA-approved 2-3mg/d, not UK-licensed); CitAD citalopram RCT (Ref 69 -> reduces agitation, QT limit 20mg/d); SYMBAD mirtazapine RCT (Ref 74 -> negative + mortality signal, AVOID); Cochrane valproate (Ref 86 -> negative + harm, AVOID); Cochrane sleep in dementia (Ref 93 -> trazodone & DORAs positive, melatonin <=10mg no RCT effect); Pimavanserin NEJM (Ref 99 -> positive AD psychosis relapse prevention); ADMET 2 methylphenidate RCT (Ref 104 -> positive for AD apathy).",
+      "drug": "Evidence-grounded BPSD prescribing reference",
+      "drug_id": "risperidone",
+      "dose": "Cross-check Parts 1 & 2 before initiating or discontinuing any BPSD drug",
+      "duration": "Point-of-care reference",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Family or care home requests restarting an antipsychotic or starting valproate/mirtazapine for agitation",
+      "action": "Share evidence from HALT/DART-AD/COSMOS (deprescribing preserves behaviour & improves ADL), SYMBAD (mirtazapine ineffective with mortality risk), and Cochrane 2018 (valproate ineffective with serious AEs)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Landmark BPSD Guidelines, Safety Cohorts & RCTs (Book pp.676-679, Refs 1-106)",
+      "headers": [
+        "Ref #",
+        "Study / Guideline",
+        "Clinical Takeaway for Bedside Prescribing"
+      ],
+      "rows": [
+        [
+          "Ref 1 & 4",
+          "NICE NG97 (2018) & Banerjee 'Time for Action' (2009)",
+          "Non-drug measures 1st-line; strict limits on antipsychotic duration & indication"
+        ],
+        [
+          "Ref 20",
+          "Husebo et al. BMJ 2011 (Stepwise Pain RCT)",
+          "Treating pain (predominantly paracetamol) significantly reduces agitation & NPS"
+        ],
+        [
+          "Ref 36",
+          "Lee et al. JAMA Neurol 2023 (Brexpiprazole RCT)",
+          "2-3mg/d effective for AD agitation (FDA-approved; not UK-available)"
+        ],
+        [
+          "Refs 42-45",
+          "Huybrechts, Kales & Maust mortality cohorts",
+          "Haloperidol highest mortality; quetiapine lowest; dose-response mortality curve"
+        ],
+        [
+          "Refs 53-55",
+          "HALT, DART-AD & COSMOS trials",
+          "Deprescribing antipsychotics improves ADL & survival without worsening BPSD"
+        ],
+        [
+          "Refs 57-58",
+          "PrescQIPP T7 & Bjerre et al. deprescribing guideline",
+          "Basis for structured ~4-week antipsychotic tapering (Table 6.6)"
+        ],
+        [
+          "Ref 69",
+          "CitAD RCT (Porsteinsson et al. JAMA 2014)",
+          "Citalopram reduces AD agitation, but QT prolongation limits older adults to <=20mg/d"
+        ],
+        [
+          "Ref 74",
+          "SYMBAD RCT (Banerjee et al. Lancet 2021)",
+          "Mirtazapine ineffective for dementia agitation with potentially higher mortality — AVOID"
+        ],
+        [
+          "Ref 86",
+          "Cochrane Valproate (Baillon et al. 2018)",
+          "Valproate ineffective for dementia agitation with excess serious AEs — AVOID"
+        ],
+        [
+          "Ref 93 & 95",
+          "Cochrane Sleep (McCleery 2020) & AEC Scale",
+          "Trazodone/DORAs aid dementia sleep; minimise anticholinergic cognitive burden (AEC)"
+        ],
+        [
+          "Ref 99 & 104",
+          "Pimavanserin NEJM (2021) & ADMET 2 (2021)",
+          "Pimavanserin prevents AD psychosis relapse; methylphenidate treats AD apathy"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Anticholinergic burden audit (AEC scale, Ref 95)",
+      "when": "At every dementia & BPSD medication review",
+      "action_threshold": "Deprescribe or substitute high-AEC drugs (e.g. promethazine, TCAs, bladder antimuscarinics) before adding BPSD pharmacotherapy."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "All BPSD evidence benchmarks apply directly to older adults with dementia; prioritise deprescribing audits (HALT/DART-AD/COSMOS) and AEC anticholinergic burden reduction.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "CitAD (citalopram) and pimavanserin trials highlight QT prolongation surveillance in older dementia patients.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Book pp.676-679 consist entirely of References 1-106 for BPSD; consult Parts 1 & 2 (pp.667-675) for full dosing tables and clinical algorithms."
+  ],
+  "notes": [
+    "Full BPSD prescribing protocols, pre-antipsychotic checklist, NHS monitoring toolkit and Table 6.6 tapering guide are in Part 1 (pp.667-671); non-antipsychotic agents are in Part 2 (pp.672-675)."
+  ],
+  "verify_flags": [
+    "Reference mismatch in source (Book p.677 | PDF p.701, Ref 49): Ref 49 cites the RISPERDAL CONSTA (intramuscular LAI) SmPC instead of oral risperidone for the UK BPSD licensing claim on p.669.",
+    "Cross-reference error in source (Book p.677 | PDF p.701, Ref 47): Ref 47 is a 2022 prazosin systematic review, yet it is mis-cited on p.675 for the 20-report (n=172) ECT review in dementia."
+  ],
+  "status": "approved"
+}

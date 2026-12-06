@@ -1,0 +1,144 @@
+{
+  "id": "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+  "title": "Benzodiazepines in psychiatric disorders: anxiolytic/hypnotic/depression/psychosis roles, adverse effects & interactions",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "benzodiazepines-z-drugs-gabapentinoids",
+    "anxiety-spectrum-disorders",
+    "acutely-disturbed-behaviour"
+  ],
+  "drug_tags": [
+    "alprazolam",
+    "clozapine",
+    "diazepam",
+    "flumazenil",
+    "lorazepam",
+    "methadone",
+    "midazolam",
+    "nitrazepam",
+    "olanzapine",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "alprazolam": "notable exception to simple half-life split (short half-life used as anxiolytic)",
+    "clozapine": "use benzodiazepines with CAUTION in patients prescribed clozapine due to increased risk of cardiopulmonary depression",
+    "diazepam": "available in emulsion formulation (Diazemuls in UK) to overcome IV injection pain and thrombophlebitis caused by low water solubility/solvents",
+    "flumazenil": "specific benzodiazepine antagonist effective in reversing respiratory depression — use selectively (risk of convulsions & arrhythmia, esp. in mixed TCA overdoses); MUCH shorter half-life than BZDs so close observation for several hours is essential",
+    "lorazepam": "short-term acute sedation / crisis anxiolysis; oral respiratory depression rare, parenteral/buccal/intranasal carry risk",
+    "methadone": "important interaction with benzodiazepines (additive CNS/respiratory depression)",
+    "midazolam": "buccal and intranasal administration can also cause respiratory depression (Refs 42-43)",
+    "nitrazepam": "notable exception to simple half-life split (long half-life used as hypnotic)",
+    "olanzapine": "DO NOT use benzodiazepines at all with INTRAMUSCULAR olanzapine (cardiopulmonary depression risk)",
+    "zopiclone": "Z-hypnotics have RCT support for >=6 months' effectiveness, whereas long-term efficacy of BZD hypnotics is unclear"
+  },
+  "synonyms": [
+    "BZD",
+    "anxiolytic",
+    "hypnotic",
+    "Diazemuls",
+    "flumazenil",
+    "hip fracture",
+    "REM rebound",
+    "cardiopulmonary depression"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Benzodiazepines in the treatment of psychiatric disorders",
+    "book_pages": "460-463",
+    "pdf_pages": "484-487",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANXIOLYTIC & HYPNOTIC INDICATIONS & DURATION LIMITS (p.460): Broadly split into short-t1/2 hypnotics and long-t1/2 anxiolytics (many exceptions, e.g. nitrazepam is long-t1/2 hypnotic, alprazolam is short-t1/2 anxiolytic). (a) ANXIOLYTIC: Do NOT routinely prescribe >4 weeks (tolerance & withdrawal). NICE restricts GAD use to short-term crisis. Useful short-term in panic & small social anxiety trials; relatively ineffective in PTSD and phobias. (b) HYPNOTIC: Effective short-term (inhibit REM sleep -> REM rebound on stopping; intermittent use may extend effectiveness; Z-hypnotics have >=6-month RCT support, unlike BZDs). Always exclude physical causes (pain, dyspnoea) and substance misuse (esp. high caffeine), offer CBT-I / sleep restriction first, and do NOT routinely continue hospital-initiated hypnotics at discharge.",
+      "drug": "Short-term Benzodiazepine (crisis/acute insomnia ONLY)",
+      "drug_id": "diazepam",
+      "dose": "Lowest effective dose; limit initial supply to 1-7 days where possible",
+      "duration": "Maximum 4 weeks routinely (<=2 weeks early in SSRI depression therapy)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ROLE IN DEPRESSION & PSYCHOSIS (p.461): (a) DEPRESSION: NOT a treatment for MDD (meta-analysis: no advantage over placebo; some evidence for relapse prevention in psychotic depression). Short-term combination with antidepressants (1-4 weeks) improves early outcomes (not sustained long-term); NICE allows <=2 weeks early with SSRI for sleep/SSRI-induced agitation — limiting initial supply to 1-7 days reduces long-term use. (b) PSYCHOSIS: Used for rapid tranquillisation (Cochrane: no convincing benefit for AP+BZD over either alone, and NO proven benefit in schizophrenia outside short-term acute sedation — no support for chronic BZD augmentation). Weak evidence in tardive dyskinesia, though remains an option.",
+      "drug": "Adjunctive Benzodiazepine (strictly short-term)",
+      "drug_id": "lorazepam",
+      "dose": "Short-term crisis/agitation sedation only (1-7 day initial script in depression)",
+      "duration": "<=2 weeks early with SSRI; acute sedation only in psychosis",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "AVOID CRITICAL INTERACTIONS & MANAGE PARENTERAL / OVERDOSE RISK (p.462): BZDs do not induce microsomal enzymes, but most are metabolised by CYP3A4 (levels theoretically raised by erythromycin, several SSRIs, ketoconazole). CRITICAL PD INTERACTIONS: (1) DO NOT use at all with IM OLANZAPINE; (2) Use with CAUTION with CLOZAPINE (cardiopulmonary depression); (3) Important interaction with METHADONE. Parenteral/buccal/intranasal routes carry respiratory depression risk (rare orally); IV BZDs cause pain/thrombophlebitis -> use diazepam emulsion (Diazemuls). Reverse respiratory depression selectively with FLUMAZENIL (beware convulsions/arrhythmia esp. in mixed TCA OD; short t1/2 -> close observation for several hours essential).",
+      "drug": "Flumazenil (selective reversal) / Diazemuls (IV emulsion)",
+      "drug_id": "flumazenil",
+      "dose": "Selective flumazenil use + several hours' close observation post-dose",
+      "duration": "Monitor several hours (resedation risk due to short flumazenil t1/2)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Hospital discharge review",
+      "action": "A high proportion of hospitalised patients receive hypnotics — do NOT routinely continue them at discharge."
+    },
+    {
+      "condition": "Suspected mixed BZD + TCA overdose with respiratory depression",
+      "action": "Use flumazenil only selectively because it can precipitate convulsions and arrhythmias in mixed TCA overdoses, and observe closely for several hours after administration."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Evidence Summary: Benzodiazepines Across Psychiatric Indications (pp.460-462)",
+      "headers": [
+        "Indication",
+        "Evidence & clinical guidance",
+        "Key limits / warnings"
+      ],
+      "rows": [
+        ["GAD & Acute Anxiety", "Effective short-term (alone or augmenting SSRI); NICE restricts to crisis", "Do NOT routinely prescribe >4 weeks (tolerance & withdrawal)."],
+        ["Panic / Social Anxiety / PTSD / Phobias", "Short-term benefit in panic; small RCTs in social anxiety; relatively ineffective in PTSD & phobias", "Long-term panic efficacy/safety poorly known."],
+        ["Insomnia (Hypnotic)", "Effective short-term; inhibit REM sleep (REM rebound on stopping); intermittent use may prolong efficacy", "Exclude pain/dyspnoea/caffeine; offer CBT-I first; do NOT routinely continue at hospital discharge."],
+        ["Depression", "NOT an antidepressant (no advantage over placebo). Early adjunct (1-4 wks) helps briefly; some relapse-prevention data in psychotic depression", "NICE allows <=2 weeks early with SSRI (sleep/agitation); limit initial script to 1-7 days."],
+        ["Psychosis & TD", "Rapid tranquillisation / short-term acute agitation sedation only; weak evidence in TD (remains an option)", "NO evidence for chronic BZD augmentation in schizophrenia; NEVER combine with IM olanzapine; caution with clozapine."],
+        ["Key Adverse Effects", "Headache, confusion, ataxia, dysarthria, blurred vision, GI upset, jaundice, paradoxical excitement, disinhibition, anterograde amnesia, impaired driving, persistent cognitive deficits, >=50% higher elderly hip fracture risk", "Epidemiological links to dementia, infections & cancer remain conflicting / confounded by illicit use."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Respiratory status, sedation, falls & cognitive effects",
+      "when": "After parenteral/buccal/intranasal administration, for several hours after flumazenil, and during any co-prescription with clozapine or methadone",
+      "action_threshold": "Avoid IM olanzapine + BZD completely; review driving safety and fall risk in older adults."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Associated with at least a 50% increase in hip fracture risk in the elderly (driven by increased falls) plus cognitive deficits (memory, attention, processing speed) that may persist after withdrawal.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Caution with clozapine and contraindicated with IM olanzapine due to cardiopulmonary depression risk; flumazenil can trigger arrhythmias in mixed TCA overdoses.",
+    "substance_use": "Commonly misused (~10% 1-year European use, 12.6% US); important additive interaction with methadone; always exclude high caffeine/substance use before prescribing hypnotics."
+  },
+  "warnings": [
+    "NEVER co-administer benzodiazepines with INTRAMUSCULAR olanzapine; use with CAUTION alongside clozapine (cardiopulmonary depression) and methadone.",
+    "Do NOT routinely prescribe benzodiazepines for >4 weeks (or >2 weeks early in SSRI depression therapy); limit initial supply to 1-7 days and do not routinely continue hospital hypnotics at discharge.",
+    "Benzodiazepines increase elderly hip fracture risk by at least 50%, impair driving, cause anterograde amnesia and disinhibition, and can leave persistent cognitive deficits after withdrawal.",
+    "Flumazenil risks convulsions and arrhythmias (especially in mixed TCA overdoses) and has a much shorter half-life than benzodiazepines -> observe closely for several hours."
+  ],
+  "notes": [
+    "Association between benzodiazepines and aggressive behaviour is modest and possibly related to dose and personality factors.",
+    "Book pp.462-463 contain References 1-44."
+  ],
+  "verify_flags": [
+    "Wrong chapter cross-reference (Book p.462 | PDF p.486, Drug interactions): states 'important interaction with methadone (see Chapter 5)' — methadone/opioid dependence is in Chapter 4 (Addictions and substance misuse), NOT Chapter 5 (Prescribing in children and adolescents).",
+    "Minor citation placement glitch (Book p.462 | PDF p.486, para 2): superscript '25' is placed mid-phrase in 'reversing respiratory^25 depression'."
+  ],
+  "status": "approved"
+}

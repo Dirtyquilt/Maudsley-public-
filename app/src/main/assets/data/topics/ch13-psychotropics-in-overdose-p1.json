@@ -1,0 +1,311 @@
+{
+  "id": "ch13-psychotropics-in-overdose-p1",
+  "title": "Psychotropics in Overdose (Part 1 of 2): Toxicity Grading, Antidepressants & Antipsychotics (Table 13.1)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "psychotropics-in-overdose"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amisulpride",
+    "amitriptyline",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "bupropion",
+    "cariprazine",
+    "chlorpromazine",
+    "citalopram",
+    "clozapine",
+    "desvenlafaxine",
+    "dextromethorphan-bupropion",
+    "duloxetine",
+    "escitalopram",
+    "esketamine",
+    "fluphenazine",
+    "haloperidol",
+    "iloperidone",
+    "ketamine",
+    "lofepramine",
+    "lumateperone",
+    "lurasidone",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "olanzapine",
+    "paliperidone",
+    "phenelzine",
+    "pimavanserin",
+    "quetiapine",
+    "reboxetine",
+    "risperidone",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 13.1 LOW toxicity: No deaths reported (2.45 g no serious effects; 7.5 g mixed -> drowsiness/mild tachycardia)",
+    "amisulpride": "Table 13.1 MODERATE toxicity: Lethal ~16 g — QT prolongation, arrhythmia, cardiac arrest",
+    "amitriptyline": "Table 13.1 HIGH toxicity (TCAs excl. lofepramine): Lethal ~500 mg (>50 mg/kg usually fatal) — coma, QRS/QT prolongation, arrhythmia, hypotension, seizures",
+    "aripiprazole": "Table 13.1 LOW toxicity: Fatality unlikely alone — sedation, lethargy, GI upset, drooling",
+    "asenapine": "Table 13.1 PROBABLY LOW toxicity: No deaths reported (very limited oral absorption) — sedation, confusion, facial dystonia, benign ECG changes",
+    "brexpiprazole": "Table 13.1 PROBABLY LOW toxicity: No overdose data — presumably agitation & nausea",
+    "bupropion": "Table 13.1 MODERATE toxicity: Lethal ~4.5 g (15 g survived) — seizures, QRS/QT prolongation, arrhythmia, agitation, toxic psychosis",
+    "cariprazine": "Table 13.1 LOW toxicity: EU SPC reports 48 mg non-fatal overdose — sedation, hypotension",
+    "chlorpromazine": "Table 13.1 MODERATE toxicity (Phenothiazines): Lethal 5–10 g — coma, arrhythmia, QT prolongation, pulmonary oedema, hypotension, seizures, dystonia, NMS",
+    "citalopram": "Table 13.1 LOW class toxicity BUT MOST TOXIC SSRI IN OVERDOSE: coma, seizures, QT prolongation, arrhythmia (TdP)",
+    "clozapine": "Table 13.1 MODERATE toxicity: Lethal ~2 g, but MUCH LOWER in non-tolerant (clozapine-naive) individuals — coma, tachycardia, hypotension, hypersalivation, pneumonia, seizures",
+    "desvenlafaxine": "Table 13.1 MODERATE toxicity: Similar overdose profile to venlafaxine but may be less toxic (Ref 49)",
+    "dextromethorphan-bupropion": "Table 13.1 PROBABLY MODERATE toxicity: Bupropion inhibits dextromethorphan metabolism -> more severe/persistent stupor, coma, respiratory depression, seizures, toxic psychosis",
+    "duloxetine": "Table 13.1 LOW toxicity: Drowsiness, bradycardia, hypotension (may be asymptomatic); involved in numerous mixed overdose deaths",
+    "escitalopram": "Table 13.1 LOW toxicity: Less toxic in overdose than citalopram (fewer seizures/QT effects)",
+    "esketamine": "Table 13.1 NOT KNOWN toxicity: No deaths reported; predicted to mirror ketamine (sedation, hypertension, tachycardia, respiratory depression)",
+    "fluphenazine": "Table 13.1 MODERATE toxicity (Phenothiazines): Coma, arrhythmia, QT prolongation, pulmonary oedema, hypotension, seizures, dystonia, NMS",
+    "haloperidol": "Table 13.1 MODERATE toxicity (Butyrophenones): Lethal likely >500 mg; arrhythmia may occur at 300 mg — coma, dystonia, NMS, QT prolongation, arrhythmia",
+    "iloperidone": "Table 13.1 PROBABLY MODERATE toxicity: Likely >500 mg — potent QT prolongation, sedation, tachycardia, respiratory depression, hypotension",
+    "ketamine": "Table 13.1 MODERATE toxicity: Iatrogenic IV up to 50 mg/kg usually non-fatal if prompt care/ventilation; illicit rarely fatal alone — sedation, respiratory depression, HTN, tachycardia",
+    "lofepramine": "Table 13.1 LOW toxicity (safe TCA exception!): Fatality unlikely alone — sedation, coma, tachycardia, hypotension",
+    "lumateperone": "Table 13.1 PROBABLY LOW toxicity: No overdoses reported — presumably sedation & dizziness",
+    "lurasidone": "Table 13.1 LOW toxicity: 1360 mg non-fatal; 0 deaths in 821 overdose exposures; minimal QT effect",
+    "mianserin": "Table 13.1 LOW toxicity: Probably >1000 mg; fatality unlikely alone — sedation, coma, hypo/hypertension, tachycardia, possible QT prolongation",
+    "mirtazapine": "Table 13.1 LOW toxicity: Fatality unlikely alone (1 death reported at 990 mg); even large overdoses may be asymptomatic",
+    "moclobemide": "Table 13.1 LOW toxicity (safe MAOI exception!): Probably >8 g; fatality unlikely alone — vomiting, sedation, disorientation",
+    "olanzapine": "Table 13.1 MODERATE toxicity: Fatal outcomes reported as low as 450 mg! Lethargy, confusion, myoclonus, myopathy, hypotension, tachycardia, delirium, possible QT prolongation",
+    "paliperidone": "Table 13.1 LOW toxicity (assumed same as risperidone): Fatality rare alone — lethargy, dystonia, tachycardia, BP changes, QT prolongation, RENAL FAILURE reported with paliperidone",
+    "phenelzine": "Table 13.1 HIGH toxicity (MAOIs excl. moclobemide): Lethal ~400 mg — tremor, weakness, confusion, sweating, tachycardia, hypertension",
+    "pimavanserin": "Table 13.1 NOT KNOWN toxicity: No overdoses reported, but prolongs QT interval at clinical doses -> probable QT prolongation & arrhythmia",
+    "quetiapine": "Table 13.1 MODERATE toxicity: Likely >5 g; single-substance fatalities occur — delirium, tachycardia, QT prolongation, respiratory depression, hypotension, rhabdomyolysis, NMS",
+    "reboxetine": "Table 13.1 LOW toxicity: Fatality unlikely alone — sweating, tachycardia, BP changes",
+    "risperidone": "Table 13.1 LOW toxicity: Fatality rare alone — lethargy, dystonia, tachycardia, BP changes, QT prolongation",
+    "sertraline": "Table 13.1 LOW toxicity (SSRIs): Fatality unlikely alone (above 1–2 g); safer in overdose than citalopram",
+    "tranylcypromine": "Table 13.1 HIGH toxicity (MAOIs excl. moclobemide): Lethal ~200 mg — tremor, weakness, confusion, sweating, tachycardia, hypertension",
+    "trazodone": "Table 13.1 LOW toxicity: Probably >10 g; mortality ~1 in 10,000 exposures — drowsiness, nausea, hypotension, rare QT/arrhythmia",
+    "venlafaxine": "Table 13.1 MODERATE toxicity: Lethal likely >5 g, but SEIZURES MAY OCCUR AT 1 g! Vomiting, tachycardia, HTN, seizures, acidosis, hypoglycaemia, rare QT/arrhythmia/rhabdo/cardiac arrest",
+    "vilazodone": "Table 13.1 LOW toxicity: <300 mg not fatal; 0 deaths in 714 overdose exposures — drowsiness, agitation, vomiting, seizures",
+    "vortioxetine": "Table 13.1 LOW toxicity: 250 mg caused no symptoms — nausea, somnolence, diarrhoea, pruritus",
+    "ziprasidone": "Table 13.1 LOW toxicity: ~10 g; fatality unlikely alone — drowsiness, lethargy, QT prolongation, Torsades de pointes"
+  },
+  "synonyms": [
+    "Table 13.1",
+    "antidepressant overdose",
+    "antipsychotic overdose",
+    "suicide risk prescribing",
+    "TCA overdose",
+    "venlafaxine overdose",
+    "olanzapine overdose"
+  ],
+  "source": {
+    "chapter": 13,
+    "section": "Psychotropics in overdose",
+    "book_pages": "913-916",
+    "pdf_pages": "937-940",
+    "tables_figures": [
+      "Table 13.1 Psychotropic drugs in overdose — Antidepressants & Antipsychotics (pp.913-916)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Urgent Medical Referral in ALL Suspected Overdoses + Safer Drug Choice & Supply Limits for Suicidal Patients",
+      "drug_id": "sertraline",
+      "dose": "Toxicity scale: HIGH (<1 wk supply fatal/serious) | MODERATE (1–4 wks supply) | LOW (unlikely even >1 month's supply)",
+      "evidence": "Maudsley 15e (p.913, Table 13.1): Guides safer drug selection, safe prescription quantities, and overdose recognition — consult specialist poisons centres for acute medical treatment."
+    },
+    {
+      "drug": "Highest-Lethality Antidepressants to Avoid/Restrict: TCAs (excl. Lofepramine) & Irreversible MAOIs — Plus Moderate-Toxicity Venlafaxine & Bupropion",
+      "drug_id": "amitriptyline",
+      "dose": "TCAs ~500 mg (>50 mg/kg usually fatal) | Phenelzine 400 mg | Tranylcypromine 200 mg | Venlafaxine seizures at 1 g (>5 g fatal) | Bupropion ~4.5 g | Citalopram = most toxic SSRI!",
+      "evidence": "Maudsley 15e (pp.913-915, Table 13.1): Lofepramine, moclobemide, SSRIs (preferring non-citalopram e.g. sertraline/escitalopram), mirtazapine, trazodone, vortioxetine, vilazodone & agomelatine carry LOW overdose lethality."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PURPOSE & TOXICITY RATING SCALE (p.913 & p.917 footnote*): Table 13.1 supports (1) safer prescribing for patients at suicide risk, (2) limiting dispensed quantities, and (3) recognising overdose toxidromes. It does NOT provide medical overdose treatment — ALWAYS refer urgently to acute medical services & specialist poisons centres. TOXICITY DEFINITIONS: HIGH = <1 week's supply likely to cause serious toxicity or death; MODERATE = 1–4 weeks' supply likely to cause serious toxicity or death; LOW = death or serious toxicity unlikely even if >1 month's supply taken.",
+      "drug": "Limit supply to <1 week for HIGH/MODERATE toxicity drugs; refer ALL suspected overdoses urgently to ED",
+      "drug_id": "",
+      "dose": "Remember mixed overdoses & non-tolerant patients (e.g. clozapine-naive) carry dramatically higher lethality",
+      "duration": "Consult poisons centre (e.g. TOXBASE) for acute management",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANTIDEPRESSANTS IN OVERDOSE (pp.913-915, Table 13.1): (1) HIGH TOXICITY: TRICYCLICS (except lofepramine) — ~500 mg (>50 mg/kg usually fatal): coma, QRS/QT prolongation, arrhythmia, hypotension, seizures; IRREVERSIBLE MAOIs (except moclobemide) — phenelzine 400 mg, tranylcypromine 200 mg: tremor, weakness, confusion, sweating, tachycardia, hypertension. (2) MODERATE TOXICITY: VENLAFAXINE (lethal >5 g, SEIZURES AT 1 g! Acidosis, hypoglycaemia, rare cardiac arrest/rhabdo; desvenlafaxine possibly less toxic); BUPROPION (~4.5 g; 15 g survived — seizures, QRS/QT, arrhythmia, toxic psychosis); DEXTROMETHORPHAN+BUPROPION (probably moderate — bupropion blocks DXM clearance -> prolonged respiratory depression/coma/seizures); KETAMINE (IV up to 50 mg/kg non-fatal w/ prompt ventilation; illicit rarely fatal alone). (3) LOW TOXICITY: SSRIs (fatality unlikely alone >1–2 g, EXCEPT CITALOPRAM IS MOST TOXIC SSRI — coma/seizures/QT/TdP; escitalopram safer!), LOFEPRAMINE, MOCLOBEMIDE (>8 g), MIRTAZAPINE (1 death at 990 mg), TRAZODONE (>10 g; ~1/10,000 mortality), DULOXETINE (no single-agent deaths stated, many mixed deaths), AGOMELATINE, MIANSERIN (>1000 mg), REBOXETINE, VILAZODONE (0/714 deaths), VORTIOXETINE (250 mg asymptomatic). NOT KNOWN: Brexanolone (sudden LOC), Esketamine (expected to mirror ketamine).",
+      "drug": "Avoid TCAs (except lofepramine) & MAOIs in suicidal patients; prefer non-citalopram SSRIs, mirtazapine, trazodone or lofepramine",
+      "drug_id": "venlafaxine",
+      "dose": "Watch early seizures with venlafaxine (1 g) & bupropion, and QT/seizures with citalopram",
+      "duration": "Dispense small quantities whenever suicide risk is elevated",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIPSYCHOTICS IN OVERDOSE (pp.915-916, Table 13.1): (1) MODERATE TOXICITY: AMISULPRIDE (~16 g — severe QT prolongation/TdP/cardiac arrest); HALOPERIDOL/BUTYROPHENONES (>500 mg; arrhythmia at 300 mg — dystonia/NMS/QT); CLOZAPINE (~2 g, MUCH LOWER in non-tolerant patients! Coma/hypotension/pneumonia/seizures); OLANZAPINE (fatalities as low as 450 mg! Myoclonus/myopathy/delirium/QT; olanzapine+samidorphan alters opioid overdose risk); PHENOTHIAZINES/CHLORPROMAZINE (5–10 g — pulmonary oedema/QT/seizures/NMS); QUETIAPINE (>5 g, single-agent fatalities — delirium/QT/respiratory depression/rhabdo/NMS); ILOPERIDONE (probably moderate, >500 mg — potent QT). (2) LOW / PROBABLY LOW TOXICITY: ARIPIPRAZOLE, LURASIDONE (0/821 deaths; 1360 mg non-fatal; minimal QT), RISPERIDONE / PALIPERIDONE (fatality rare alone; renal failure with paliperidone), ZIPRASIDONE (~10 g; QT/TdP), CARIPRAZINE (48 mg non-fatal), ASENAPINE (poor oral absorption), BREXPIPRAZOLE, LUMATEPERONE. (3) NOT KNOWN: PIMAVANSERIN (prolongs QT even at clinical doses -> probable arrhythmia).",
+      "drug": "Safer antipsychotics in overdose: Aripiprazole, Lurasidone, Risperidone/Paliperidone, Cariprazine; Moderate risk: Olanzapine (450 mg!), Clozapine (naive!), Quetiapine, Amisulpride, Haloperidol, Phenothiazines",
+      "drug_id": "olanzapine",
+      "dose": "Always monitor ECG (QRS/QTc) in amisulpride, quetiapine, haloperidol, ziprasidone, iloperidone, pimavanserin & phenothiazine overdoses",
+      "duration": "See Part 2 (pp.916-920) for Mood Stabilisers, Methadone, Benzodiazepines, Pregabalin & Z-Drugs",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clozapine overdose occurs in a clozapine-naive / non-tolerant person (e.g. child, relative, or after prolonged interruption)",
+      "action": "Treat as HIGH EMERGENCY even at doses far below 2 g — non-tolerant individuals suffer severe coma, hypotension, tachycardia, respiratory compromise, pneumonia and seizures at much lower doses."
+    },
+    {
+      "condition": "Choosing an SSRI for a depressed patient at elevated suicide risk",
+      "action": "Avoid citalopram (most toxic SSRI in overdose — coma, seizures, QT prolongation & TdP); prefer escitalopram, sertraline or another lower-toxicity option with restricted supply."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 13.1 (Part A): Antidepressants in Overdose (pp.913-915)",
+      "headers": [
+        "Drug / Group",
+        "Toxicity*",
+        "Smallest Lethal Dose",
+        "Key Signs & Symptoms"
+      ],
+      "rows": [
+        [
+          "Tricyclics (not lofepramine)",
+          "HIGH",
+          "~500 mg (>50 mg/kg usually fatal)",
+          "Sedation, coma, tachycardia, QRS/QT prolongation, arrhythmia, hypotension, seizures"
+        ],
+        [
+          "MAOIs (not moclobemide)",
+          "HIGH",
+          "Phenelzine 400 mg; Tranylcypromine 200 mg",
+          "Tremor, weakness, confusion, sweating, tachycardia, hypertension"
+        ],
+        [
+          "Venlafaxine (Desvenlafaxine)",
+          "Moderate",
+          "Likely >5 g (seizures at 1 g!)",
+          "Vomiting, tachycardia, HTN, seizures, acidosis, hypoglycaemia, rare QT/rhabdo/cardiac arrest"
+        ],
+        [
+          "Bupropion (& DXM+Bupropion)",
+          "Moderate (Prob. mod.)",
+          "~4.5 g (15 g non-fatal); DXM+BUP unclear",
+          "Tachycardia, seizures, QRS/QT, arrhythmia, agitation, toxic psychosis (+ DXM coma/resp. dep.)"
+        ],
+        [
+          "Ketamine (Esketamine)",
+          "Moderate (Not known)",
+          "IV <=50 mg/kg non-fatal w/ care (Esketamine: 0 deaths)",
+          "Sedation, respiratory depression, hypertension, tachycardia"
+        ],
+        [
+          "SSRIs (Citalopram worst!)",
+          "Low",
+          ">1–2 g; fatality unlikely alone",
+          "Vomiting, tremor, drowsiness, ST depression, seizures, QT; citalopram most toxic (escitalopram safer)"
+        ],
+        [
+          "Lofepramine / Moclobemide / Mirtazapine / Trazodone",
+          "Low",
+          "Lofep unclear; Mocl >8 g; Mirt 1 death 990 mg; Traz >10 g",
+          "Sedation, hypotension/tachycardia (trazodone rare QT; mirtazapine often asymptomatic)"
+        ],
+        [
+          "Agomelatine / Duloxetine / Mianserin / Reboxetine / Vilazodone / Vortioxetine",
+          "Low",
+          "Single-agent fatality rare/none (Mianserin >1 g; Vilaz 0/714)",
+          "Sedation, GI upset, BP/HR shifts (duloxetine involved in many mixed deaths; vilazodone seizures)"
+        ]
+      ]
+    },
+    {
+      "title": "Table 13.1 (Part B): Antipsychotics in Overdose (pp.915-916)",
+      "headers": [
+        "Drug / Group",
+        "Toxicity*",
+        "Smallest Lethal Dose",
+        "Key Signs & Symptoms"
+      ],
+      "rows": [
+        [
+          "Amisulpride",
+          "Moderate",
+          "~16 g",
+          "QT prolongation, arrhythmia (TdP), cardiac arrest"
+        ],
+        [
+          "Clozapine",
+          "Moderate",
+          "~2 g (MUCH lower if non-tolerant!)",
+          "Lethargy, coma, tachycardia, hypotension, hypersalivation, pneumonia, seizures"
+        ],
+        [
+          "Olanzapine (+ samidorphan)",
+          "Moderate",
+          "Fatal as low as 450 mg! (110/110 mg survived)",
+          "Lethargy, confusion, myoclonus, myopathy, hypotension, tachycardia, delirium, ?QT"
+        ],
+        [
+          "Quetiapine",
+          "Moderate",
+          ">5 g (single-agent fatalities occur)",
+          "Lethargy, delirium, tachycardia, QT, respiratory depression, hypotension, rhabdo, NMS"
+        ],
+        [
+          "Haloperidol / Phenothiazines / Iloperidone",
+          "Moderate (Ilop: Prob. mod.)",
+          "Halo >500 mg (arrhythmia 300 mg); CPZ 5–10 g; Ilop >500 mg",
+          "Coma, QT prolongation, arrhythmia, hypotension, dystonia, NMS (CPZ: pulmonary oedema/seizures)"
+        ],
+        [
+          "Aripiprazole / Lurasidone / Risperidone / Paliperidone / Ziprasidone / Cariprazine",
+          "Low",
+          "Fatality rare/unlikely alone (Zip ~10 g; Lur 0/821)",
+          "Sedation, dystonia, BP/HR changes (Zip: QT/TdP; Paliperidone: renal failure)"
+        ],
+        [
+          "Asenapine / Brexpiprazole / Lumateperone / Pimavanserin",
+          "Prob. low (Pima: Not known)",
+          "No overdose deaths reported",
+          "Sedation/dystonia (Pimavanserin: probable QT prolongation & arrhythmia!)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Urgent acute medical assessment, continuous ECG (QRS & QTc), GCS/airway, blood glucose, acid-base, CK & renal function (via ED/poisons centre)",
+      "when": "Immediately in all suspected psychotropic overdoses",
+      "action_threshold": "Never manage suspected psychotropic overdoses solely in psychiatric settings — transfer urgently to acute medical care."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Clozapine and tricyclics can be fatal at small doses in non-tolerant individuals/children; keep securely stored.",
+    "renal": "Paliperidone overdose has been associated with acute renal failure (Ref 84).",
+    "hepatic": "",
+    "cardiac": "High cardiotoxicity/QTc/QRS arrhythmia risk with TCAs, amisulpride, citalopram, bupropion, venlafaxine, haloperidol, phenothiazines, quetiapine, iloperidone, ziprasidone & pimavanserin.",
+    "substance_use": "Olanzapine + samidorphan may alter opioid overdose fatality risk due to opioid receptor blockade; mixed overdoses drastically lower lethal thresholds."
+  },
+  "warnings": [
+    "URGENT MEDICAL REFERRAL IN ALL SUSPECTED OVERDOSES — Table 13.1 guides safer prescribing & recognition ONLY; follow specialist poisons-centre treatment.",
+    "HIGHEST-LETHALITY ANTIDEPRESSANTS: Tricyclics (except lofepramine; ~500 mg fatal) and irreversible MAOIs (phenelzine 400 mg, tranylcypromine 200 mg) — restrict supply or choose safer alternatives!",
+    "DECEPTIVELY DANGEROUS MODERATE AGENTS: Venlafaxine causes seizures from 1 g; Olanzapine fatalities occur as low as 450 mg; Clozapine is fatal far below 2 g in non-tolerant persons; Citalopram is the most toxic SSRI!",
+    "QT PROLONGATION & ARRHYTHMIA: Prominent in amisulpride, TCAs, citalopram, haloperidol, phenothiazines, quetiapine, iloperidone, ziprasidone & pimavanserin overdoses."
+  ],
+  "notes": [
+    "See Part 2 (pp.916-920) for Mood Stabilisers (carbamazepine, lamotrigine, lithium, valproate), Benzodiazepines, Methadone, Pregabalin, Orexin antagonists & Z-drugs."
+  ],
+  "verify_flags": [
+    "Mismatched reference citation & drug-pair note (Book p.914 & p.918 | PDF pp.938 & 942, Table 13.1 Bupropion): States 'Fatal serotonin syndrome may occur if taken with venlafaxine.9', but Ref 9 (Alibegović et al., 2019) is titled 'Fatal overdose with a combination of SNRIs venlafaxine and duloxetine' (not bupropion; bupropion is an NDRI/CYP2D6 inhibitor rather than a serotonergic agent).",
+    "Spelling typo (Book p.915 | PDF p.939, Table 13.1 Vortioxetine): Prints 'pruritis' instead of 'pruritus'."
+  ],
+  "status": "approved"
+}

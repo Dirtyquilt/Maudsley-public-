@@ -1,0 +1,161 @@
+{
+  "id": "ch01-stopping-antipsychotics-p1",
+  "title": "Stopping antipsychotics: withdrawal syndromes & hyperbolic tapering (Part 1)",
+  "is_example": false,
+  "type": "discontinuation",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "switching-stopping-antipsychotics",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "olanzapine"
+  ],
+  "drug_roles": {
+    "olanzapine": "worked hyperbolic tapering protocol (Table 1.27 20-step D2-guided schedule & Box 1.1 slow 12–48 month schedule; dropping 5mg->0mg drops D2 occupancy by 52.6% vs 37.3% from 40mg->5mg)"
+  },
+  "synonyms": [
+    "antipsychotic withdrawal",
+    "hyperbolic tapering",
+    "deprescribing",
+    "supersensitivity psychosis",
+    "Table 1.27",
+    "Box 1.1",
+    "Figure 1.2",
+    "Figure 1.3"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Stopping antipsychotics (Part 1 of 2)",
+    "book_pages": "119-122",
+    "pdf_pages": "143-146",
+    "tables_figures": [
+      "Figure 1.2 (p.120)",
+      "Figure 1.3 (p.121)",
+      "Table 1.27 (p.122)",
+      "Box 1.1 (p.122)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Counsel every patient BEFORE reducing or stopping any antipsychotic: warn against abrupt or rapid cessation (highest risk of severe withdrawal syndromes and relapse — 60% of relapses over 4 years occurred within 3 months of abrupt cessation) and explain possible withdrawal symptoms including insomnia and psychotic symptoms.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "Recognise all 5 receptor-mediated antipsychotic withdrawal clusters (Figure 1.2): cholinergic, histaminergic, dopaminergic (nigrostriatal AND mesolimbic/psychotic), serotonergic, and adrenergic. Withdrawal symptoms can be delayed by weeks or months.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "May present immediately or be delayed by weeks to months",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "Use HYPERBOLIC (exponentially decreasing) rather than linear dose reductions — because dose–D2 occupancy follows a hyperbolic curve, equal linear mg drops create progressively larger D2 blockade drops at low doses (e.g. olanzapine 5mg->0mg drops D2 occupancy by 52.6%, larger than 40mg->5mg at 37.3%).",
+      "drug": "Olanzapine (worked example; principle applies across antipsychotics)",
+      "drug_id": "olanzapine",
+      "dose": "Reduce by a fixed proportion of the most recent dose (e.g. ~10%) or by <=5 percentage points of D2 occupancy per step (Table 1.27 / Box 1.1)",
+      "duration": "12–48 months for slow hyperbolic olanzapine taper (Box 1.1: each step every 1–3 months)",
+      "if_no_response": "Use liquid formulations or other small-dose methods for final low-dose steps (see Part 2 p.123)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Antipsychotics prescribed outside psychotic/manic illness (insomnia, anxiety, personality disorder, dementia)",
+      "action": "NICE strongly cautions against medium/long-term use in personality disorder and allows only limited use in dementia; apply the same cautious hyperbolic deprescribing principles."
+    },
+    {
+      "condition": "Fast vs slow tapering relapse hazard",
+      "action": "Dopaminergic hypersensitivity persists for months to years (relapse rates remain higher vs maintenance for up to 3 years after stopping). Tapering over 1 year reduced relapse hazard 3.5-fold compared with tapering over days."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 1.2 Antipsychotic withdrawal symptom clusters (p.120)",
+      "headers": [
+        "Receptor system",
+        "Withdrawal manifestations"
+      ],
+      "rows": [
+        ["Cholinergic", "Agitation, insomnia, anxiety/depression, dizziness, light-headedness, tachycardia, nausea/vomiting, salivation, diarrhoea, abdominal cramp, tremor, parkinsonism, restlessness, myalgia, rigidity, paraesthesia, fear, hallucinations, confusion/disorientation, hypothermia, sweating"],
+        ["Histaminergic", "Irritability, insomnia, agitation, depressed affect, loss of appetite/nausea, tremulousness, incoordination, lethargy/amnesia"],
+        ["Dopaminergic – nigrostriatal", "Withdrawal dyskinesia, parkinsonism, neuroleptic malignant syndrome (NMS), akathisia"],
+        ["Dopaminergic – mesolimbic/striatal", "Auditory hallucinations, persecutory delusions, other psychotic symptoms"],
+        ["Serotonergic", "Flu-like symptoms, sweating/chills, dizziness/light-headedness/tachycardia, paraesthesia, electric-shock sensations, anxiety, agitation, low mood, insomnia, nightmares, nausea/vomiting/diarrhoea, confusion, poor concentration"],
+        ["Adrenergic", "Headache, anxiety/agitation, hypertension, tachycardia, angina, palpitations, risk of myocardial infarction, presyncope, tremulousness, sweating"]
+      ]
+    },
+    {
+      "title": "Table 1.27 Hyperbolic olanzapine taper (<=5 percentage-point D2 occupancy steps; quarter-tablet adjusted)",
+      "headers": [
+        "Period",
+        "Olanzapine dose (mg)",
+        "D2 occupancy (%)",
+        "Period (cont.)",
+        "Olanzapine dose (mg)",
+        "D2 occupancy (%)"
+      ],
+      "rows": [
+        ["1", "20", "72.9", "11", "4.375", "37.5"],
+        ["2", "17.5", "70.9", "12", "3.75", "34.0"],
+        ["3", "15", "66.9", "13", "3.125", "30.4"],
+        ["4", "12.5", "62.8", "14", "2.5", "26.3"],
+        ["5", "10", "58.8", "15", "2", "22.3"],
+        ["6", "8.75", "54.7", "16", "1.5", "17.3"],
+        ["7", "7.5", "50.7", "17", "1.1", "13.1"],
+        ["8", "6.25", "46.6", "18", "0.7", "9.1"],
+        ["9", "5.625", "43.5", "19", "0.35", "4.0"],
+        ["10", "5", "40.5", "20", "0", "0"]
+      ]
+    },
+    {
+      "title": "Box 1.1 Slow hyperbolic reduction schedule for olanzapine (12–48 months total)",
+      "headers": [
+        "Current dose band",
+        "Reduction step size",
+        "Interval between reductions"
+      ],
+      "rows": [
+        ["Above 20mg/day -> down to 20mg/day", "Reduce by 5–10mg", "Every 1–3 months"],
+        ["20mg/day -> down to 10mg/day", "Reduce by 2.5–5mg", "Every 1–3 months"],
+        ["10mg/day -> down to 5mg/day", "Reduce by 1.25–2.5mg", "Every 1–3 months"],
+        ["5mg/day -> down to 2.5mg/day", "Reduce by 0.6–1.25mg", "Every 1–3 months"],
+        ["2.5mg/day -> down to 1.25mg/day", "Reduce by 0.3–0.6mg", "Every 1–3 months"],
+        ["1.25mg/day -> down to 0.6mg/day", "Reduce by 0.15–0.3mg", "Every 1–3 months"],
+        ["0.6mg/day -> completely stopped", "Reduce by 0.07–0.15mg", "Every 1–3 months (requires liquid formulation or alternative small-dose preparation)"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Adrenergic withdrawal can cause hypertension, tachycardia, angina, palpitations, and risk of myocardial infarction.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER stop antipsychotics abruptly or via rapid linear tapers (high risk of severe withdrawal syndromes, supersensitivity psychosis, and early relapse).",
+    "Non-psychotic withdrawal symptoms (insomnia, anxiety, agitation) can precipitate genuine psychotic relapse.",
+    "Liquid formulations or compounding/small-dose options are required to safely complete the final low-dose hyperbolic steps (e.g. olanzapine <1.25mg)."
+  ],
+  "notes": [
+    "Sequential halving (e.g. olanzapine 20 -> 10 -> 5 -> 2.5 -> 1.25 -> 0.6 -> 0.3 -> 0mg) produces roughly 15 percentage-point D2 occupancy drops per step.",
+    "Reducing by a fixed percentage (e.g. 10% of the most recent dose) approximates linear reductions across all receptor targets and is applicable across antipsychotics."
+  ],
+  "verify_flags": [
+    "Figure 1.3(b) caption vs graph & Table 1.27 (book pp.121–122, PDF pp.145–146): Figure 1.3(b) caption prints '6.9mg (80% D2 occupancy), 2.0mg (60%), 0.82mg (40%) and 0.30mg (20%)', which is shifted by one step compared with Figure 1.3(b)'s plotted dashed lines (~18mg for 80%, ~6.9mg for 60%, ~2.0mg for 40%) and Table 1.27 (where 20mg = 72.9%, 10mg = 58.8%, 5mg = 40.5%, 2mg = 22.3%). Follow Table 1.27 and Box 1.1 for clinical dosing."
+  ],
+  "status": "approved"
+}

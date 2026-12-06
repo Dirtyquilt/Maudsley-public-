@@ -1,0 +1,188 @@
+{
+  "id": "ch05-bipolar-disorder-in-children-and-adolescents-p2",
+  "title": "Bipolar disorder in children and adolescents (Part 2 of 2): bipolar depression evidence (Table 5.4) & 1st-line dose tables for mania (Table 5.5) and bipolar depression (Table 5.6)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "child-adolescent-depression-bipolar-psychosis"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "asenapine",
+    "fluoxetine",
+    "lamotrigine",
+    "lithium",
+    "lurasidone",
+    "olanzapine",
+    "quetiapine",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 5.5 1st-line acute mania: 10mg daily (continue acutely effective regimen as prophylaxis & consider lithium)",
+    "asenapine": "Table 5.5 1st-line acute mania: 2.5-10mg twice daily",
+    "fluoxetine": "Table 5.4 & 5.6: Olanzapine/fluoxetine combination 6/25mg to 12/50mg daily (or separate tablets e.g. olanzapine 5-10mg + fluoxetine 20-40mg in UK/EU) for bipolar depression",
+    "lamotrigine": "Table 5.4: NOT recommended 1st-line for youth bipolar depression (no acute RCTs; 36-week randomised withdrawal study of adjunctive lamotrigine failed to delay bipolar recurrence)",
+    "lithium": "Tables 5.5 & 5.6 footnote: consider adding lithium for prophylaxis if not already prescribed",
+    "lurasidone": "Table 5.4 & 5.6 PREFERRED 1st-line agent for bipolar depression in 10-17-year-olds: 18.5mg (20mg HCl) to 74mg (80mg HCl) daily — effective acutely & in 2-year follow-up with good tolerability",
+    "olanzapine": "Table 5.5 1st-line acute mania (5-20mg daily); Table 5.4 & 5.6 bipolar depression combined with fluoxetine (6/25-12/50mg daily; UK/EU separate tablets e.g. 5/20 or 10/40mg) — major weight gain (+4.4kg vs +0.5kg at 8w), somnolence & hyperlipidaemia",
+    "quetiapine": "Table 5.5 1st-line acute mania (up to 400mg daily); Table 5.4 bipolar depression: FAILED 2 youth RCTs (N=32 & N=193, very high placebo response) and deemed ineffective in meta-analysis — omitted from Table 5.6 despite NICE CG185 listing",
+    "risperidone": "Table 5.5 1st-line acute mania: 0.5-2.5mg daily"
+  },
+  "synonyms": [
+    "Table 5.4",
+    "Table 5.5",
+    "Table 5.6",
+    "paediatric bipolar depression",
+    "olanzapine/fluoxetine",
+    "OFC",
+    "lurasidone base vs HCl"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Bipolar disorder in children and adolescents",
+    "book_pages": "577-579",
+    "pdf_pages": "601-603",
+    "tables_figures": [
+      "Table 5.4 Pharmacological treatments of bipolar depression in children and adolescents (p.577)",
+      "Table 5.5 Recommended first-line treatments for acute mania (p.577)",
+      "Table 5.6 Recommended first-line treatments for bipolar depression (p.577)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lurasidone (1st-line bipolar depression, ages 10-17)",
+      "drug_id": "lurasidone",
+      "dose": "18.5mg (20mg) to 74mg (80mg) daily (UK/EU free-base vs US HCl salt)",
+      "evidence": "Table 5.4 & 5.6: effective acutely and in 2-year follow-up; optimal balance of efficacy and tolerability in youth bipolar depression"
+    },
+    {
+      "drug": "Olanzapine/fluoxetine combination (1st-line bipolar depression alternative)",
+      "drug_id": "olanzapine",
+      "dose": "6/25mg to 12/50mg daily (UK/EU separate tablets e.g. olanzapine 5mg + fluoxetine 20mg, or 10mg + 40mg)",
+      "evidence": "8-week RCT (N=255) > placebo; NICE CG185 1st-line, but substantial weight gain (+4.4kg vs +0.5kg placebo), somnolence and hyperlipidaemia"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "FIRST-LINE ACUTE MANIA DOSING (p.577, Table 5.5): Select from five recommended SGAs — ARIPIPRAZOLE 10mg daily, RISPERIDONE 0.5-2.5mg daily, OLANZAPINE 5-20mg daily, QUETIAPINE up to 400mg daily, or ASENAPINE 2.5-10mg twice daily. Continue the acutely effective dosing regimen as prophylaxis and consider the need for LITHIUM if not already prescribed (note tension with Part 1 p.573 NICE guidance cautioning against routine SGA duration >12 weeks — review risk/benefit with family).",
+      "drug": "Aripiprazole / Risperidone / Olanzapine / Quetiapine / Asenapine",
+      "drug_id": "aripiprazole",
+      "dose": "Aripiprazole 10mg/d; Risperidone 0.5-2.5mg/d; Olanzapine 5-20mg/d; Quetiapine <=400mg/d; Asenapine 2.5-10mg BD",
+      "duration": "Acute stabilisation, then prophylaxis review + consider lithium",
+      "if_no_response": "Switch SGA or add lithium after 2 failed SGA trials (see Part 1)."
+    },
+    {
+      "n": 2,
+      "action": "FIRST-LINE BIPOLAR DEPRESSION — LURASIDONE PREFERRED (p.577, Tables 5.4 & 5.6): LURASIDONE 18.5mg (20mg) to 74mg (80mg) daily is effective in youth (10-17 years) both acutely and over 2 years, and is preferred over olanzapine/fluoxetine because of far superior metabolic tolerability. Alternative: OLANZAPINE/FLUOXETINE 6/25mg to 12/50mg daily (N=255 8w RCT > placebo; not available as single pill in UK/EU — replicate with separate tablets e.g. 5/20mg or 10/40mg), noting +4.4kg weight gain (vs +0.5kg placebo), somnolence and hyperlipidaemia. Continue acutely effective regimen as prophylaxis and consider LITHIUM.",
+      "drug": "Lurasidone (preferred) or Olanzapine + Fluoxetine",
+      "drug_id": "lurasidone",
+      "dose": "Lurasidone 18.5-74mg (20-80mg) daily; or Olanzapine/fluoxetine 6/25-12/50mg daily (separate tablets 5/20 or 10/40mg)",
+      "duration": "Acute response then prophylaxis review + consider lithium",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "AGENTS NOT RECOMMENDED 1ST-LINE FOR YOUTH BIPOLAR DEPRESSION (p.577, Table 5.4): QUETIAPINE failed two youth RCTs (N=32 and N=193, hampered by high placebo response) and was ineffective in meta-analysis — despite UK NICE CG185 listing it alongside olanzapine/fluoxetine, Maudsley omits quetiapine from Table 5.6. LAMOTRIGINE has no acute youth bipolar depression RCTs, only modest adult effects, and failed a 36-week adjunctive randomised withdrawal trial in youth — NOT recommended first-line.",
+      "drug": "Avoid Quetiapine & Lamotrigine as 1st-line for youth bipolar depression",
+      "drug_id": "lamotrigine",
+      "dose": "Not recommended first-line",
+      "duration": "N/A",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Bipolar depression in a 10-17-year-old requiring pharmacotherapy",
+      "action": "Prefer lurasidone 18.5-74mg (20-80mg) daily over olanzapine/fluoxetine (6/25-12/50mg, or separate tablets 5/20 or 10/40mg in UK/EU) to avoid severe metabolic toxicity."
+    },
+    {
+      "condition": "Transitioning from acute episode (mania or bipolar depression) to maintenance",
+      "action": "Continue the acutely effective regimen as prophylaxis (balancing NICE's 12-week SGA caution in Part 1) and evaluate adding lithium if not already prescribed."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.4: Pharmacological Treatments of Bipolar Depression in Children and Adolescents (p.577)",
+      "headers": [
+        "Medication",
+        "Evidence & Clinical Comment"
+      ],
+      "rows": [
+        [
+          "Lurasidone",
+          "Effective in youth bipolar depression (10-17y) acutely and in 2-year follow-up; dose 18.5mg (20mg) to 74mg (80mg) daily. Preferred antipsychotic due to good tolerability and optimal efficacy/safety balance."
+        ],
+        [
+          "Olanzapine/fluoxetine combination",
+          "Large 8w RCT (N=255) at 6/25 or 12/50mg daily > placebo. Frequent weight gain (+4.4kg vs +0.5kg placebo), somnolence & hyperlipidaemia. NICE 1st-line; unavailable as single pill in UK/EU -> combine olanzapine + fluoxetine (e.g. 5/20 or 10/40mg)."
+        ],
+        [
+          "Quetiapine",
+          "Failed 2 RCTs (N=32 & N=193; very high placebo response); meta-analysis suggested ineffective in youth bipolar depression (note: NICE CG185 still lists quetiapine)."
+        ],
+        [
+          "Lamotrigine",
+          "Modest/uncertain adult benefit; NO acute youth RCTs -> NOT recommended 1st-line. 36-week adjunctive randomised withdrawal study in youth failed to prevent recurrence."
+        ]
+      ]
+    },
+    {
+      "title": "Table 5.5: Recommended First-Line Treatments for Acute Mania* (p.577)",
+      "headers": [
+        "Medication",
+        "Recommended Dose"
+      ],
+      "rows": [
+        ["Aripiprazole", "10mg daily"],
+        ["Risperidone", "0.5-2.5mg daily"],
+        ["Olanzapine", "5-20mg daily"],
+        ["Quetiapine", "Up to 400mg daily"],
+        ["Asenapine", "2.5-10mg twice daily"]
+      ]
+    },
+    {
+      "title": "Table 5.6: Recommended First-Line Treatments for Bipolar Depression* (p.577)",
+      "headers": [
+        "Medication",
+        "Recommended Dose"
+      ],
+      "rows": [
+        ["Lurasidone", "18.5mg (20mg) to 74mg (80mg) daily"],
+        ["Olanzapine/fluoxetine", "6/25mg to 12/50mg daily (UK/EU separate tablets e.g. 5/20 or 10/40mg)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Weight, waist/hip circumference & fasting metabolic panel (especially on olanzapine/fluoxetine)",
+      "when": "Every visit for anthropometrics; fasting bloods at 3 months then 6-monthly (per Part 1)",
+      "action_threshold": "Olanzapine/fluoxetine caused +4.4kg gain in 8 weeks; switch to lurasidone or intensify metabolic intervention if rapid weight/lipid rise occurs."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Lurasidone dosing shown as UK/EU free-base (18.5-74mg) with US HCl salt equivalent (20-80mg) in brackets; acute & 2-year studies conducted in ages 10-17 years.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Olanzapine/fluoxetine causes substantial weight gain (+4.4kg vs +0.5kg placebo in 8 weeks), somnolence and hyperlipidaemia — prefer lurasidone where appropriate.",
+    "Do NOT rely on quetiapine or lamotrigine as 1st-line for youth bipolar depression — both failed controlled paediatric bipolar trials."
+  ],
+  "notes": [
+    "*Tables 5.5 and 5.6 footnote: Continue acutely effective dosing regimen as prophylaxis and consider need for lithium if not already prescribed.",
+    "References 1-60 for paediatric bipolar disorder appear on Book pp.578-579 (PDF pp.602-603)."
+  ],
+  "verify_flags": [
+    "Source citation error (Book pp.577-578 | PDF pp.601-602): Table 5.4 cites Reference 14 three times — correctly for the 2-year lurasidone follow-up study, but erroneously twice for a '2022 network meta-analysis' / '2022 meta-analysis' (Ref 14 is DelBello et al. 2021, a 2-year open-label lurasidone study, NOT a 2022 meta-analysis; furthermore Ref 14 misattributes volume 31:494-503 to J Am Acad Child Adolesc Psychiatry instead of J Child Adolesc Psychopharmacol).",
+    "Internal guidance tension (Book p.573 vs p.577 | PDF p.597 vs p.601): Part 1 p.573 highlights NICE guidance that SGAs should not be routinely offered for >12 weeks in youth, whereas Tables 5.5 & 5.6 footnote recommends continuing the acutely effective SGA regimen as prophylaxis."
+  ],
+  "status": "approved"
+}

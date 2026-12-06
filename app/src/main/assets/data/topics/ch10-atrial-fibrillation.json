@@ -1,0 +1,197 @@
+{
+  "id": "ch10-atrial-fibrillation",
+  "title": "Atrial Fibrillation (AF): Psychotropic Arrhythmogenicity, Anticoagulant/DOAC Bleeding & Condition-Specific Recommendations (Table 10.15)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "cardiac-metabolic-endocrine-comorbidities"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "aripiprazole",
+    "brexpiprazole",
+    "carbamazepine",
+    "cariprazine",
+    "citalopram",
+    "clozapine",
+    "gabapentin",
+    "imipramine",
+    "lithium",
+    "lurasidone",
+    "memantine",
+    "mirtazapine",
+    "olanzapine",
+    "paliperidone",
+    "paroxetine",
+    "pimozide",
+    "pregabalin",
+    "promethazine",
+    "quetiapine",
+    "rivastigmine",
+    "sertraline",
+    "trazodone",
+    "valproate",
+    "venlafaxine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 10.15 Depression: No evidence that agomelatine affects cardiac conduction or clotting (useful bleeding/conduction-sparing option)",
+    "aripiprazole": "Table 10.15 Psychosis — AVOID in lone/paroxysmal/persistent AF: AF case reports (oral & LAI); causation unproven but avoid in non-permanent AF",
+    "brexpiprazole": "Table 10.15 Psychosis PREFERRED in paroxysmal/persistent AF: Appropriate SGA choice (minimal ECG/HR impact; watch DOAC bleeding overlap)",
+    "carbamazepine": "Table 10.15 Bipolar: Listed as not affecting AF risk — CRITICAL WARNING: potent CYP3A4/P-gp inducer that sharply lowers DOAC & warfarin levels (stroke risk — see verify_flags!)",
+    "cariprazine": "Table 10.15 Psychosis PREFERRED in paroxysmal/persistent AF: Appropriate SGA choice (minimal ECG/HR impact; watch DOAC bleeding overlap)",
+    "citalopram": "Table 10.15 Depression (Ref 32): SSRIs show animal antiarrhythmic effects, BUT increase severe bleeding with warfarin/DOACs & QTc prolongation may raise incident AF risk",
+    "clozapine": "Table 10.15 Psychosis — AVOID in lone/paroxysmal/persistent AF: Directly increases heart rate AND associated with AF case reports",
+    "gabapentin": "Table 10.15 Anxiety — AVOID: Case reports & elderly cohort study link gabapentin to INCREASED RISK OF AF (Refs 48-49)",
+    "imipramine": "Table 10.15 Depression/Anxiety — AVOID: TCAs provoke AF (Refs 41-42) and must be avoided in coronary disease (though do not raise warfarin/DOAC haemorrhage risk)",
+    "lithium": "Table 10.15 Bipolar: Mood stabilisers appear not to affect AF risk (only 2 case reports of AF in overdose/chronic toxicity)",
+    "lurasidone": "Table 10.15 Psychosis PREFERRED in paroxysmal/persistent AF: Appropriate SGA choice (minimal ECG/HR impact; watch DOAC bleeding overlap)",
+    "memantine": "Table 10.15 Alzheimer's disease: Preclinical evidence suggests memantine may prevent and terminate AF (Ref 51)",
+    "mirtazapine": "Table 10.15 Depression: May increase major bleeding risk when combined with DOACs in AF (Ref 37)",
+    "olanzapine": "Table 10.15 Psychosis — AVOID in lone/paroxysmal/persistent AF: AF case reports (therapeutic & overdose); causation unproven but avoid in non-permanent AF",
+    "paliperidone": "Table 10.15 Psychosis — AVOID in lone/paroxysmal/persistent AF: AF case report (Ref 21); avoid in non-permanent AF",
+    "paroxetine": "Table 10.15 Depression: Improved paroxysmal AF in a series of depressed men (Ref 33; source text mistakenly says 'non-depressed' — see verify_flags!); watch warfarin/DOAC bleeding",
+    "pimozide": "Table 10.15 Psychosis — AVOID in permanent AF & IHD: Potent ECG/QTc effects",
+    "pregabalin": "Table 10.15 Anxiety — AVOID: Case reports & elderly cohort study link pregabalin to INCREASED RISK OF AF (Refs 47, 49)",
+    "promethazine": "Table 10.15 Anxiety — AVOID: May increase the risk of being hospitalised with AF in older patients (Ref 50)",
+    "quetiapine": "Table 10.15 Psychosis caution (p.845): Directly increases heart rate — avoid in permanent AF where tachycardia impairs ventricular rate control",
+    "rivastigmine": "Table 10.15 Alzheimer's disease: AChEI with LEAST drug interaction potential — AVOID all AChEIs in paroxysmal 'vagal' AF (bradycardia-provoked AF)",
+    "sertraline": "Table 10.15 Depression (Ref 31): SSRI w/ animal antiarrhythmic data; increases bleeding risk with warfarin & DOACs",
+    "trazodone": "Table 10.15 Depression: May increase major bleeding risk when combined with DOACs in AF (Ref 37)",
+    "valproate": "Table 10.15 Bipolar: Appears not to affect AF risk (rare transient AV conduction block case report, Ref 24)",
+    "venlafaxine": "Table 10.15 Depression: Does not directly affect atrial conduction (Ref 34) & case report of cardioversion (Ref 35); conflicting DOAC bleeding data (one study showed NO rise; another showed specific bleeding risk w/ SNRI + APIXABAN, Ref 37)",
+    "ziprasidone": "Table 10.15 Psychosis — AVOID in permanent AF & IHD: Potent ECG/QTc effects"
+  },
+  "synonyms": [
+    "AF",
+    "atrial fibrillation",
+    "DOAC bleeding",
+    "Table 10.15",
+    "vagal AF",
+    "warfarin psychotropics"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Atrial fibrillation",
+    "book_pages": "845-848",
+    "pdf_pages": "869-872",
+    "tables_figures": [
+      "Table 10.15 Recommendations for using psychotropics in atrial fibrillation (AF) (pp.846-847)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Psychosis in Paroxysmal/Persistent AF: Cariprazine, Brexpiprazole or Lurasidone (AVOID Clozapine, Olanzapine, Aripiprazole, Paliperidone, Ziprasidone & Pimozide)",
+      "drug_id": "cariprazine",
+      "dose": "Avoid heart-rate-raising agents (clozapine, quetiapine) & potent QTc-prolongers (ziprasidone, pimozide) in IHD/permanent AF; note ALL antipsychotics appear to raise DOAC bleeding risk in AF (Ref 14)",
+      "evidence": "Table 10.15 (pp.845-846): Match drug choice to AF pattern — paroxysmal (avoid precipitating AF), persistent (avoid prolonging AF) & permanent (avoid raising ventricular rate)."
+    },
+    {
+      "drug": "Depression in AF: SSRIs, Venlafaxine or Agomelatine (Watch Anticoagulant Bleeding! AVOID TCAs in Coronary Disease)",
+      "drug_id": "agomelatine",
+      "dose": "Agomelatine shows NO cardiac conduction or clotting effect; SSRIs, mirtazapine, trazodone & SNRIs (+apixaban) raise bleeding risk with warfarin/DOACs; untreated depression predicts AF recurrence",
+      "evidence": "Table 10.15 (p.846): AF incidence actually falls after starting antidepressant treatment (Refs 38-39), while TCAs provoke AF and must be avoided in IHD."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SIX BED-SIDE PRESCRIBING FACTORS IN ATRIAL FIBRILLATION (p.845): AF is classified as LONE/PAROXYSMAL (self-terminating -> aim to avoid precipitating AF), PERSISTENT (>1 week -> aim to avoid prolonging AF) or PERMANENT (unresponsive -> aim to avoid raising ventricular rate) — ALL THREE raise stroke risk and require warfarin or DOAC anticoagulation. Evaluate 6 factors before prescribing any psychotropic: (1) Anticoagulant interactions (both PK & pharmacodynamic bleeding); (2) Arrhythmogenicity — ion-channel drugs raise mortality in ischaemic heart disease (CAST Refs 9-10) & QTc prolongation increases incident AF; (3) Ventricular rate impact — reflex tachycardia from postural hypotension OR direct tachycardia (CLOZAPINE, QUETIAPINE); (4) Drug-specific AF reports (Table 10.15); (5) Interactions with rhythm-control (flecainide, propafenone, amiodarone) or rate-control drugs; (6) AF subtype (paroxysmal vs persistent vs permanent).",
+      "drug": "Assess AF subtype, anticoagulant/antiarrhythmic regimen, ischaemic heart disease & HR/QTc impact",
+      "drug_id": "",
+      "dose": "Always check CYP/P-gp interactions with DOACs (apixaban, rivaroxaban, edoxaban, dabigatran), warfarin & antiarrhythmics",
+      "duration": "Ongoing cardio-psychiatric review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CONDITION-SPECIFIC PSYCHOTROPIC CHOICES IN AF (pp.846-847, Table 10.15): (1) SCHIZOPHRENIA/PSYCHOSIS (antipsychotics linked to ~17% higher AF risk in one study, possibly metabolic): Paroxysmal/persistent AF -> prefer CARIPRAZINE, BREXPIPRAZOLE or LURASIDONE; avoid CLOZAPINE, OLANZAPINE, ARIPIPRAZOLE & PALIPERIDONE (AF case reports). Permanent AF w/ rate control -> drug choice less crucial, still avoid ECG/QTc drugs (ziprasidone, pimozide) & tachycardia-inducers (clozapine, quetiapine). WARNING: ALL antipsychotics appear to increase major bleeding when combined with DOACs in AF (Ref 14)! (2) BIPOLAR DISORDER: VALPROATE (rare AV block), LITHIUM (AF only in overdose/toxicity) — mood stabilisers do not appear to alter AF risk (NOTE: Table 10.15 also lists CARBAMAZEPINE, BUT carbamazepine strongly induces CYP3A4/P-gp and causes DOAC/warfarin failure -> see verify_flags!). (3) DEPRESSION (untreated depression predicts AF recurrence!): SSRIs (animal antiarrhythmic; paroxetine improved paroxysmal AF in Ref 33) or VENLAFAXINE (neutral atrial conduction; watch SNRI + APIXABAN bleeding Ref 37) or AGOMELATINE (no conduction or clotting effect!). Beware severe bleeding with SSRIs/mirtazapine/trazodone + warfarin/DOACs; AVOID TCAs (provoke AF & dangerous in coronary disease). (4) ANXIETY (anxiety raises AF risk!): SSRIs (watch bleeding) or cautious BENZODIAZEPINES (2022 cohort found hugely elevated incident AF in hypnotic/BZD users, Ref 46!); AVOID TCAs, PREGABALIN, GABAPENTIN (elderly AF risk!) & PROMETHAZINE (AF hospitalisation risk!). (5) ALZHEIMER'S DISEASE: AChEIs (RIVASTIGMINE has least interaction potential) EXCEPT AVOID ALL AChEIs in paroxysmal 'VAGAL' AF (bradycardia-triggered); MEMANTINE may prevent/terminate AF (Ref 51).",
+      "drug": "Cariprazine/Brexpiprazole/Lurasidone | Valproate/Lithium | Agomelatine/SSRIs | Rivastigmine/Memantine",
+      "drug_id": "valproate",
+      "dose": "Monitor for bleeding (warfarin INR / clinical bleeding on DOACs), resting HR & ECG",
+      "duration": "Pages 847-848 list References 1–51 for Atrial Fibrillation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with AF on a DOAC (apixaban, rivaroxaban, edoxaban, dabigatran) or warfarin requires an antidepressant or mood stabiliser",
+      "action": "For depression, consider agomelatine (no effect on clotting or cardiac conduction) or add gastroprotection if an SSRI, SNRI (especially apixaban + SNRI), mirtazapine or trazodone is needed. For bipolar disorder, strictly AVOID carbamazepine despite its listing in Table 10.15 because potent CYP3A4/P-gp induction causes DOAC/warfarin failure and ischaemic stroke — prefer valproate or lithium."
+    },
+    {
+      "condition": "Patient with Alzheimer's disease has paroxysmal 'vagal' AF (triggered by bradycardia)",
+      "action": "AVOID all acetylcholinesterase inhibitors (donepezil, rivastigmine, galantamine) due to bradycardic provocation of vagal AF — consider memantine (which may even prevent/terminate AF, Ref 51)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.15: Psychotropic Prescribing Matrix in Atrial Fibrillation (pp.846-847)",
+      "headers": [
+        "Condition",
+        "Suggested Drugs",
+        "Drugs to Avoid & Critical Bleeding/Cardiac Caveats"
+      ],
+      "rows": [
+        [
+          "Schizophrenia / Psychosis",
+          "Paroxysmal/persistent: Cariprazine, Brexpiprazole, Lurasidone. Permanent (rate-controlled): less crucial, avoid ECG/HR drugs",
+          "AVOID in paroxysmal/persistent: Clozapine, Olanzapine, Aripiprazole, Paliperidone. AVOID in IHD/permanent: Ziprasidone, Pimozide, Clozapine, Quetiapine. ALL antipsychotics raise DOAC bleeding risk!"
+        ],
+        [
+          "Bipolar Disorder",
+          "Valproate (rare AV block), Lithium (AF only in toxicity) [Carbamazepine listed in text — AVOID w/ DOACs/warfarin!]",
+          "Carbamazepine induces CYP3A4/P-gp -> DOAC & warfarin failure (stroke risk — see verify_flags!)"
+        ],
+        [
+          "Depression",
+          "SSRIs, Venlafaxine, Agomelatine (no conduction or clotting effect!)",
+          "AVOID TCAs (provoke AF; dangerous in IHD). Severe bleeding risk w/ SSRIs, Mirtazapine, Trazodone & SNRIs (+apixaban) on warfarin/DOACs"
+        ],
+        [
+          "Anxiety Disorders",
+          "SSRIs (watch bleeding); Benzodiazepines (caution — 2022 cohort hugely raised incident AF w/ hypnotics)",
+          "AVOID TCAs, Pregabalin & Gabapentin (AF risk in elderly) and Promethazine (AF hospitalisation)"
+        ],
+        [
+          "Alzheimer's Disease",
+          "AChEIs (Rivastigmine least interactions); Memantine (may prevent/terminate AF)",
+          "AVOID ALL cholinesterase inhibitors in paroxysmal 'vagal' (bradycardia-provoked) AF"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (QTc, PR, ventricular rate), INR (warfarin), clinical bleeding surveillance (DOACs + SSRIs/SNRIs/mirtazapine/trazodone/antipsychotics) & antiarrhythmic interaction check",
+      "when": "Baseline, whenever adding/changing psychotropics, anticoagulants or antiarrhythmics",
+      "action_threshold": "Add gastroprotection or switch to agomelatine if high GI bleeding risk; stop bradycardic AChEIs in vagal AF; avoid carbamazepine with DOACs/warfarin."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Pregabalin, gabapentin & promethazine carry cohort-level AF / AF-hospitalisation risk in older adults; major DOAC bleeding risk rises with age.",
+    "children": "",
+    "renal": "Renal function governs DOAC clearance & bleeding risk alongside psychotropics.",
+    "hepatic": "",
+    "cardiac": "Complete AF-specific psychotropic safety guidance across paroxysmal, persistent and permanent AF, ischaemic heart disease, antiarrhythmics & anticoagulants.",
+    "substance_use": "High alcohol consumption is a major risk factor for AF."
+  },
+  "warnings": [
+    "CRITICAL DOAC / WARFARIN BLEEDING RISK: SSRIs, mirtazapine, trazodone, SNRIs (especially with apixaban) AND ALL ANTIPSYCHOTICS increase major bleeding risk when combined with DOACs/warfarin in AF — agomelatine does NOT affect clotting or conduction.",
+    "AVOID CARBAMAZEPINE WITH DOACs OR WARFARIN (despite Table 10.15 listing it for bipolar disorder in AF) — potent CYP3A4/P-gp induction causes anticoagulation failure and stroke!",
+    "AVOID TCAs (coronary disease & AF provocation), PREGABALIN, GABAPENTIN & PROMETHAZINE (elevated AF/hospitalisation risk) and AVOID AChEIs in paroxysmal 'vagal' AF.",
+    "AVOID CLOZAPINE & QUETIAPINE (direct tachycardia), ZIPRASIDONE & PIMOZIDE (potent ECG/QTc), and avoid clozapine, olanzapine, aripiprazole & paliperidone in lone/paroxysmal/persistent AF."
+  ],
+  "notes": [
+    "Untreated depression predicts AF recurrence after cardioversion, and population data suggest AF incidence actually decreases after starting antidepressant treatment."
+  ],
+  "verify_flags": [
+    "CRITICAL anticoagulant-interaction omission (Book p.846 | PDF p.870, Table 10.15 Bipolar disorder): Lists 'Carbamazepine' under 'Suggested drugs' in Atrial Fibrillation with no anticoagulant warning — carbamazepine is a potent CYP3A4 and P-gp inducer that severely lowers DOAC (apixaban, rivaroxaban, edoxaban, dabigatran) and warfarin levels, risking anticoagulation failure and stroke (generally contraindicated with DOACs).",
+    "Factual misreading of Reference 33 (Book pp.846 & 848 | PDF pp.870 & 872, Table 10.15 Depression): Prints 'Paroxetine improved paroxysmal AF in a series of non-depressed patients.33' — Reference 33 (Shirayama et al., Am J Cardiol 2006) is literally titled 'Usefulness of paroxetine in DEPRESSED men with paroxysmal atrial fibrillation'.",
+    "Cardiology terminology note (Book p.845 | PDF p.869): Lists 'sotalol' under 'rate control (with diltiazem, verapamil or sotalol)' — NICE NG196 (Ref 3) recommends standard beta-blockers (e.g. bisoprolol) or rate-limiting CCBs for rate control and specifically advises AGAINST sotalol (a Class III rhythm-control antiarrhythmic) for rate control."
+  ],
+  "status": "approved"
+}

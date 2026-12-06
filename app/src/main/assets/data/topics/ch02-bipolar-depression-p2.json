@@ -1,0 +1,205 @@
+{
+  "id": "ch02-bipolar-depression-p2",
+  "title": "Bipolar depression (Part 2 of 2): alternative & refractory options (Tables 2.10-2.11), drug choice summary & evidence base",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "bipolar-depression"
+  ],
+  "drug_tags": [
+    "ketamine",
+    "esketamine",
+    "modafinil",
+    "cariprazine",
+    "fluoxetine",
+    "venlafaxine",
+    "moclobemide",
+    "tranylcypromine",
+    "imipramine",
+    "aripiprazole",
+    "risperidone",
+    "ziprasidone",
+    "carbamazepine",
+    "gabapentin",
+    "olanzapine",
+    "quetiapine",
+    "lurasidone",
+    "lamotrigine",
+    "lumateperone",
+    "lithium"
+  ],
+  "drug_roles": {
+    "ketamine": "second-line & accepted standard treatment for refractory bipolar depression (IV 0.5mg/kg; very high response rate; brief dissociation; IV racemic possibly superior to intranasal esketamine; remote manic-switch risk)",
+    "esketamine": "intranasal option in refractory bipolar depression (IV racemic ketamine possibly more effective)",
+    "modafinil": "increasingly used second-line adjunct (modafinil/armodafinil meta-analysis of 5 studies: robust response & remission benefit, well tolerated, no increased switch risk)",
+    "cariprazine": "Table 2.10 alternative / first-line summary option (1.5mg/day effective across RCTs; 3mg/day mixed — negative in most recent trial; lowest efficacy among effective drugs in NMAs)",
+    "fluoxetine": "short-term monotherapy appears reasonably effective/safe in selected studies, and olanzapine + fluoxetine is probably the most effective overall regimen; avoid unopposed antidepressants in BP-I",
+    "venlafaxine": "short-term monotherapy data exist, but avoid unopposed antidepressants especially in BP-I (higher switch risk)",
+    "moclobemide": "short-term monotherapy data exist (Table 2.10), though unopposed antidepressants generally avoided in BP-I",
+    "tranylcypromine": "ONLY MAOI with supportive evidence (meta-analysis: large effect size without switch risk); other MAOIs probably ineffective & not recommended routinely",
+    "imipramine": "ONLY TCA exception in Maudsley summary — other TCAs are probably not effective and should not be used routinely",
+    "aripiprazole": "probably NOT effective in bipolar depression (1 negative RCT, limited open add-on data) — DO NOT use routinely",
+    "risperidone": "probably NOT effective in bipolar depression — DO NOT use routinely",
+    "ziprasidone": "probably NOT effective in bipolar depression — DO NOT use routinely",
+    "carbamazepine": "Table 2.11: poor database & modest effect; may have useful activity when added to other mood stabilisers",
+    "gabapentin": "Table 2.11: open studies suggest modest add-on effect (~1750mg/day average), possibly anxiolytic",
+    "olanzapine": "first-line summary choice (alone or with fluoxetine — most effective regimen, limited by metabolic AEs)",
+    "quetiapine": "alternative first-line summary choice",
+    "lurasidone": "alternative first-line summary choice",
+    "lamotrigine": "alternative first-line summary choice",
+    "lumateperone": "first-line summary option in North America",
+    "lithium": "effective in summary, though acute supporting evidence is relatively weak"
+  },
+  "synonyms": [
+    "Table 2.10",
+    "Table 2.11",
+    "refractory bipolar depression",
+    "ketamine bipolar",
+    "pramipexole",
+    "modafinil",
+    "armodafinil",
+    "inositol",
+    "mifepristone",
+    "omega-3",
+    "unopposed antidepressants"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Bipolar depression (Tables 2.10-2.11, Summary of drug choice & References)",
+    "book_pages": "323-325",
+    "pdf_pages": "347-349",
+    "tables_figures": [
+      "Table 2.10 (p.321)",
+      "Table 2.11 (p.322)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Ketamine (IV racemic — second-line / refractory standard)",
+      "drug_id": "ketamine",
+      "start_dose": "0.5mg/kg IV",
+      "usual_dose": "0.5mg/kg IV infusion",
+      "max_dose": "Specialist protocol",
+      "route": "IV",
+      "frequency": "Specialist protocol",
+      "notes": "Accepted standard treatment for refractory bipolar depression with very high response rate; brief dissociative symptoms common; IV racemic possibly more effective than intranasal esketamine; manic switch is a potential but probably remote risk."
+    },
+    {
+      "drug": "Modafinil (or Armodafinil — second-line adjunct)",
+      "drug_id": "modafinil",
+      "start_dose": "Standard adjunctive dosing",
+      "usual_dose": "Adjunct to mood stabiliser / antipsychotic",
+      "max_dose": "See licensed maximums",
+      "route": "PO",
+      "frequency": "Once daily (morning)",
+      "notes": "Meta-analysis of 5 studies shows robust benefit on response & remission with good tolerability and NO evidence of increased switch to mania."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "AVOID UNOPPOSED ANTIDEPRESSANTS (ESPECIALLY IN BIPOLAR I — Table 2.10): 'Unopposed' antidepressants (without mood-stabiliser cover) should generally be avoided due to manic switching, rapid-cycling induction, and lower efficacy than in unipolar depression (though higher doses may matter). Exception notes: short-term fluoxetine, venlafaxine, and moclobemide appeared reasonably effective/safe in some studies, and a meta-analysis showed a large effect size for tranylcypromine without switching. SSRIs other than fluoxetine should generally be avoided unless clear individual benefit is obvious.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Avoid unopposed antidepressants in BP-I",
+      "duration": "Safety gate",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SECOND-LINE / REFRACTORY OPTIONS (Table 2.10 & Summary p.322): (1) IV Ketamine 0.5mg/kg — accepted standard for refractory bipolar depression (very high response rate; brief dissociation; IV racemic possibly better than intranasal esketamine; remote switch risk). (2) Modafinil/armodafinil — increasingly used second-line adjunct with robust meta-analytic response/remission benefit and no increased manic switching. (3) Cariprazine 1.5mg/day (3mg/day mixed; smallest effect size in NMAs). (4) Pramipexole (~1.7mg/day adjunct to mood stabiliser) — 2 small RCTs positive; meta-analysis showed robust response (not remission); theoretical switch risk not yet excluded.",
+      "drug": "Ketamine / Modafinil / Cariprazine / Pramipexole",
+      "drug_id": "ketamine",
+      "dose": "Ketamine 0.5mg/kg IV; Cariprazine 1.5mg/day; Pramipexole ~1.7mg/day",
+      "duration": "Second-line / refractory trial",
+      "if_no_response": "Seek specialist advice before trialling Table 2.11 experimental/weak-evidence options."
+    },
+    {
+      "n": 3,
+      "action": "SPECIALIST / EXPERIMENTAL OPTIONS (Table 2.11 — seek specialist advice): Carbamazepine (poor database, modest add-on activity), Gabapentin (open add-on ~1750mg/day, likely anxiolytic), Inositol (small pilot RCT 12g/day), Mifepristone (600mg/day; mood effect not replicated in larger trial, improved cognition in both), Omega-3 fatty acids (1 positive RCT at 1g/2g/day; 1 negative at 6g/day; omega-6 ratio may matter).",
+      "drug": "Carbamazepine / Gabapentin (specialist adjuncts)",
+      "drug_id": "carbamazepine",
+      "dose": "Gabapentin ~1750mg/day; Inositol 12g/day; Mifepristone 600mg/day; Omega-3 1-2g/day",
+      "duration": "Specialist only",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "DRUGS PROBABLY NOT EFFECTIVE — DO NOT USE ROUTINELY (Summary p.322): Avoid Aripiprazole (negative RCT), Risperidone, Ziprasidone, Tricyclic antidepressants (EXCEPT imipramine), and MAOIs (EXCEPT tranylcypromine) for acute bipolar depression.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Do NOT prescribe routinely for bipolar depression",
+      "duration": "Contraindicated / ineffective list",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Summary of Maudsley drug hierarchy in bipolar depression (p.322)",
+      "action": "Most effective overall: Olanzapine + Fluoxetine (constrained by olanzapine metabolic AEs). Alternative first-line choices: Quetiapine, Olanzapine, Lurasidone, Lamotrigine, Cariprazine (and Lumateperone in North America). Lithium also effective (weaker acute evidence). Second-line: Ketamine and increasingly Modafinil. Avoid routinely: Aripiprazole, Risperidone, Ziprasidone, TCAs (except imipramine), MAOIs (except tranylcypromine)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.10 Alternative treatments for bipolar depression (refer to primary literature, p.321)",
+      "headers": [
+        "Drug / Regimen",
+        "Dose & evidence summary"
+      ],
+      "rows": [
+        ["Antidepressants (unopposed)", "Generally AVOID without mood stabiliser (switching & rapid-cycling risk; lower efficacy than unipolar, esp. in BP-I). Short-term fluoxetine, venlafaxine & moclobemide seemed reasonably effective/safe in selected studies; tranylcypromine meta-analysis showed large effect size without switching."],
+        ["Cariprazine", "1.5mg/day effective in BP-I depression across RCTs (second trial positive for 1.5 & 3mg/day; most recent trial positive for 1.5mg/day ONLY, not 3mg/day). Usually lowest efficacy among effective drugs in meta-analyses."],
+        ["Ketamine", "IV 0.5mg/kg effective in refractory bipolar depression with very high response rate (now accepted standard for refractory cases). Brief dissociative symptoms common; IV racemic possibly better than intranasal esketamine; switching is a potential but probably remote risk."],
+        ["Pramipexole", "Adjunct to mood stabiliser, effective dose ~1.7mg/day (2 small RCTs). Meta-analysis: robust effect on response but NOT remission; no switch increase detected yet, though data insufficient to exclude."]
+      ]
+    },
+    {
+      "title": "Table 2.11 Other possible treatments for bipolar depression (seek specialist advice, p.322)",
+      "headers": [
+        "Drug / Treatment",
+        "Dose & evidence summary"
+      ],
+      "rows": [
+        ["Aripiprazole", "Limited open add-on support; one RCT negative; possibly NOT effective (Summary p.322: do not use routinely)."],
+        ["Carbamazepine", "Poor database, modest effect; may have useful activity added to other mood stabilisers."],
+        ["Gabapentin", "Open add-on studies (~1750mg/day average): modest effect, possibly anxiolytic."],
+        ["Inositol", "Small randomised pilot study: 12g/day effective."],
+        ["Mifepristone", "600mg/day: mood benefit NOT replicated in larger trial; cognitive improvement in both trials."],
+        ["Modafinil / Armodafinil", "Meta-analysis of 5 studies: robust response & remission benefit, well tolerated, no increased manic switch risk; safety supported in later study."],
+        ["Omega-3 fatty acids", "One positive RCT (1g/2g/day) and one negative (6g/day); omega-6 ratio may determine efficacy."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Dissociative symptoms, BP, urinary symptoms & mood switch monitoring (if using ketamine) / manic switch screening (pramipexole, antidepressants)",
+      "when": "During infusion / acute refractory treatment",
+      "action_threshold": "Monitor for transient dissociation and mood elevation; note reference to ketamine-associated ulcerative cystitis with repeated/chronic exposure."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID unopposed antidepressants in bipolar depression — especially in Bipolar I disorder — due to manic switch and rapid-cycling risk.",
+    "Aripiprazole, risperidone, ziprasidone, TCAs (except imipramine), and MAOIs (except tranylcypromine) are probably NOT effective in bipolar depression and should NOT be used routinely.",
+    "Consult primary literature and specialist advice before prescribing Table 2.10-2.11 agents (ketamine, pramipexole, mifepristone, inositol, etc.)."
+  ],
+  "notes": [
+    "Book pp.323-325 (PDF pp.347-349) consist of References 9-114 supporting the Bipolar Depression section; Tables 2.10-2.11 and the Summary of drug choice (pp.321-322) are presented here alongside Part 1 (ch02-bipolar-depression-p1) so all alternative, refractory, and excluded treatments are directly accessible.",
+    "Non-indexed experimental agents (pramipexole, inositol, mifepristone, omega-3 fatty acids) are preserved verbatim in steps and tables."
+  ],
+  "verify_flags": [
+    "Duplicate reference citation in Table 2.10 Cariprazine row (Book p.321 | PDF p.345): both 'A second, larger study showed 1.5 and 3mg/day to be effective' and 'The most recent study found benefit for 1.5mg/day but not 3mg/day' cite the same reference number (Ref 87, Earley et al. 2019)."
+  ],
+  "status": "approved"
+}

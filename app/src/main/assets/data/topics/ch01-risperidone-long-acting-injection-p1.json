@@ -1,0 +1,177 @@
+{
+  "id": "ch01-risperidone-long-acting-injection-p1",
+  "title": "Risperidone LAIs: switching from Consta, Rykindo, Risperidone ISM (Okedi), Perseris & Uzedy (Part 1)",
+  "is_example": false,
+  "type": "titration",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "risperidone",
+    "paliperidone",
+    "aripiprazole"
+  ],
+  "drug_roles": {
+    "risperidone": "switching off Risperdal Consta (4–5 week peak delay), plus initiation/dosing of Rykindo, Risperidone ISM (Okedi/Risvan), RBP-7000 SC (Perseris), and TV-46000 SC (Uzedy)",
+    "paliperidone": "switching from Risperdal Consta to PP1M: give equivalent PP1M in place of next Consta dose (NO 2nd loading dose)",
+    "aripiprazole": "switching from Risperdal Consta to ALAI: start oral aripiprazole 4–5 weeks after last Consta, then ALAI 2 weeks later"
+  },
+  "synonyms": [
+    "RLAI",
+    "Risperdal Consta",
+    "Rykindo",
+    "Risperidone ISM",
+    "Okedi",
+    "Risvan",
+    "Perseris",
+    "RBP-7000",
+    "Uzedy",
+    "TV-46000",
+    "Table 1.23",
+    "Table 1.24"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Risperidone long-acting injection (Part 1 of 2)",
+    "book_pages": "99-102",
+    "pdf_pages": "123-126",
+    "tables_figures": [
+      "Timescale of plasma concentrations after last dose of RLAI (p.99)",
+      "Figure 1.1 (p.99)",
+      "Table 1.23 (p.100)",
+      "Table 1.24 (p.101)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Risperidone ISM (Okedi / Risvan)",
+      "drug_id": "risperidone",
+      "start_dose": "Day 1: 75mg or 100mg IM (NO loading dose or post-injection oral overlap; ensure >=14 days prior oral risperidone tolerability)",
+      "usual_dose": "75mg or 100mg IM every 28 days (+/-3 days); most patients require 100mg (equivalent to 4mg/day oral)",
+      "max_dose": "100mg IM every 28 days",
+      "route": "IM (deltoid or gluteal)",
+      "frequency": "Every 28 days (+/-3 days); therapeutic plasma levels within 2 hours",
+      "notes": "Not suitable for patients needing 2mg or 6mg/day oral risperidone. CONTRAINDICATED if CrCl < 60 mL/min."
+    },
+    {
+      "drug": "Rykindo (IM 2-weekly) / Perseris RBP-7000 (SC monthly) / Uzedy TV-46000 (SC 1- or 2-monthly)",
+      "drug_id": "risperidone",
+      "start_dose": "Rykindo: 25mg IM q2wk (+ 7 days oral overlap) | Perseris: 90mg or 120mg SC q28d (no oral overlap) | Uzedy: 50–125mg SC monthly or 100–250mg SC q2mo (no oral overlap)",
+      "usual_dose": "See Part 2 Table 1.25 for exact oral-to-LAI equivalences across all formulations",
+      "max_dose": "Rykindo 50mg q2wk | Perseris 120mg q28d (2x90mg = 180mg studied for 6mg oral) | Uzedy 125mg/mo or 250mg/2mo",
+      "route": "Rykindo: Gluteal IM | Perseris & Uzedy: SC (abdomen or upper arm)",
+      "frequency": "Rykindo q2wk; Perseris q28d; Uzedy monthly or 2-monthly",
+      "notes": "Establish oral risperidone tolerability first. Rykindo, Perseris, and Uzedy require refrigeration (warm Rykindo & Uzedy >=30 min at room temp before use)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STOPPING / SWITCHING FROM RISPERDAL CONSTA (p.99–100): Account for Consta's delayed release — after the last Consta injection, peak plasma concentration occurs at 4–5 weeks, levels stay therapeutic until ~6 weeks, and approach zero at 7–8 weeks. Start new oral antipsychotics or most other LAIs 4–5 weeks after the last Consta injection (Table 1.23).",
+      "drug": "Risperidone (Risperdal Consta)",
+      "drug_id": "risperidone",
+      "dose": "25mg/2wk ≈ 2mg/d; 37.5mg/2wk ≈ 3mg/d; 50mg/2wk ≈ 4mg/d oral",
+      "duration": "4–5 week wait before starting oral / most other LAIs",
+      "if_no_response": "Exception: switching Consta -> Paliperidone LAI: give equivalent PP1M (50/75/100mg) in place of next Consta dose (NO 2nd loading dose). Switching Consta -> Risperidone ISM: formal label says at 2 weeks (next due), though Maudsley notes a 4-week interval makes more pharmacokinetic sense."
+    },
+    {
+      "n": 2,
+      "action": "RYKINDO (p.100): Inject into GLUTEAL muscle every 2 weeks (start 25mg, max 50mg; adjust every 4 weeks). Give oral risperidone supplementation for the first 7 days (peak at 14 days; steady state after 2 doses). Refrigerate; warm >=30 min before reconstitution. From Consta: switch directly 4–5 weeks after last Consta without oral overlap.",
+      "drug": "Risperidone (Rykindo)",
+      "drug_id": "risperidone",
+      "dose": "Start 25mg IM gluteal q2wk (+ 7d oral); max 50mg q2wk",
+      "duration": "Every 2 weeks",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "RISPERIDONE ISM / OKEDI (p.101, Table 1.24): Confirm prior oral risperidone tolerability (>=14 days). Give 75mg or 100mg IM (deltoid or gluteal) every 28 days (+/-3 days). NO loading dose or oral overlap required (effective plasma levels at 2 hours; 1st peak 24–48h, 2nd peak days 18–25). Check renal function first (avoid if CrCl <60 mL/min).",
+      "drug": "Risperidone ISM (Okedi / Risvan)",
+      "drug_id": "risperidone",
+      "dose": "75mg or 100mg IM every 28 days (+/-3 days)",
+      "duration": "Every 28 days",
+      "if_no_response": "Account for delayed 2nd peak (days 18–25) when assessing efficacy, tolerability, and dose adjustments."
+    },
+    {
+      "n": 4,
+      "action": "PERSERIS / RBP-7000 SC (pp.101–102): Inject SC into abdomen or back of upper arm every 28 days (90mg ≈ 3mg/d oral; 120mg ≈ 4mg/d oral; two 90mg SC injections match 6mg/d oral). Rapidly active Day 1; steady state after 2nd dose; NO loading or oral overlap required (confirm oral tolerability first). Follow complex multi-step preparation carefully.",
+      "drug": "Risperidone SC (Perseris / RBP-7000)",
+      "drug_id": "risperidone",
+      "dose": "90mg or 120mg SC every 28 days",
+      "duration": "Every 28 days",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "UZEDY / TV-46000 SC (p.102): Inject SC into abdomen or upper arm 1-monthly or 2-monthly (see Part 2 Table 1.25). Therapeutic Day 1, steady state after 2 doses, NO loading or oral overlap (confirm oral tolerability first). Store refrigerated (solid when cold — warm >=30 min at 20–25°C to liquefy). Monthly gave numerically better relapse protection than 2-monthly.",
+      "drug": "Risperidone SC (Uzedy / TV-46000)",
+      "drug_id": "risperidone",
+      "dose": "See Table 1.25 (50–125mg/mo or 100–250mg/2mo SC)",
+      "duration": "Monthly or 2-monthly",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching from Risperdal Consta -> Risperidone ISM (Okedi)",
+      "action": "Formal label: initiate equivalent ISM (37.5mg Consta -> 75mg/28d; 50mg Consta -> 100mg/28d) in place of next Consta dose (at 2 weeks). Maudsley notes a 4-week interval makes more pharmacokinetic sense (just before Consta's 4–5 week peak)."
+    },
+    {
+      "condition": "Patient requires 2mg or 6mg/day oral risperidone equivalent",
+      "action": "Risperidone ISM (Okedi) has NO 2mg or 6mg equivalent; Perseris has no single syringe for 2mg or 6mg (though 2 x 90mg SC matches 6mg/day). Uzedy covers 2, 3, 4, and 6mg/day equivalents (Table 1.25)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.23 Switching from Risperdal Consta (RLAI)",
+      "headers": [
+        "Switching to",
+        "Recommended method",
+        "Equivalences / comments"
+      ],
+      "rows": [
+        ["Oral risperidone", "Start oral tablets 4–5 weeks after last Consta injection", "25mg/2wk = 2mg/d; 37.5mg/2wk = 3mg/d; 50mg/2wk = 4mg/d"],
+        ["Other oral antipsychotic", "Start oral antipsychotic 4–5 weeks after last Consta", "Monitor for adverse effects"],
+        ["Paliperidone LAI (PP1M)", "Give equivalent PP1M in place of next scheduled Consta dose (NO 2nd loading dose)", "25mg->50mg/mo; 37.5mg->75mg/mo; 50mg->100mg/mo"],
+        ["Risperidone ISM (Okedi/Risvan)", "Formal label: at next Consta due (2wk); Maudsley suggests 4wk interval makes more sense", "37.5mg/2wk = 75mg/28d; 50mg/2wk = 100mg/28d"],
+        ["Aripiprazole LAI", "Start oral aripiprazole 4–5 weeks after last Consta; start ALAI 2 weeks later", "One- or two-injection ALAI start applies"],
+        ["Other antipsychotic LAI", "Start new LAI 4–5 weeks after last Consta", "Oral trial / test dose may be needed for some LAIs"],
+        ["Rykindo (p.100)", "Switch directly 4–5 weeks after last Consta (NO oral overlap needed)", "Same doses as Consta (25, 37.5, 50mg q2wk)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Creatinine clearance (CrCl) before Risperidone ISM (Okedi)",
+      "when": "Baseline prior to initiating Risperidone ISM",
+      "action_threshold": "Do NOT give Risperidone ISM if CrCl < 60 mL/minute"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Risperidone ISM (Okedi/Risvan) MUST NOT be given if creatinine clearance is < 60 mL/minute.",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Risperdal Consta levels stay therapeutic for ~6 weeks after the last injection and actually peak TWICE after the first missed dose (final peak at 4–5 weeks) — do not start oral overlap too early.",
+    "Risperidone ISM (Okedi) must NOT be administered if creatinine clearance < 60 mL/minute.",
+    "Uzedy pre-filled syringe is solid when refrigerated and MUST warm at room temperature (20–25°C) for >=30 minutes before injection; Rykindo also requires >=30 minutes warming.",
+    "Perseris (RBP-7000) has a complex multi-step preparation and SC administration procedure — failure to follow instructions risks dosage errors.",
+    "Hyperprolactinaemia is common across all risperidone LAI formulations."
+  ],
+  "notes": [
+    "Risperdal Consta is now rarely initiated (superseded by newer risperidone and paliperidone LAIs with simpler pharmacokinetics).",
+    "See Part 2 (book p.103, Table 1.25) for the master cross-formulation equivalence table."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

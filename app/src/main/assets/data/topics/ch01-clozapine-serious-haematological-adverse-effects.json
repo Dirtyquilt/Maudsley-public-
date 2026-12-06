@@ -1,0 +1,119 @@
+{
+  "id": "ch01-clozapine-serious-haematological-adverse-effects",
+  "title": "Clozapine: serious haematological adverse effects (agranulocytosis & pattern-based recognition)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine"
+  ],
+  "drug_roles": {
+    "clozapine": "reduces overall mortality in schizophrenia despite agranulocytosis risk (0.4% incidence; fatal agranulocytosis 0.013% / <1 in 8,000 under standard monitoring; case fatality 2.1%); distinguish true CRLTA from benign/coincidental neutropenia & BEN"
+  },
+  "synonyms": [
+    "agranulocytosis",
+    "CRLTA",
+    "clozapine-related life-threatening agranulocytosis",
+    "BEN",
+    "benign ethnic neutropenia",
+    "G-CSF",
+    "clozapine rechallenge"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine: serious haematological adverse effects",
+    "book_pages": "251-252",
+    "pdf_pages": "275-276",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PLACE RISK IN MORTALITY CONTEXT: Despite haematological toxicity, clozapine reduces overall mortality in schizophrenia (more effectively than any other antipsychotic, partly via reduced suicide and better cardiometabolic adherence). Agranulocytosis occurs in 0.4% of patients; death from agranulocytosis occurs in 0.013% (<1 in 8,000 under approved monitoring; case fatality 2.1%). Risk of severe neutropenia falls to negligible levels after Year 1.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "",
+      "duration": "Highest risk within first 18 weeks; negligible after 1 year",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DISTINGUISH TRUE CRLTA FROM COINCIDENTAL/BENIGN NEUTROPENIA USING PATTERN-BASED CRITERIA: Most neutropenia during clozapine therapy is coincidental (most common misdiagnosis is unrecognised benign ethnic neutropenia [BEN]). True clozapine-related life-threatening agranulocytosis (CRLTA) typically shows a continuous, rapid decline in neutrophils to zero or near-zero, mostly within the first 18 weeks, followed by a prolonged nadir and delayed recovery (range 4-16 days) unless G-CSF is administered. Non-CRLTA episodes are usually brief, non-continuous/slow, or have an obvious non-clozapine cause (caveat: very early clozapine withdrawal may prevent the full catastrophic drop from appearing).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Classify as non-CRLTA, possible CRLTA, or definite CRLTA",
+      "if_no_response": "Pattern-based criteria achieve much higher specificity than mandatory threshold-based monitoring without losing sensitivity."
+    },
+    {
+      "n": 3,
+      "action": "GUIDE RECHALLENGE ELIGIBILITY BY CLASSIFICATION: Do NOT attempt clozapine rechallenge after confirmed clozapine-related agranulocytosis (definite CRLTA). Successful rechallenge may be possible after non-CRLTA / coincidental neutropenia (see dedicated Clozapine, neutropenia & lithium section, pp.267-272).",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "",
+      "duration": "",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Confirmed clozapine-related life-threatening agranulocytosis (definite CRLTA)",
+      "action": "Do NOT rechallenge with clozapine. Manage acute neutropenic sepsis/agranulocytosis with haematology input (G-CSF shortens the 4-16 day nadir)."
+    },
+    {
+      "condition": "Brief, slow, or non-continuous neutropenia (non-CRLTA or unrecognised BEN)",
+      "action": "Evaluate for BEN (genetic testing) and non-clozapine causes; rechallenge may be feasible under specialist haematology and monitoring-service guidance."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Differentiating true CRLTA vs non-clozapine neutropenia (p.251)",
+      "headers": [
+        "Feature",
+        "True CRLTA (clozapine-related agranulocytosis)",
+        "Non-CRLTA / Coincidental neutropenia"
+      ],
+      "rows": [
+        ["Trajectory", "Continuous, rapid neutrophil decline to zero or near-zero", "Brief, non-continuous, and/or slow decline"],
+        ["Typical timing", "Mostly within the first 18 weeks (negligible risk after 1 year)", "Any time; often linked to unrecognised BEN or concurrent illness/drugs"],
+        ["Recovery", "Prolonged nadir & delayed recovery (4-16 days) unless G-CSF given", "Rapid spontaneous recovery"],
+        ["Clozapine rechallenge", "CONTRAINDICATED after confirmed clozapine-related agranulocytosis", "Successful rechallenge may be possible after specialist evaluation"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Mandatory FBC / neutrophil count & pattern trajectory review",
+      "when": "Per approved clozapine monitoring schedule (peak vigilance first 18 weeks; negligible severe neutropenia risk after Year 1)",
+      "action_threshold": "Differentiate continuous catastrophic drop to ~0 (CRLTA) from brief/non-continuous dips or BEN before permanently barring clozapine"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER attempt clozapine rechallenge after confirmed clozapine-related agranulocytosis (CRLTA).",
+    "Peak CRLTA risk occurs during the first 18 weeks of treatment; prolonged nadir lasts 4-16 days unless G-CSF is given.",
+    "Failure to identify benign ethnic neutropenia (BEN) is the single most common reason for misdiagnosing benign neutropenia as CRLTA and denying patients clozapine."
+  ],
+  "notes": [
+    "Key epidemiology (p.251): agranulocytosis incidence 0.4%; death rate 0.013% (<1 in 8,000 under standard monitoring); agranulocytosis case fatality 2.1% (note p.267 cites a separate 2020 meta-analysis quoting 0.05% mortality risk).",
+    "Very early withdrawal of clozapine can occasionally mask the typical catastrophic drop of CRLTA, making careful expert review essential.",
+    "Book p.252 contains References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

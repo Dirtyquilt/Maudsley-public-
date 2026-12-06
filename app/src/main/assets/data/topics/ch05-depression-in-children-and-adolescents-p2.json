@@ -1,0 +1,159 @@
+{
+  "id": "ch05-depression-in-children-and-adolescents-p2",
+  "title": "Depression in children and adolescents (Part 2 of 2): dose escalation, 8-week switch threshold, maintenance, hyperbolic stopping, pre-schoolers, suicidality (NNH 112) & activation",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "child-adolescent-depression-bipolar-psychosis"
+  ],
+  "drug_tags": [
+    "escitalopram",
+    "fluoxetine",
+    "sertraline",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "escitalopram": "2nd-line SSRI in youth depression; regulatory/trial concerns regarding reported suicidality have also been expressed with escitalopram",
+    "fluoxetine": "1st-line antidepressant where benefits most clearly outweigh suicidality risk in moderate-to-severe youth depression; continue 6-12 months post-remission and taper hyperbolically",
+    "sertraline": "2nd-line SSRI; titrate every 4 weeks if ongoing symptoms without AEs, or switch/augment after 8 weeks at maximum/highest tolerated therapeutic dose",
+    "venlafaxine": "Avoid in youth depression — particularly associated with reported suicidality and aggression in paediatric trials"
+  },
+  "synonyms": [
+    "paediatric antidepressant maintenance",
+    "antidepressant suicidality",
+    "NNH 112",
+    "SSRI activation",
+    "manic switch",
+    "pre-school depression",
+    "hyperbolic tapering"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Depression in children and adolescents",
+    "book_pages": "570-572",
+    "pdf_pages": "594-596",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue effective SSRI (e.g. Fluoxetine) for 6-12 months post-remission, then taper hyperbolically",
+      "drug_id": "fluoxetine",
+      "dose": "Maintain effective therapeutic dose (reduce to highest tolerated dose if AEs emerge)",
+      "evidence": "Largely extrapolated from adult trials; slow hyperbolic tapering per Chapter 3 during low-stress period"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TITRATION & 8-WEEK SWITCH THRESHOLD (p.570): If there are no adverse effects and symptoms persist, consider a dose increase and reassess every 4 weeks (largely adult evidence). If adverse effects emerge, reduce back to the highest tolerated dose. If only partial or no response occurs after 8 weeks at the maximum recommended (or highest tolerated) therapeutic SSRI dose, switch SSRI or augment as outlined in Part 1.",
+      "drug": "SSRI dose optimisation / 8-week switch review",
+      "drug_id": "fluoxetine",
+      "dose": "Reassess every 4 weeks; switch/augment after 8 weeks at max or highest tolerated therapeutic dose",
+      "duration": "8-week adequate trial",
+      "if_no_response": "Switch SSRI (sertraline, escitalopram, citalopram) + add CBT, or consider TRD augmentation/switch (Part 1)."
+    },
+    {
+      "n": 2,
+      "action": "MAINTENANCE & HYPERBOLIC DISCONTINUATION (p.570): Continue effective antidepressant therapy for 6-12 months after remission (longer in recurrent or chronic depression; extrapolated largely from adult data). Discontinue during a period of low life stress, tapering slowly and hyperbolically (see Chapter 3) to minimise withdrawal symptoms.",
+      "drug": "Maintenance therapy & hyperbolic taper",
+      "drug_id": "fluoxetine",
+      "dose": "Maintain remission dose for 6-12 months, then slow hyperbolic reduction",
+      "duration": "6-12 months post-remission (longer if recurrent/chronic)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "AGE CONSIDERATIONS — NO ANTIDEPRESSANTS IN PRE-SCHOOL CHILDREN (p.570): Evidence for antidepressant efficacy is stronger in adolescents than in younger children. Antidepressants are NOT recommended in pre-school children because there is zero controlled research in this age group.",
+      "drug": "Avoid antidepressants in pre-schoolers",
+      "drug_id": "",
+      "dose": "Contraindicated / not recommended in pre-school age group",
+      "duration": "N/A",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MANAGE SUICIDALITY RISK, ACTIVATION & MANIC SWITCH (p.570): Regulatory warnings (FDA/EMA/MHRA 2003-2005) highlight increased reported suicidality in trials (3% antidepressant vs 2% placebo; NNH = 112), especially with VENLAFAXINE (also linked to aggression) and with concern also raised for ESCITALOPRAM. Crucially, there is NO link to completed suicide, and post-warning drops in SSRI prescribing coincided with increased untreated depression and youth suicide rates — so benefits (especially fluoxetine) outweigh risks in moderate-to-severe depression when monitored closely. Activation (restlessness, agitation, increased activity) occurs in ~10% of depressed children on SSRIs (more common in children than adolescents/adults; usually transient on initiation/dose increase — differentiate carefully from mania). Manic switch is rarer, though more frequent in youth than adults.",
+      "drug": "Active monitoring for suicidality, activation & manic switch",
+      "drug_id": "",
+      "dose": "Close clinical monitoring at initiation and every dose change",
+      "duration": "Throughout acute & titration phases",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Partial or no response after 8 weeks at max/highest tolerated therapeutic SSRI dose",
+      "action": "Switch to an alternative SSRI (with CBT) or consider augmentation/class switch (see Part 1)."
+    },
+    {
+      "condition": "Increased activity, restlessness or agitation shortly after starting or increasing an SSRI",
+      "action": "Evaluate for SSRI-induced activation (~10% of depressed children; typically transient and dose-related — reduce dose if needed) vs true manic switch."
+    },
+    {
+      "condition": "Pre-school child presenting with depressive symptoms",
+      "action": "Do NOT prescribe antidepressants (no research evidence); manage exclusively with developmental/psychosocial interventions."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Paediatric Antidepressant Adverse Effects & Safety Benchmarks (p.570)",
+      "headers": [
+        "Risk / Parameter",
+        "Key Evidence & Clinical Action"
+      ],
+      "rows": [
+        [
+          "Reported suicidality (FDA/EMA/MHRA warnings)",
+          "3% antidepressant vs 2% placebo (NNH = 112); highest concern with venlafaxine (also aggression) and noted with escitalopram. NO link to completed suicide; reduced prescribing post-warning increased untreated depression & suicides. Monitor closely."
+        ],
+        [
+          "Activation syndrome",
+          "~10% of depressed children on SSRIs (more frequent than in adolescents/adults); usually transient after start or dose increase — distinguish from mania."
+        ],
+        [
+          "Manic switch",
+          "Rarer than activation, though more frequent in youth than adults (no definitive proof of direct causation)."
+        ],
+        [
+          "Maintenance & stopping",
+          "Continue 6-12 months post-remission (longer if recurrent/chronic); stop in low-stress period via slow hyperbolic taper (Ch 3)."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Symptom response & tolerability",
+      "when": "Every 4 weeks during dose titration, with formal switch review at 8 weeks",
+      "action_threshold": "Reduce to highest tolerated dose if AEs occur; switch/augment if inadequate response at 8 weeks."
+    },
+    {
+      "test": "Suicidal ideation, self-harm, activation & mood elevation",
+      "when": "Closely after initiation, every dose increase, and during tapering",
+      "action_threshold": "Urgent clinical review & safety plan activation for emergent suicidality or suspected manic switch."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Evidence is stronger in adolescents than younger children; activation affects ~10% of depressed children on SSRIs. Do NOT prescribe antidepressants to pre-school children.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Antidepressants are NOT recommended in pre-school children (zero research evidence).",
+    "Monitor closely for treatment-emergent suicidality (3% vs 2% placebo, NNH = 112; avoid venlafaxine which carries excess suicidality & aggression risk).",
+    "Differentiate transient SSRI activation (~10% of depressed children) from manic switch."
+  ],
+  "notes": [
+    "References 1-57 for paediatric depression appear on Book pp.571-572 (PDF pp.595-596).",
+    "For initial assessment, NICE NG134 mild vs moderate-severe pathways, and Table 5.2 dosing, see Part 1 (pp.566-569)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

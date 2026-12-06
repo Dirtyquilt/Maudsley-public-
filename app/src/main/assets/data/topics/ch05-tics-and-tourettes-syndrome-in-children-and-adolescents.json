@@ -1,0 +1,201 @@
+{
+  "id": "ch05-tics-and-tourettes-syndrome-in-children-and-adolescents",
+  "title": "Tics and Tourette's Syndrome in Children and Adolescents: Stepped Algorithm (Figure 5.2), α2 Agonists & Antipsychotics",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-asd-tics",
+    "child-adolescent-adhd"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "baclofen",
+    "clonidine",
+    "clozapine",
+    "deutetrabenazine",
+    "guanfacine",
+    "haloperidol",
+    "nicotine-replacement-therapy",
+    "olanzapine",
+    "pimozide",
+    "pregabalin",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "tetrabenazine",
+    "topiramate",
+    "valbenazine",
+    "valproate",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Step 3 (preferred modern SGA; US FDA 6–18y): effective & well tolerated; RCT doses 5–10 mg (<50 kg) or 10–20 mg (≥50 kg); ↓prolactin, ↑weight/cholesterol/triglycerides; twice-weekly dosing may improve tolerability; superior to valproate",
+    "baclofen": "Experimental/other: small crossover RCT showed non-significant improvement in overall impairment rather than specific tic reduction",
+    "clonidine": "Step 2 first-line medication (3–5 mcg/kg built gradually, or transdermal patch): demonstrated efficacy in 2023 network meta-analysis; also useful for ADHD when stimulants worsen tics; NEVER stop abruptly (rebound hypertension)",
+    "clozapine": "NO effect in a very small crossover trial (N=7)",
+    "deutetrabenazine": "VMAT2 inhibitor — probably NOT effective for TS tics",
+    "guanfacine": "Step 2 first-line α2-agonist option (Figure 5.2): some RCT evidence for tics/ADHD, though did NOT show efficacy in the 2023 network meta-analysis",
+    "haloperidol": "FGA: highly effective for tics (slightly more effective than pimozide) but often poorly tolerated; ECG monitoring ESSENTIAL",
+    "nicotine-replacement-therapy": "Transdermal nicotine patch augmenting haloperidol improved overall impairment (not tic-specific), persisting weeks after stopping, but caused 71% nausea & 40% vomiting",
+    "olanzapine": "Small double-blind crossover trial suggested superior efficacy to pimozide; supported by open studies",
+    "pimozide": "FGA: Cochrane meta-analysis (6 trials) confirmed robust efficacy (= risperidone, slightly < haloperidol, fewer severe AEs than haloperidol); ECG monitoring ESSENTIAL; progressive blood glucose rise over 12–24 months",
+    "pregabalin": "Case series/reports only (often confounded by comorbid psychiatric disorders)",
+    "quetiapine": "Open studies only supporting efficacy in TS",
+    "risperidone": "Step 3 SGA option (Figure 5.2): superior to placebo (mean weight gain 2.8 kg over 8 weeks; fatigue & ↑appetite) and equal efficacy to clonidine in small RCT",
+    "sulpiride": "Shown to be effective and relatively well tolerated for TS",
+    "tetrabenazine": "Step 4 / add-on: may be useful as an adjunctive treatment for tics",
+    "topiramate": "Small RCT > placebo; meta-analysis of 14 Chinese RCTs had low study quality -> insufficient evidence for routine practice",
+    "valbenazine": "VMAT2 inhibitor — probably NOT effective for TS tics",
+    "valproate": "Inferior to aripiprazole in tic reduction in a small paediatric RCT (N=24)",
+    "ziprasidone": "Shown to be effective and relatively well tolerated in paediatric TS"
+  },
+  "synonyms": [
+    "tics",
+    "Tourette syndrome",
+    "Tourette's syndrome",
+    "TS",
+    "CBIT",
+    "habit reversal",
+    "Figure 5.2",
+    "PANDAS",
+    "PANS",
+    "functional tics"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Tics and Tourette's syndrome in children and adolescents",
+    "book_pages": "614-619",
+    "pdf_pages": "638-643",
+    "tables_figures": [
+      "Figure 5.2 Summary of recommendations for the treatment of tics and Tourette's syndrome (p.617)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Treat Comorbidities First + Psychoeducation & Behavioural Therapy (Habit Reversal, CBIT, ERP)",
+      "drug_id": "",
+      "dose": "Most youth with tics do NOT require medication; treat disabling comorbid OCD/ADHD/ASD/anxiety first. Behavioural therapies achieve similar effect sizes to antipsychotics without metabolic/cardiac toxicity",
+      "evidence": "Maudsley 15e (p.614, Figure 5.2): Transient tics affect 5–20% of children; TS affects ~0.7%, and up to 65% have no or minimal tics by adulthood."
+    },
+    {
+      "drug": "Clonidine or Guanfacine (First-Line Pharmacotherapy When Behavioural Therapy Is Insufficient — Figure 5.2)",
+      "drug_id": "clonidine",
+      "dose": "Clonidine 3–5 mcg/kg built up gradually (or transdermal patch); NEVER stop abruptly (rebound hypertension). Escalate to aripiprazole or risperidone if ineffective/poorly tolerated",
+      "evidence": "Maudsley 15e (pp.615, 617, Figure 5.2): Preferred before antipsychotics due to tolerability; 2023 network meta-analysis confirmed efficacy of clonidine (though not guanfacine)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS, COMORBIDITY FIRST & BEHAVIOURAL FIRST-LINE (p.614, Figure 5.2): Transient tics occur in 5–20% of children; Tourette's syndrome (TS — persistent motor + vocal tics) affects ~0.7% (2–3x more common in boys), with up to 65% having no or very mild tics by adulthood. Distinguish organic tics from FUNCTIONAL TIC DISORDERS (anxiety-related involuntary movements typically seen in teenage girls). Comorbid OCD, ADHD, ASD, depression, anxiety, and behavioural disorders usually cause the greatest impairment — TREAT COMORBIDITIES FIRST before judging tic disability. Most youth with tics do NOT need medication: provide education (child, family, school) and offer BEHAVIOURAL THERAPIES (habit reversal, comprehensive behavioural intervention for tics [CBIT], or exposure and response prevention [ERP]), which show comparable effect sizes to antipsychotics.",
+      "drug": "Treat comorbid OCD/ADHD/anxiety first; deliver psychoeducation (home & school) and CBIT, habit reversal, or ERP",
+      "drug_id": "",
+      "dose": "Initiate tic-specific treatment only when tics cause distress or functional disability",
+      "duration": "Complete structured behavioural therapy before escalating to pharmacotherapy",
+      "if_no_response": "Escalate to Step 2: adrenergic α2 agonist (clonidine or guanfacine)"
+    },
+    {
+      "n": 2,
+      "action": "FIRST-LINE PHARMACOTHERAPY — ADRENERGIC α2 AGONISTS (p.615, Figure 5.2): Generally try CLONIDINE or GUANFACINE before antipsychotics because antipsychotic adverse effects can outweigh tic benefits (also ideal for ADHD patients whose tics worsen on stimulants). CLONIDINE therapeutic dose is 3–5 mcg/kg built up gradually (transdermal patch is also effective); a 2023 systematic review and network meta-analysis of double-blind RCTs confirmed efficacy for CLONIDINE (but NOT guanfacine, despite earlier positive guanfacine trials). Main adverse effects: sedation, postural hypotension, and depression. Counsel families NEVER TO STOP CLONIDINE SUDDENLY due to rebound hypertension.",
+      "drug": "Clonidine (3–5 mcg/kg titrated gradually, or patch) or guanfacine",
+      "drug_id": "clonidine",
+      "dose": "Clonidine 3–5 mcg/kg built up gradually; taper off slowly if discontinuing",
+      "duration": "Assess tic severity across natural waxing/waning cycles",
+      "if_no_response": "If poorly tolerated or not fully effective -> Step 3: antipsychotic (e.g. aripiprazole or risperidone)"
+    },
+    {
+      "n": 3,
+      "action": "SECOND-LINE PHARMACOTHERAPY — ANTIPSYCHOTICS (pp.615–616, Figure 5.2): Antipsychotics may be more effective than α2 agonists (low-certainty comparison suggests similar efficacy across individual antipsychotics), but metabolic and weight-gain risks are common — even with aripiprazole. (1) ARIPIPRAZOLE (most widely used modern SGA; US FDA 6–18y): 8-week RCT (N=133) showed 69% improvement on low-dose (5 mg/day if <50 kg; 10 mg/day if ≥50 kg) and 74% on high-dose (10 mg/day if <50 kg; 20 mg/day if ≥50 kg) vs 38% placebo; lowers serum prolactin, increases weight/cholesterol/triglycerides; twice-weekly dosing may improve tolerability; superior to sodium valproate (N=24). (2) RISPERIDONE: superior to placebo (mean weight gain 2.8 kg over 8 weeks; fatigue & ↑appetite) and equal to clonidine in small RCT. (3) FGAs: PIMOZIDE has robust Cochrane efficacy (6 trials; = risperidone, slightly < haloperidol, fewer severe AEs than haloperidol; progressive glucose rise at 12–24 months); HALOPERIDOL effective but poorly tolerated — ECG MONITORING IS ESSENTIAL for BOTH pimozide and haloperidol! (4) OTHER SGAs/FGAs: tiapride (limited availability), sulpiride, ziprasidone, olanzapine (crossover > pimozide), quetiapine (open studies); CLOZAPINE showed NO effect (N=7).",
+      "drug": "Aripiprazole (5–10 mg <50 kg; 10–20 mg ≥50 kg) or risperidone; reserve pimozide/haloperidol with mandatory ECG monitoring",
+      "drug_id": "aripiprazole",
+      "dose": "Aripiprazole: low-dose 5 mg (<50 kg) or 10 mg (≥50 kg); high-dose 10 mg (<50 kg) or 20 mg (≥50 kg). Discuss metabolic/weight risk upfront",
+      "duration": "Monitor metabolic markers, weight, and ongoing need as tics often remit by adulthood",
+      "if_no_response": "Step 4 (extremely rare — almost all cases respond by Step 3): consider older or experimental options"
+    },
+    {
+      "n": 4,
+      "action": "REFRACTORY / EXPERIMENTAL OPTIONS & PANDAS/PANS (pp.616–617, Figure 5.2): Reaching Step 4 is extremely rare in clinical practice. Evidence summary: (1) Ecopipam (D1 antagonist): effective in crossover and confirmatory (n=153) RCTs; (2) TETRABENAZINE: may be useful as add-on treatment; (3) DEUTETRABENAZINE, VALBENAZINE, ondansetron & pergolide: PROBABLY NOT EFFECTIVE; (4) Topiramate (low-quality Chinese RCTs -> insufficient for routine use), baclofen (non-significant overall trend), metoclopramide (small RCT), flutamide (adults only, brief motor effect), nicotine patch + haloperidol (71% nausea, 40% vomiting); (5) Case reports only: clomiphene, tramadol, ketanserin, cyproterone, levetiracetam, pregabalin, cannabinoids (Cochrane: little/no efficacy evidence, safety unknown); (6) Botulinum toxin: focal painful motor tics (e.g. neck; low-quality Cochrane evidence); (7) PANDAS / PANS (streptococcal/infection-associated acute-onset tics/OCD): immune-modulatory and antibiotic approaches remain under investigation.",
+      "drug": "Specialist consideration only (e.g. tetrabenazine add-on, ecopipam where available, or focal botulinum toxin); avoid deutetrabenazine/valbenazine & cannabinoids",
+      "drug_id": "tetrabenazine",
+      "dose": "Individualised specialist protocols only after confirming organic TS vs functional tics and optimising Steps 1–3",
+      "duration": "Reassess frequently given natural tic fluctuation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Child with ADHD experiences worsening tics on stimulant medication",
+      "action": "Consider an adrenergic α2 agonist (clonidine or guanfacine), which targets both ADHD symptoms and tics."
+    },
+    {
+      "condition": "Teenage girl presents with sudden-onset complex involuntary movements associated with anxiety",
+      "action": "Assess carefully for a functional tic disorder (ESSTS 2022 criteria) rather than escalating Tourette's pharmacotherapy."
+    },
+    {
+      "condition": "Pimozide or haloperidol is chosen for refractory tics",
+      "action": "Perform mandatory baseline and follow-up ECG monitoring (QT prolongation) and track blood glucose/triglycerides on pimozide."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 5.2 Stepped Treatment Pathway & Drug Evidence Summary for Paediatric Tics & Tourette's Syndrome (pp.615–617)",
+      "headers": [
+        "Step",
+        "Intervention / Drug",
+        "Key Dosing, Efficacy & Safety Notes"
+      ],
+      "rows": [
+        [
+          "Step 1 (First-line)",
+          "Comorbidity treatment + psychoeducation + CBIT / habit reversal / ERP",
+          "Treat comorbid OCD/ADHD/anxiety first; behavioural therapy matches antipsychotic effect size without drug AEs"
+        ],
+        [
+          "Step 2 (First-line drug)",
+          "Clonidine (or guanfacine)",
+          "Clonidine 3–5 mcg/kg built gradually (or patch); confirmed in 2023 network meta-analysis (guanfacine not confirmed); AEs: sedation, postural hypotension, depression; NEVER stop abruptly (rebound hypertension)"
+        ],
+        [
+          "Step 3 (Second-line drug)",
+          "Aripiprazole or risperidone (other options: pimozide, sulpiride, ziprasidone, olanzapine, haloperidol)",
+          "Aripiprazole RCT: 5–10 mg (<50 kg) or 10–20 mg (≥50 kg) (69–74% improved vs 38% placebo; ↓prolactin, ↑weight/lipids). Risperidone: +2.8 kg in 8w. Pimozide/haloperidol: ECG monitoring ESSENTIAL. Clozapine: NO effect"
+        ],
+        [
+          "Step 4 (Rare / experimental)",
+          "Tetrabenazine add-on, ecopipam, focal botulinum toxin",
+          "Extremely rare to reach Step 4. Probably INEFFECTIVE: deutetrabenazine, valbenazine, ondansetron, pergolide. Insufficient evidence: topiramate, cannabinoids, baclofen, CAM"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "BP/orthostasis & mood (clonidine); weight, BMI, waist circumference, fasting glucose & lipids (aripiprazole/risperidone/pimozide); ECG (mandatory for pimozide & haloperidol)",
+      "when": "Baseline, during titration, and periodically on maintenance (note pimozide glucose rise did not plateau between 12 and 24 months)",
+      "action_threshold": "Rebound hypertension risk if clonidine stopped abruptly; QTc prolongation on pimozide/haloperidol or progressive metabolic derangement warrants switching or tapering."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Up to 65% of youth with TS have no or minimal tics by adulthood; always distinguish organic TS from functional tic disorders (typically teenage girls) and prioritise behavioural therapy before medication.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "ECG monitoring is ESSENTIAL for pimozide and haloperidol; clonidine causes postural hypotension and rebound hypertension on abrupt withdrawal.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CLONIDINE REBOUND HYPERTENSION: Explicitly warn children and families NEVER to stop clonidine abruptly.",
+    "MANDATORY ECG MONITORING: ECG monitoring is essential whenever pimozide or haloperidol is prescribed.",
+    "METABOLIC & WEIGHT GAIN RISKS EVEN WITH ARIPIPRAZOLE: Both risperidone (+2.8 kg over 8 weeks) and aripiprazole (≥7% weight gain in up to 18.2%, ↑cholesterol & triglycerides) carry significant metabolic burden — discuss risk–benefit carefully.",
+    "AVOID PROVEN/LIKELY INEFFECTIVE AGENTS: Deutetrabenazine, valbenazine, ondansetron, pergolide, and clozapine lack efficacy in TS; cannabinoids lack evidence and have unknown safety in youth."
+  ],
+  "notes": [
+    "Many families try complementary or alternative therapies for TS, but certainty of evidence is very low and robust safety/efficacy data are lacking."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

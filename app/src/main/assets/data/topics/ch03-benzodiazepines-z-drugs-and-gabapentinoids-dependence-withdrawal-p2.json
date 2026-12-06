@@ -1,0 +1,154 @@
+{
+  "id": "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p2",
+  "title": "Benzodiazepines, z-drugs & gabapentinoids (Part 2): risk-stratified tapering, troubleshooting & diazepam reduction schedule",
+  "is_example": false,
+  "type": "discontinuation",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "benzodiazepines-z-drugs-gabapentinoids",
+    "anxiety-spectrum-disorders"
+  ],
+  "drug_tags": [
+    "diazepam",
+    "gabapentin",
+    "pregabalin",
+    "zaleplon",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "diazepam": "stepped hyperbolic/exponential reduction schedule on p.469 down to 0.1-0.25mg steps (final dose as low as 0.1mg) using liquid/compounded formulations",
+    "gabapentin": "gabapentinoid requiring similar exponential tapering; can cause severe withdrawal with wide inter-individual variation",
+    "pregabalin": "gabapentinoid requiring similar exponential tapering; can cause severe withdrawal with wide inter-individual variation",
+    "zaleplon": "Z-drug — tolerance & withdrawal reported even after brief or intermittent use; taper via similar exponential scheme",
+    "zolpidem": "Z-drug — tolerance & withdrawal reported even after brief or intermittent use; taper via similar exponential scheme",
+    "zopiclone": "Z-drug — tolerance & withdrawal reported even after brief or intermittent use; taper via similar exponential scheme"
+  },
+  "synonyms": [
+    "diazepam reduction schedule",
+    "benzodiazepine tapering",
+    "z-drug withdrawal",
+    "gabapentinoid withdrawal",
+    "liquid diazepam",
+    "hyperbolic taper"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Benzodiazepines, z-drugs and gabapentinoids: dependence, withdrawal effects and discontinuation",
+    "book_pages": "468-470",
+    "pdf_pages": "492-494",
+    "tables_figures": [
+      "Guide to diazepam dose reductions box (p.469)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BEFORE TAPERING (p.468): Inform all patients of withdrawal risk on stopping ANY benzodiazepine, z-drug, or gabapentinoid, and warn NEVER to stop benzodiazepines abruptly (seizures, fatal risk, severe protracted withdrawal). Reassure that gradual careful tapering can keep symptoms tolerable. Most long-term users take MONTHS or YEARS — taper rate MUST be governed by patient tolerability, NOT externally imposed timetables. Prepare practical support (lighten work/family duties, bolster coping skills; note gradual dose reduction has stronger evidence than adjunctive relaxation/CBT).",
+      "drug": "Patient-led preparation & tolerability-paced plan",
+      "drug_id": "diazepam",
+      "dose": "Paced by individual tolerability (no fixed forced deadline)",
+      "duration": "Months to years for most long-term users",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "RISK-STRATIFIED INITIAL TEST REDUCTION & PROPORTIONAL TAPERING (p.468): (a) LOW-RISK (<6 months' use, long-t1/2 BZD, no prior significant withdrawal): test reduction of 10-20%. (b) HIGH-RISK (>6 months' use, short-t1/2 BZD, past history of withdrawal): test reduction of 5-10%. Make subsequent reductions as a PROPORTION (e.g. 10%) of the MOST RECENT dose so steps get progressively smaller (most long-term users proceed at ~5-10% of most recent dose per month, or sometimes faster). Monitor symptoms for 2-4 weeks (or until resolved) using daily 0-10 ratings or standardised BZD withdrawal scales before next step.",
+      "drug": "Exponential Diazepam reduction schedule (p.469)",
+      "drug_id": "diazepam",
+      "dose": "5-10% of MOST RECENT dose per month (see Diazepam schedule table below)",
+      "duration": "Monitor 2-4 weeks after every step until resolved",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "TROUBLESHOOTING & LOW-DOSE FORMULATIONS (pp.468-469): If significant withdrawal emerges -> HOLD current dose until resolved OR, if intolerable, INCREASE back to last tolerable dose until resolved, then resume with smaller reductions (some patients need <5% of most recent dose per month). Distressing withdrawal means a slower taper is needed, NOT that the patient cannot stop. At very small doses, use LIQUID or specially compounded formulations (or off-label crushing & suspending tablets); final doses before complete cessation may need to be as low as 0.1mg of diazepam.",
+      "drug": "Liquid / compounded Diazepam (down to 0.1mg final dose)",
+      "drug_id": "diazepam",
+      "dose": "Reduce by 0.25-0.5mg -> 0.1-0.25mg every 2-4 weeks at bottom of taper",
+      "duration": "Hold or slow to <5%/month if needed",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "TAPERING Z-DRUGS & GABAPENTINOIDS (p.469): Apply the SAME hyperbolic/exponential principles to Z-drugs (zopiclone, zolpidem, zaleplon) and gabapentinoids (pregabalin, gabapentin). Gabapentinoids can cause severe withdrawal with wide inter-individual variation; tolerance and withdrawal occur with Z-drugs even after BRIEF or INTERMITTENT use. Consult Maudsley Deprescribing Guidelines for drug-specific schedules.",
+      "drug": "Z-drugs (Zopiclone / Zolpidem / Zaleplon) & Gabapentinoids (Pregabalin / Gabapentin)",
+      "drug_id": "pregabalin",
+      "dose": "Exponential proportional reductions every 2-4 weeks paced by tolerability",
+      "duration": "Individualised (weeks to months/years)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Intolerable withdrawal symptoms mid-taper",
+      "action": "Hold current dose longer OR return to the last tolerable dose until fully stabilised, then resume with smaller steps (some require <5% of last dose per month)."
+    },
+    {
+      "condition": "Brief or intermittent Z-drug use",
+      "action": "Do not assume zero withdrawal risk — tolerance and rebound/withdrawal symptoms are reported even after brief or intermittent Z-drug use."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Risk Stratification for Benzodiazepine Initial Test Reduction (p.468)",
+      "headers": [
+        "Risk tier",
+        "Patient characteristics",
+        "Suggested initial test reduction"
+      ],
+      "rows": [
+        ["Low-risk", "<6 months' use, long half-life benzodiazepine, no prior significant withdrawal", "10-20% test reduction"],
+        ["High-risk", ">6 months' use, short half-life benzodiazepine, or past history of withdrawal symptoms", "5-10% test reduction"]
+      ]
+    },
+    {
+      "title": "Guide to Exponential Diazepam Dose Reductions (p.469)",
+      "headers": [
+        "Current daily dose band",
+        "Reduction per step",
+        "Interval",
+        "Target threshold"
+      ],
+      "rows": [
+        ["Above 50mg/day", "Reduce by 5-10mg/day", "Every 2-4 weeks", "Down to 50mg/day"],
+        ["50mg down to 20mg/day", "Reduce by 2-5mg/day", "Every 2-4 weeks", "Down to 20mg/day"],
+        ["20mg down to 10mg/day", "Reduce by 1-2mg/day", "Every 2-4 weeks", "Down to 10mg/day"],
+        ["10mg down to 5mg/day", "Reduce by 0.5-1mg/day", "Every 2-4 weeks", "Down to 5mg/day"],
+        ["5mg down to 2.5mg/day", "Reduce by 0.25-0.5mg/day", "Every 2-4 weeks", "Down to 2.5mg/day"],
+        ["2.5mg down to 0mg/day", "Reduce by 0.1-0.25mg/day", "Every 2-4 weeks", "Until completely stopped (final dose may be as low as 0.1mg using liquid/compounded preparations)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Daily withdrawal symptom tracking (0-10 rating or standardised BZD withdrawal scale)",
+      "when": "For 2-4 weeks after EVERY dose reduction (or until withdrawal symptoms have resolved)",
+      "action_threshold": "Titrate all subsequent reductions strictly to tolerability; never force adherence to an external timetable."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER stop benzodiazepines abruptly — risks seizures, fatal outcomes, and severe long-lasting withdrawal.",
+    "Taper rate MUST be determined by what is tolerable for the individual patient, NOT by externally imposed timetables.",
+    "Final diazepam doses before complete cessation may need to be as low as 0.1mg (requiring liquid, compounded, or off-label suspended formulations).",
+    "Gabapentinoids can cause severe withdrawal (wide inter-individual variation) and Z-drugs can cause tolerance/withdrawal even after brief or intermittent use."
+  ],
+  "notes": [
+    "Specific reduction schedules for all licensed benzodiazepines, gabapentinoids, and z-drugs are detailed in The Maudsley Deprescribing Guidelines (Horowitz & Taylor, 2024).",
+    "Book pp.469-470 contain References 1-40."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

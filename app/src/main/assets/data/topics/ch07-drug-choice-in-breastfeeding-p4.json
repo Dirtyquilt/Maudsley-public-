@@ -1,0 +1,173 @@
+{
+  "id": "ch07-drug-choice-in-breastfeeding-p4",
+  "title": "Drug Choice in Breastfeeding (Part 4 of 4): Lactation Monitoring Benchmarks & Landmark Primary Reference Index (Refs 58-208)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "breastfeeding-prescribing"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "brexpiprazole",
+    "carbamazepine",
+    "cariprazine",
+    "clozapine",
+    "lamotrigine",
+    "lithium",
+    "methylphenidate",
+    "modafinil",
+    "olanzapine",
+    "quetiapine",
+    "sertraline",
+    "valproate",
+    "zolpidem"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Naughton et al. 2023 (Ref 112) documents reduced milk supply with D2 partial agonists (aripiprazole, brexpiprazole, cariprazine)",
+    "brexpiprazole": "Naughton et al. 2023 (Ref 112) warns of reduced breast milk supply",
+    "carbamazepine": "Meador 2010/2014 & Veiby 2013 (Refs 162, 167, 169) confirm no cognitive/IQ detriment from anticonvulsant breastfeeding; Frey/Merlob (Refs 165-166) report rare neonatal hepatic dysfunction",
+    "cariprazine": "Naughton et al. 2023 (Ref 112) warns of reduced breast milk supply",
+    "clozapine": "Barnas 1994, Mendhekar 2007 & Imaz 2018 (Refs 118-121) anchor the recommendation to continue clozapine and advise against breastfeeding",
+    "lamotrigine": "Birnbaum JAMA Neurol 2020 (Ref 180), Kacirova 2019/2022 (Refs 181-182), Nordmo 2009 apnoea (Ref 178) & Bedussi 2018 anaemia/neutropenia (Ref 183)",
+    "lithium": "Newmark et al. 2019 systematic review (Ref 184) anchors the recommendation to continue lithium and avoid breastfeeding",
+    "methylphenidate": "Bolea-Alamanac 2014 & Marchese 2015 (Refs 204-205) confirm very low transfer (RID 0.16-0.7%) and clinical safety",
+    "modafinil": "Aurora 2018 & Leggett 2023 (Refs 206, 208) provide human milk RID data for modafinil (5.3%) & armodafinil (4.85%)",
+    "olanzapine": "Gardiner 2003, Whitworth 2010 (rapid 4m infant clearance) & Aydin 2015 (Refs 124, 127, 131) support olanzapine as a preferred postpartum antipsychotic",
+    "quetiapine": "Lee 2004, Rampono 2007 & Van Boekholt 2015 (Refs 135, 140, 144) confirm undetectable infant plasma & RID 0.09-0.1%",
+    "sertraline": "Stowe 2003, Wisner 1998 & Uguz 2016 (Refs 71, 79, 81) support sertraline as preferred postpartum SSRI; Muller 2013 (Ref 80) preterm serotonergic overstimulation",
+    "valproate": "Wisner 1998, Piontek 2000 & Meador 2010/2014 (Refs 160, 162, 169, 187) confirm <2% maternal plasma transfer and no IQ harm from milk",
+    "zolpidem": "Saito 2022 (Ref 201) confirms undetectable infant plasma & RID 0.02-0.18%"
+  },
+  "synonyms": [
+    "breastfeeding references",
+    "Hale Medications and Mothers Milk",
+    "Meador NEAD breastfeeding",
+    "Birnbaum JAMA Neurol",
+    "Newmark lithium lactation",
+    "Naughton milk supply"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in breastfeeding (References 58-208)",
+    "book_pages": "749-752",
+    "pdf_pages": "773-776",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Primary lactation pharmacology benchmarks (Refs 1-5 & 58-208)",
+      "drug_id": "",
+      "dose": "Use primary lactation evidence (Hale 2023 Ref 5, COPE 2023 Ref 3, Weissman 2004 Ref 2, Schoretsanitis 2020 Ref 1) rather than generic manufacturer SmPC disclaimers",
+      "evidence": "Book pp.749-752 list References 58-208 underpinning Tables 7.2-7.6 (note Refs 1-57 appear on pp.747-748)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BED-SIDE LACTATION SAFETY MONITORING CHECKLIST (derived from Refs 1-208): (1) Never rely solely on manufacturer SmPC/EPAR breastfeeding disclaimers (often uninformative defensive text); consult primary RID & infant plasma evidence (Tables 7.1-7.6). (2) Two hard breastfeeding AVOIDANCES (continue maternal drug, formula-feed): CLOZAPINE (Refs 118-121) & LITHIUM (Ref 184). (3) Preferred de novo postpartum choices: SERTRALINE (Refs 71, 79, 81), OLANZAPINE (Refs 124, 127, 131), QUETIAPINE (Refs 135, 140, 144), METHYLPHENIDATE (Refs 204-205) & ZOLPIDEM if hypnotic unavoidable (Ref 201). (4) High-surveillance drugs: LAMOTRIGINE (COPE neonatology consult for apnoea/cytopenias — Refs 178, 180-183), FLUOXETINE (>10% maternal levels), DOXEPIN (respiratory depression — Ref 87), CLONAZEPAM (apnoea — Ref 193), and D2 partial agonists reducing milk supply (aripiprazole/brexpiprazole/cariprazine — Ref 112).",
+      "drug": "Primary-evidence breastfeeding safety audit",
+      "drug_id": "sertraline",
+      "dose": "Cross-check Parts 1-3 (pp.734-747) for exact RIDs, infant plasma concentrations & case reports",
+      "duration": "Antenatal planning through weaning",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clinician or mother questions whether breastfeeding on anticonvulsants lowers child IQ",
+      "action": "Cite Meador et al. Neurology 2010 / JAMA Pediatr 2014 (Refs 162, 169) & Veiby JAMA Neurol 2013 (Ref 167) — breastfeeding on carbamazepine, lamotrigine or valproate did NOT impair cognitive outcomes or IQ at ages 3 and 6 years."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Landmark Lactation Pharmacokinetics & Clinical Outcome Studies (Book pp.749-752, Refs 58-208)",
+      "headers": [
+        "Ref #",
+        "Study / Reference",
+        "Bedside Clinical Takeaway"
+      ],
+      "rows": [
+        [
+          "Refs 71, 79, 81",
+          "Uguz 2016; Stowe 2003; Wisner 1998",
+          "Sertraline minimal infant exposure & strong safety -> preferred postpartum SSRI"
+        ],
+        [
+          "Ref 87 & 92",
+          "Frey 1999 (doxepin); Uguz 2017 (amitriptyline)",
+          "Infant respiratory depression with doxepin; severe sedation/poor feeding with amitriptyline"
+        ],
+        [
+          "Ref 112",
+          "Naughton S et al. Australas Psychiatry 2023",
+          "Aripiprazole, brexpiprazole & cariprazine can reduce breast milk supply"
+        ],
+        [
+          "Refs 118-121",
+          "Mendhekar 2007; Barnas 1994; Imaz 2018",
+          "Clozapine risks (agranulocytosis, seizures, speech delay) -> avoid breastfeeding"
+        ],
+        [
+          "Refs 124, 127, 131, 135, 140, 144",
+          "Gardiner/Whitworth/Aydin (olanzapine); Lee/Rampono/Van Boekholt (quetiapine)",
+          "Very low RIDs & minimal infant exposure -> preferred postpartum antipsychotics"
+        ],
+        [
+          "Refs 162, 167, 169, 180",
+          "Meador 2010/2014; Veiby 2013; Birnbaum JAMA Neurol 2020",
+          "No IQ/developmental harm from breast milk exposure to carbamazepine, lamotrigine or valproate"
+        ],
+        [
+          "Refs 178, 181-183",
+          "Nordmo 2009; Kacirova 2019/2022; Bedussi 2018",
+          "High lamotrigine transfer (up to 48%); rare apnoea & anaemia/neutropenia -> close monitoring"
+        ],
+        [
+          "Ref 184",
+          "Newmark RL et al. Int Rev Psychiatry 2019",
+          "Lithium reaches 57% maternal levels (RID 12-30.1%) -> avoid breastfeeding"
+        ],
+        [
+          "Refs 193, 195, 201",
+          "Fisher 1985 (clonazepam apnoea); Kelly 2012; Saito 2022 (zolpidem)",
+          "Avoid long-t1/2 BZDs (clonazepam apnoea); zolpidem undetectable in infant plasma"
+        ],
+        [
+          "Refs 204-205, 208",
+          "Bolea-Alamanac 2014; Marchese 2015; Leggett 2023",
+          "Methylphenidate undetectable (RID 0.16-0.7%); modafinil/armodafinil RID ~5%"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Infant plasma drug concentration assay (when clinically indicated)",
+      "when": "Only if infant adverse effects, poor feeding, sedation or toxicity are suspected",
+      "action_threshold": "Infant plasma <10% of average maternal concentration is the standard safety benchmark (Ref 2)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "Primary reference index (Refs 58-208) supporting Tables 7.2-7.6 of Drug Choice in Breastfeeding.",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Book pp.749-752 consist entirely of References 58-208; consult Parts 1-3 (pp.734-747) for complete Tables 7.1-7.6 and clinical guidance."
+  ],
+  "notes": [
+    "Core lactation reviews appear in Refs 1-5 (p.747): Schoretsanitis 2020 (Ref 1), Weissman 2004 (Ref 2), COPE 2023 (Ref 3), Hale Medications and Mothers' Milk 20th edn 2023 (Ref 5)."
+  ],
+  "verify_flags": [
+    "Duplicate reference in source (Book p.750 | PDF p.774, Refs 133 & 143): 'Var L, et al. Management of postpartum manic episode without cessation of breastfeeding: a longitudinal follow up of drug excretion into breast milk. Eur Neuropsychopharmacol 2013; 23 Suppl 1/2:S382' is printed TWICE (once under olanzapine Ref 133 as Suppl 1, and again under quetiapine Ref 143 as Suppl 2).",
+    "Minor formatting artifact (Book p.750 | PDF p.774, Ref 113): Raw PubMed bilingual journal string left unedited ('Turk Psikiyatri derg = Turkish journal of psychiatry')."
+  ],
+  "status": "approved"
+}

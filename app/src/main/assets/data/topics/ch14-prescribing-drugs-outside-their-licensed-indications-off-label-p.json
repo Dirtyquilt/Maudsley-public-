@@ -1,0 +1,191 @@
+{
+  "id": "ch14-prescribing-drugs-outside-their-licensed-indications-off-label-p",
+  "title": "Off-Label Prescribing: Legal Frameworks (Bolam, Bolitho, Montgomery), RCPsych Checklist (Box 14.1) & Common Examples (Table 14.5)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "second_line",
+  "condition_tags": [
+    "adherence-restarting-off-label-mha-im",
+    "anxiety-spectrum-disorders",
+    "treatment-resistant-depression"
+  ],
+  "drug_tags": [
+    "amitriptyline",
+    "clozapine",
+    "cyproheptadine",
+    "fluoxetine",
+    "ketamine",
+    "melatonin",
+    "naltrexone",
+    "pirenzepine",
+    "quetiapine",
+    "sertraline",
+    "valproate"
+  ],
+  "drug_roles": {
+    "amitriptyline": "p.946: Example of widespread off-label prescribing for non-mental-health indications (93% of primary care prescriptions off-label; see verify_flags)",
+    "clozapine": "Table 14.5: Acceptable off-label use in bipolar disorder (substantial evidence when standard treatments fail); p.947 pirenzepine used for clozapine hypersalivation",
+    "cyproheptadine": "Table 14.5: Acceptable off-label use for antipsychotic-induced akathisia (some supporting evidence)",
+    "fluoxetine": "p.945 & Table 14.5: Acceptable off-label use for GAD (substantial supporting evidence; no less effective than licensed alternatives)",
+    "ketamine": "Table 14.5: Racemic ketamine acceptable off-label for refractory depression (substantial evidence for racemate & S-isomer)",
+    "melatonin": "p.947 & Table 14.5: Circadin PR (licensed >55 y only) used off-label for childhood insomnia (preferable to unlicensed IR melatonin)",
+    "naltrexone": "Table 14.5: Off-label use for self-injurious behaviour in learning disabilities (limited evidence; acceptable in specialist hands)",
+    "pirenzepine": "p.947: No UK licence for ANY indication (unlicensed medicine); commonly prescribed for clozapine-induced hypersalivation",
+    "quetiapine": "p.945: Example of drug with sufficient efficacy evidence in GAD where manufacturer has not sought a UK licence",
+    "sertraline": "p.945 & Table 14.5: Acceptable off-label use for GAD (substantial supporting evidence; no less effective than licensed alternatives)",
+    "valproate": "Table 14.5: Sodium valproate acceptable off-label for treatment & prophylaxis of bipolar disorder (established practice; evidence from other valproate forms)"
+  },
+  "synonyms": [
+    "off-label prescribing",
+    "unlicensed prescribing",
+    "Bolam test",
+    "Bolitho test",
+    "Montgomery consent",
+    "Box 14.1",
+    "Table 14.5"
+  ],
+  "source": {
+    "chapter": 14,
+    "section": "Prescribing drugs outside their licensed indications ('off-label' prescribing)",
+    "book_pages": "945-948",
+    "pdf_pages": "969-972",
+    "tables_figures": [
+      "Box 14.1 Recommendations before prescribing 'off-label' (p.946)",
+      "Table 14.5 Examples of common unlicensed uses of drugs in psychiatric practice (p.947)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Follow the 7-Point RCPsych Off-Label Checklist (Box 14.1) & Montgomery Informed Consent Before Prescribing Outside Product Licence",
+      "drug_id": "sertraline",
+      "dose": "Up to 50% of adult psychiatric patients receive >=1 off-label drug (higher in <18, >65, learning disability, perinatal & forensic); always exclude licensed options first, start low, go slow & document risk–benefit consent",
+      "evidence": "Maudsley 15e (pp.945–947, Box 14.1 & Table 14.5): UK GMC permits off-label prescribing when supported by sufficient evidence/experience; UK Montgomery ruling mandates disclosing all material risks and reasonable alternatives."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "REGULATORY & MEDICO-LEGAL FOUNDATIONS (pp.945–946): Product Licences (UK/EU SPCs; US FDA 'labelling') are preparation-specific (branded vs generic may differ) and commercial — lack of a licence may mean no trials were run, sufficient evidence exists without a manufacturer application (e.g. sertraline/quetiapine in GAD), OR trials were negative/equivocal. Never assume class equivalence (similar drugs differ in active metabolites & receptor affinities). Legal standards in the UK: Bolam (acting in line with a respected body of medical opinion), Bolitho (capable of withstanding logical analysis), and MONTGOMERY vs Lanarkshire Health Board (duty to take reasonable care that the patient knows ALL material risks — to a reasonable patient OR this specific patient — and reasonable alternatives). GMC permits off-label prescribing only with sufficient evidence/experience; in the USA off-label prescribing is lawful within a legitimate clinician–patient relationship (manufacturer promotion forbidden, unsolicited info allowed). Beware psychiatric off-label prescribing often relies on small, heterogeneous, publication-biased studies that persist as 'custom and practice' despite later negative meta-analyses.",
+      "drug": "Verify evidence quality & fulfil Montgomery material-risk disclosure (never assume class-wide licensing equivalence)",
+      "drug_id": "quetiapine",
+      "dose": "Document material risks, reasonable licensed alternatives & patient consent (or capacity assessment)",
+      "duration": "Share documented risk assessment & consent explicitly with the GP if prescribing is shared with primary care",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "RCPsych 7-POINT CHECKLIST BEFORE OFF-LABEL PRESCRIBING (p.946, Box 14.1; echoed by APA & RANZCP): (1) Exclude licensed alternatives (ineffective or poorly tolerated); (2) Ensure familiarity with the evidence base — if unsure, seek advice from another clinician and/or specialist pharmacist; (3) Consider and document potential risks & benefits, share with patient (and carers where applicable), and document consent or lack of capacity; (4) If sharing prescribing with primary care, share risk assessment and consent details with the GP; (5) Start at a LOW dose, increase SLOWLY, and monitor closely for efficacy & adverse effects; (6) Consider publishing the case to add to the evidence base; (7) WITHDRAW any treatment that is ineffective or where emergent risks outweigh benefits. The more experimental the use, the stricter adherence to Box 14.1 must be.",
+      "drug": "Execute all 7 steps of Box 14.1 — start low, titrate slowly, monitor and stop promptly if ineffective or unsafe",
+      "drug_id": "clozapine",
+      "dose": "Higher clinician expertise (e.g. tertiary psychopharmacology) can justify strategies harder for occasional prescribers to defend",
+      "duration": "Review ongoing risk–benefit ratio regularly; withdraw if ineffective",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "COMMON ACCEPTABLE OFF-LABEL & UNLICENSED EXAMPLES (p.947, Table 14.5): Examples generally satisfying Bolam/Bolitho include SGAs in non-schizophrenia psychoses, clozapine in bipolar disorder, cyproheptadine in akathisia, fluoxetine/sertraline in GAD, racemic ketamine in refractory depression, melatonin (Circadin) for childhood insomnia, naltrexone for self-injurious behaviour in learning disabilities (specialist hands), and sodium valproate for bipolar treatment/prophylaxis. Extra diligence applies to UNLICENSED MEDICINES (no UK licence for ANY indication), such as immediate-release melatonin (paediatric insomnia) and PIRENZEPINE (clozapine-induced hypersalivation) — where a licensed formulation used off-label (e.g. Circadin) is generally preferable to an unlicensed formulation.",
+      "drug": "Prefer licensed formulations used off-label over completely unlicensed products whenever available",
+      "drug_id": "pirenzepine",
+      "dose": "Maintain heightened documentation of evidence, risks & consent for completely unlicensed drugs (e.g. pirenzepine, IR melatonin)",
+      "duration": "Reassess against evolving evidence & licensing updates",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Prescribing an off-label psychotropic to be continued in primary care (shared care)",
+      "action": "Explicitly transmit the documented risk–benefit assessment, evidence rationale and patient consent (or capacity status) to the patient's GP before requesting shared prescribing."
+    },
+    {
+      "condition": "Off-label trial fails to improve target symptoms or new adverse effects emerge",
+      "action": "Withdraw the off-label medication promptly (Box 14.1 step 7) rather than leaving an experimental drug running indefinitely."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 14.5 Common Acceptable Unlicensed / Off-Label Uses in Psychiatry (p.947)",
+      "headers": [
+        "Drug / Group",
+        "Unlicensed Use(s)",
+        "Evidence / Clinical Note"
+      ],
+      "rows": [
+        [
+          "Second-generation antipsychotics",
+          "Psychotic illness other than schizophrenia",
+          "Licensed indications vary markedly and rarely reflect genuine efficacy differences"
+        ],
+        [
+          "Clozapine",
+          "Bipolar disorder",
+          "Substantial evidence when standard treatments fail"
+        ],
+        [
+          "Cyproheptadine",
+          "Akathisia",
+          "Some evidence for this distressing, difficult-to-treat antipsychotic AE"
+        ],
+        [
+          "Fluoxetine / sertraline",
+          "Generalised anxiety disorder (GAD)",
+          "Substantial supporting evidence (no less effective than licensed options)"
+        ],
+        [
+          "Ketamine (racemate)",
+          "Refractory depression",
+          "Substantial evidence for both racemate and S-isomer"
+        ],
+        [
+          "Melatonin (Circadin)",
+          "Insomnia in children",
+          "Circadin licensed >55 y only; probably preferable to unlicensed IR melatonin (see verify_flags on Slenyto)"
+        ],
+        [
+          "Naltrexone",
+          "Self-injurious behaviour in learning disabilities",
+          "Limited evidence base; acceptable in specialist hands"
+        ],
+        [
+          "Sodium valproate",
+          "Treatment & prophylaxis of bipolar disorder",
+          "Established clinical practice; evidence from other valproate preparations"
+        ],
+        [
+          "Unlicensed medicines (text p.947): IR melatonin, pirenzepine",
+          "Paediatric insomnia (IR melatonin); clozapine hypersalivation (pirenzepine)",
+          "No UK licence for ANY indication — heightened consent & documentation needed"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Efficacy vs emergent adverse effects & documented consent / capacity review",
+      "when": "Before initiating off-label therapy, at each titration step, and at structured stopping-rule reviews",
+      "action_threshold": "Withdraw immediately if ineffective or if emergent risks outweigh benefits."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Off-label prescribing prevalence is higher in pregnant women — apply Box 14.1 rigorously with full Montgomery risk disclosure.",
+    "breastfeeding": "Off-label prescribing prevalence is higher in lactating women — document evidence & infant risk–benefit discussion.",
+    "elderly": "Off-label prescribing prevalence is higher in adults over age 65 — start low, increase slowly, review frequently.",
+    "children": "Off-label prescribing prevalence is higher in patients under age 18; prefer licensed melatonin preparations over unlicensed IR formulations where possible.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "MONTGOMERY LEGAL DUTY: Prescribers MUST inform patients of all material risks (both objective and patient-specific) and reasonable alternatives before off-label prescribing.",
+    "DO NOT ASSUME CLASS EQUIVALENCE: Apparent similarity between drugs does not guarantee equivalent off-label efficacy or safety (active metabolites & receptor affinities differ).",
+    "HIGHER-RISK GROUPS: Off-label use is particularly common in <18 years, >65 years, learning disabilities, pregnancy/lactation and forensic settings — consult a specialist pharmacist when uncertain."
+  ],
+  "notes": [
+    "Both the American Psychiatric Association (APA 2021, noting off-label care should be reimbursed) and RANZCP (2023, emphasising shared decision-making and presumption of capacity) echo the RCPsych Box 14.1 framework."
+  ],
+  "verify_flags": [
+    "Country attribution error & paediatric melatonin nuance (Book pp.946–947 | PDF pp.970–971): (1) p.946 states 'amitriptyline – 93% of UK primary care prescriptions are off-label^15', whereas Ref 15 (Wong et al., BMJ 2017; 356:j603) studied primary care prescriptions in Quebec, Canada (MOXXI system), not the UK; (2) Table 14.5 (p.947) states melatonin (Circadin) is licensed only for adults >55 years — note that prolonged-release melatonin (Slenyto) holds a UK paediatric licence for insomnia in children aged 2–18 with ASD or Smith–Magenis syndrome."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "atomoxetine",
+  "generic_name": "Atomoxetine",
+  "drug_class": "ADHD Medication (NRI)",
+  "brands": [
+    "Strattera"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressants-general-overview",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch05-adhd-in-children-and-adolescents-p1",
+    "ch05-adhd-in-children-and-adolescents-p2",
+    "ch05-anxiety-disorders-in-children-and-adolescents",
+    "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p1",
+    "ch05-principles-of-prescribing-practice-in-childhood-and-adolescence",
+    "ch07-drug-choice-in-breastfeeding-p3",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch09-attention-deficit-hyperactivity-disorder-adhd-in-adults",
+    "ch10-epilepsy-p2",
+    "ch10-huntingtons-disease",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p2",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1"
+  ],
+  "is_example": false
+}

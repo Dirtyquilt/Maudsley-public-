@@ -1,0 +1,193 @@
+{
+  "id": "ch05-ocd-and-bdd-in-children-and-adolescents-p2",
+  "title": "OCD and BDD in children and adolescents (Part 2 of 2): maintenance (>=6 months), relapse risk, developmental disabilities, youth refractory options (Table 5.8) & adult-extrapolated options (Table 5.9)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "child-adolescent-anxiety-ocd-ptsd"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "clomipramine",
+    "duloxetine",
+    "fluvoxamine",
+    "ketamine",
+    "lamotrigine",
+    "memantine",
+    "methylphenidate",
+    "mirtazapine",
+    "pregabalin",
+    "risperidone",
+    "sertraline",
+    "topiramate"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 5.8 youth refractory OCD: evidence of clinical improvement augmenting SSRI (NO evidence base for BDD)",
+    "clomipramine": "Table 5.8 youth refractory OCD: fluvoxamine + low-dose clomipramine better tolerated than clomipramine monotherapy (specialist centres only; serotonin syndrome risk)",
+    "duloxetine": "Table 5.9 adult-extrapolated OCD: small RCT matched sertraline; open-label trial suggested OCD reduction (note Part 1 advises against routine SNRIs in youth)",
+    "fluvoxamine": "Table 5.8: fluvoxamine + low-dose clomipramine better tolerated than clomipramine monotherapy; Table 5.9: fluvoxamine + methylphenidate small adult study showed benefit",
+    "ketamine": "Table 5.9 adult-extrapolated OCD: IV ketamine case report showed rapid resolution of obsessions",
+    "lamotrigine": "Table 5.8 youth refractory OCD: case studies reported response",
+    "memantine": "Table 5.8 youth refractory OCD: limited evidence suggests potential benefit",
+    "methylphenidate": "Table 5.9 adult-extrapolated OCD: small study showed benefit combined with fluvoxamine",
+    "mirtazapine": "Table 5.9 adult-extrapolated OCD: open trial followed by double-blind discontinuation showed benefit",
+    "pregabalin": "Table 5.9 adult-extrapolated OCD: pregabalin augmentation of sertraline beat placebo augmentation",
+    "risperidone": "Table 5.8 youth refractory OCD: SSRI augmentation supported by fewer paediatric studies than aripiprazole",
+    "sertraline": "Table 5.9 adult-extrapolated OCD: high-dose SSRI (with ECG monitoring) or pregabalin augmentation of sertraline",
+    "topiramate": "Table 5.9 adult-extrapolated OCD: SSRI augmentation RCT improved compulsions (not obsessions; other trials negative) — NOT to be used in female adolescents"
+  },
+  "synonyms": [
+    "Table 5.8",
+    "Table 5.9",
+    "N-acetylcysteine",
+    "NAC",
+    "ondansetron",
+    "tolcapone",
+    "high-dose SSRI",
+    "paediatric OCD maintenance"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Obsessive compulsive disorder (OCD) and body dysmorphic disorder (BDD) in children and adolescents",
+    "book_pages": "591-594",
+    "pdf_pages": "615-618",
+    "tables_figures": [
+      "Table 5.8 Alternative and experimental treatment of OCD in children and young people (p.591)",
+      "Table 5.9 Treatments of OCD used in adults that may be effective in children (p.592)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue effective SSRI for >=6 months post-remission (often longer term due to high relapse risk)",
+      "drug_id": "sertraline",
+      "dose": "Maintain effective remission dose; taper slowly and transparently with outcome scale tracking if stopping",
+      "evidence": "NICE CG31 clinical consensus (>=6 months post-remission); adult & clinical evidence shows substantial relapse risk on stopping (especially with comorbidities)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MAINTENANCE DURATION (>=6 MONTHS) & LONG-TERM RELAPSE COUNSELLING (p.591): Untreated OCD runs a chronic course and stopping medication carries substantial relapse risk (highest in patients with comorbidities, who are often excluded from trials). NICE recommends continuing effective medication for OCD or BDD for at least 6 months after remission (consensus-based). Increasingly, young people and families are counselled to consider staying on SSRIs longer term to mitigate relapse risk. If discontinuation is attempted, taper slowly, cautiously and transparently using quantitative outcome scales (CY-BOCS / BDD-YBOCS). If relapse occurs, NICE recommends rapid re-access (do NOT place on a routine waiting list) due to rapid deterioration.",
+      "drug": "Maintenance SSRI >=6 months (or longer term) + slow monitored discontinuation",
+      "drug_id": "sertraline",
+      "dose": "Maintain effective remission dose >=6 months; slow cautious taper if stopping",
+      "duration": ">=6 months post-remission (often longer term)",
+      "if_no_response": "Expedite rapid clinical review if relapse occurs — never place on a routine waiting list."
+    },
+    {
+      "n": 2,
+      "action": "DEVELOPMENTAL DISABILITIES / ASD — SLOWER SSRI TITRATION (p.591): Young people with developmental disabilities often struggle to generalise CBT gains and have a higher propensity for SSRI adverse effects such as activation syndromes -> titrate SSRIs more slowly.",
+      "drug": "Slow SSRI titration in developmental disabilities / ASD",
+      "drug_id": "sertraline",
+      "dose": "Lower starting increments and slower upward titration",
+      "duration": "Individualised",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SPECIALIST YOUTH ALTERNATIVE / EXPERIMENTAL REFRACTORY OPTIONS (p.591, Table 5.8): Where standard SSRIs and CBT fail, youth-specific evidence exists for: ARIPIPRAZOLE augmentation of SSRI (OCD only — no evidence in BDD), RISPERIDONE augmentation (fewer studies than aripiprazole), FLUVOXAMINE + low-dose CLOMIPRAMINE (better tolerated than clomipramine monotherapy; specialist centres only), N-acetylcysteine (NAC; limited refractory OCD evidence), MEMANTINE (limited evidence), and LAMOTRIGINE (case studies).",
+      "drug": "Aripiprazole / Risperidone / Fluvoxamine + low-dose Clomipramine / NAC / Memantine / Lamotrigine",
+      "drug_id": "aripiprazole",
+      "dose": "Specialist-centre dosing (aripiprazole <=2.5-5mg/d, risperidone <=0.5mg/d per Part 1)",
+      "duration": "Specialist trial with outcome scale tracking",
+      "if_no_response": "Consider adult-extrapolated specialist options (Step 4, Table 5.9)."
+    },
+    {
+      "n": 4,
+      "action": "ADULT-EXTRAPOLATED REFRACTORY OCD OPTIONS (p.592, Table 5.9): Specialist tertiary options extrapolated from adult OCD include high-dose SSRI above licensed maximum (with ECG monitoring), TOPIRAMATE augmentation (mixed RCTs; NOT to be used in female adolescents), SNRIs (duloxetine), MIRTAZAPINE, PREGABALIN augmentation of sertraline, 5-HT3 antagonists (ondansetron — QT prolongation risk), IV KETAMINE (case report), tolcapone (1 small trial), METHYLPHENIDATE + fluvoxamine, TMS, and DBS.",
+      "drug": "High-dose SSRI (with ECG) / Adult-extrapolated specialist OCD options",
+      "drug_id": "pregabalin",
+      "dose": "Tertiary specialist supervision only",
+      "duration": "Specialist review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Relapse of OCD or BDD during or after SSRI discontinuation",
+      "action": "Arrange urgent/rapid clinical re-assessment (NICE explicitly advises against placing relapsing OCD/BDD patients on routine waiting lists) and restart effective SSRI."
+    },
+    {
+      "condition": "OCD/BDD with comorbid ASD or developmental disability",
+      "action": "Titrate SSRIs more slowly due to heightened sensitivity to activation syndromes, and adapt CBT for generalisation difficulties."
+    },
+    {
+      "condition": "Female adolescent with refractory OCD",
+      "action": "Do NOT use topiramate augmentation (explicitly contraindicated/avoided in female adolescents in Table 5.9)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.8: Alternative and Experimental Treatments of OCD in Children and Young People (p.591)",
+      "headers": [
+        "Treatment",
+        "Evidence & Clinical Comment"
+      ],
+      "rows": [
+        ["Aripiprazole augmentation of SSRI", "Evidence of clinical improvement in youth OCD; NO evidence base for use in BDD."],
+        ["Risperidone augmentation of SSRI", "Fewer studies than aripiprazole augmentation in children and young people."],
+        ["Fluvoxamine + low-dose clomipramine", "Better tolerated than clomipramine monotherapy (specialist centres only; serotonin syndrome risk)."],
+        ["N-acetylcysteine (NAC)", "Limited evidence suggests benefit in youth OCD refractory to SSRIs or CBT."],
+        ["Memantine", "Limited evidence suggests potential benefit."],
+        ["Lamotrigine", "Case studies have reported response."]
+      ]
+    },
+    {
+      "title": "Table 5.9: Treatments of OCD Used in Adults That May Be Effective in Children (p.592)",
+      "headers": [
+        "Treatment",
+        "Comment & Key Cautions"
+      ],
+      "rows": [
+        ["Topiramate augmentation of SSRI", "Case studies & 1 RCT showed effect on compulsions (not obsessions); other trials negative. NOT to be used in female adolescents."],
+        ["High-dose SSRI (with ECG monitoring)", "Above licensed maximum SSRI dose improved symptoms and was well tolerated in survey, RCT & open-label studies — requires ECG monitoring."],
+        ["SNRIs (Duloxetine)", "Small RCT matched sertraline; open-label trial suggested OCD symptom reduction."],
+        ["Mirtazapine", "Open trial followed by double-blind discontinuation showed benefit (see verify flag on wording)."],
+        ["Pregabalin", "Augmentation of sertraline was more effective than placebo augmentation."],
+        ["5-HT3 antagonists (Ondansetron)", "Effective as add-on treatment; NOTE risk of QT prolongation."],
+        ["Ketamine IV", "Case report showed rapid resolution of obsessions."],
+        ["Tolcapone (COMT inhibitor)", "One small trial showed benefit over placebo."],
+        ["Methylphenidate", "Small study showed benefit combined with fluvoxamine."],
+        ["Deep brain stimulation (DBS)", "Could be effective for severe resistant OCD."],
+        ["Transcranial magnetic stimulation (TMS)", "Meta-analysis showed TMS can reduce OCD severity."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "CY-BOCS / BDD-YBOCS during discontinuation & follow-up",
+      "when": "Before and throughout slow medication withdrawal",
+      "action_threshold": "Relapse risk is high; ensure rapid clinical access (no routine waiting list) if symptoms re-emerge."
+    },
+    {
+      "test": "ECG / QTc monitoring",
+      "when": "If using supra-licensed high-dose SSRI or ondansetron add-on (Table 5.9)",
+      "action_threshold": "Do not escalate high-dose SSRI or co-prescribe ondansetron if QTc prolongs."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Topiramate augmentation must NOT be used in female adolescents (teratogenic risk).",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Children with developmental disabilities/ASD require slower SSRI titration due to higher risk of activation syndromes.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "ECG monitoring required for high-dose SSRI therapy and for 5-HT3 antagonists (ondansetron — QT prolongation risk).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Topiramate augmentation is NOT to be used in female adolescents (Table 5.9).",
+    "High-dose SSRIs (above licensed maximum) and ondansetron add-on require ECG/QTc monitoring.",
+    "Discontinuing SSRIs in OCD/BDD carries substantial relapse risk — taper slowly, discuss longer-term maintenance, and guarantee rapid access without waiting lists on relapse."
+  ],
+  "notes": [
+    "References 1-52 for paediatric OCD & BDD appear on Book pp.592-594 (PDF pp.616-618)."
+  ],
+  "verify_flags": [
+    "Duplicate reference (Book p.593 | PDF p.617): Reference 31 is an exact duplicate of Reference 21 (Fung R, et al. J Can Acad Child Adolesc Psychiatry 2021; 30:150-155).",
+    "Methodological wording slip (Book p.592 | PDF p.616, Table 5.9 Mirtazapine): Prints 'Superior to placebo in an open trial' — an open trial has no placebo arm; Ref 45 (Koran et al. 2005) was an open-label trial followed by a double-blind placebo-controlled discontinuation phase."
+  ],
+  "status": "approved"
+}

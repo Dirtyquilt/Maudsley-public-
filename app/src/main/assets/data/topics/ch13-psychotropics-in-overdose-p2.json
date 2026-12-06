@@ -1,0 +1,218 @@
+{
+  "id": "ch13-psychotropics-in-overdose-p2",
+  "title": "Psychotropics in Overdose (Part 2 of 2): Mood Stabilisers, Methadone, Benzodiazepines, Pregabalin, Orexin Antagonists & Z-Drugs (Table 13.1)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "psychotropics-in-overdose"
+  ],
+  "drug_tags": [
+    "alprazolam",
+    "buspirone",
+    "carbamazepine",
+    "daridorexant",
+    "diazepam",
+    "lamotrigine",
+    "lemborexant",
+    "lithium",
+    "methadone",
+    "modafinil",
+    "pregabalin",
+    "suvorexant",
+    "valproate",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "alprazolam": "Table 13.1 (Benzodiazepines): MOST TOXIC benzodiazepine in overdose (Ref 107) — respiratory depression, coma; frequently fatal in mixed overdoses",
+    "buspirone": "Table 13.1 LOW toxicity: Limited data, no deaths reported",
+    "carbamazepine": "Table 13.1 MODERATE toxicity: Lethal ~20 g, but SEIZURES AT ~5 g (44 g survived) — coma, respiratory depression, ataxia, seizures, arrhythmia, electrolyte disturbance",
+    "daridorexant": "Table 13.1 NOT KNOWN toxicity: No overdoses reported (200 mg max trial dose) — likely somnolence, muscle weakness, cataplexy-like symptoms, headache",
+    "diazepam": "Table 13.1 LOW toxicity (Benzodiazepines): >100 mg diazepam equivalents; can be fatal alone & often involved in fatal mixed overdoses — ataxia, nystagmus, dysarthria, respiratory depression, coma",
+    "lamotrigine": "Table 13.1 LOW toxicity: At least 4 g (2 deaths at 4 g & 7.5 g, though >40 g survived) — vomiting, ataxia, seizures, tachycardia, dyskinesia, QT prolongation",
+    "lemborexant": "Table 13.1 NOT KNOWN toxicity: No overdoses reported (75 mg max trial dose) — likely increased somnolence",
+    "lithium": "Table 13.1 MODERATE toxicity: CHRONIC toxicity more dangerous, but single acute overdose occasionally fatal (6 UK deaths 2005–2012) — GI upset, tremor, confusion, seizures, coma, cardiovascular collapse, bradycardia, heart block, renal failure",
+    "methadone": "Table 13.1 HIGH TOXICITY: 20–50 mg MAY BE FATAL IN NON-USERS! Co-ingestion of benzodiazepines drastically increases toxicity — respiratory depression, coma, hypotension, pulmonary oedema, pinpoint pupils, rhabdomyolysis",
+    "modafinil": "Table 13.1 LOW toxicity: No fatalities reported (>6 g survived) — tachycardia, insomnia, agitation, anxiety, hypertension, dystonia",
+    "pregabalin": "Table 13.1 LOW toxicity alone, BUT frequently involved in fatal MIXED overdoses (especially with opiates) & CAN BE FATAL ALONE (8.4 g caused coma)",
+    "suvorexant": "Table 13.1 LOW toxicity: No deaths reported (100 mg caused enhanced sedation) — sedation, vomiting",
+    "valproate": "Table 13.1 MODERATE toxicity: Likely >20 g; DOSES >400 mg/kg CAUSE SEVERE TOXICITY — coma, cerebral oedema, respiratory depression, blood dyscrasia, hypotension, hypothermia, seizures, hyperammonaemia",
+    "zolpidem": "Table 13.1 LOW toxicity: Likely >200 mg (9 g survived); fatality rare alone — agitation, respiratory depression, tachycardia, coma, absent brainstem reflexes",
+    "zopiclone": "Table 13.1 LOW toxicity: Likely >100 mg; fatality rare alone — ataxia, nausea, diplopia, drowsiness, coma"
+  },
+  "synonyms": [
+    "Table 13.1",
+    "mood stabiliser overdose",
+    "lithium overdose",
+    "valproate overdose",
+    "methadone overdose",
+    "benzodiazepine overdose",
+    "pregabalin overdose"
+  ],
+  "source": {
+    "chapter": 13,
+    "section": "Psychotropics in overdose (Mood stabilisers & Others)",
+    "book_pages": "916-920",
+    "pdf_pages": "940-944",
+    "tables_figures": [
+      "Table 13.1 Psychotropic drugs in overdose — Mood stabilisers & Others (pp.916-917)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Extreme Lethality Warning — Methadone (HIGH Toxicity: 20–50 mg Fatal in Non-Users) & Mixed Opioid + Benzodiazepine/Pregabalin Overdoses",
+      "drug_id": "methadone",
+      "dose": "Methadone 20–50 mg can kill an opioid-naive person; benzodiazepines (especially alprazolam) & pregabalin synergistically precipitate fatal respiratory depression",
+      "evidence": "Maudsley 15e (p.917, Table 13.1; Refs 107–111, 116–118): Safe storage, supervised consumption & strict avoidance of opioid + sedative co-prescribing save lives."
+    },
+    {
+      "drug": "Mood Stabiliser Overdose Priorities: Lithium (Chronic > Acute Danger), Valproate (>400 mg/kg Cerebral Oedema/Hyperammonaemia) & Carbamazepine (Seizures at ~5 g)",
+      "drug_id": "lithium",
+      "dose": "Lithium: 6 acute UK deaths (2005–2012); Valproate: >400 mg/kg severe toxicity; Carbamazepine: ~20 g lethal, seizures ~5 g; Lamotrigine: LOW overall (2 deaths at 4 g & 7.5 g)",
+      "evidence": "Maudsley 15e (p.916, Table 13.1): All four mood stabilisers can cause seizures, coma or cardiac toxicity in significant overdose — urgent ED referral mandatory."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MOOD STABILISERS IN OVERDOSE (p.916, Table 13.1): (1) CARBAMAZEPINE (Moderate): Lethal ~20 g (44 g survived), SEIZURES MAY OCCUR AT ~5 g -> somnolence, coma, respiratory depression, ataxia, seizures, tachycardia, arrhythmia, electrolyte disturbance. (2) LAMOTRIGINE (Low): Fatal >=4 g (deaths reported at 4 g & 7.5 g, yet >40 g survived) -> drowsiness, vomiting, ataxia, seizures, tachycardia, dyskinesia, QT prolongation. (3) LITHIUM (Moderate): CHRONIC toxicity is probably more dangerous than acute single ingestion, yet single acute overdose is occasionally fatal (6 acute UK deaths 2005–2012) -> nausea, diarrhoea, tremor, confusion, weakness, lethargy, seizures, coma, cardiovascular collapse, bradycardia, arrhythmia, heart block, renal failure. (4) VALPROATE (Moderate): Lethal likely >20 g; DOSES >400 mg/kg CAUSE SEVERE TOXICITY -> somnolence, coma, CEREBRAL OEDEMA, respiratory depression, blood dyscrasia, hypotension, hypothermia, seizures, electrolyte disturbance (HYPERAMMONAEMIA).",
+      "drug": "Recognise acute vs chronic lithium toxicity, valproate cerebral oedema/hyperammonaemia (>400 mg/kg) & carbamazepine seizures (~5 g)",
+      "drug_id": "valproate",
+      "dose": "Urgent ED transfer for serum levels, ammonia, ECG, electrolytes & haemodialysis/supportive care evaluation",
+      "duration": "Limit dispensed supplies in suicidal bipolar patients",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "METHADONE, BENZODIAZEPINES, PREGABALIN & Z-DRUGS (p.917, Table 13.1): (1) METHADONE (HIGH TOXICITY): 20–50 mg may be FATAL in non-users; co-ingestion of benzodiazepines markedly increases lethality -> drowsiness, nausea, hypotension, respiratory depression, coma, pulmonary oedema, constricted pupils, rhabdomyolysis. (2) BENZODIAZEPINES (Low alone, >100 mg diazepam eq): Frequently involved in fatal MIXED overdoses and CAN be fatal alone; ALPRAZOLAM IS MOST TOXIC -> drowsiness, ataxia, nystagmus, dysarthria, respiratory depression, coma. (3) PREGABALIN (Low alone): Frequently involved in fatal mixed overdoses (especially with OPIATES) & can be fatal alone (8.4 g caused coma) -> may be asymptomatic, or sedation & coma. (4) ZOLPIDEM (>200 mg; 9 g survived) & ZOPICLONE (>100 mg): Low toxicity alone (rarely fatal alone) -> zolpidem causes agitation, respiratory depression, coma & absent brainstem reflexes; zopiclone causes ataxia, diplopia, drowsiness & coma.",
+      "drug": "Treat Methadone (20–50 mg non-user lethal!) & mixed Opioid + Benzo/Pregabalin overdoses as extreme respiratory-arrest hazards",
+      "drug_id": "methadone",
+      "dose": "Avoid alprazolam (most toxic benzodiazepine) & avoid co-prescribing benzodiazepines/pregabalin with methadone/opioids",
+      "duration": "Urgent emergency medical referral in all suspected overdoses",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "OTHER AGENTS: BUSPIRONE, WAKEFULNESS PROMOTERS & OREXIN ANTAGONISTS (p.917, Table 13.1): (1) BUSPIRONE (Low): Limited data, no deaths reported. (2) MODAFINIL (Low): No fatalities (>6 g survived) -> tachycardia, insomnia, agitation, anxiety, hypertension, dystonia. (3) PITOLISANT (Not known; 216 mg trial max): Probably QT prolongation, headache, insomnia, irritability, nausea, abdominal pain. (4) SOLRIAMFETOL (Not known; 1200 mg trial max): Probably hypertension, tachycardia, QT prolongation. (5) OREXIN ANTAGONISTS: SUVOREXANT (Low — no deaths, 100 mg enhanced sedation, vomiting), DARIDOREXANT (Not known — 200 mg trial max; likely somnolence, muscle weakness, cataplexy-like symptoms, headache), LEMBOREXANT (Not known — 75 mg trial max; likely somnolence). FOOTNOTE SCALE: High = <1 week's supply; Moderate = 1–4 weeks' supply; Low = unlikely even >1 month's supply.",
+      "drug": "Low/no reported fatalities with buspirone, modafinil & orexin antagonists; watch probable QT prolongation with pitolisant & solriamfetol",
+      "drug_id": "modafinil",
+      "dose": "Always verify co-ingestants — mixed overdoses frequently convert 'Low' agents into fatal respiratory depression",
+      "duration": "Consult specialist poisons centre for acute management",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Chronic lithium-treated patient develops dehydration/renal impairment vs acute single lithium overdose",
+      "action": "Recognise that chronic lithium toxicity is typically MORE dangerous than an acute single ingestion (high intracellular/CNS accumulation), though acute single overdoses can still cause seizures, heart block, renal failure and death — refer urgently to ED."
+    },
+    {
+      "condition": "Patient takes valproate overdose exceeding 400 mg/kg",
+      "action": "Anticipate severe life-threatening toxicity including coma, cerebral oedema, hyperammonaemia, respiratory depression, hypothermia and blood dyscrasias — urgent acute hospital transfer."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 13.1 (Part C): Mood Stabilisers & Other Psychotropics in Overdose (pp.916-917)",
+      "headers": [
+        "Drug / Group",
+        "Toxicity*",
+        "Smallest Lethal Dose",
+        "Key Signs & Symptoms"
+      ],
+      "rows": [
+        [
+          "Methadone",
+          "HIGH",
+          "20–50 mg fatal in non-users! (worse w/ benzos)",
+          "Respiratory depression, coma, hypotension, pulmonary oedema, pinpoint pupils, rhabdomyolysis"
+        ],
+        [
+          "Carbamazepine",
+          "Moderate",
+          "~20 g (seizures at ~5 g; 44 g survived)",
+          "Somnolence, coma, respiratory depression, ataxia, seizures, tachycardia, arrhythmia, electrolytes"
+        ],
+        [
+          "Lithium",
+          "Moderate",
+          "Chronic > acute danger (6 UK acute deaths 2005–2012)",
+          "GI upset, tremor, confusion, seizures, coma, CV collapse, bradycardia, heart block, renal failure"
+        ],
+        [
+          "Valproate",
+          "Moderate",
+          ">20 g (>400 mg/kg = severe toxicity!)",
+          "Coma, cerebral oedema, respiratory depression, blood dyscrasia, hypothermia, seizures, hyperammonaemia"
+        ],
+        [
+          "Lamotrigine",
+          "Low",
+          ">=4 g (deaths at 4 g & 7.5 g; >40 g survived)",
+          "Drowsiness, vomiting, ataxia, seizures, tachycardia, dyskinesia, QT prolongation"
+        ],
+        [
+          "Benzodiazepines (Alprazolam worst!)",
+          "Low",
+          ">100 mg diazepam eq (fatal alone or mixed)",
+          "Drowsiness, ataxia, nystagmus, dysarthria, respiratory depression, coma"
+        ],
+        [
+          "Pregabalin",
+          "Low",
+          "Fatal alone possible (8.4 g coma) & common in fatal opiate mixes",
+          "May be asymptomatic; sedation & coma"
+        ],
+        [
+          "Zolpidem / Zopiclone",
+          "Low",
+          "Zolp >200 mg (9 g survived); Zopi >100 mg",
+          "Zolp: resp. dep., coma, absent brainstem reflexes; Zopi: ataxia, diplopia, coma"
+        ],
+        [
+          "Buspirone / Modafinil / Suvorexant",
+          "Low",
+          "No fatalities reported (Modaf >6 g; Suvor 100 mg)",
+          "Modaf: tachycardia, HTN, agitation, dystonia; Suvor: sedation, vomiting"
+        ],
+        [
+          "Daridorexant / Lemborexant / Pitolisant / Solriamfetol",
+          "Not known",
+          "No overdoses reported",
+          "Darid: cataplexy-like/weakness; Pitol & Solriamf: probable QT prolongation (+ HTN/HR)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Urgent ED assessment, airway/respiratory monitoring, ECG (QT/heart block), drug levels (lithium, valproate, carbamazepine), ammonia & electrolytes",
+      "when": "Immediately in any suspected overdose or chronic lithium/valproate toxicity",
+      "action_threshold": "Never delay transfer for outpatient testing — acute medical stabilisation and poisons-centre guidance take immediate priority."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Tiny doses of methadone (<20 mg) can be rapidly fatal in opioid-naive children.",
+    "renal": "Lithium overdose causes acute renal failure and impaired clearance worsens chronic toxicity.",
+    "hepatic": "",
+    "cardiac": "Lithium causes bradycardia/heart block/CV collapse; carbamazepine, lamotrigine, pitolisant & solriamfetol risk arrhythmia/QT prolongation.",
+    "substance_use": "Co-ingestion of benzodiazepines or pregabalin with methadone/opiates dramatically escalates fatal respiratory depression."
+  },
+  "warnings": [
+    "METHADONE IS HIGH-LETHALITY: 20–50 mg can be fatal in opioid-naive individuals; benzodiazepine or pregabalin co-ingestion markedly raises fatal respiratory arrest risk.",
+    "ALPRAZOLAM IS THE MOST TOXIC BENZODIAZEPINE IN OVERDOSE; both benzodiazepines and pregabalin are frequent contributors to fatal mixed overdoses and can be fatal alone.",
+    "VALPROATE >400 mg/kg causes cerebral oedema, hyperammonaemia, hypothermia & coma; CARBAMAZEPINE triggers seizures from ~5 g; CHRONIC LITHIUM toxicity is even more lethal than acute single overdose."
+  ],
+  "notes": [
+    "*Toxicity key (p.917): High = <1 week's supply; Moderate = 1–4 weeks' supply; Low = death/serious toxicity unlikely even if >1 month's supply taken."
+  ],
+  "verify_flags": [
+    "Word-transposition typo (Book p.917 | PDF p.941, Table 13.1 Benzodiazepines): Signs and symptoms prints 'respiratory dysarthria, depression, coma' instead of 'dysarthria, respiratory depression, coma' (corrected in this protocol)."
+  ],
+  "status": "approved"
+}

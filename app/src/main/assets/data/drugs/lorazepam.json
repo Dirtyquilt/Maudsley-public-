@@ -1,0 +1,35 @@
+{
+  "id": "lorazepam",
+  "generic_name": "Lorazepam",
+  "drug_class": "Benzodiazepine",
+  "brands": [
+    "Ativan"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-acutely-disturbed-or-violent-behaviour-p1",
+    "ch01-acutely-disturbed-or-violent-behaviour-p2",
+    "ch01-acutely-disturbed-or-violent-behaviour-p3",
+    "ch01-catatonia-p1",
+    "ch01-neuroleptic-malignant-syndrome",
+    "ch02-treatment-of-acute-mania-or-hypomania",
+    "ch03-anxiety-spectrum-disorders-p1",
+    "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p1",
+    "ch04-alcohol-dependence-p2",
+    "ch04-drug-induced-excited-state",
+    "ch05-anxiety-disorders-in-children-and-adolescents",
+    "ch05-rapid-tranquillisation-rt-in-children-and-adolescents",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p1",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p3",
+    "ch07-drug-choice-in-breastfeeding-p3",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+    "ch13-driving-and-psychotropic-medicines",
+    "ch14-site-of-administration-of-intramuscular-injections",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,36 @@
+{
+  "id": "methadone",
+  "generic_name": "Methadone",
+  "drug_class": "Opioid Substitution Treatment",
+  "brands": [
+    "Physeptone"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-ecg-changes-qt-prolongation-p2",
+    "ch02-carbamazepine",
+    "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch04-interactions-between-illicit-drugs-and-prescribed-psychotropic-d",
+    "ch04-opioid-dependence-p1",
+    "ch04-opioid-dependence-p2",
+    "ch04-opioid-dependence-p3",
+    "ch04-opioid-dependence-p4",
+    "ch04-opioid-dependence-p5",
+    "ch04-stimulant-use-disorder-sud",
+    "ch04-substance-misuse-in-pregnancy",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3",
+    "ch10-bariatric-surgery-p2",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+    "ch11-drug-interactions-with-alcohol",
+    "ch11-interpreting-postmortem-blood-concentrations",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-driving-and-psychotropic-medicines",
+    "ch13-psychotropics-in-overdose-p2",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

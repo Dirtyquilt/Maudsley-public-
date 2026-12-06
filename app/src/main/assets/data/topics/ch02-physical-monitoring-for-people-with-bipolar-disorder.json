@@ -1,0 +1,180 @@
+{
+  "id": "ch02-physical-monitoring-for-people-with-bipolar-disorder",
+  "title": "Physical monitoring for people with bipolar disorder: universal & drug-specific schedule",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "bipolar-prophylaxis-monitoring",
+    "acute-mania-hypomania",
+    "bipolar-depression",
+    "rapid-cycling-bipolar"
+  ],
+  "drug_tags": [
+    "lithium",
+    "valproate",
+    "carbamazepine",
+    "lamotrigine",
+    "olanzapine",
+    "quetiapine",
+    "aripiprazole",
+    "asenapine",
+    "risperidone",
+    "haloperidol"
+  ],
+  "drug_roles": {
+    "lithium": "requires TFTs & eGFR at start & 6-monthly, U&Es + serum calcium at start & 3-6 monthly, ECG if CVD/risk factors, waist/BMI 6-monthly, and plasma levels",
+    "valproate": "requires LFTs, FBC & waist/BMI every 3 months for Year 1 then annually; plasma levels only if poor efficacy, poor adherence, or toxicity",
+    "carbamazepine": "requires LFTs, U&Es & FBC monthly for first 3 months then annually; ECG if CVD/risk factors; plasma level 2 weeks after start & dose change",
+    "lamotrigine": "annual physical health check only; no special routine laboratory monitoring needed (blood levels may guide high-dose consideration)",
+    "olanzapine": "requires extra blood glucose check at 1 month (in addition to start & 4-6 monthly); very occasionally raises prolactin",
+    "quetiapine": "antipsychotic monitoring schedule (glucose, lipids, waist/BMI, BP); raised prolactin unlikely",
+    "aripiprazole": "antipsychotic monitoring schedule; raised prolactin unlikely",
+    "asenapine": "antipsychotic monitoring schedule; raised prolactin very occasionally seen",
+    "risperidone": "antipsychotic monitoring schedule; raised prolactin very common",
+    "haloperidol": "requires baseline ECG (and re-check after each dose increase if relevant abnormalities detected)"
+  },
+  "synonyms": [
+    "bipolar physical health",
+    "ISBD monitoring",
+    "NICE CG185 monitoring",
+    "lithium monitoring table",
+    "valproate monitoring",
+    "carbamazepine monitoring",
+    "lamotrigine monitoring"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Physical monitoring for people with bipolar disorder",
+    "book_pages": "308-309",
+    "pdf_pages": "332-333",
+    "tables_figures": [
+      "Physical monitoring table (pp.308-309)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "UNIVERSAL BASELINE & ANNUAL CHECK-UP FOR ALL BIPOLAR PATIENTS: Perform at initial health check AND annually for all patients: TFTs, LFTs, eGFR, electrolytes/urea/creatinine (EUC), FBC, blood (plasma) glucose, lipid profile, BP & pulse, and waist circumference and/or BMI. Perform baseline ECG if cardiovascular disease or risk factors are present; baseline prolactin for children & adolescents only.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Baseline & annually",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ADDITIONAL MONITORING — ANTIPSYCHOTICS: Glucose at start, at 1 month if taking olanzapine, and every 4-6 months (more often if elevated). Lipids at start & 3 months (more often initially if elevated). BP & pulse during dose titration if postural hypotension risk. Prolactin at start & if symptoms develop (unlikely with quetiapine/aripiprazole; occasional with olanzapine/asenapine; very common with risperidone & FGAs). ECG at start if CVD/risk factors OR haloperidol prescribed (re-check after each dose increase if relevant abnormalities). Waist/BMI monthly for first 3 months, then annually.",
+      "drug": "Antipsychotics (Olanzapine, Quetiapine, Risperidone, Aripiprazole, Asenapine, Haloperidol)",
+      "drug_id": "olanzapine",
+      "dose": "",
+      "duration": "Throughout antipsychotic treatment",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ADDITIONAL MONITORING — LITHIUM: TFTs & eGFR at start & every 6 months (more often if deterioration/change or interacting drugs started). EUC + serum calcium at start & every 3-6 months. FBC only if clinically indicated. ECG at start if CVD/risk factors (re-check after each dose increase if abnormalities). Waist/BMI at start & every 6 months. Plasma lithium: table prints >=3-4 days after start & every dose change until stable (note Table 2.1 p.284 specifies 7 days), then every 3 months in Year 1, then every 6 months for most patients.",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "",
+      "duration": "Every 3-6 months",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "ADDITIONAL MONITORING — VALPROATE, CARBAMAZEPINE & LAMOTRIGINE: Valproate: LFTs, FBC, and waist/BMI every 3 months in Year 1 then annually; do NOT routinely measure plasma levels unless lack of efficacy, poor adherence, or toxicity. Carbamazepine: LFTs, EUC, and FBC monthly for first 3 months then annually; ECG if CVD/risk factors (re-check after dose increase if abnormal); waist/BMI at start & if rapid weight gain; plasma level 2 weeks after start & 2 weeks after dose change, then only if poor efficacy/adherence/toxicity. Lamotrigine: annual health check only — no special lab monitoring required (levels may guide high doses).",
+      "drug": "Valproate / Carbamazepine / Lamotrigine",
+      "drug_id": "valproate",
+      "dose": "",
+      "duration": "First year & annual follow-up",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on lamotrigine",
+      "action": "Perform standard annual physical health check only; no special routine blood monitoring tests are required, though blood levels may indicate whether high doses could be considered."
+    },
+    {
+      "condition": "Relevant baseline ECG abnormality on antipsychotics, lithium, or carbamazepine",
+      "action": "Re-check ECG after EVERY dose increase."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Physical monitoring for people with bipolar disorder — all patients & drug-specific schedules (pp.308-309)",
+      "headers": [
+        "Test / Measurement",
+        "All patients (Initial / Annual)",
+        "Antipsychotics",
+        "Lithium",
+        "Valproate",
+        "Carbamazepine"
+      ],
+      "rows": [
+        ["Thyroid function (TFTs)", "Yes / Yes", "—", "At start & every 6 months (more often if change)", "—", "—"],
+        ["Liver function tests (LFTs)", "Yes / Yes", "—", "—", "Every 3 months in Year 1, then annually", "Monthly for first 3 months, then annually"],
+        ["Renal function (eGFR)", "Yes / Yes", "—", "At start & every 6 months (more often if decline or interacting drugs)", "—", "—"],
+        ["Electrolytes, urea & creatinine (EUC)", "Yes / Yes", "—", "At start & every 3-6 months (INCLUDE serum calcium)", "—", "Monthly for first 3 months, then annually"],
+        ["Full blood count (FBC)", "Yes / Yes", "—", "Only if clinically indicated", "Every 3 months in Year 1, then annually", "Monthly for first 3 months, then annually"],
+        ["Blood (plasma) glucose", "Yes / Yes (routine check)", "Start, every 4-6 months (& at 1 month on olanzapine); more often if elevated", "—", "—", "—"],
+        ["Lipid profile", "Yes / Yes (routine check)", "Start & at 3 months; more often initially if elevated", "—", "—", "—"],
+        ["Blood pressure & pulse", "Yes / Yes (routine check)", "During dose titration if postural hypotension risk", "—", "—", "—"],
+        ["Prolactin", "Children & adolescents only / —", "Start & if symptoms develop (unlikely: quetiapine, aripiprazole; occasional: olanzapine, asenapine; very common: risperidone, FGAs)", "—", "—", "—"],
+        ["ECG", "If CVD or risk factors / —", "Start if CVD/risk factors OR haloperidol; re-check after each dose increase if abnormal", "Start if CVD/risk factors; re-check after each dose increase if abnormal", "—", "Start if CVD/risk factors; re-check after each dose increase if abnormal"],
+        ["Waist circumference and/or BMI", "Yes / Yes (routine check)", "Monthly for first 3 months, then annually", "Start & every 6 months", "Every 3 months in Year 1, then annually", "Start & when needed if rapid weight gain"],
+        ["Plasma drug levels", "—", "—", "At least 3-4 days after start & dose change until stable (see Table 2.1: 7 days), then every 3 months in Year 1, then every 6 months", "Titrate by effect/tolerability; only measure if poor efficacy, non-adherence, or toxicity", "2 weeks after start & 2 weeks after dose change; thereafter only if poor efficacy, non-adherence, or toxicity"]
+      ]
+    },
+    {
+      "title": "Drug-specific bipolar physical monitoring quick view (by medication, pp.308-309)",
+      "headers": [
+        "Drug",
+        "Key additional tests & timing"
+      ],
+      "rows": [
+        ["Lithium", "TFTs & eGFR: start & 6-monthly. EUC + serum calcium: start & 3-6 monthly. Waist/BMI: start & 6-monthly. ECG: if CVD/risk factors. Plasma level: >=3-4 days (Table 2.1: 7 days) post-start/change, then 3-monthly Year 1, then 6-monthly."],
+        ["Valproate", "LFTs, FBC & waist/BMI: every 3 months in Year 1, then annually. Plasma levels only if lack of efficacy, poor adherence, or toxicity."],
+        ["Carbamazepine", "LFTs, EUC & FBC: monthly for first 3 months, then annually. ECG: if CVD/risk factors. Waist/BMI: start & if rapid weight gain. Plasma level: 2 weeks after start & 2 weeks after dose change."],
+        ["Lamotrigine", "Annual physical health check only; no special routine blood monitoring needed (levels may indicate if high doses can be considered)."],
+        ["Olanzapine", "Glucose at start, 1 month & 4-6 monthly; lipids at start & 3 months; waist/BMI monthly x3 then annually; prolactin very occasionally raised."],
+        ["Quetiapine", "Glucose start & 4-6 monthly; lipids start & 3 months; BP during titration (postural hypotension); waist/BMI monthly x3 then annually; raised prolactin unlikely."],
+        ["Aripiprazole", "Glucose start & 4-6 monthly; lipids start & 3 months; waist/BMI monthly x3 then annually; raised prolactin unlikely."],
+        ["Asenapine", "Glucose start & 4-6 monthly; lipids start & 3 months; waist/BMI monthly x3 then annually; prolactin very occasionally raised."],
+        ["Risperidone", "Glucose start & 4-6 monthly; lipids start & 3 months; waist/BMI monthly x3 then annually; raised prolactin very common."],
+        ["Haloperidol", "Baseline ECG required (re-check after each dose increase if relevant abnormalities); raised prolactin very common; standard antipsychotic metabolic checks."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Universal baseline & annual bipolar panel (TFTs, LFTs, eGFR, EUC, FBC, glucose, lipids, BP/pulse, waist/BMI)",
+      "when": "Initial health check and annually for all people with bipolar disorder",
+      "action_threshold": "Add drug-specific intensified schedules for antipsychotics, lithium, valproate, and carbamazepine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Baseline prolactin is included in the universal initial health check for children and adolescents only.",
+    "renal": "Monitor eGFR at start and every 6 months on lithium — increase frequency if any deterioration or interacting drug started.",
+    "hepatic": "Intensified LFT schedules for valproate (every 3 months in Year 1) and carbamazepine (monthly for first 3 months).",
+    "cardiac": "Baseline ECG if CVD or risk factors (and for all patients prescribed haloperidol); repeat after each dose increase if relevant abnormalities found.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Include SERUM CALCIUM with lithium EUC checks every 3-6 months.",
+    "Check plasma glucose at 1 MONTH when starting olanzapine (in addition to baseline and 4-6 monthly checks).",
+    "If relevant baseline ECG abnormalities are detected on antipsychotics, lithium, or carbamazepine, re-check ECG after EVERY dose increase."
+  ],
+  "notes": [
+    "Based on ISBD 2009 consensus monitoring guidelines and NICE CG185 (updated December 2023)."
+  ],
+  "verify_flags": [
+    "Internal monitoring discrepancies across Chapter 2: (1) p.309 (PDF p.333) recommends checking plasma lithium 'At least 3-4 days after initiation and 3-4 days after every dose change', whereas Table 2.1 (p.284) and standard steady-state kinetics specify 7 days; (2) p.308 (PDF p.332) ISBD-derived schedule lists valproate LFTs/FBC every 3 months in Year 1 and carbamazepine LFTs/EUC/FBC monthly for 3 months, which is more intensive than the NICE 6-month repeat/annual summaries in Tables 2.3 and 2.4 (pp.291-292, 297-298)."
+  ],
+  "status": "approved"
+}

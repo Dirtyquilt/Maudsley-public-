@@ -1,0 +1,38 @@
+{
+  "id": "pimavanserin",
+  "generic_name": "Pimavanserin",
+  "drug_class": "Antipsychotic (SGA)",
+  "brands": [
+    "Nuplazid"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-alternatives-to-clozapine-p1",
+    "ch01-antipsychotic-response-to-increase-the-dose-to-switch-to-add-or-p1",
+    "ch01-antipsychotics-minimum-effective-doses",
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-equivalent-doses",
+    "ch01-general-introduction",
+    "ch01-hyperprolactinaemia",
+    "ch01-monitoring",
+    "ch01-negative-symptoms",
+    "ch01-neuroleptic-malignant-syndrome",
+    "ch01-optimising-clozapine-treatment",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch01-sexual-dysfunction-and-antipsychotics-p1",
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch01-switching-antipsychotics",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p2",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p3",
+    "ch07-drug-choice-in-breastfeeding-p2",
+    "ch08-hepatic-impairment-p1",
+    "ch08-renal-impairment-p1",
+    "ch10-parkinsons-disease",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p1"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,195 @@
+{
+  "id": "ch03-antidepressants-and-diabetes-mellitus",
+  "title": "Antidepressants and Diabetes Mellitus: Glycaemic & Weight Effects and Drug Selection (Table 3.16)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "bupropion",
+    "clomipramine",
+    "desvenlafaxine",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "metformin",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "reboxetine",
+    "sertraline",
+    "trazodone",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Likely safe second-line option in diabetes (fewer data): a few studies show efficacy with improvement or no worsening of glycaemic parameters and minimal weight effect",
+    "bupropion": "Likely safe second-line option in diabetes (fewer data): improved weight and HbA1c in one open study",
+    "clomipramine": "Table 3.16 (TCAs): Reported to precipitate diabetes; avoid TCAs if possible in diabetic patients",
+    "desvenlafaxine": "Table 3.16 (SNRIs): One case report of hyperglycaemia",
+    "duloxetine": "Table 3.16 (SNRIs): Diabetic neuropathy studies show little influence on glycaemic control; minimal weight impact (no direct RCT data in comorbid depression + diabetes)",
+    "escitalopram": "First-line SSRI in diabetes: seems to improve glycaemic control",
+    "fluoxetine": "First-line SSRI in diabetes: improves HbA1c, reduces insulin requirements, promotes weight loss, and enhances insulin sensitivity independently of weight loss",
+    "metformin": "Recommendations (p.424): May be a preferred diabetes treatment because of putative beneficial effects on mood in type 2 diabetes",
+    "mirtazapine": "Table 3.16: Does not impair glucose tolerance in non-diabetics; short-term HbA1c improved, but HbA1c WORSENED during 1-year follow-up and BMI increased both short- and long-term in diabetic patients",
+    "moclobemide": "Table 3.16 (MAOIs): No known adverse glycaemic effects (unlike irreversible MAOIs)",
+    "nortriptyline": "Table 3.16 (TCAs): Improved depression but WORSENED glycaemic control in diabetic patients in one study (overall depression improvement had a beneficial effect on HbA1c)",
+    "reboxetine": "Table 3.16: No data in patients with diabetes",
+    "sertraline": "First-line SSRI in diabetes: may reduce HbA1c and supports depression relapse prevention in diabetes",
+    "trazodone": "Table 3.16: No data in diabetic patients; one study revealed a 20% increased risk of type 2 diabetes in people prescribed trazodone",
+    "venlafaxine": "Table 3.16 (SNRIs): Limited data, but may slightly increase risk of incident diabetes",
+    "vortioxetine": "Likely safe second-line option in diabetes (fewer data): no clinically relevant changes in weight or blood glucose in trial subgroup analysis; limited evidence of HbA1c improvement"
+  },
+  "synonyms": [
+    "antidepressants diabetes",
+    "Table 3.16",
+    "depression diabetes HbA1c",
+    "fluoxetine insulin sensitivity",
+    "metformin mood diabetes",
+    "MAOI hypoglycaemia"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressants and diabetes mellitus",
+    "book_pages": "423-425",
+    "pdf_pages": "447-449",
+    "tables_figures": [
+      "Table 3.16 Effect of antidepressants on glucose homeostasis and weight (pp.423-424)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "SSRIs First-Line in Comorbid Depression & Diabetes (Sertraline, Escitalopram, or Fluoxetine)",
+      "drug_id": "sertraline",
+      "dose": "Standard antidepressant doses (fluoxetine improves HbA1c and insulin sensitivity independently of weight loss; sertraline and escitalopram also improve glycaemic parameters)",
+      "evidence": "Maudsley 15e (pp.423–424, Table 3.16 & Recommendations): Depression affects 22% of type 1 and 19% of type 2 diabetes patients; Cochrane (2012) confirmed antidepressants are effective and moderately improve glycaemic control."
+    },
+    {
+      "drug": "Likely Safe Alternatives: SNRIs, Bupropion, Vortioxetine, or Agomelatine (Fewer Supporting Data)",
+      "drug_id": "bupropion",
+      "dose": "Standard doses; monitor blood glucose and HbA1c at initiation, dose change, and after discontinuation",
+      "evidence": "Maudsley 15e (p.424, Recommendations): Avoid TCAs and irreversible MAOIs if possible due to weight gain, hyperglycaemia (TCAs), or severe hypoglycaemia (irreversible MAOIs)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SCREEN FOR DIABETES & TREAT COMORBID DEPRESSION ACTIVELY (pp.423–424): Depression prevalence is high in both type 1 (22%) and type 2 (19%) diabetes. Comorbid depression in type 2 diabetes worsens glycaemic control, hospital admissions, diabetic complications, and adherence — and poor metabolic control worsens depression (bidirectional). ALL patients diagnosed with depression should be screened for diabetes. Cochrane (2012) concluded antidepressants are effective in diabetes and moderately improve glycaemic control (note some observational data suggest antidepressants as a group may raise incident diabetes risk, though this may disappear after adjusting for comorbidity).",
+      "drug": "Screen every depressed patient for diabetes and initiate an SSRI (sertraline, escitalopram, or fluoxetine) first-line in diabetic patients",
+      "drug_id": "fluoxetine",
+      "dose": "Standard SSRI dosing; anticipate possible reduced insulin requirements (especially with fluoxetine)",
+      "duration": "Monitor capillary/venous glucose and HbA1c closely at initiation, dose changes, and discontinuation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CHOOSE METABOLICALLY FAVOURABLE SECOND-LINE AGENTS & AVOID TCAs / IRREVERSIBLE MAOIs (pp.423–424, Table 3.16): (1) PREFERRED FIRST-LINE -> SSRIs (SERTRALINE, ESCITALOPRAM, FLUOXETINE): favourable diabetic parameters, reduced insulin requirements (fluoxetine enhances insulin sensitivity independent of weight loss; note mixed observational signals on long-term/gestational diabetes risk). (2) LIKELY SAFE ALTERNATIVES (fewer data) -> SNRIs (minimal weight/glycaemic impact; duloxetine neutral in diabetic neuropathy; venlafaxine may slightly raise incident diabetes; 1 desvenlafaxine hyperglycaemia report), BUPROPION (improved weight & HbA1c in 1 open study), VORTIOXETINE (weight/glucose neutral; limited HbA1c improvement), AGOMELATINE (minimal weight effect; neutral/improved glycaemia). (3) CAUTION -> MIRTAZAPINE (raises BMI short & long term; HbA1c worsened at 1-year follow-up in diabetics despite short-term improvement) & TRAZODONE (20% ↑T2DM risk in 1 study; no diabetic depression data). (4) AVOID IF POSSIBLE -> TCAs (weight gain, hyperglycaemia, long-term diabetes risk; nortriptyline worsened glycaemic control in 1 diabetic RCT; clomipramine reported to precipitate diabetes) and IRREVERSIBLE MAOIs (weight gain and EXTREME HYPOGLYCAEMIC EPISODES; moclobemide has no known effects).",
+      "drug": "Avoid TCAs and irreversible MAOIs in diabetes; consider bupropion, vortioxetine, agomelatine, or SNRIs if SSRIs fail",
+      "drug_id": "escitalopram",
+      "dose": "Avoid TCAs/irreversible MAOIs; be cautious with long-term mirtazapine (1-year HbA1c worsening & BMI rise)",
+      "duration": "Ongoing metabolic & HbA1c surveillance",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "OPTIMISE DIABETES THERAPY — CONSIDER METFORMIN (p.424): Monitor blood glucose and HbA1c carefully whenever an antidepressant is started, adjusted in dose, or stopped (as insulin sensitivity and hypoglycaemia risk can shift in either direction). In type 2 diabetes, METFORMIN may be a preferred antidiabetic agent because of its putative beneficial effects on mood.",
+      "drug": "Coordinate diabetes care; consider metformin as a preferred antidiabetic therapy in type 2 diabetes with depression",
+      "drug_id": "metformin",
+      "dose": "Standard diabetes regimen managed with primary care/endocrinology",
+      "duration": "Long-term collaborative physical–mental health management",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Diabetic patient taking insulin or sulfonylureas starts fluoxetine or an irreversible MAOI",
+      "action": "Monitor blood glucose closely for hypoglycaemia — fluoxetine enhances insulin sensitivity and can reduce insulin requirements, while irreversible MAOIs can trigger extreme hypoglycaemic episodes."
+    },
+    {
+      "condition": "Diabetic patient on mirtazapine shows rising BMI or worsening HbA1c over 6–12 months",
+      "action": "Consider switching to a weight- and glucose-neutral agent (sertraline, escitalopram, fluoxetine, bupropion, vortioxetine, or agomelatine)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.16 Effect of Antidepressants on Glucose Homeostasis and Weight (pp.423–424)",
+      "headers": [
+        "Antidepressant Class / Drug",
+        "Effect on Glucose Homeostasis & Weight"
+      ],
+      "rows": [
+        [
+          "SSRIs (fluoxetine, sertraline, escitalopram)",
+          "Favourable effect on diabetic parameters in T2DM; insulin requirements may decrease. Fluoxetine improves HbA1c, lowers insulin requirements, promotes weight loss, and enhances insulin sensitivity independent of weight loss. Sertraline may lower HbA1c; escitalopram also improves glycaemic control. Some evidence long-term SSRIs may increase general/gestational diabetes risk, but other evidence shows no effect."
+        ],
+        [
+          "TCAs (nortriptyline, clomipramine)",
+          "Increased appetite, weight gain, and hyperglycaemia. Nortriptyline improved depression but worsened glycaemic control in one diabetic study (depression improvement benefited HbA1c). Clomipramine reported to precipitate diabetes. Long-term TCA use appears to increase diabetes risk."
+        ],
+        [
+          "MAOIs (irreversible; moclobemide)",
+          "Irreversible MAOIs tend to cause EXTREME HYPOGLYCAEMIC EPISODES and weight gain. No known effects with moclobemide."
+        ],
+        [
+          "SNRIs (duloxetine, venlafaxine, desvenlafaxine)",
+          "Do not appear to disrupt glycaemic control; minimal impact on weight. Duloxetine diabetic neuropathy trials show little glycaemic effect (no depression+diabetes trials). Limited venlafaxine data (may slightly increase incident diabetes). One hyperglycaemia report with desvenlafaxine."
+        ],
+        [
+          "Mirtazapine",
+          "Does not impair glucose tolerance in non-diabetic depressed patients. Short-term HbA1c improved, but HbA1c WORSENED during 1-year follow-up; increased BMI in diabetic patients both short- and long-term."
+        ],
+        [
+          "Agomelatine",
+          "Few studies suggest efficacy with some improvement or no worsening of glycaemic parameters; minimal effect on body weight."
+        ],
+        [
+          "Bupropion",
+          "Improved weight and HbA1c in one open study."
+        ],
+        [
+          "Vortioxetine",
+          "No clinically relevant changes in weight or blood [glucose] in one trial subgroup analysis; limited evidence of HbA1c improvement."
+        ],
+        [
+          "Reboxetine, trazodone",
+          "No data in diabetic patients; one study found a 20% increased risk of type 2 diabetes with trazodone."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Diabetes screening (all depressed patients); blood glucose and HbA1c (diabetic patients)",
+      "when": "At depression diagnosis, at antidepressant initiation, at every dose change, and after discontinuation",
+      "action_threshold": "Hypoglycaemia (adjust insulin/oral agents; avoid irreversible MAOIs) or worsening HbA1c/BMI (switch away from TCAs or long-term mirtazapine to SSRI/bupropion/vortioxetine/agomelatine)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Table 3.16 notes some observational evidence that long-term SSRIs may increase the risk of gestational diabetes, though other evidence shows no effect either way.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID TCAs & IRREVERSIBLE MAOIs IN DIABETES: TCAs promote weight gain and hyperglycaemia; irreversible MAOIs cause weight gain and extreme hypoglycaemic episodes.",
+    "MONITOR GLUCOSE & HbA1c AT EVERY TRANSITION: Check blood glucose and HbA1c carefully at antidepressant initiation, dose change, and discontinuation (fluoxetine may reduce insulin requirements).",
+    "LONG-TERM MIRTAZAPINE METABOLIC DRIFT: Despite short-term HbA1c improvement, mirtazapine worsened HbA1c at 1 year and increased BMI in diabetic patients."
+  ],
+  "notes": [
+    "Metformin may be a preferred diabetes treatment in type 2 diabetes due to putative beneficial effects on mood.",
+    "All patients diagnosed with depression should be screened for diabetes mellitus."
+  ],
+  "verify_flags": [
+    "OMITTED WORD IN TABLE 3.16 (Book p.424 | PDF p.448): Under Vortioxetine, prints 'No clinically relevant changes in weight or blood in one subgroup analysis' — omits 'glucose' (should read 'blood glucose')."
+  ],
+  "status": "approved"
+}

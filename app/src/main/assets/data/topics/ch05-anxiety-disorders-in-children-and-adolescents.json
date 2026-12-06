@@ -1,0 +1,184 @@
+{
+  "id": "ch05-anxiety-disorders-in-children-and-adolescents",
+  "title": "Anxiety disorders in children and adolescents: assessment, CBT + SSRIs 1st-line (CAMS), SNRIs 3rd-line, doses (Table 5.7), maintenance (>=1y), tapering & pre-schoolers",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-anxiety-ocd-ptsd"
+  ],
+  "drug_tags": [
+    "atomoxetine",
+    "buspirone",
+    "citalopram",
+    "clonazepam",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "guanfacine",
+    "lorazepam",
+    "paroxetine",
+    "sertraline",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "atomoxetine": "Tested in 1 short-term youth anxiety RCT (grouped under SNRI bullet in source despite being a selective NRI — see verify flag)",
+    "buspirone": "INEFFECTIVE in youth anxiety RCT (n=334 vs 225); listed in Table 5.7 (5mg tds, range 15-60mg/day) with '*' non-RCT-supported footnote; case reports only in pre-schoolers; augmentation lacks empirical support",
+    "citalopram": "Table 5.7 SSRI: start 5-10mg, range 10-40mg/day (marked '*' — not supported by RCT evidence in youth anxiety)",
+    "clonazepam": "Table 5.7 PRN benzodiazepine: 0.25-0.5mg (marked '*' — not RCT-supported; paradoxical disinhibition risk; longer-acting BZDs occasionally used short-term during initial SSRI titration or RT)",
+    "duloxetine": "3rd-line SNRI (after 2 failed SSRIs; 1 RCT n=135 vs 137); Table 5.7: start 30mg, range 30-120mg/day; titrate after 2 weeks",
+    "escitalopram": "Highlighted in text alongside fluoxetine as the best-tolerated SSRI in youth (FDA approved for paediatric depression; note omitted from Table 5.7 — see verify flag)",
+    "fluoxetine": "1st-line SSRI (best tolerated alongside escitalopram; FDA paediatric OCD & depression); Table 5.7: start 5-10mg, range 10-60mg/day; case reports only in pre-schoolers",
+    "fluvoxamine": "1st-line SSRI (RCT-backed in 2019 MA; FDA paediatric OCD); Table 5.7: start 12.5-25mg, range 50-200mg/day (BD if >50mg)",
+    "guanfacine": "Alpha-2 agonist (1 pilot RCT n=62 vs 21: response OR 5.6 [1.4-26.8] but NO significant anxiety symptom reduction); Table 5.7: start 1mg, range 1-6mg/day",
+    "lorazepam": "Table 5.7 PRN benzodiazepine: 0.5-1mg (marked '*' — not RCT-supported; risk of paradoxical disinhibition)",
+    "paroxetine": "RCT-backed in 2019 youth anxiety MA (Table 5.7: start 5-10mg, range 10-40mg/day), though poorly tolerated/avoided in NICE youth depression guidance",
+    "sertraline": "1st-line SSRI (CAMS RCT: sertraline 55% ≈ CBT 60% > placebo 24%, sertraline + CBT 81%; FDA paediatric OCD); Table 5.7: start 12.5-25mg, range 25-200mg/day",
+    "venlafaxine": "3rd-line SNRI (after 2 failed SSRIs; 2 RCTs n=294 vs 311); Table 5.7 Venlafaxine XR: start 37.5mg, range 37.5-225mg/day; titrate after 2 weeks (less effective & less well tolerated than SSRIs)"
+  },
+  "synonyms": [
+    "Table 5.7",
+    "paediatric anxiety",
+    "CAMS study",
+    "NICE CG159",
+    "AACAP anxiety",
+    "SCARED",
+    "MASC",
+    "ADIS",
+    "RCADS",
+    "Kiddie-SADS"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Anxiety disorders in children and adolescents",
+    "book_pages": "582-586",
+    "pdf_pages": "606-610",
+    "tables_figures": [
+      "Table 5.7 Typical dosage of medications for treatment of anxiety disorders in children and adolescents (p.585)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "SSRI (e.g. Sertraline or Fluoxetine) + exposure-based CBT",
+      "drug_id": "sertraline",
+      "dose": "Sertraline 12.5-25mg -> 25-200mg/day; Fluoxetine 5-10mg -> 10-60mg/day (Table 5.7)",
+      "evidence": "CAMS RCT: sertraline + CBT 81% response vs CBT 60%, sertraline 55%, placebo 24%. 2019 MA of 7 SSRI RCTs: overall OR 4.6 (3.1-7.5), anxiety OR 5.2 (2.8-8.8); fluoxetine & escitalopram best tolerated"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS, EXCLUDE MIMICS, BASELINE SCALES & CONSENT (pp.582-583): Anxiety disorders are the most common youth psychiatric conditions (8-30%; higher in neurodevelopmental disorders; 3x adult anxiety/depression risk) and may present as irritability/angry outbursts. Exclude psychiatric mimics (depression, bipolar, ODD, psychosis, ADHD, ASD, LD), medical causes (hyperthyroidism, hypoglycaemia, phaeochromocytoma, migraine, seizures, delirium, brain tumours, arrhythmias, asthma, lead intoxication) and substances (asthma drugs, sympathomimetics, steroids, SSRIs, antipsychotic akathisia, diet pills, cold remedies, caffeine/energy drinks). Assess baseline with ADIS/Kiddie-SADS, RCADS/SCARED/MASC and CGAS; check SSRI contraindications/interactions; document written informed consent. Note: NICE CG159 advises CBT and cautions against routine pharmacotherapy for youth social anxiety; AACAP endorses medication for moderate-to-severe anxiety, impaired therapy engagement, or partial response to CBT.",
+      "drug": "Diagnostic workup, baseline scales & written consent",
+      "drug_id": "",
+      "dose": "ADIS / Kiddie-SADS, RCADS / SCARED / MASC, CGAS",
+      "duration": "Prior to prescribing",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "1ST-LINE — SSRI + EXPOSURE-BASED CBT (pp.583-585, Table 5.7): SSRIs are first-line medications of choice (at least as effective as CBT; combination most effective — CAMS: sertraline + CBT 81% vs CBT 60%, sertraline 55%, placebo 24%). Start at lowest available dose (SERTRALINE 12.5-25mg, FLUOXETINE 5-10mg, FLUVOXAMINE 12.5-25mg); escitalopram and fluoxetine are best tolerated. After 1 week on SSRI (if adherent and <=minimal AEs), titrate weekly to minimal therapeutic dose (target doses often match adults due to faster paediatric metabolism). Therapeutic effect should appear by 6-8 weeks (inform families).",
+      "drug": "Sertraline / Fluoxetine / Fluvoxamine / Escitalopram",
+      "drug_id": "sertraline",
+      "dose": "Start lowest dose; titrate weekly after Week 1 to minimal therapeutic dose (Table 5.7)",
+      "duration": "6-8 weeks for therapeutic response",
+      "if_no_response": "Check diagnosis, trial adequacy & adherence -> add CBT or switch to a 2nd SSRI (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "2ND-LINE (SECOND SSRI) -> 3RD-LINE (SNRI) (pp.584-585, Table 5.7): If partial/non-response after adequate 1st SSRI trial, add CBT or switch to a second SSRI. Only after TWO trials with different SSRIs prove ineffective, consider an SNRI 3rd-line — VENLAFAXINE XR (start 37.5mg, range 37.5-225mg/day) or DULOXETINE (start 30mg, range 30-120mg/day); titrate after 2 weeks (SNRIs overall OR 2.4 vs placebo, less effective and less well tolerated than SSRIs). Avoid routine BUSPIRONE (negative RCT), TCAs (no RCT support), and BENZODIAZEPINES (no RCT support; paradoxical disinhibition risk — longer-acting BZDs occasionally considered short-term during initial SSRI titration or RT). GUANFACINE (1-6mg/day) increased response OR in 1 pilot RCT without reducing anxiety scores. Augmentation with buspirone, BZDs, SGAs or stimulants lacks empirical support.",
+      "drug": "Switch SSRI (2nd-line) -> Venlafaxine XR or Duloxetine (3rd-line)",
+      "drug_id": "venlafaxine",
+      "dose": "Venlafaxine XR 37.5-225mg/day or Duloxetine 30-120mg/day (titrate after 2 weeks)",
+      "duration": "6-8 weeks",
+      "if_no_response": "Re-evaluate diagnosis/comorbidities; combine with structured CBT."
+    },
+    {
+      "n": 4,
+      "action": "MAINTENANCE (>=1 YEAR), DISCONTINUATION & PRE-SCHOOLERS (pp.585-586): Continue maintenance medication for at least 1 year of stable improvement with regular response and side-effect monitoring. Trial discontinuation during a period of low stress/demands (or if ineffective / intolerable AEs) by tapering SSRIs slowly (source cites e.g. 25% of previous dose weekly — monitor closely for relapse and consider Chapter 3 hyperbolic tapering if withdrawal occurs). Pre-school children: routinely treat with psychotherapy; ZERO RCTs exist (case reports only for fluoxetine and buspirone) and all prescribing is off-label.",
+      "drug": "Maintenance >=1 year then gradual taper",
+      "drug_id": "fluoxetine",
+      "dose": "Maintain effective dose >=1 year; taper slowly in low-stress period",
+      "duration": ">=1 year of stable improvement",
+      "if_no_response": "Restart medication if clinically significant relapse/deterioration occurs during withdrawal."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Social anxiety disorder in children and adolescents (UK NICE CG159)",
+      "action": "Offer CBT first-line; NICE cautions against routine pharmacological treatment for youth social anxiety."
+    },
+    {
+      "condition": "Failure of two different SSRI trials",
+      "action": "Consider 3rd-line SNRI (venlafaxine XR or duloxetine, titrating after 2 weeks) alongside exposure-based CBT."
+    },
+    {
+      "condition": "Pre-school child with severe impairing anxiety",
+      "action": "Focus routinely on psychotherapy and reassess diagnosis/formulation; there are NO RCTs of medication (case reports only for fluoxetine/buspirone; all prescriptions are off-label)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.7: Typical Dosage of Medications for Anxiety Disorders in Children and Adolescents (p.585)",
+      "headers": [
+        "Class / Medication",
+        "Starting dose (mg)",
+        "Dose range (mg/day)",
+        "Evidence Note"
+      ],
+      "rows": [
+        ["SSRI — Sertraline", "12.5-25", "25-200", "RCT-supported (CAMS 1st-line)"],
+        ["SSRI — Fluoxetine", "5-10", "10-60", "RCT-supported; best tolerated alongside escitalopram"],
+        ["SSRI — Fluvoxamine", "12.5-25", "50-200 (BD if >50)", "RCT-supported"],
+        ["SSRI — Paroxetine", "5-10", "10-40", "RCT-supported in anxiety MA (note NICE warns against in depression)"],
+        ["SSRI — Citalopram*", "5-10", "10-40", "*Not supported by RCT evidence"],
+        ["SNRI — Venlafaxine XR", "37.5", "37.5-225", "3rd-line after 2 SSRIs (2 RCTs)"],
+        ["SNRI — Duloxetine", "30", "30-120", "3rd-line after 2 SSRIs (1 RCT)"],
+        ["Alpha2 agonist — Guanfacine", "1", "1-6", "1 pilot RCT (response OR 5.6, no anxiety symptom reduction)"],
+        ["5-HT1A partial agonist — Buspirone*", "5 tds", "15-60", "*Not RCT-supported (failed RCT n=334 vs 225)"],
+        ["Benzodiazepine (PRN) — Clonazepam*", "0.25-0.5", "-", "*Not RCT-supported; paradoxical disinhibition risk"],
+        ["Benzodiazepine (PRN) — Lorazepam*", "0.5-1", "-", "*Not RCT-supported; paradoxical disinhibition risk"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Psychological & physical SSRI side effects (worsening anxiety, agitation, disinhibition, GI symptoms, headache, increased motor activity, insomnia) + suicidality",
+      "when": "Frequently and systematically during initiation, weekly SSRI titration (2-weekly SNRI), and throughout treatment",
+      "action_threshold": "Physical AEs are often mild and transient; slow titration or switch if severe agitation, disinhibition or suicidal ideation develops."
+    },
+    {
+      "test": "Standardised response scales (RCADS, SCARED, MASC, CGAS, CGI-I)",
+      "when": "Baseline, weeks 6-8, and regularly during maintenance and withdrawal",
+      "action_threshold": "Expect therapeutic effect by 6-8 weeks; restart medication if clear relapse occurs during taper."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Faster paediatric metabolism means target SSRI doses often approximate adult doses. Pre-school children: psychotherapy routinely first-line; NO RCTs; all prescribing off-label. Always verify doses against latest formal guidance (e.g. BNF for Children).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Benzodiazepines lack controlled trial support in youth anxiety and can cause paradoxical disinhibition in children.",
+    "FDA 2004 black-box suicidality warning applies to SSRIs (derived from adolescent depression trials rather than anxiety trials) — monitor closely for agitation, worsening depression and suicidal ideation.",
+    "NICE CG159 cautions against routine pharmacological treatment for social anxiety disorder in children and adolescents."
+  ],
+  "notes": [
+    "Always check paediatric dosing against current formal guidance (e.g. British National Formulary for Children).",
+    "References 1-18 appear on Book p.586 (PDF p.610)."
+  ],
+  "verify_flags": [
+    "Pharmacological misclassification (Book p.584 | PDF p.608): Lists atomoxetine (a selective noradrenaline reuptake inhibitor / NRI) inside the 'SNRIs' bullet alongside venlafaxine and duloxetine.",
+    "Text-vs-table omission (Book p.583 vs p.585 | PDF p.607 vs p.609): Text highlights escitalopram alongside fluoxetine as the best-tolerated SSRI in youth, yet escitalopram is omitted from Table 5.7 (while non-RCT-supported citalopram* and paroxetine are included).",
+    "Table footnote inaccuracy (Book p.584 vs p.585 | PDF p.608 vs p.609): Table 5.7 marks buspirone with '*' ('not supported by RCT evidence') and lists dosing, whereas p.584 states a large RCT (n=334 vs 225) actively found buspirone ineffective.",
+    "Tapering speed inconsistency (Book p.585 vs p.570 & Ch 3 | PDF p.609): Discontinuation bullet suggests tapering SSRIs by 25% of previous dose weekly, which is much faster than the hyperbolic tapering recommended earlier in Chapter 5 (p.570) and Chapter 3 (pp.378-383)."
+  ],
+  "status": "approved"
+}

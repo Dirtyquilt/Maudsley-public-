@@ -1,0 +1,14 @@
+{
+  "id": "tadalafil",
+  "generic_name": "Tadalafil",
+  "drug_class": "PDE5 Inhibitor (Sexual Dysfunction)",
+  "brands": [
+    "Cialis"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch03-antidepressants-and-sexual-dysfunction"
+  ],
+  "is_example": false
+}

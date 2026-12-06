@@ -1,0 +1,241 @@
+{
+  "id": "ch03-ssris-and-bleeding-p1",
+  "title": "SSRIs and Bleeding (Part 1 of 2): Mechanism, SERT Affinity, GI, Intracranial & Obstetric Bleeding (Tables 3.19–3.21)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "citalopram",
+    "clomipramine",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "lofepramine",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "paroxetine",
+    "reboxetine",
+    "sertraline",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 3.19: Weak or no serotonin reuptake inhibition (lower theoretical platelet-mediated bleeding risk)",
+    "amitriptyline": "Table 3.19: Intermediate serotonin reuptake inhibition",
+    "citalopram": "Table 3.19: Intermediate serotonin reuptake inhibition",
+    "clomipramine": "Table 3.19: Strong serotonin reuptake inhibition (highest platelet serotonin depletion affinity)",
+    "dosulepin": "Table 3.19: Weak or no serotonin reuptake inhibition",
+    "doxepin": "Table 3.19: Weak or no serotonin reuptake inhibition",
+    "duloxetine": "Table 3.19: Strong serotonin reuptake inhibition",
+    "escitalopram": "Table 3.19: Intermediate serotonin reuptake inhibition",
+    "fluoxetine": "Table 3.19: Strong serotonin reuptake inhibition",
+    "fluvoxamine": "Table 3.19: Intermediate serotonin reuptake inhibition",
+    "imipramine": "Table 3.19: Intermediate serotonin reuptake inhibition",
+    "lofepramine": "Table 3.19: Weak or no serotonin reuptake inhibition",
+    "mianserin": "Table 3.19: Weak or no serotonin reuptake inhibition",
+    "mirtazapine": "Table 3.19: Weak or no serotonin reuptake inhibition; note cross-sectional study (p.435) also linked SSRIs, venlafaxine, and mirtazapine to increased menstruation disorders (24.6% vs 12.2%)",
+    "moclobemide": "Table 3.19: Weak or no serotonin reuptake inhibition",
+    "nortriptyline": "Table 3.19: Weak or no serotonin reuptake inhibition",
+    "paroxetine": "Table 3.19: Strong serotonin reuptake inhibition",
+    "reboxetine": "Table 3.19: Weak or no serotonin reuptake inhibition",
+    "sertraline": "Table 3.19: Strong serotonin reuptake inhibition",
+    "venlafaxine": "Table 3.19: Intermediate serotonin reuptake inhibition; linked with SSRIs/mirtazapine to increased menstruation disorders (24.6% vs 12.2%)",
+    "vilazodone": "Table 3.19: Intermediate serotonin reuptake inhibition",
+    "vortioxetine": "Table 3.19: Intermediate serotonin reuptake inhibition"
+  },
+  "synonyms": [
+    "SSRI GI bleed",
+    "Table 3.19",
+    "Table 3.20",
+    "Table 3.21",
+    "SSRI intracranial haemorrhage",
+    "SSRI postpartum haemorrhage",
+    "SERT affinity bleeding"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "SSRIs and bleeding (Part 1 of 2)",
+    "book_pages": "432-435",
+    "pdf_pages": "456-459",
+    "tables_figures": [
+      "Table 3.19 Antidepressants and degree of serotonin reuptake inhibition (p.432)",
+      "Risk factors for bleeding with SSRIs box (p.432)",
+      "Table 3.20 Approximate absolute risk of GI bleeding with concomitant use of SSRIs (p.434)",
+      "Table 3.21 Absolute risk of intracranial haemorrhage with SSRI with or without anticoagulant or NSAIDs (p.435)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Assess Bleeding Risk Factors, SERT Affinity (Table 3.19) & Add PPI Gastroprotection When SSRIs Co-Prescribed With NSAIDs, Aspirin, or Anticoagulants",
+      "drug_id": "nortriptyline",
+      "dose": "Risk of abnormal bleeding is HIGHEST during the FIRST 30 DAYS of SSRI therapy (overall RR ~1.4; absolute risk ~0.5–6%); risk disappears after withdrawal",
+      "evidence": "Maudsley 15e (pp.432–435, Tables 3.19–3.21): SSRIs deplete platelet serotonin via SERT inhibition and increase gastric acid secretion, raising UGIB (HR 1.97), LGIB (HR 2.96), ICH, menstrual, and postpartum haemorrhage risks."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MECHANISM, TIMING & RISK FACTORS (pp.432–433, Table 3.19): Platelets release serotonin upon vascular injury to promote vasoconstriction and aggregation. SSRIs inhibit the serotonin transporter (SERT), depleting intraplatelet serotonin and impairing clotting, and also increase gastric acid secretion (increasing peptic ulcer risk). Overall relative risk of any bleed vs no SSRI/SNRI is ~1.4 (absolute risk ~0.5–6%), HIGHEST IN THE FIRST 30 DAYS, proportional to SERT affinity (Table 3.19: STRONG = sertraline, paroxetine, fluoxetine, duloxetine, clomipramine; INTERMEDIATE = citalopram, escitalopram, fluvoxamine, vilazodone, vortioxetine, venlafaxine, amitriptyline, imipramine; WEAK/NONE = agomelatine, dosulepin, doxepin, lofepramine, mirtazapine, moclobemide, nortriptyline, reboxetine, mianserin). Screen all 14 risk factors (age >65, alcohol/drug misuse, CAD, hypertension, prior GI bleed/stroke/major bleed, liver/renal disease, labile INR, predisposing drugs, peptic ulcer, smoking) and exercise caution in gout, asthma, COPD, lupus, psoriasis, hepatitis C interferon depression, and arthritis (corticosteroids/aspirin/NSAIDs).",
+      "drug": "Stratify antidepressant SERT affinity (Table 3.19) and patient bleeding risk factors before prescribing",
+      "drug_id": "sertraline",
+      "dose": "Consider weak/no SERT inhibitors (mirtazapine, nortriptyline, agomelatine, moclobemide, reboxetine) or intermediate SERT SSRIs when bleeding risk is elevated",
+      "duration": "Highest vigilance during the first 30 days of treatment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "GASTROINTESTINAL BLEEDING & ANTICOAGULANT / ANTIPLATELET INTERACTIONS (pp.433–434, Table 3.20): SSRIs independently increase UGIB (adjusted HR 1.97) and LGIB (adjusted HR 2.96), adding ~3 bleeds per 1,000 patient-years overall — but 1 in 85 patients with a HISTORY OF GI BLEED will have a recurrent bleed attributable to an SSRI! A 22-study meta-analysis found a 55% ↑UGIB risk with SSRIs, further doubled by low-dose aspirin or NSAIDs (Table 3.20 approximate absolute risks: SSRI alone 2% UGIB / 1% LGIB; NSAID+SSRI 3% / 1%; Warfarin+SSRI 4% / 3%; Aspirin+SSRI 6% / 3%). With warfarin, SSRIs raise bleeding risk WITHOUT CHANGING INR (making high-risk patients hard to detect). With DOACs in AF, a 2020 study showed ↑GI bleed especially WITHOUT PPIs (another found no rise). PPIs reduce SSRI- and SSRI+NSAID-associated GI bleeds (though not quite to baseline). Risk returns to control levels after SSRI withdrawal. Note potential cardiovascular trade-off: in CAD/ACS patients on anticoagulants, SSRIs may reduce embolic/MI events (2021 meta-analysis: halved MI risk in CAD; smokers on SSRIs avoided ~1 in 10 first-MI admissions) and overall mortality despite ↑bleeding.",
+      "drug": "Co-prescribe a proton pump inhibitor (PPI) when SSRIs are combined with NSAIDs, aspirin, or anticoagulants (and in high-risk GI bleed patients)",
+      "drug_id": "citalopram",
+      "dose": "Remember warfarin+SSRI bleeding occurs WITHOUT INR elevation; do not rely solely on normal INR to exclude bleeding risk",
+      "duration": "Continue PPI gastroprotection throughout co-prescription",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "INTRACRANIAL HAEMORRHAGE (ICH) & GYNAECOLOGICAL / OBSTETRIC HAEMORRHAGE (pp.434–435, Table 3.21): (1) ICH -> Clear association across serotonergic antidepressants (cohort of 1.36M users: overall ICH 3.8/10,000 patient-years; SSRI vs TCA RR 1.17, +6.7/100,000/yr; strong vs weak SERT inhibitors +25% risk, +9.5/100,000/yr; HIGHEST IN FIRST 30 DAYS; Table 3.21 absolute risks: SSRI alone 1 in 632 [30d] to 1 in 240/yr [older adults], SSRI+NSAID 1 in 175 [30d], AD+anticoagulant 1 in 260). Meta-analysis (~2M patients, 2022) found ↑ICH only with concomitant anticoagulants; another study found +31% ICH recurrence risk. (2) MENSTRUATION & VAGINAL BLEEDING -> Cross-sectional study found 24.6% menstruation disorders (SSRIs, venlafaxine, mirtazapine) vs 12.2% controls; abnormal vaginal bleeding reported across ages (including preadolescent and postmenopausal). (3) POSTPARTUM HAEMORRHAGE (PPH) -> Large cohort found ↑PPH across all antidepressants (NNH 80 for SSRIs; NNH 97 for other ADs); hospital cohort found 18% PPH & 12.8% postpartum anaemia on SSRIs vs 8.7% unexposed (plus longer hospital stay); population study found 1.5x PPH on serotonergics and 3x on antipsychotics/mood stabilisers (suggesting non-serotonergic factors too; continued in Part 2).",
+      "drug": "Avoid strong SERT inhibitors with anticoagulants/NSAIDs or prior ICH; counsel pregnant patients on modest PPH risk",
+      "drug_id": "fluoxetine",
+      "dose": "See Part 2 (pp.436–437) for surgical bleeding, MHRA PPH warning, and safer non-SSRI alternatives",
+      "duration": "Especially critical in first 30 days and peripartum period",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient has a history of GI bleed or requires concomitant aspirin, NSAID, warfarin, or DOAC",
+      "action": "Avoid SSRIs/SNRIs if possible (consider weak/no SERT inhibitor from Table 3.19); if an SSRI is necessary, prescribe a PPI for gastroprotection and monitor clinically (warfarin INR does NOT rise with pharmacodynamic SSRI bleeding)."
+    },
+    {
+      "condition": "Patient has prior intracerebral haemorrhage (ICH) or takes anticoagulants + NSAIDs",
+      "action": "Strong SERT inhibitors (sertraline, paroxetine, fluoxetine, duloxetine, clomipramine) carry 25% higher ICH risk than weak inhibitors and SSRIs may raise ICH recurrence by 31% — favour weak/no SERT inhibitors."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.19 Antidepressants and Degree of Serotonin Reuptake Inhibition (p.432)",
+      "headers": [
+        "Degree of Serotonin Reuptake Inhibition",
+        "Antidepressants"
+      ],
+      "rows": [
+        [
+          "Strong",
+          "Sertraline, paroxetine, fluoxetine, duloxetine, clomipramine"
+        ],
+        [
+          "Intermediate",
+          "Citalopram, escitalopram, fluvoxamine, vilazodone, vortioxetine, venlafaxine, amitriptyline, imipramine"
+        ],
+        [
+          "Weak or none",
+          "Agomelatine, dosulepin, doxepin, lofepramine, mirtazapine, moclobemide, nortriptyline, reboxetine, mianserin"
+        ]
+      ]
+    },
+    {
+      "title": "Table 3.20 Approximate Absolute Risk of GI Bleeding With Concomitant SSRIs (p.434)",
+      "headers": [
+        "Regimen",
+        "Approximate Absolute Risk of UGIB (%)",
+        "Approximate Absolute Risk of LGIB (%)"
+      ],
+      "rows": [
+        [
+          "Aspirin + SSRI",
+          "6%",
+          "3%"
+        ],
+        [
+          "Warfarin + SSRI",
+          "4%",
+          "3%"
+        ],
+        [
+          "NSAID + SSRI",
+          "3%",
+          "1%"
+        ],
+        [
+          "SSRI alone",
+          "2%",
+          "1%"
+        ]
+      ]
+    },
+    {
+      "title": "Table 3.21 Absolute Risk of Intracranial Haemorrhage With SSRI ± Anticoagulant or NSAIDs (p.435)",
+      "headers": [
+        "Study & Timeframe",
+        "Risk With SSRI Alone",
+        "Risk With SSRI + NSAID",
+        "Risk With Antidepressant + Anticoagulant"
+      ],
+      "rows": [
+        [
+          "Shin et al. 2015 (within 30 days of starting)",
+          "1 in 632 (0.16%)",
+          "1 in 175 (0.57%)",
+          "—"
+        ],
+        [
+          "Renoux et al. 2017 (incident users, no time limit)",
+          "1 in 450 (0.22%)",
+          "—",
+          "1 in 260 (0.38%)"
+        ],
+        [
+          "Smoller et al. 2009 (annual risk, older patients)",
+          "1 in 240 (0.42%)",
+          "—",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical signs of GI, mucocutaneous, vaginal, intracranial, or postpartum bleeding; full blood count if anaemia suspected",
+      "when": "Baseline risk-factor screen and closely during the first 30 days of SSRI therapy or whenever NSAIDs/antiplatelets/anticoagulants are added",
+      "action_threshold": "Any overt bleeding or unexplained anaemia requires urgent review, PPI optimisation, or switch to a weak/no SERT antidepressant."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Large cohort study showed elevated postpartum haemorrhage across all antidepressants (NNH 80 for SSRIs, NNH 97 for other antidepressants; hospital cohort 18% PPH & 12.8% anaemia on SSRIs vs 8.7% unexposed); see Part 2 for 2021 MHRA warning and 2024 meta-analysis.",
+    "breastfeeding": "",
+    "elderly": "Age >65 years is a major risk factor for SSRI-associated GI bleeding and ICH (annual ICH risk 1 in 240 [0.42%] in older SSRI users in Smoller et al. 2009).",
+    "children": "Abnormal vaginal bleeding with SSRIs has been reported even in a preadolescent girl aged 11.",
+    "renal": "Renal disease is an explicit risk factor for SSRI-associated bleeding.",
+    "hepatic": "Liver disease (and hepatitis C patients on interferon) increases SSRI bleeding risk.",
+    "cardiac": "CAD and hypertension are bleeding risk factors, yet in ACS/CAD patients SSRIs may halve MI risk and reduce mortality overall — weigh antiplatelet cardiovascular benefit against bleeding risk.",
+    "substance_use": "Alcohol misuse, drug misuse, and smoking are explicit risk factors for SSRI-associated bleeding."
+  },
+  "warnings": [
+    "FIRST 30 DAYS HIGHEST RISK: Risk of GI and intracranial bleeding with SSRIs peaks in the first 30 days of treatment and disappears after withdrawal.",
+    "PRIOR GI BLEED HIGHEST ABSOLUTE RISK: 1 in 85 patients with a history of GI bleeding will suffer a further bleed attributable to an SSRI; aspirin or NSAIDs double GI bleed risk.",
+    "WARFARIN BLEEDING WITHOUT INR CHANGE: SSRIs increase bleeding in warfarin users without elevating INR — normal INR does NOT exclude pharmacodynamic bleeding risk."
+  ],
+  "notes": [
+    "A 2023 meta-analysis claiming >40% GI bleed risk on SSRI + NSAIDs appears to reflect erroneous interpretation of case–control data (Table 3.20 footnote).",
+    "Continued in Part 2 (pp.436–439): surgical/postoperative bleeding, MHRA postpartum haemorrhage warning, non-SSRI alternatives, and overall clinical summary."
+  ],
+  "verify_flags": [
+    "WRONG TABLE CROSS-REFERENCE (Book p.434 | PDF p.458): Under 'Intracranial/intracerebral haemorrhage', text compares strong vs weak serotonin reuptake inhibitors and cites '(Table 3.20)' — the correct cross-reference is Table 3.19 (p.432, 'Antidepressants and degree of serotonin reuptake inhibition'); Table 3.20 is GI bleeding.",
+    "FOOTNOTE ASTERISK MISMATCH IN TABLE 3.20 (Book p.434 | PDF p.458): Row label prints 'NSAID + SSRI*' (single asterisk), whereas the footnote explaining the erroneous >40% SSRI + NSAID meta-analysis estimate is keyed to '**' (while '*' denotes 'Percentage figures rounded to nearest integer.')."
+  ],
+  "status": "approved"
+}

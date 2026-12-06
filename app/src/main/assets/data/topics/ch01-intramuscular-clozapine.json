@@ -1,0 +1,132 @@
+{
+  "id": "ch01-intramuscular-clozapine",
+  "title": "Intramuscular clozapine: short-term prescribing, conversion & safety rules",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine"
+  ],
+  "drug_roles": {
+    "clozapine": "short-term unlicensed IM preparation (25mg/mL; oral bioavailability ~half of IM, so 50mg IM = 100mg oral; max 100mg/4mL per gluteal site; max 2 weeks consecutively)"
+  },
+  "synonyms": [
+    "IM clozapine",
+    "Table 1.51",
+    "injectable clozapine",
+    "clozapine oral to IM conversion"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Intramuscular clozapine",
+    "book_pages": "219",
+    "pdf_pages": "243",
+    "tables_figures": [
+      "Table 1.51 (p.219)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [
+    {
+      "drug": "Clozapine (IM injection — unlicensed)",
+      "drug_id": "clozapine",
+      "start_dose": "Half of equivalent oral dose (oral bioavailability is ~half of IM: e.g. 50mg IM daily = 100mg oral daily)",
+      "usual_dose": "Once daily deep IM gluteal injection (strength 25mg/mL); offer oral clozapine before EVERY injection",
+      "max_dose": "100mg (4mL) per gluteal site (divide doses >100mg across two sites); max 2mL (50mg) if deltoid used",
+      "route": "Deep IM (gluteal per manufacturer; lateral thigh or deltoid reported in case series)",
+      "frequency": "Once daily preferred (to minimise injection burden)",
+      "notes": "Short-term bridge only (maximum 2 weeks consecutively) with the goal of converting to oral clozapine. Unlicensed in UK and many countries — obtain patient/carer consent and follow unlicensed-medicine governance."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CONFIRM INDICATION & UNLICENSED GOVERNANCE: Reserve IM clozapine for short-term treatment in patients with treatment-refractory psychosis who refuse oral medication (or cannot take oral medication due to physical illness), always aiming to establish oral clozapine. Because the IM preparation is unlicensed in the UK and many countries, ensure adequate precautions and patient/carer consent.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "25mg/mL solution",
+      "duration": "Shortest duration possible (maximum 2 weeks consecutively)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "OFFER ORAL FIRST & CONVERT DOSE AT 1:2 IM:ORAL RATIO: Offer oral clozapine immediately before EVERY scheduled injection. Because oral bioavailability is approximately half that of IM clozapine, halve the oral dose when giving IM (e.g. 50mg IM daily = 100mg oral tablets/solution daily). Prefer once-daily dosing.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "50mg IM = 100mg oral",
+      "duration": "Once daily",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ADMINISTER SAFELY & SEPARATE FROM IM BENZODIAZEPINES: Inject deep IM into gluteal muscle (max 100mg / 4mL per site; divide doses >100mg across two sites; if deltoid used per case series, max 2mL / 50mg — note injection is painful). Leave AT LEAST 1 HOUR between IM clozapine and any IM benzodiazepine. Observe patient every 15 minutes for the first 2 hours after each injection for excess sedation, alongside all routine clozapine monitoring.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Max 100mg (4mL)/site gluteal; max 50mg (2mL) deltoid",
+      "duration": "Observe q15min for 2h post-dose",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Dose exceeds 100mg IM",
+      "action": "Divide the dose and administer into two separate deep IM injection sites (max 100mg / 4mL per site)."
+    },
+    {
+      "condition": "Need for IM benzodiazepine in same patient",
+      "action": "Simultaneous IM clozapine + parenteral benzodiazepines has NOT been studied — separate IM clozapine and IM benzodiazepines by AT LEAST 1 HOUR."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.51 General recommendations for prescribing intramuscular clozapine in adults (p.219)",
+      "headers": [
+        "Parameter",
+        "Recommendation"
+      ],
+      "rows": [
+        ["Strength", "25mg/mL"],
+        ["Maximum dose*", "100mg (4mL) per site (*divide doses >100mg across two sites)"],
+        ["Oral equivalent dose", "Oral bioavailability is ~half of IM injection (e.g. 50mg IM daily = 100mg oral tablets/solution daily)"],
+        ["Site of administration†", "Manufacturer states deep IM gluteal (†case series report lateral thigh or deltoid; injection is painful; max deltoid volume 2mL = 50mg)"],
+        ["Maximum treatment length‡", "Offer oral clozapine before EVERY injection; use for shortest duration possible (max 2 weeks consecutively; ‡case series report up to 96 days, injection site reactions become common longer-term)"],
+        ["Dosing frequency", "Once daily dosing preferred (minimises injections)"],
+        ["Monitoring", "Observe every 15 minutes for the first 2 hours after each injection for excess sedation; routine clozapine monitoring also applies"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Post-injection sedation & physical observations + routine clozapine monitoring",
+      "when": "Every 15 minutes for the first 2 hours after EACH IM clozapine injection",
+      "action_threshold": "Monitor closely for excessive sedation and orthostatic/cardiorespiratory compromise"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Table 1.51 recommendations apply specifically to adults.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Standard clozapine cardiac/hypotension precautions apply; separate from parenteral benzodiazepines by >=1 hour.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER give IM clozapine simultaneously with parenteral benzodiazepines — leave AT LEAST 1 HOUR between IM clozapine and IM benzodiazepines.",
+    "DO NOT give the full oral milligram dose intramuscularly: IM clozapine is ~2x more bioavailable than oral (50mg IM = 100mg oral).",
+    "Observe patient every 15 minutes for 2 hours after EVERY injection for excess sedation.",
+    "Maximum 100mg (4mL) per gluteal site (divide >100mg across two sites); maximum 50mg (2mL) if deltoid used.",
+    "Unlicensed in the UK and many countries; offer oral clozapine before each injection and limit consecutive use to <=2 weeks where possible."
+  ],
+  "notes": [
+    "Observational data indicate initiating with IM clozapine does not adversely affect long-term adherence to oral clozapine, and short-term safety/tolerability is similar to oral clozapine.",
+    "Longer-term IM use (reported up to 96 days in case series) commonly causes injection-site reactions."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dexamfetamine",
+  "generic_name": "Dexamfetamine",
+  "drug_class": "Psychostimulant",
+  "brands": [
+    "Amfexa",
+    "Dexedrine"
+  ],
+  "synonyms": [
+    "dextroamphetamine"
+  ],
+  "topic_ids": [
+    "ch03-psychostimulants-in-depression",
+    "ch05-adhd-in-children-and-adolescents-p1",
+    "ch05-adhd-in-children-and-adolescents-p2",
+    "ch05-principles-of-prescribing-practice-in-childhood-and-adolescence",
+    "ch07-drug-choice-in-breastfeeding-p3",
+    "ch07-drug-choice-in-pregnancy-p3",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch09-attention-deficit-hyperactivity-disorder-adhd-in-adults",
+    "ch10-epilepsy-p2",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

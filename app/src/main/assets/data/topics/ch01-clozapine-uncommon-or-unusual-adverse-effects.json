@@ -1,0 +1,222 @@
+{
+  "id": "ch01-clozapine-uncommon-or-unusual-adverse-effects",
+  "title": "Clozapine: Uncommon or Unusual Adverse Effects (19 Rare Organ, Immune, Vascular & Neurological Toxicities)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "benztropine",
+    "clozapine",
+    "valproate"
+  ],
+  "drug_roles": {
+    "benztropine": "Combined with terazosin may help treat clozapine-induced parotid gland swelling (p.246)",
+    "clozapine": "Associated with 19 documented uncommon/unusual adverse effects spanning haematological, GI/hepatic/pancreatic, renal, cardiopulmonary (28× pulmonary embolism risk!), cutaneous/DRESS, thermoregulatory, and neurological syndromes",
+    "valproate": "Concomitant valproate may INCREASE THE RISK of clozapine-associated pancreatitis (p.246)"
+  },
+  "synonyms": [
+    "clozapine rare adverse effects",
+    "clozapine eosinophilia",
+    "clozapine pancreatitis",
+    "clozapine interstitial nephritis",
+    "clozapine pericarditis",
+    "clozapine polyserositis",
+    "clozapine pulmonary embolism",
+    "clozapine colitis",
+    "clozapine stuttering",
+    "clozapine knee-buckling"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine: uncommon or unusual adverse effects",
+    "book_pages": "245-250",
+    "pdf_pages": "269-274",
+    "tables_figures": [
+      "Clozapine: uncommon or unusual adverse effects table (pp.245-246)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Maintain High Vigilance for Rare, Potentially Fatal Clozapine Organ & Vascular Toxicities — Especially Colitis/GI Necrosis, Pulmonary Embolism (28× Risk), Pancreatitis, Interstitial Nephritis, Pericarditis, Polyserositis, Fulminant Hepatitis, DRESS & Thermoregulatory Emergencies",
+      "drug_id": "clozapine",
+      "dose": "Act immediately on severe diarrhoea (colitis/necrosis), eosinophilia (screen organs!), abdominal pain (pancreatitis — check valproate), chest pain/SOB (PE/pericarditis), or stuttering (impending seizures!)",
+      "evidence": "Maudsley 15e (pp.245–250, 138 references): Uncommon clozapine toxicities can mimic benign effects or NMS/orthostasis, carry substantial mortality if missed, and differ sharply in whether clozapine rechallenge is feasible."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "HIGH-MORTALITY GASTROINTESTINAL, HEPATIC, PANCREATIC & RENAL TOXICITIES (pp.245–246): (1) COLITIS / GI NECROSIS (usually Month 1, any time) -> Any severe or chronic DIARRHOEA demands PROMPT SPECIALIST REFERRAL (substantial mortality; concomitant anticholinergics probably ↑risk). (2) PANCREATITIS (usually first 6 weeks, or later) -> Can be asymptomatic or symptomatic (fever, abdominal pain/distension, nausea/vomiting, ↑CRP, ↑lipase/amylase); CONCOMITANT VALPROATE MAY INCREASE RISK; MOST RECHALLENGE ATTEMPTS FAIL! (3) HEPATIC FAILURE / LFT ABNORMALITIES (first few months) -> Benign LFT rises occur in up to 50%, but monitor for very small risk of FULMINANT HEPATIC FAILURE (rash may accompany clozapine hepatitis). (4) INTERSTITIAL NEPHRITIS (usually first 3 weeks, up to 3 months; may occur after a few doses) -> Immune-mediated: fever, tachycardia, nausea/vomiting, diarrhoea, ↑creatinine, urinary difficulties, eosinophilia (classic rash may be ABSENT); NO PUBLISHED CASES OF SUCCESSFUL RECHALLENGE.",
+      "drug": "Escalate severe/chronic diarrhoea, acute abdominal pain/↑lipase, unexplained ↑creatinine, or symptomatic hepatitis urgently; avoid clozapine rechallenge after interstitial nephritis or pancreatitis unless extraordinary specialist review",
+      "drug_id": "valproate",
+      "dose": "Check lipase/amylase/CRP (beware concomitant valproate), LFTs, and U&E/creatinine promptly on suggestive symptoms",
+      "duration": "Highest risk in first 1–3 months, though possible at any time",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CARDIOPULMONARY, VASCULAR & IMMUNE / MULTISYSTEM TOXICITIES (pp.245–246): (1) THROMBOEMBOLISM / PE (any time) -> Clozapine increases PULMONARY THROMBOEMBOLISM RISK 28-FOLD vs general population! Cases occur across the dose range. Consider PROPHYLACTIC ANTITHROMBOTIC therapy during added risk (surgery, immobility). Continuing clozapine post-embolism may be possible ONLY WITH HAEMATOLOGIST INPUT — without prophylactic antithrombotic therapy, recurrence is likely and MAY BE FATAL! (2) PERICARDITIS & PERICARDIAL EFFUSION (any time) -> Fatigue, chest pain, dyspnoea, orthostatic hypotension, tachycardia (or asymptomatic); ↑troponin I, inflammatory markers & pro-BNP -> confirm/exclude with ECHOCARDIOGRAM; SUCCESSFUL RECHALLENGE POSSIBLE. (3) INTERSTITIAL LUNG DISEASE / PNEUMONITIS (first few months or later) -> Non-specific SOB, fever, cough, fatigue (aspiration or immune). (4) EOSINOPHILIA (first week or any time) -> Usually benign, BUT MANDATES INVESTIGATION FOR INFLAMMATORY ORGAN DAMAGE (myocarditis, interstitial nephritis, ILD, hepatitis, pancreatitis, colitis, DRESS); concomitant antidepressants may ↑risk; successful rechallenge possible. (5) POLYSEROSITIS (usually first few weeks or any time) -> Flu-like illness, fever, eosinophilia, diarrhoea, SOB, tachycardia, thoracic pain (± hepatitis, pancreatitis, dermatosis); IgE hypersensitivity/immunomodulatory; discontinue clozapine. (6) SEVERE SKIN REACTIONS (any time) -> Vasculitis (confluent lower-limb erythematous rash), Stevens–Johnson syndrome, Sweet's syndrome (1 fatal), exanthematous pustulosis, DRESS syndrome rash (plus pityriasis rosea, papular rash, cholinergic urticaria).",
+      "drug": "Investigate eosinophilia for multisystem organ inflammation; consider VTE prophylaxis during immobility/surgery and consult haematology if continuing clozapine after PE; confirm pericarditis by echo",
+      "drug_id": "clozapine",
+      "dose": "PE risk = 28× general population; post-PE clozapine continuation requires haematology-guided anticoagulation",
+      "duration": "Any stage of clozapine treatment",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "NEUROLOGICAL, HAEMATOLOGICAL, THERMOREGULATORY, SALIVARY & OCULAR EFFECTS (pp.245–246): (1) STUTTERING (any time) -> Check clozapine plasma levels, consider dose reduction and/or antiseizure medication — MAY BE A WARNING SIGN FOR IMPENDING GENERALISED SEIZURES! (2) KNEE-BUCKLING / NEGATIVE MYOCLONUS (usually at treatment start) -> May be MISTAKEN FOR POSTURAL HYPOTENSION. (3) DELIRIUM (any time; 0.1–10%) -> Rare with slow titration & plasma levels; ↑risk in elderly/medically ill; ABRUPT CLOZAPINE CESSATION CAUSES CHOLINERGIC REBOUND DELIRIUM. (4) THERMOREGULATORY EMERGENCIES -> HEAT STROKE (heatwaves; ↑CK — MAY BE MISTAKEN FOR NMS!) and HYPOTHERMIA (any time; CAN BE FATAL!). (5) HAEMATOLOGICAL -> DELAYED AGRANULOCYTOSIS (>1 yr, possibly up to 9 yrs, though clozapine likely NOT causative in most late cases) and THROMBOCYTOPENIA (first 3 months; 3–8% 1-year incidence; usually transient, occasionally persistent/recurrent on rechallenge; thrombocytosis also reported). (6) PAROTID GLAND SWELLING (first few weeks or later) -> May resolve spontaneously; TERAZOSIN + BENZTROPINE may help. (7) OCULAR -> Dry eye syndrome, periorbital oedema, rare ocular pigmentation.",
+      "drug": "Treat new stuttering as a potential seizure warning (check plasma level); distinguish knee-buckling from OH and heat stroke from NMS; consider terazosin + benztropine for persistent parotid swelling",
+      "drug_id": "benztropine",
+      "dose": "Check clozapine plasma level for stuttering or delirium; avoid abrupt cessation (cholinergic rebound delirium)",
+      "duration": "Ongoing vigilance across all phases of treatment",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on clozapine develops eosinophilia during early titration or maintenance",
+      "action": "Do not ignore as benign until inflammatory organ damage is actively excluded: screen for myocarditis (CRP/troponin/ECG), interstitial nephritis (creatinine/urine), hepatitis (LFTs), pancreatitis (lipase/amylase), colitis, interstitial lung disease, and DRESS syndrome (check concomitant antidepressants)."
+    },
+    {
+      "condition": "Patient on clozapine develops pulmonary embolism (PE) or DVT but requires clozapine for severe TRS",
+      "action": "Consult a haematologist immediately: clozapine continuation after PE may be possible ONLY alongside ongoing prophylactic antithrombotic/anticoagulation therapy, as recurrence without prophylaxis is likely and potentially fatal."
+    },
+    {
+      "condition": "Patient on clozapine develops new-onset stuttering or sudden knee-buckling",
+      "action": "For stuttering: urgently check clozapine plasma levels and consider dose reduction or antiseizure prophylaxis (impending seizure warning). For knee-buckling: distinguish negative myoclonus from orthostatic hypotension via lying/standing BP."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Clozapine Uncommon or Unusual Adverse Effects — Time Course, Clinical Features & Rechallenge Status (pp.245–246)",
+      "headers": [
+        "Adverse Effect",
+        "Typical Time Course",
+        "Key Features, Management & Rechallenge"
+      ],
+      "rows": [
+        [
+          "Agranulocytosis (delayed)",
+          "Usually first 3 mo; any time (reports >1 yr, up to 9 yr)",
+          "Clozapine very likely NOT causative in most/all late cases; follow haematological protocol."
+        ],
+        [
+          "Colitis / GI necrosis",
+          "Usually Month 1; any time",
+          "Severe/chronic diarrhoea -> PROMPT SPECIALIST REFERRAL (high mortality); anticholinergics probably ↑risk."
+        ],
+        [
+          "Delirium",
+          "Any time (0.1–10%)",
+          "Rare with slow titration + plasma levels; ↑risk in elderly/comorbid; abrupt cessation causes cholinergic rebound delirium."
+        ],
+        [
+          "Eosinophilia",
+          "First week; any time",
+          "Investigate for organ inflammation (myocarditis, nephritis, ILD, hepatitis, pancreatitis, colitis, DRESS); antidepressants ↑risk; rechallenge possible."
+        ],
+        [
+          "Heat stroke / Hypothermia",
+          "Any time",
+          "Heat stroke (heatwaves, ↑CK -> mimics NMS); hypothermia can be FATAL."
+        ],
+        [
+          "Hepatic failure / ↑LFTs",
+          "First few months",
+          "Benign ↑LFTs in up to 50%; monitor for rare fulminant hepatic failure (rash may accompany hepatitis)."
+        ],
+        [
+          "Interstitial nephritis",
+          "Usually first 3 wk (up to 3 mo)",
+          "Fever, tachycardia, GI symptoms, ↑creatinine, urinary symptoms, eosinophilia (rash may be absent); NO published successful rechallenges."
+        ],
+        [
+          "Interstitial lung disease",
+          "First few months (or later)",
+          "SOB, fever, cough, fatigue (aspiration or immune); pneumonitis also reported."
+        ],
+        [
+          "Knee-buckling / Ocular effects",
+          "Start of tx (knee-buckling) / Any time (ocular)",
+          "Knee-buckling (negative myoclonus) mimics postural hypotension; ocular: dry eye, periorbital oedema, rare pigmentation."
+        ],
+        [
+          "Pancreatitis",
+          "Usually first 6 wk (or later)",
+          "Asymptomatic or fever, abdominal pain/distension, ↑CRP, ↑lipase/amylase; valproate may ↑risk; MOST rechallenges FAIL."
+        ],
+        [
+          "Parotid gland swelling",
+          "First few weeks (or later)",
+          "Recurrent; may resolve spontaneously; terazosin + benztropine may help."
+        ],
+        [
+          "Pericarditis & effusion",
+          "Any time",
+          "Chest pain, dyspnoea, OH, tachycardia (or asymptomatic); ↑troponin I & pro-BNP -> confirm with ECHO; successful rechallenge possible."
+        ],
+        [
+          "Stuttering",
+          "Any time",
+          "Check plasma levels, reduce dose and/or add antiseizure drug — WARNING SIGN FOR IMPENDING SEIZURES."
+        ],
+        [
+          "Thrombocytopenia / Thrombocytosis",
+          "First 3 months (3–8%/yr)",
+          "Usually transient/benign; occasionally persistent or recurrent on rechallenge."
+        ],
+        [
+          "Skin reactions",
+          "Any time",
+          "Vasculitis, SJS, Sweet's syndrome (fatal case), DRESS, exanthematous pustulosis, pityriasis rosea, cholinergic urticaria."
+        ],
+        [
+          "Thromboembolism (PE)",
+          "Any time",
+          "28× general population PE risk! Consider prophylaxis during surgery/immobility; post-PE continuation requires haematology + anticoagulation (recurrence may be fatal)."
+        ],
+        [
+          "Polyserositis",
+          "Usually first few weeks (or any time)",
+          "Flu-like illness, fever, eosinophilia, diarrhoea, SOB, tachycardia, thoracic pain (± hepatitis/pancreatitis/dermatosis); stop clozapine."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Targeted organ-damage work-up on red flags: FBC/eosinophils/platelets, CRP, troponin I, pro-BNP, echocardiogram, LFTs, creatinine, lipase/amylase, and clozapine plasma levels",
+      "when": "Whenever eosinophilia, severe diarrhoea, abdominal pain, chest pain/dyspnoea, fever/hypothermia, rash, stuttering, or delirium emerge",
+      "action_threshold": "Confirmed colitis/GI necrosis, pancreatitis, interstitial nephritis, fulminant hepatitis, SJS/DRESS, polyserositis, or PE -> urgent specialist medical/haematology/surgical referral and clozapine review."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Older age and medical comorbidity increase the risk of clozapine-induced delirium.",
+    "children": "",
+    "renal": "Interstitial nephritis (usually within first 3 weeks, up to 3 months) causes rising creatinine and urinary difficulties even without rash; no published successful rechallenges.",
+    "hepatic": "Benign LFT elevations occur in up to 50% of patients in the first few months, but monitor closely for rare fulminant hepatic failure (see Chapter 8 hepatic impairment).",
+    "cardiac": "Pericarditis/pericardial effusion (echo to confirm; rechallenge possible) and 28× pulmonary embolism risk require prompt cardiorespiratory investigation.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "28-FOLD PULMONARY EMBOLISM RISK: Clozapine carries a 28× risk of PE vs the general population; consider thromboprophylaxis during surgery/immobility, and NEVER continue clozapine post-PE without haematologist-guided anticoagulation.",
+    "SEVERE/CHRONIC DIARRHOEA = POTENTIAL GI NECROSIS: Refer urgently for specialist assessment — clozapine colitis/necrosis carries substantial mortality (amplified by anticholinergics).",
+    "STUTTERING CAN HERALD GENERALISED SEIZURES: Promptly check clozapine plasma levels and consider dose reduction or antiseizure therapy.",
+    "INTERSTITIAL NEPHRITIS & PANCREATITIS RECHALLENGE: No published successful rechallenges exist for clozapine interstitial nephritis, and the vast majority of pancreatitis rechallenges fail."
+  ],
+  "notes": [
+    "Heat stroke on clozapine (during heatwaves) elevates CK and can be mistaken for neuroleptic malignant syndrome (NMS); knee-buckling (negative myoclonus) can be mistaken for postural hypotension.",
+    "Abrupt clozapine withdrawal can precipitate cholinergic rebound delirium."
+  ],
+  "verify_flags": [
+    "THREE DIRECT TEXT-VS-CITATION CONTRADICTIONS ON p.246 (Book pp.246, 248–250 | PDF pp.270, 272–274): (1) Polyserositis states 'All reported cases have resolved on discontinuation of clozapine^138', yet Ref 138 (Bonnet et al., 2022) is titled 'Late-onset polyserositis emerging during long-term clozapine treatment and persisting after clozapine discontinuation'; (2) Thromboembolism states 'The risk may be dose related^130', yet Ref 130 (Sarvaiya et al., 2018) is titled 'Clozapine-associated pulmonary embolism: a high-mortality, dose-independent and early-onset adverse effect' (and the preceding line attributes platelet aggregation to '5HT2A receptor activation', whereas clozapine is a 5-HT2A antagonist); (3) Pancreatitis cites Ref 75 for 'one successful [rechallenge] case', yet Ref 75 (DeRemer et al., 2019) reports pancreatitis 'confirmed by de-challenge and re-challenge' (i.e. recurrence on rechallenge). Also minor: Pericarditis groups troponin I under 'inflammatory markers' (troponin I is a myocardial injury biomarker)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "ch05-melatonin-in-the-treatment-of-insomnia-in-children-and-adolescen",
+  "title": "Melatonin in the treatment of insomnia in children and adolescents: behavioural interventions 1st-line, licensed ASD/ADHD formulations, safety (seizures/puberty) & dosing algorithm (Figure 5.3)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "child-adolescent-insomnia-rt-doses",
+    "child-adolescent-asd-tics",
+    "child-adolescent-adhd"
+  ],
+  "drug_tags": [
+    "melatonin"
+  ],
+  "drug_roles": {
+    "melatonin": "1st-line medication for childhood insomnia AFTER sleep hygiene & parent-led behavioural interventions (Figure 5.3: licensed product 2-5mg -> consider 6-10mg if poor response -> discontinue if no response to 6-10mg; UK/EU licensed Slenyto PR minitablets for ASD; UK MHRA licensed IR tablets e.g. Adaflex & liquids e.g. Colonis/Ceyesto for ADHD; physiological dose <500mcg, sedative effect >5mg; no worsening of seizures or impact on puberty)"
+  },
+  "synonyms": [
+    "Figure 5.3",
+    "Slenyto",
+    "Adaflex",
+    "Colonis",
+    "Ceyesto",
+    "paediatric insomnia",
+    "ASD insomnia",
+    "ADHD sleep-onset insomnia"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Melatonin in the treatment of insomnia in children and adolescents",
+    "book_pages": "620-622",
+    "pdf_pages": "644-646",
+    "tables_figures": [
+      "Figure 5.3 Summary of recommendations in the treatment of insomnia (p.621)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Behavioural sleep interventions first -> Licensed Melatonin (PR Slenyto in ASD; IR/liquid in ADHD)",
+      "drug_id": "melatonin",
+      "dose": "Figure 5.3: 2-5mg licensed product -> consider 6-10mg if poor response -> stop if no response (RCT range 500mcg-5mg; >5mg direct sedation)",
+      "evidence": "Phase III RCT ('Class 1' AAN 2020) for Slenyto PR in ASD; 2 RCTs for IR/liquid melatonin in ADHD; Cochrane & large RCTs show no seizure worsening & no impact on puberty"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "IDENTIFY SECONDARY CAUSES & DELIVER BEHAVIOURAL INTERVENTIONS FIRST (pp.620-621, Figure 5.3): Evaluate behavioural (sleep associations, bedtime resistance), physiological (delayed sleep phase), and psychiatric causes (anxiety, depression, bipolar). Insomnia is especially prevalent in ASD, ADHD, learning disabilities and sensory (particularly visual) impairments. Always implement sleep hygiene and parent-led behavioural sleep interventions first-line.",
+      "drug": "Sleep hygiene & parent-led behavioural sleep interventions",
+      "drug_id": "",
+      "dose": "First-line primary intervention before medication",
+      "duration": "Adequate behavioural trial before initiating melatonin",
+      "if_no_response": "Offer pharmaceutical-grade licensed melatonin (Step 2)."
+    },
+    {
+      "n": 2,
+      "action": "CHOOSE PHARMACEUTICAL-GRADE LICENSED MELATONIN (p.620, Figure 5.3): Avoid variable food-grade unlicensed supplements where possible. UK/EMA licensed preparations: (a) ASD + insomnia -> SLENYTO (prolonged-release paediatric minitablet; phase III RCT improved sleep latency, total sleep time, longest sleep period, social functioning & carer wellbeing; sustained long-term); (b) ADHD + sleep-onset insomnia -> UK MHRA-approved IR tablets (e.g. Adaflex) and liquids (e.g. Colonis, Ceyesto) backed by 2 RCTs. In typically developing children (2-20y) with chronic insomnia from an underlying disorder persisting despite sleep hygiene, a 2023 meta-analysis offers a conditional recommendation. Overall meta-analyses confirm modest reductions in sleep-onset latency and increased total sleep time without tolerance.",
+      "drug": "Melatonin (Slenyto PR in ASD; IR tablet/liquid in ADHD)",
+      "drug_id": "melatonin",
+      "dose": "Figure 5.3: Use licensed product 2-5mg (note physiological cut-off <500mcg; RCTs commonly 500mcg-5mg, 18% responded to 500mcg)",
+      "duration": "Maintain at minimum effective dose if responsive",
+      "if_no_response": "Consider escalating to 6-10mg (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "DOSE ESCALATION (>5MG SEDATIVE EFFECT) & STOPPING RULE (p.621, Figure 5.3): Physiological doses (<500mcg) achieve high receptor occupancy and shift circadian phase; increasing above 5mg provokes direct sedative rather than phase-shifting effects (useful in some children with severe bilateral brain injury; doses up to 12mg studied). Per Figure 5.3: if poor response to 2-5mg, consider 6-10mg; if NO response to 6-10mg -> DISCONTINUE MELATONIN. If responsive, continue at the minimum effective dose.",
+      "drug": "Melatonin escalation (6-10mg) or discontinuation",
+      "drug_id": "melatonin",
+      "dose": "6-10mg if poor response to 2-5mg; discontinue if no response to 6-10mg",
+      "duration": "Continue minimum effective dose only if clear clinical benefit",
+      "if_no_response": "Discontinue melatonin and re-evaluate sleep diagnosis / behavioural plan."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Child with autism spectrum disorder (ASD) and insomnia failing behavioural interventions",
+      "action": "Prescribe Slenyto (licensed paediatric prolonged-release melatonin minitablet) at 2-5mg (consider up to 6-10mg if poor response)."
+    },
+    {
+      "condition": "Child with ADHD and sleep-onset insomnia failing behavioural interventions",
+      "action": "Prescribe UK MHRA-licensed immediate-release tablet (e.g. Adaflex) or liquid (e.g. Colonis, Ceyesto) melatonin."
+    },
+    {
+      "condition": "Child with comorbid epilepsy requiring melatonin",
+      "action": "Melatonin is NOT contraindicated — despite early case reports, larger placebo-controlled RCTs and a Cochrane review found NO worsening of seizure frequency."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Melatonin Formulations, Dose Thresholds & Safety Summary (pp.620-621, Figure 5.3)",
+      "headers": [
+        "Parameter",
+        "Evidence & Prescribing Detail"
+      ],
+      "rows": [
+        [
+          "ASD + insomnia (licensed)",
+          "Slenyto (EMA/MHRA prolonged-release minitablet) — improves sleep latency, total sleep time & longest sleep period; sustained long-term."
+        ],
+        [
+          "ADHD + sleep-onset insomnia (licensed)",
+          "UK MHRA-approved IR tablets (e.g. Adaflex) & liquids (e.g. Colonis, Ceyesto) — backed by 2 RCTs."
+        ],
+        [
+          "Physiological vs pharmacological doses",
+          "<500mcg = physiological (high receptor occupancy; 18% responded to 500mcg in 1 large RCT). Usual RCT range: 500mcg-5mg. >5mg = direct sedative effect (may help severe bilateral brain injury; up to 12mg studied)."
+        ],
+        [
+          "Figure 5.3 stepwise dose algorithm",
+          "Sleep hygiene/behavioural first -> licensed melatonin 2-5mg -> consider 6-10mg if poor response -> DISCONTINUE if no response to 6-10mg -> maintain at minimum effective dose if responsive."
+        ],
+        [
+          "Safety (seizures, asthma & puberty)",
+          "Early reports cited seizure/asthma worsening, headache, restlessness, nausea, tachycardia & pruritus — HOWEVER larger RCTs & Cochrane review showed NO excess AEs over placebo, NO seizure worsening, and NO detectable impact on puberty (2-year follow-up)."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Sleep diary (sleep-onset latency, total sleep time, daytime functioning) & adverse effects",
+      "when": "Baseline, after initial 2-5mg trial, and after any step-up to 6-10mg",
+      "action_threshold": "Discontinue melatonin if no response at 6-10mg; always step down to minimum effective dose."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Avoid unlicensed food-grade melatonin products where licensed pharmaceutical preparations exist. No detectable impact on pubertal development over 2 years of PR melatonin.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Always trial sleep hygiene and parent-led behavioural interventions before prescribing melatonin, and discontinue melatonin if there is no response at 6-10mg.",
+    "Many unlicensed melatonin products are food-grade rather than pharmaceutical-grade — use licensed formulations (Slenyto in ASD; Adaflex/Colonis/Ceyesto in ADHD)."
+  ],
+  "notes": [
+    "Endogenous evening melatonin rise begins ~2 hours before natural sleep onset in darkness.",
+    "References 1-20 appear on Book p.622 (PDF p.646)."
+  ],
+  "verify_flags": [
+    "Source citation year error (Book p.622 | PDF p.646, Ref 20): Prints Malow BA et al. (2-year prolonged-release melatonin puberty study) as 'JAACAP 2012; 60:252-261.e3' — volume 60 was published in 2021, not 2012 (Slenyto was first approved in 2018).",
+    "Source typos (Book pp.620-621 | PDF pp.644-645): Prints '2020 America Academy of Neurology' (should be 'American') on p.620, and 'Increasing doses above 5mg is likely' on p.621.",
+    "Starting-dose nuance (Book p.621 | PDF p.645): Text notes 18% of children responded to 500mcg and usual RCT doses are 500mcg-5mg, whereas Figure 5.3 starts directly at 'Use licensed product 2-5mg'."
+  ],
+  "status": "approved"
+}

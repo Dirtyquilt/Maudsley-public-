@@ -1,0 +1,255 @@
+{
+  "id": "ch08-renal-impairment-p4",
+  "title": "Renal Impairment (Part 4 of 4): Landmark CKD/Haemodialysis Trials, Renal Toxicity Evidence Base & Reference Index (Refs 76–223)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "renal-impairment"
+  ],
+  "drug_tags": [
+    "atomoxetine",
+    "carbamazepine",
+    "citalopram",
+    "clomipramine",
+    "clonazepam",
+    "desvenlafaxine",
+    "dexamfetamine",
+    "diazepam",
+    "donepezil",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "eszopiclone",
+    "fluoxetine",
+    "gabapentin",
+    "lamotrigine",
+    "lemborexant",
+    "lisdexamfetamine",
+    "lithium",
+    "lofepramine",
+    "lorazepam",
+    "melatonin",
+    "memantine",
+    "methylphenidate",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "oxazepam",
+    "paroxetine",
+    "pregabalin",
+    "promethazine",
+    "reboxetine",
+    "rivastigmine",
+    "sertraline",
+    "trazodone",
+    "trimipramine",
+    "valproate",
+    "venlafaxine",
+    "vortioxetine",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "atomoxetine": "Ref 216: UK SmPC (40mg hard capsules, 2020) — no renal cut; monitor ESRD hypertension",
+    "carbamazepine": "Refs 131-134: Acute granulomatous AIN (Hegarty 2002), 10,11-epoxide ratios in renal insufficiency (Tutor-Crespo 2008) & SJS/TEN ARF (Hung 2009)",
+    "citalopram": "Refs 76-77 (Assimon 2022): PPIs enhance sudden cardiac death on citalopram in HD; serum-to-dialysate K+ gradient modifies SSRI CV safety",
+    "clomipramine": "Ref 78 (Onishi 2007): Reversible ARF from clomipramine-induced interstitial nephritis",
+    "clonazepam": "Ref 161 (Dashti-Khavidaki 2011): RCT comparing clonazepam vs zolpidem for sleep quality in maintenance haemodialysis",
+    "desvenlafaxine": "Refs 79-80 (Pristiq FDA label 2023; Nichols 2011): CKD PK & safety establishing 50mg / 25mg / alt-day dosing",
+    "dexamfetamine": "Ref 217: UK SmPC (Amfexa 2023) — renal elimination pH-dependent",
+    "diazepam": "Ref 162 (Sadjadi 1987): Allergic interstitial nephritis due to diazepam",
+    "donepezil": "Refs 201-205: Dialysis AD use (Suwata 2002), moderate-severe CKD PK (Nagy 2004, Tiseo 1998), rhabdomyolysis ARF (Sahin 2014) & ESRD parkinsonism (Wang 2021)",
+    "dosulepin": "Ref 81 (Rees 1981): Clinical PK of dothiepin/dosulepin (active renal metabolites)",
+    "doxepin": "Ref 82 (Swarna 2019) & Ref 190 (Foroutan 2017): CKD pruritus review & RCT vs pregabalin in haemodialysis",
+    "duloxetine": "Refs 83-86: CKD PK (Lobo 2010), multi-organ failure (Ho 2011), US vs Europe/Canada renal cut-offs (Nguyen 2019) & serotonin syndrome w/ trazodone in CKD (Uong 2014)",
+    "escitalopram": "Refs 76-77, 87-89: HD sudden cardiac death + PPI/K+ gradient (Assimon 2022), adolescent ARF (Miriyala 2008), reversible tubular defects (Adiga 2006) & ESRD open study (Yazici 2012)",
+    "eszopiclone": "Ref 163 (Lunesta FDA label 2014): No dose adjustment required in renal impairment",
+    "fluoxetine": "Refs 90-94: Renal/hepatic PK (Bergstrom 1993), dialysis depression studies (Blumenfield 1997, Levy 1996) & higher-dose weekly fluoxetine in HD (Kauffman 2021)",
+    "gabapentin": "Refs 164-173: CKD PK (Blum 1994), toxicity/myoclonus/falls/fractures in HD (Miller 2009, Yeddi 2019, Ishida 2018), SmPC (166), & HD RCTs in pruritus, cramps & RLS",
+    "lamotrigine": "Refs 135-139: Anticonvulsant hypersensitivity AIN/colitis (Fervenza 2000), HD/CKD PK (Fillastre 1993, Wootton 1997) & ESRD AED review (Bansal 2015)",
+    "lemborexant": "Refs 174-175 (Dayvigo label 2019; Landry 2021): Severe renal impairment PK/safety/tolerability study",
+    "lisdexamfetamine": "Refs 218-219 (Elvanse SmPC 2023; Ermer 2016): Renal impairment PK study establishing 50mg (GFR 15-30) & 30mg (<15) caps",
+    "lithium": "Refs 140-150 & 157-159: Comprehensive nephrotoxicity meta-analyses (McKnight 2012, Schoretsanitis 2022), Shine 2015, Clos 2015, Bosi 2023 (lithium vs valproate target trial), Kessing 2017/2024, prevention guideline (Schoot 2020) & HD consensus (Kuiper 2024)",
+    "lofepramine": "Ref 95 (Lancaster 1989): Lofepramine PK & pharmacodynamic review",
+    "lorazepam": "Refs 176-182: IM lorazepam for catatonia in ARF (Huang 2010), impaired elimination in renal failure (Verbeeck 1981), propylene glycol AKI/ATN/lactic acidosis (Reynolds 2000, Yaucher 2003, Zar 2007, Hayman 2021) & status epilepticus in CKD (Mastroianni 2021)",
+    "melatonin": "Refs 183-186: Renoprotection in AKI/CKD (Markowska 2023, Yang 2023) & sleep benefit in haemodialysis (Aperis 2012, Russcher 2012)",
+    "memantine": "Refs 206-207: Renal impairment PK (Periclou 2006) & CKD encephalopathy case report (Prasad 2023)",
+    "methylphenidate": "Refs 220-222: Concerta SmPC (2023), plasma levels in renal failure (Stiebel 1994) & polycystic kidney disease case (Kasahara 2023)",
+    "mirtazapine": "Refs 96-99: Refractory uraemic pruritus (Davis 2003, Fawaz 2021) & CKD/dialysis appetite loss (Liles 2021, Shibata 2015)",
+    "moclobemide": "Refs 100-101 (Schoerlin 1990; Stoeckel 1990): Disposition kinetics unaffected clinically in renal impairment",
+    "nortriptyline": "Ref 102 (Pollock 1994): Metabolic & physiologic consequences in elderly (worsening GFR)",
+    "oxazepam": "Ref 194 (Murray 1981): Renal disease, age and oxazepam kinetics",
+    "paroxetine": "Refs 103-106: Renal PK (Doyle 1989, Kaye 1989), SIADH + Fanconi syndrome (Ishii 2006) & HD depression/nutritional status (Koo 2005)",
+    "pregabalin": "Refs 187-193: Lyrica SmPC renal dosing table (187), myoclonus (Desai 2019), abrupt-cessation seizure in CKD (Du 2017) & HD pruritus/neuropathic pain/RLS trials",
+    "promethazine": "Ref 195 (Leung 2009): AKI in patient with inactive CYP450 polymorphisms",
+    "reboxetine": "Refs 107-108 (Coulomb 2000; Dostert 1997): Single-dose renal insufficiency PK",
+    "rivastigmine": "Ref 208 (Lefevre 2016): Population PK of capsule & patch confirming steady-state levels unaffected by renal impairment",
+    "sertraline": "Refs 109-120 & 223: CAST RCT (Hedayati JAMA 2017), ASCEND RCT vs CBT (Mehrotra 2019), ASSertID RCT (Friedli 2017), CRP response predictor (Gregg 2020), HD hypotension (Brewster 2003, Razeghi 2015), uraemic pruritus (Chan 2013, Elsayed 2023), HD serotonin syndrome (Chander 2011) & ESRD neutropenia (Chien 2020)",
+    "trazodone": "Refs 86, 121-123: Renal serum levels (Catanese 1978), negative HD insomnia RCT w/ higher AEs (Mehrotra Ann Intern Med 2024) & sleeping-pill CKD risk cohort (Liao 2021)",
+    "trimipramine": "Refs 124-125: Trimipramine-induced ARF (Leighton 1986)",
+    "valproate": "Refs 151-158: Fanconi syndrome/RTA/TIN (Smith 1995, Fukuda 1996, Watanabe 2005, Tanaka 1999), tubular dysfunction risk factors (Koga 2018) & CKD rates vs lithium (Hayes 2016, Damba 2022)",
+    "venlafaxine": "Refs 126-129: Renal disposition (Troy 1994), painful diabetic neuropathy (Guldiken 2004) & rhabdomyolysis (Pascale 2005, Ren 2024)",
+    "vortioxetine": "Ref 130 (Brintellix FDA label 2023): No dose adjustment required in CKD/ESRD",
+    "zolpidem": "Refs 123, 161, 196-198: Short-acting hypnotic PK (Drover 2004), HD sleep vs clonazepam (Dashti-Khavidaki 2011), CKD pruritus sleep study (Rehman 2021), acute pyelonephritis in women (Hsu 2017) & sleeping-pill CKD risk (Liao 2021)",
+    "zopiclone": "Refs 123, 199-200: Zopiclone PK (Goa 1986), acute interstitial nephritis (Hussain 2003) & sleeping-pill CKD risk (Liao 2021)"
+  },
+  "synonyms": [
+    "CAST trial",
+    "ASCEND trial",
+    "ASSertID trial",
+    "Assimon 2022",
+    "Schoot 2020 lithium",
+    "Kuiper 2024 lithium dialysis",
+    "Ishida 2018 gabapentin",
+    "renal impairment references"
+  ],
+  "source": {
+    "chapter": 8,
+    "section": "Renal impairment",
+    "book_pages": "782-786",
+    "pdf_pages": "806-810",
+    "tables_figures": [
+      "References 76–223 for Renal Impairment (pp.782-785; p.786 blank chapter separator)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Evidence-Based CKD Depression & Insomnia Decisions (CAST, ASCEND, ASSertID & Mehrotra 2024 RCTs)",
+      "drug_id": "sertraline",
+      "dose": "Prioritise non-pharmacological CBT/exercise/relaxation alongside cautious pharmacotherapy; AVOID trazodone for HD insomnia & AVOID citalopram/escitalopram + PPIs in HD",
+      "evidence": "Major RCTs (CAST JAMA 2017, ASSertID 2017, ASCEND 2019, Mehrotra Ann Intern Med 2024) show modest/absent SSRI superiority over placebo in CKD/HD and higher AEs with trazodone for HD insomnia (Refs 113, 116, 117, 122, 223)."
+    },
+    {
+      "drug": "Lithium Nephrotoxicity Prevention & Concurrent Haemodialysis Protocol (Schoot 2020; Kuiper 2024)",
+      "drug_id": "lithium",
+      "dose": "Once-daily dosing, strict 0.6-0.8mmol/L target, avoid intoxication, joint psychiatry–nephrology review; concurrent lithium + HD feasible under specialist supervision",
+      "evidence": "Synthesised across landmark renal epidemiology & guideline papers (Refs 142-150, 157-159)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIDEPRESSANT & CARDIAC SAFETY EVIDENCE IN CKD / HAEMODIALYSIS (Refs 76–130 & 223, pp.782-783, 785): (1) CARDIAC SAFETY IN HD (Assimon et al. 2022, Refs 76–77): Concurrent PPIs enhance citalopram- and escitalopram-associated sudden cardiac death in haemodialysis; minimising the serum-to-dialysate potassium gradient attenuates SSRI cardiovascular risk. (2) DEPRESSION RCTs IN CKD/HD: CAST (Hedayati JAMA 2017, Ref 113 — sertraline median 150mg vs placebo in non-dialysis CKD) & ASSertID (Friedli 2017, Ref 117 — HD) found NO significant difference vs placebo; ASCEND (Mehrotra Ann Intern Med 2019, Ref 116 — sertraline <=200mg vs CBT in HD) showed similar response/remission but slightly lower 12-week QIDS-C with sertraline; elevated baseline CRP may predict sertraline response (Gregg 2020, Ref 120). (3) HD INSOMNIA RCT (Mehrotra Ann Intern Med 2024, Ref 122): Trazodone failed to improve HD insomnia and caused more adverse events vs placebo; long-term hypnotic use links to CKD (Liao 2021, Ref 123). (4) OFF-LABEL CKD SYMPTOM EVIDENCE: Sertraline for intradialytic hypotension & uraemic pruritus (Refs 109-110, 114-115); mirtazapine for refractory uraemic pruritus & CKD appetite loss (Refs 96-99).",
+      "drug": "Apply CKD/HD depression & cardiac-safety trial evidence",
+      "drug_id": "citalopram",
+      "dose": "Avoid citalopram/escitalopram + PPIs in HD; use CBT & review risk-benefit before SSRI/trazodone",
+      "duration": "Ongoing interdisciplinary review with nephrology",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MOOD STABILISER NEPHROTOXICITY EVIDENCE (Refs 131–159, pp.783-784): (1) LITHIUM: Systematic reviews/cohorts quantify long-term GFR decline in ~25% (Schoretsanitis 2022, Ref 142; McKnight Lancet 2012, Ref 143; Shine Lancet 2015, Ref 144), while newer well-monitored cohorts (Clos 2015, Ref 145; Bosi JAMA Netw Open 2023 target-trial lithium vs valproate, Ref 147; Kessing 2024, Ref 146) show lower ESRD risk with strict 0.6-0.8mmol/L targets. Prevention & management follows Schoot et al. (2020, Ref 148) & Davis et al. (2018, Ref 149); concurrent lithium + haemodialysis recommendations are detailed in Kuiper et al. (Bipolar Disord 2024, Ref 150). (2) VALPROATE & ANTICONVULSANTS: Valproate tubular dysfunction/Fanconi/RTA risk factors are bedbound status & low serum carnitine/phosphorus (Koga 2018, Ref 156); carbamazepine & lamotrigine carry rare granulomatous AIN & SJS/TEN ARF (Refs 131, 134, 135).",
+      "drug": "Lithium nephrotoxicity surveillance & valproate tubular safety monitoring",
+      "drug_id": "valproate",
+      "dose": "Check eGFR, ACR, electrolytes & 12h lithium level (0.6-0.8mmol/L); check free valproate if GFR <10",
+      "duration": "Lifelong monitoring during mood stabiliser therapy",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "GABAPENTINOID, BENZODIAZEPINE, ANTI-DEMENTIA & STIMULANT RENAL EVIDENCE (Refs 160–222, pp.784-785): (1) GABAPENTINOIDS IN HD (Ishida JASN 2018, Ref 168; Yeddi 2019, Ref 167; Desai 2019, Ref 188): Strong association with altered mental status, falls, fractures & myoclonus when inadequately dose-reduced (plus seizure on abrupt pregabalin cessation, Ref 189), balanced against RCT efficacy for uraemic pruritus, HD cramps & RLS (Refs 169-173, 190-193). (2) PARENTERAL LORAZEPAM PROPYLENE GLYCOL TOXICITY (Refs 177, 179-181): Continuous/high-dose IV lorazepam causes hyperosmolality, lactic acidosis, AKI & ATN (especially w/ co-trimoxazole, Ref 181), though short-course IM lorazepam successfully treats catatonia in ARF (Ref 176) and lorazepam is preferred in CKD status epilepticus (Ref 182). (3) MELATONIN & SLEEP: Melatonin meta-analyses suggest renoprotection & HD sleep benefit (Refs 183-186); zolpidem linked to acute pyelonephritis in women (Hsu 2017, Ref 198). (4) ANTI-DEMENTIA & ADHD: Population PK confirms rivastigmine capsule/patch unaffected by CKD (Lefevre 2016, Ref 208); memantine encephalopathy (Ref 207) & donepezil rhabdomyolysis/parkinsonism (Refs 204-205) reported; lisdexamfetamine (Ermer 2016, Ref 219) & solriamfetol (Zomorodi 2019, Ref 215) PK trials establish exact GFR dose caps.",
+      "drug": "Gabapentinoid neurotoxicity, lorazepam propylene glycol & dementia/ADHD PK evidence",
+      "drug_id": "gabapentin",
+      "dose": "Follow strict SmPC renal dosing tables for gabapentin, pregabalin, memantine, lisdexamfetamine & solriamfetol",
+      "duration": "Complete Chapter 8 Renal Impairment evidence base (pp.782-786; p.786 blank)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clinician evaluating SSRI antidepressant for major depression in non-dialysis CKD or haemodialysis",
+      "action": "Counsel patients transparently that large RCTs (CAST, ASSertID) showed no overall advantage of sertraline over placebo in CKD/HD, while CBT/psychosocial therapies show benefit (Ref 18, ASCEND Ref 116). Reserve pharmacotherapy for moderate-severe cases with close adverse-effect and cardiac monitoring."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Landmark Clinical Trials & Safety Studies Cited in Maudsley 15e Renal Impairment (Refs 76–223, pp.782-785)",
+      "headers": [
+        "Study / Reference",
+        "Drug(s) & Population",
+        "Key Clinical Takeaway"
+      ],
+      "rows": [
+        [
+          "Assimon et al. 2022 (Refs 76-77)",
+          "Citalopram / Escitalopram in Haemodialysis",
+          "Concurrent PPIs amplify sudden cardiac death risk; minimising serum-to-dialysate K+ gradient attenuates CV risk"
+        ],
+        [
+          "CAST — Hedayati et al. JAMA 2017 (Ref 113)",
+          "Sertraline (median 150mg) in non-HD CKD",
+          "RCT vs placebo: NO significant difference in depressive symptoms"
+        ],
+        [
+          "ASCEND — Mehrotra et al. Ann Intern Med 2019 (Ref 116)",
+          "Sertraline (<=200mg) vs CBT in HD",
+          "No difference in response/remission; modestly lower 12-week QIDS-C scores with sertraline"
+        ],
+        [
+          "ASSertID — Friedli et al. 2017 (Ref 117)",
+          "Sertraline vs placebo in HD",
+          "Small feasibility RCT: NO difference between sertraline and placebo"
+        ],
+        [
+          "Mehrotra et al. Ann Intern Med 2024 (Ref 122)",
+          "Trazodone vs placebo for HD insomnia",
+          "Unsuccessful for insomnia in HD; HIGHER adverse event incidence vs placebo"
+        ],
+        [
+          "Schoot 2020 & Kuiper 2024 (Refs 148, 150)",
+          "Lithium in CKD & Haemodialysis",
+          "Prevent nephrotoxicity via once-daily dosing & strict 0.6-0.8mmol/L levels; consensus protocol for concurrent lithium + HD"
+        ],
+        [
+          "Ishida et al. JASN 2018 (Ref 168)",
+          "Gabapentin & Pregabalin in HD",
+          "Increased altered mental status, falls & fractures without strict renal dose reduction"
+        ],
+        [
+          "Reynolds 2000; Yaucher 2003; Hayman 2021 (Refs 177, 179-181)",
+          "IV Lorazepam (propylene glycol)",
+          "Prolonged/high-dose IV lorazepam causes hyperosmolality, lactic acidosis, AKI & acute tubular necrosis"
+        ],
+        [
+          "Lefevre 2016; Ermer 2016; Zomorodi 2019 (Refs 208, 215, 219)",
+          "Rivastigmine, Lisdexamfetamine & Solriamfetol",
+          "Rivastigmine unaffected by CKD; lisdexamfetamine & solriamfetol require strict GFR caps"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Cross-check renal dosing against current SmPCs & nephrology guidance for dialysis",
+      "when": "Whenever initiating or adjusting psychotropics in CKD stages 3–5 or RRT",
+      "action_threshold": "Consult Renal Drug Database / specialist renal pharmacist for haemodialysis, peritoneal dialysis or CRRT clearance."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Higher rates of gabapentinoid falls/fractures, TCA toxicity and donepezil/memantine CNS adverse events in older CKD patients.",
+    "children": "",
+    "renal": "Complete Reference Index (Refs 76–223) and landmark clinical trial synthesis for prescribing in CKD and haemodialysis.",
+    "hepatic": "",
+    "cardiac": "PPI co-prescribing and high serum-to-dialysate K+ gradients compound QTc/sudden cardiac death risk with citalopram and escitalopram in haemodialysis (Refs 76-77).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Do NOT rely on trazodone for haemodialysis insomnia — Mehrotra et al. (Ann Intern Med 2024, Ref 122) showed no benefit and higher adverse events vs placebo.",
+    "Always verify serum-to-dialysate K+ gradient and review concurrent PPIs if a haemodialysis patient is taking citalopram or escitalopram (Assimon et al. 2022, Refs 76-77).",
+    "Gabapentin & pregabalin in haemodialysis carry documented risks of altered mental status, myoclonus, falls and fractures unless strictly renally dose-adjusted (Ishida et al. 2018, Ref 168)."
+  ],
+  "notes": [
+    "Book p.786 (PDF p.810) is a blank verso separator page at the end of Chapter 8 (Prescribing in hepatic and renal impairment).",
+    "This completes all 7 priority chunks of Chapter 8 (Hepatic impairment Parts 1–3 & Renal impairment Parts 1–4)."
+  ],
+  "verify_flags": [
+    "Minor strength typo in Reference 214 (Book p.785 | PDF p.809): Cites 'Sunosi (solriamfetol) 75mg and 140mg film-coated tablets' — licensed Sunosi tablet strengths are 75mg and 150mg (not 140mg).",
+    "Hepatic paper cited in renal section (Book p.784 | PDF p.808, Ref 160): Pentikainen et al. (1980) evaluates clomethiazole pharmacokinetics in 'cirrhosis of the liver', not renal impairment."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,261 @@
+{
+  "id": "ch03-antidepressant-withdrawal-symptoms",
+  "title": "Antidepressant withdrawal symptoms: SSRI & non-SSRI syndromes (Figure 3.2, Table 3.8), risk factors & management",
+  "is_example": false,
+  "type": "discontinuation",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "switching-stopping-antidepressants",
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "mirtazapine",
+    "moclobemide",
+    "paroxetine",
+    "phenelzine",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "very low, if any, risk of withdrawal symptoms — still tapered slowly as a matter of principle",
+    "amitriptyline": "TCA withdrawal — somatic/GI distress, insomnia/vivid dreams, akathisia/parkinsonism, hypomania/mania, cardiac arrhythmia; anticholinergics may help",
+    "bupropion": "withdrawal uncommon; case reports of anxiety, headache, insomnia, irritability, myalgias, and a single case of acute dystonia",
+    "citalopram": "SSRI associated with Figure 3.2 SSRI withdrawal syndrome",
+    "clomipramine": "supportive evidence for using fluoxetine to manage severe clomipramine withdrawal",
+    "escitalopram": "SSRI associated with Figure 3.2 SSRI withdrawal syndrome",
+    "fluoxetine": "delayed withdrawal onset (2-6 weeks) due to long half-life; 9%-77% incidence in review; supportive evidence for using fluoxetine to treat severe withdrawal from paroxetine, sertraline, clomipramine, or venlafaxine",
+    "fluvoxamine": "SSRI associated with Figure 3.2 SSRI withdrawal syndrome",
+    "imipramine": "TCA withdrawal (also Ref 21 Kramer 1961 classic imipramine withdrawal report)",
+    "mirtazapine": "NaSSA withdrawal — panic, anxiety, restlessness, irritability, hypomania, insomnia, dizziness, paraesthesia, nausea, vomiting",
+    "moclobemide": "RIMA withdrawal — flu-like symptoms have been reported",
+    "paroxetine": "highest withdrawal risk (42%-100% in review; onset within 1-2 days due to short half-life); emergent suicidal thoughts reported on stopping; fluoxetine can help severe withdrawal",
+    "phenelzine": "MAOI withdrawal — common and can be severe (agitation, ataxia, movement disorders, cognitive impairment, occasional hallucinations/paranoid delusions)",
+    "sertraline": "SSRI associated with Figure 3.2 withdrawal; fluoxetine can help manage severe sertraline withdrawal",
+    "tranylcypromine": "particularly difficult to stop — has amfetamine-like properties at higher doses causing a true withdrawal syndrome; delirium may occur",
+    "trazodone": "withdrawal symptoms include hypomania, anxiety, restless sleep, nightmares, depersonalisation, formication, and headache",
+    "venlafaxine": "high risk of rapid-onset severe withdrawal (within 1-2 days due to short half-life); fluoxetine has supportive evidence for severe venlafaxine withdrawal",
+    "vilazodone": "no withdrawal symptoms reported yet, though newer with SSRI-like actions so risk cannot be discounted",
+    "vortioxetine": "no withdrawal symptoms reported yet, though newer with SSRI-like actions so risk cannot be discounted"
+  },
+  "synonyms": [
+    "Figure 3.2",
+    "Table 3.8",
+    "Box 3.1",
+    "discontinuation syndrome",
+    "brain zaps",
+    "DESS",
+    "SSRI withdrawal",
+    "MAOI withdrawal"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressant withdrawal symptoms",
+    "book_pages": "373-377",
+    "pdf_pages": "397-401",
+    "tables_figures": [
+      "Figure 3.2 SSRI withdrawal syndrome (p.373)",
+      "Box 3.1 Factors influencing incidence and severity (p.374)",
+      "Table 3.8 Symptoms associated with non-SSRI antidepressant withdrawal (pp.374-375)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DISTINGUISH WITHDRAWAL FROM RELAPSE OR PHYSICAL ILLNESS: Withdrawal typically has RAPID onset (days rather than weeks, or within 3-5 half-lives: 1-2 days for paroxetine/venlafaxine, delayed 2-6 weeks for fluoxetine), RAPID resolution upon reintroducing the antidepressant (usually hours, certainly days), and distinct somatic/sensory symptoms (e.g. dizziness, electric 'zaps', nausea). Note two-thirds of patients skip doses occasionally, which can trigger intermittent withdrawal.",
+      "drug": "Clinical assessment (DESS scale optional)",
+      "drug_id": "paroxetine",
+      "dose": "Quantify severity clinically or using the Discontinuation-Emergent Signs and Symptoms (DESS) scale",
+      "duration": "Onset 1-2 days (short t1/2) to 2-6 weeks (fluoxetine); duration highly variable",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PREVENTION — GRADUAL / HYPERBOLIC TAPERING & FOREWARNING: Forewarn patients before stopping (reduces perceived severity). Discontinue all antidepressants gradually (especially short-half-life agents like paroxetine/venlafaxine and MAOIs; taper slower towards the end / hyperbolically; even agomelatine should be tapered slowly as a matter of principle).",
+      "drug": "Gradual tapering (see Stopping antidepressants)",
+      "drug_id": "venlafaxine",
+      "dose": "Slower reductions at lower doses (hyperbolic pattern)",
+      "duration": "Individualised",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MANAGE MILD WITHDRAWAL SYMPTOMS: Reassure the patient and explain that mild symptoms usually resolve within days to weeks (though prolonged courses can occur in some individuals).",
+      "drug": "Reassurance & watchful monitoring",
+      "drug_id": "sertraline",
+      "dose": "Supportive care",
+      "duration": "Days to weeks",
+      "if_no_response": "If symptoms worsen or become severe -> Step 4."
+    },
+    {
+      "n": 4,
+      "action": "MANAGE SEVERE WITHDRAWAL SYMPTOMS: Reintroduce the original antidepressant (or a longer-half-life drug from the same class) to stabilise symptoms, then taper more gradually. Specific evidence-supported adjuncts: (a) Fluoxetine for severe withdrawal from paroxetine, sertraline, clomipramine, or venlafaxine; (b) Anticholinergics for TCA withdrawal; (c) Short-term benzodiazepine for severe anxiety or insomnia.",
+      "drug": "Reintroduce original drug (or Fluoxetine rescue for SSRI/SNRI/clomipramine)",
+      "drug_id": "fluoxetine",
+      "dose": "Reintroduce prior tolerable dose (or switch to fluoxetine) -> stabilise -> slower taper",
+      "duration": "Until stabilised, then gradual hyperbolic taper",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "High-risk patients (p.375)",
+      "action": "Expect higher risk/severity with: short half-life drugs (paroxetine, venlafaxine), irregular dosing/missed doses, treatment duration >=8 weeks, higher doses, early-treatment anxiety (especially SSRIs), co-prescribed centrally acting drugs (antihypertensives, antihistamines, antipsychotics), children/adolescents, younger patients, and past history of withdrawal symptoms."
+    },
+    {
+      "condition": "Tranylcypromine withdrawal",
+      "action": "Treat with extreme caution: tranylcypromine has amfetamine-like properties at higher doses, causing a true withdrawal syndrome in which delirium may occur; particularly difficult to stop."
+    },
+    {
+      "condition": "Emergent suicidality on stopping (e.g. paroxetine)",
+      "action": "Urgently assess suicide risk; recognise potential withdrawal origin rather than assuming sole relapse, and consider prompt reinstatement and slower taper."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 3.2: SSRI Withdrawal Syndrome Symptom Domains (p.373)",
+      "headers": [
+        "Symptom domain",
+        "Reported symptoms"
+      ],
+      "rows": [
+        [
+          "Sensory",
+          "Paraesthesia, numbness, 'shock-like' / 'electric zap' sensations in head or limbs, rushing noises, palinopsia (visual trails), hyperacusis, unusual taste/smell/visual sensations"
+        ],
+        [
+          "General somatic",
+          "Flu-like symptoms, lethargy/fatigue, headache, tremor, sweating, anorexia, weakness, tachycardia (printed 'Techycardia' in source), muscle aches/pains, shaking/trembling"
+        ],
+        [
+          "Affective",
+          "Irritability, anxiety/agitation, low mood/depression, tearfulness, dread, panic attacks"
+        ],
+        [
+          "Disequilibrium",
+          "Dizziness (most common), light-headedness, vertigo, ataxia, gait instability"
+        ],
+        [
+          "Sleep disturbance",
+          "Insomnia, nightmares, excessive dreaming"
+        ],
+        [
+          "Gastrointestinal",
+          "Nausea, vomiting, diarrhoea, anorexia"
+        ],
+        [
+          "Sexual",
+          "Genital hypersensitivity, premature ejaculation"
+        ],
+        [
+          "Cognitive",
+          "Confusion, decreased concentration, amnesia, depersonalisation, de-realisation"
+        ]
+      ]
+    },
+    {
+      "title": "Table 3.8: Symptoms Associated with Non-SSRI Antidepressant Withdrawal (pp.374-375)",
+      "headers": [
+        "Antidepressant / Class",
+        "Withdrawal syndrome profile"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "Very low, if any, risk (still taper slowly as a matter of principle)."
+        ],
+        [
+          "Bupropion",
+          "Uncommon; case reports of anxiety, headache, insomnia, irritability, myalgias; single case report of acute dystonia."
+        ],
+        [
+          "MAOIs (phenelzine, tranylcypromine) & RIMAs (moclobemide)",
+          "Common: agitation, irritability, ataxia, movement disorders, insomnia, somnolence, vivid dreams, cognitive impairment, slowed or pressured speech; occasionally hallucinations and paranoid delusions. Tranylcypromine* has amfetamine-like properties at higher doses -> true withdrawal syndrome, delirium may occur, particularly difficult to stop. Moclobemide (RIMA): flu-like symptoms reported."
+        ],
+        [
+          "NaSSAs (mirtazapine)",
+          "Panic, anxiety, restlessness, irritability, hypomania, insomnia, dizziness, paraesthesia, nausea, vomiting."
+        ],
+        [
+          "Serotonin modulators (vortioxetine, vilazodone)",
+          "None reported yet, though newer agents sharing SSRI actions so withdrawal cannot be discounted."
+        ],
+        [
+          "TCAs (amitriptyline, imipramine, clomipramine, etc.)",
+          "General somatic and GI distress, initial/middle insomnia or vivid/frightening dreams, akathisia or parkinsonism, hypomania/mania, cardiac arrhythmia."
+        ],
+        [
+          "Trazodone",
+          "Hypomania, anxiety, restless sleep, nightmares, depersonalisation, formication, headache."
+        ]
+      ]
+    },
+    {
+      "title": "Box 3.1: Factors Influencing Incidence and Severity of Withdrawal (p.374)",
+      "headers": [
+        "Factor category",
+        "Key determinants"
+      ],
+      "rows": [
+        [
+          "Pharmacological",
+          "Pharmacokinetics & half-life (shorter t1/2 e.g. paroxetine, venlafaxine -> more severe), pharmacodynamics, non-linear PK, higher SERT affinity -> higher risk"
+        ],
+        [
+          "Treatment-related",
+          "Duration of treatment (>=8 weeks higher risk), dose (higher doses higher risk), tapering method (abrupt/rapid vs gradual)"
+        ],
+        [
+          "Patient-specific",
+          "Prior withdrawal experience, anticipation effects, younger age, co-prescribed centrally acting drugs"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Withdrawal symptom check (clinical or DESS scale) & suicide risk",
+      "when": "Within 1-2 days for short-t1/2 drugs (paroxetine, venlafaxine), up to 2-6 weeks for fluoxetine, and whenever doses are missed",
+      "action_threshold": "Distinguish promptly from relapse or physical illness; reinstate/slow taper if severe symptoms or emergent suicidality occur."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Children, adolescents, and younger patients are listed among higher-risk groups for antidepressant withdrawal symptoms (p.375).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "TCA withdrawal can precipitate cardiac arrhythmia (Table 3.8, p.375).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Incidence in a 14-study review was 27%-86% (weighted average 56%; fluoxetine 9%-77%; paroxetine 42%-100%); occurs to some extent with all antidepressants except possibly agomelatine.",
+    "Emergent suicidal thoughts have been reported on stopping paroxetine; withdrawal is frequently misdiagnosed as depressive relapse or new physical illness.",
+    "Tranylcypromine has amfetamine-like properties at higher doses and can cause a severe withdrawal syndrome including delirium."
+  ],
+  "notes": [
+    "Two 2024 meta-analyses produced strikingly different incidence estimates depending on methodology and definition.",
+    "Duration of withdrawal is highly variable and can last much longer than historically believed.",
+    "Book pp.376-377 contain References 1-28."
+  ],
+  "verify_flags": [
+    "Typo & duplicate entry in Figure 3.2 (Book p.373 | PDF p.397): General somatic symptoms box prints 'Techycardia' (misspelling of 'Tachycardia') and lists 'Anorexia' in both the General somatic and Gastrointestinal boxes."
+  ],
+  "status": "approved"
+}

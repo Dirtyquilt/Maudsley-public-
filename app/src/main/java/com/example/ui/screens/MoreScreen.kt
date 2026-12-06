@@ -1,9 +1,7 @@
 package com.example.ui.screens
 
 import android.content.Intent
-import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -18,162 +16,93 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ExpandLess
-import androidx.compose.material.icons.filled.ExpandMore
-import androidx.compose.material.icons.outlined.CheckCircle
-import androidx.compose.material.icons.outlined.Download
-import androidx.compose.material.icons.outlined.Info
-import androidx.compose.material.icons.outlined.Share
-import androidx.compose.material.icons.outlined.Translate
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.Assessment
+import androidx.compose.material.icons.filled.ContentCopy
+import androidx.compose.material.icons.filled.DeleteOutline
+import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.PictureAsPdf
+import androidx.compose.material.icons.filled.WarningAmber
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Slider
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.example.data.MaudsleyDatabase
+import androidx.core.content.FileProvider
+import com.example.R
+import com.example.data.LinkedPdfInfo
+import com.example.data.MaudsleyDataBundle
 import com.example.data.UserPrefsState
+import com.example.ui.components.SectionHeaderLabel
 import com.example.ui.theme.JetBrainsMonoFontFamily
 import com.example.ui.theme.LocalClinicalColors
 import com.example.ui.theme.ThemePreference
-
-private val FONT_PRESETS = listOf(
-    "Compact" to 0.90f,
-    "Standard" to 1.00f,
-    "Large" to 1.15f,
-    "XL" to 1.30f,
-)
+import kotlinx.coroutines.launch
+import java.io.File
+import kotlin.math.roundToInt
 
 @Composable
 fun MoreScreen(
-    db: MaudsleyDatabase,
+    bundle: MaudsleyDataBundle,
     prefs: UserPrefsState,
+    linkedPdfInfo: LinkedPdfInfo,
+    pdfLinkingInProgress: Boolean,
+    pdfStatusMessage: String?,
+    onRequestLinkPdf: () -> Unit,
+    onUnlinkPdf: () -> Unit,
+    onOpenPdfPage: (Int) -> Unit,
+    onOpenCoverage: () -> Unit,
     onSetTheme: (ThemePreference) -> Unit,
     onSetFontScale: (Float) -> Unit,
-    onExportAuditReport: ((String) -> Unit) -> Unit,
-    onExportJsonBackup: ((Intent) -> Unit) -> Unit,
-    onOpenCondition: (String) -> Unit,
+    onExportBackupFile: suspend () -> File,
+    onExportBackupJsonText: suspend () -> String,
 ) {
-    val cs = MaterialTheme.colorScheme
-    val clinical = LocalClinicalColors.current
     val context = LocalContext.current
-    val audit = db.auditReport
+    val clipboard = LocalClipboardManager.current
+    val scope = rememberCoroutineScope()
+    val clinical = LocalClinicalColors.current
+    var exportStatus by remember { mutableStateOf<String?>(null) }
 
-    var showChapters by remember { mutableStateOf(true) }
-    var showFlagged by remember { mutableStateOf(false) }
-    var showGlossary by remember { mutableStateOf(false) }
-    var abbrQuery by remember { mutableStateOf("") }
-
-    val filteredAbbrs = remember(db.abbreviations, abbrQuery) {
-        val q = abbrQuery.trim().lowercase()
-        db.abbreviations.entries
-            .filter { q.isEmpty() || it.key.lowercase().contains(q) || it.value.lowercase().contains(q) }
-            .sortedBy { it.key.lowercase() }
-            .take(40)
-    }
+    val expectedPages = bundle.tracker.expectedPdfPages
+    val pageCountMismatch = linkedPdfInfo.isLinked && expectedPages > 0 && linkedPdfInfo.pageCount != expectedPages
 
     LazyColumn(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(cs.background),
-        contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp),
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         item {
-            Column {
-                Text(
-                    text = "Settings, Audit & Tools",
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = cs.onBackground,
-                )
-                Text(
-                    text = audit.edition,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = cs.onSurfaceVariant,
-                )
-            }
+            Text("More", style = MaterialTheme.typography.headlineMedium)
         }
 
-        // 1. Reading Preferences (Light/Dark + Adjustable Font Size)
+        // 1. OPEN IN MY PDF (Source Verification)
+        item { SectionHeaderLabel("Source Verification PDF") }
         item {
-            Card(
+            Surface(
+                color = MaterialTheme.colorScheme.surface,
+                shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                 modifier = Modifier.fillMaxWidth(),
-                shape = MaterialTheme.shapes.medium,
-                colors = CardDefaults.cardColors(containerColor = cs.surface),
-                border = BorderStroke(1.dp, cs.outlineVariant),
-            ) {
-                Column(
-                    modifier = Modifier.padding(14.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                ) {
-                    Text(
-                        text = "Reading Experience (Ward & Night Duty)",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = cs.onSurface,
-                    )
-                    Text(
-                        text = "Appearance",
-                        style = MaterialTheme.typography.labelMedium,
-                        color = cs.onSurfaceVariant,
-                    )
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        ThemePreference.entries.forEach { pref ->
-                            val label = when (pref) {
-                                ThemePreference.SYSTEM -> "System"
-                                ThemePreference.LIGHT -> "Light"
-                                ThemePreference.DARK -> "Dark"
-                            }
-                            FilterChip(
-                                selected = prefs.themePreference == pref,
-                                onClick = { onSetTheme(pref) },
-                                label = { Text(label) },
-                                modifier = Modifier.testTag("theme_chip_${pref.name.lowercase()}"),
-                            )
-                        }
-                    }
-
-                    Text(
-                        text = "Clinical Text Size (${(prefs.fontScale * 100).toInt()}%)",
-                        style = MaterialTheme.typography.labelMedium,
-                        color = cs.onSurfaceVariant,
-                    )
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        FONT_PRESETS.forEach { (label, scale) ->
-                            FilterChip(
-                                selected = kotlin.math.abs(prefs.fontScale - scale) < 0.03f,
-                                onClick = { onSetFontScale(scale) },
-                                label = { Text(label) },
-                                modifier = Modifier.testTag("font_chip_${label.lowercase()}"),
-                            )
-                        }
-                    }
-                }
-            }
-        }
-
-        // 2. Complete Book Coverage & Quality Assurance Audit Report
-        item {
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                shape = MaterialTheme.shapes.medium,
-                colors = CardDefaults.cardColors(containerColor = cs.surface),
-                border = BorderStroke(1.dp, cs.primary.copy(alpha = 0.4f)),
             ) {
                 Column(
                     modifier = Modifier.padding(14.dp),
@@ -184,341 +113,288 @@ fun MoreScreen(
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
                         Icon(
-                            imageVector = Icons.Outlined.CheckCircle,
-                            contentDescription = "Complete coverage",
-                            tint = clinical.positive,
+                            imageVector = Icons.Filled.PictureAsPdf,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.size(22.dp),
                         )
-                        Column {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text("Link my Maudsley PDF", style = MaterialTheme.typography.titleSmall)
                             Text(
-                                text = "Complete Book Coverage & QA Audit",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = cs.onSurface,
-                            )
-                            Text(
-                                text = "${audit.chaptersProcessed} of ${audit.totalChapters} Chapters Processed • ${audit.clinicalBookPages}",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = clinical.positive,
+                                text = if (linkedPdfInfo.isLinked) {
+                                    "${linkedPdfInfo.displayName} • ${linkedPdfInfo.pageCount} pages"
+                                } else {
+                                    "Not linked yet"
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = if (linkedPdfInfo.isLinked) clinical.positive else MaterialTheme.colorScheme.onSurfaceVariant,
                             )
                         }
-                    }
-
-                    // Key Audit Counters Grid
-                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        AuditMetricRow("Chapters Processed", "${audit.chaptersProcessed} / ${audit.totalChapters}")
-                        AuditMetricRow("Conditions & Protocols Indexed", "${audit.conditionsIndexed}")
-                        AuditMetricRow("Medications in Central Database", "${audit.medicationsIndexed}")
-                        AuditMetricRow("Structured Protocol Sections", "${audit.protocolSectionsExtracted}")
-                        AuditMetricRow("Monitoring Protocols Extracted", "${audit.monitoringProtocolsExtracted}")
-                        AuditMetricRow("Prescribing Tables Extracted", "${audit.tablesExtracted}")
-                        AuditMetricRow("Verified Source Excerpts", "${audit.verifiedSourceReferences}")
-                        AuditMetricRow("Official Abbreviations Indexed", "${audit.abbreviationsIndexed}")
-                        AuditMetricRow("Flagged PDF Figures / Matrices", "${audit.unresolvedOrFlaggedItems}")
                     }
 
                     Text(
-                        text = audit.auditNote,
+                        text = "Your PDF stays strictly in this device's private app storage. It is never uploaded, never bundled into the app, and never included in JSON data exports.",
                         style = MaterialTheme.typography.bodySmall,
-                        color = cs.onSurfaceVariant,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
 
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedButton(
-                            onClick = {
-                                onExportAuditReport { text ->
-                                    val intent = Intent(Intent.ACTION_SEND).apply {
-                                        type = "text/plain"
-                                        putExtra(Intent.EXTRA_SUBJECT, "Maudsley 15e QA Audit Report")
-                                        putExtra(Intent.EXTRA_TEXT, text)
-                                    }
-                                    context.startActivity(Intent.createChooser(intent, "Share QA Audit Report"))
-                                }
-                            },
+                    if (pageCountMismatch) {
+                        Surface(
+                            color = clinical.cautionContainer,
+                            shape = RoundedCornerShape(8.dp),
+                            border = BorderStroke(1.dp, clinical.caution.copy(alpha = 0.5f)),
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(10.dp),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Icon(Icons.Filled.WarningAmber, contentDescription = null, tint = clinical.caution, modifier = Modifier.size(18.dp))
+                                Text(
+                                    text = "Warning: Linked PDF has ${linkedPdfInfo.pageCount} pages, expected $expectedPages. Book-to-PDF page offset may be wrong.",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                )
+                            }
+                        }
+                    }
+
+                    if (pdfLinkingInProgress) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            CircularProgressIndicator(modifier = Modifier.size(18.dp), strokeWidth = 2.dp)
+                            Text("Copying PDF locally to device storage…", style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+
+                    if (!pdfStatusMessage.isNullOrBlank()) {
+                        Text(
+                            text = pdfStatusMessage,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.primary,
+                        )
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    ) {
+                        Button(
+                            onClick = onRequestLinkPdf,
+                            enabled = !pdfLinkingInProgress,
                             modifier = Modifier
                                 .weight(1f)
-                                .testTag("share_audit_button"),
+                                .testTag("more_link_pdf_button"),
                         ) {
-                            Icon(Icons.Outlined.Share, contentDescription = null, modifier = Modifier.size(16.dp))
-                            Spacer(Modifier.size(6.dp))
-                            Text("Share Audit")
+                            Text(if (linkedPdfInfo.isLinked) "Replace PDF" else "Pick PDF File")
                         }
+                        if (linkedPdfInfo.isLinked) {
+                            OutlinedButton(
+                                onClick = { onOpenPdfPage(1) },
+                                modifier = Modifier.testTag("more_test_pdf_viewer_button"),
+                            ) {
+                                Text("Open p.1")
+                            }
+                            OutlinedButton(
+                                onClick = onUnlinkPdf,
+                                modifier = Modifier.testTag("more_unlink_pdf_button"),
+                            ) {
+                                Icon(Icons.Filled.DeleteOutline, contentDescription = "Unlink PDF", modifier = Modifier.size(18.dp))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        // 2. Coverage Screen entry
+        item { SectionHeaderLabel("Verification & Coverage") }
+        item {
+            Surface(
+                color = MaterialTheme.colorScheme.surface,
+                shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(12.dp))
+                    .clickable(onClick = onOpenCoverage)
+                    .testTag("more_coverage_row"),
+            ) {
+                Row(
+                    modifier = Modifier.padding(14.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        modifier = Modifier.weight(1f),
+                    ) {
+                        Icon(Icons.Filled.Assessment, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
+                        Column {
+                            Text("Coverage Tracker", style = MaterialTheme.typography.titleSmall)
+                            Text(
+                                text = "Approved ${bundle.coverage.approvedCount} • Extracted ${bundle.coverage.extractedCount} • Check ${bundle.coverage.needsCheckCount} • Todo ${bundle.coverage.todoCount}",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                    }
+                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
+
+        // 3. Export /data JSON backup
+        item { SectionHeaderLabel("Data Backup") }
+        item {
+            Surface(
+                color = MaterialTheme.colorScheme.surface,
+                shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(
+                    modifier = Modifier.padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                ) {
+                    Text("Export /data JSON Backup", style = MaterialTheme.typography.titleSmall)
+                    Text(
+                        text = "Exports tracker.json, index.json, all topics, and all drugs as one JSON file. Never includes your linked PDF.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         Button(
                             onClick = {
-                                onExportJsonBackup { intent ->
-                                    context.startActivity(Intent.createChooser(intent, "Export Maudsley JSON Backup"))
+                                scope.launch {
+                                    runCatching { onExportBackupFile() }
+                                        .onSuccess { file ->
+                                            val uri = FileProvider.getUriForFile(
+                                                context,
+                                                "${context.packageName}.fileprovider",
+                                                file,
+                                            )
+                                            val shareIntent = Intent(Intent.ACTION_SEND).apply {
+                                                type = "application/json"
+                                                putExtra(Intent.EXTRA_STREAM, uri)
+                                                putExtra(Intent.EXTRA_SUBJECT, "Maudsley /data JSON Backup")
+                                                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                                            }
+                                            context.startActivity(Intent.createChooser(shareIntent, "Export /data JSON Backup"))
+                                            exportStatus = "Exported ${file.name} (${file.length()} bytes)"
+                                        }
+                                        .onFailure { err ->
+                                            exportStatus = "Export failed: ${err.message}"
+                                        }
                                 }
                             },
-                            modifier = Modifier
-                                .weight(1f)
-                                .testTag("export_json_button"),
+                            modifier = Modifier.testTag("more_export_json_button"),
                         ) {
-                            Icon(Icons.Outlined.Download, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Icon(Icons.Filled.Download, contentDescription = null, modifier = Modifier.size(16.dp))
                             Spacer(Modifier.size(6.dp))
                             Text("Export JSON")
                         }
+                        OutlinedButton(
+                            onClick = {
+                                scope.launch {
+                                    runCatching { onExportBackupJsonText() }
+                                        .onSuccess { raw ->
+                                            clipboard.setText(AnnotatedString(raw))
+                                            exportStatus = "Copied /data JSON backup to clipboard (${raw.length} chars)"
+                                        }
+                                        .onFailure { err ->
+                                            exportStatus = "Copy failed: ${err.message}"
+                                        }
+                                }
+                            },
+                            modifier = Modifier.testTag("more_copy_json_button"),
+                        ) {
+                            Icon(Icons.Filled.ContentCopy, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.size(6.dp))
+                            Text("Copy JSON")
+                        }
                     }
-                }
-            }
-        }
-
-        // 3. Chapter-by-Chapter Coverage Tracker
-        item {
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                shape = MaterialTheme.shapes.medium,
-                colors = CardDefaults.cardColors(containerColor = cs.surface),
-                border = BorderStroke(1.dp, cs.outlineVariant),
-            ) {
-                Column(modifier = Modifier.padding(14.dp)) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable { showChapters = !showChapters },
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
+                    if (!exportStatus.isNullOrBlank()) {
                         Text(
-                            text = "Chapter Coverage Tracker (${db.chapters.size}/15)",
-                            style = MaterialTheme.typography.titleSmall,
-                            color = cs.onSurface,
+                            text = exportStatus.orEmpty(),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.primary,
                         )
-                        Icon(
-                            imageVector = if (showChapters) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
-                            contentDescription = "Toggle chapter tracker",
-                        )
-                    }
-                    AnimatedVisibility(visible = showChapters) {
-                        Column(
-                            modifier = Modifier.padding(top = 10.dp),
-                            verticalArrangement = Arrangement.spacedBy(8.dp),
-                        ) {
-                            db.chapters.forEach { ch ->
-                                Row(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.SpaceBetween,
-                                    verticalAlignment = Alignment.Top,
-                                ) {
-                                    Column(modifier = Modifier.weight(1f)) {
-                                        Text(
-                                            text = "Ch ${ch.chapterNumber}: ${ch.title}",
-                                            style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                                            color = cs.onSurface,
-                                        )
-                                        Text(
-                                            text = "Book pp. ${ch.bookPageStart}–${ch.bookPageEnd} (PDF ${ch.pdfPageStart}–${ch.pdfPageEnd}) • ${ch.topicsExtracted}/${ch.topicsIdentified} topics • ${ch.tablesExtracted} tables",
-                                            style = MaterialTheme.typography.labelSmall,
-                                            color = cs.onSurfaceVariant,
-                                        )
-                                    }
-                                    Surface(
-                                        color = clinical.positiveContainer,
-                                        shape = RoundedCornerShape(5.dp),
-                                    ) {
-                                        Text(
-                                            text = ch.status.uppercase(),
-                                            style = MaterialTheme.typography.labelSmall,
-                                            color = clinical.positive,
-                                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
-                                        )
-                                    }
-                                }
-                                HorizontalDivider(color = cs.outlineVariant.copy(alpha = 0.5f))
-                            }
-                        }
                     }
                 }
             }
         }
 
-        // 4. Flagged Figures & Wide Tables Requiring Visual PDF Verification
-        item {
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                shape = MaterialTheme.shapes.medium,
-                colors = CardDefaults.cardColors(containerColor = clinical.cautionContainer.copy(alpha = 0.5f)),
-                border = BorderStroke(1.dp, clinical.caution.copy(alpha = 0.35f)),
-            ) {
-                Column(modifier = Modifier.padding(14.dp)) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable { showFlagged = !showFlagged },
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
-                            modifier = Modifier.weight(1f),
-                        ) {
-                            Icon(
-                                imageVector = Icons.Outlined.Info,
-                                contentDescription = null,
-                                tint = clinical.caution,
-                                modifier = Modifier.size(18.dp),
-                            )
-                            Text(
-                                text = "Items Flagged for Visual PDF Verification (${audit.unresolvedOrFlaggedItems})",
-                                style = MaterialTheme.typography.titleSmall,
-                                color = clinical.caution,
-                            )
-                        }
-                        Icon(
-                            imageVector = if (showFlagged) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
-                            contentDescription = "Toggle flagged items",
-                            tint = clinical.caution,
-                        )
-                    }
-                    AnimatedVisibility(visible = showFlagged) {
-                        Column(
-                            modifier = Modifier.padding(top = 10.dp),
-                            verticalArrangement = Arrangement.spacedBy(8.dp),
-                        ) {
-                            audit.flaggedItemsList.forEach { flag ->
-                                Surface(
-                                    color = cs.surface,
-                                    shape = RoundedCornerShape(8.dp),
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .clickable { onOpenCondition(flag.conditionId) },
-                                ) {
-                                    Column(modifier = Modifier.padding(10.dp)) {
-                                        Text(
-                                            text = "Ch ${flag.chapterNumber} • ${flag.conditionTitle}",
-                                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.SemiBold),
-                                            color = cs.primary,
-                                        )
-                                        Text(
-                                            text = flag.note,
-                                            style = MaterialTheme.typography.bodySmall,
-                                            color = cs.onSurface,
-                                        )
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        }
-
-        // 5. Searchable Official Abbreviations Glossary (226 terms from Maudsley 15e)
-        item {
-            Card(
-                modifier = Modifier.fillMaxWidth(),
-                shape = MaterialTheme.shapes.medium,
-                colors = CardDefaults.cardColors(containerColor = cs.surface),
-                border = BorderStroke(1.dp, cs.outlineVariant),
-            ) {
-                Column(modifier = Modifier.padding(14.dp)) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable { showGlossary = !showGlossary },
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        ) {
-                            Icon(Icons.Outlined.Translate, contentDescription = null, tint = cs.primary)
-                            Text(
-                                text = "Maudsley Abbreviations Glossary (${db.abbreviations.size})",
-                                style = MaterialTheme.typography.titleSmall,
-                                color = cs.onSurface,
-                            )
-                        }
-                        Icon(
-                            imageVector = if (showGlossary) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
-                            contentDescription = "Toggle glossary",
-                        )
-                    }
-                    AnimatedVisibility(visible = showGlossary) {
-                        Column(
-                            modifier = Modifier.padding(top = 10.dp),
-                            verticalArrangement = Arrangement.spacedBy(8.dp),
-                        ) {
-                            OutlinedTextField(
-                                value = abbrQuery,
-                                onValueChange = { abbrQuery = it },
-                                modifier = Modifier.fillMaxWidth(),
-                                placeholder = { Text("Filter abbreviation (e.g. TRD, EPS, QTc)…") },
-                                singleLine = true,
-                            )
-                            filteredAbbrs.forEach { (abbr, exp) ->
-                                Row(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.spacedBy(10.dp),
-                                ) {
-                                    Text(
-                                        text = abbr,
-                                        style = MaterialTheme.typography.bodySmall.copy(
-                                            fontFamily = JetBrainsMonoFontFamily,
-                                            fontWeight = FontWeight.Bold,
-                                        ),
-                                        color = cs.primary,
-                                        modifier = Modifier.weight(0.28f),
-                                    )
-                                    Text(
-                                        text = exp,
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = cs.onSurface,
-                                        modifier = Modifier.weight(0.72f),
-                                    )
-                                }
-                                HorizontalDivider(color = cs.outlineVariant.copy(alpha = 0.4f))
-                            }
-                        }
-                    }
-                }
-            }
-        }
-
-        // 6. Clinical Disclaimer
+        // 4. Reading Settings
+        item { SectionHeaderLabel("Reading Preferences") }
         item {
             Surface(
-                color = cs.surfaceVariant.copy(alpha = 0.6f),
-                shape = MaterialTheme.shapes.medium,
+                color = MaterialTheme.colorScheme.surface,
+                shape = RoundedCornerShape(12.dp),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                 modifier = Modifier.fillMaxWidth(),
             ) {
-                Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Text(
-                        text = "Clinical Safety & Source Notice",
-                        style = MaterialTheme.typography.titleSmall,
-                        color = cs.onSurface,
-                    )
-                    Text(
-                        text = "${audit.edition} — ${audit.authors}. Designed as an offline rapid-access psychiatric prescribing reference. Always cross-check individual dosing, contraindications, and local formulary guidance (BNF/SPC) prior to prescribing.",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = cs.onSurfaceVariant,
+                Column(
+                    modifier = Modifier.padding(14.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                ) {
+                    Text("Appearance", style = MaterialTheme.typography.titleSmall)
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        ThemePreference.entries.forEach { pref ->
+                            FilterChip(
+                                selected = prefs.themePreference == pref,
+                                onClick = { onSetTheme(pref) },
+                                label = { Text(pref.name.lowercase().replaceFirstChar { it.uppercase() }) },
+                                modifier = Modifier.testTag("theme_chip_${pref.name.lowercase()}"),
+                            )
+                        }
+                    }
+
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text("Font size", style = MaterialTheme.typography.titleSmall)
+                        Text(
+                            text = "${(prefs.fontScale * 100).roundToInt()}%",
+                            style = MaterialTheme.typography.labelLarge,
+                            fontFamily = JetBrainsMonoFontFamily,
+                            fontWeight = FontWeight.SemiBold,
+                            color = MaterialTheme.colorScheme.primary,
+                        )
+                    }
+                    Slider(
+                        value = prefs.fontScale,
+                        onValueChange = onSetFontScale,
+                        valueRange = 0.85f..1.35f,
+                        steps = 9,
+                        modifier = Modifier.testTag("font_scale_slider"),
                     )
                 }
             }
-            Spacer(Modifier.height(16.dp))
         }
-    }
-}
 
-@Composable
-private fun AuditMetricRow(label: String, value: String) {
-    val cs = MaterialTheme.colorScheme
-    Row(
-        modifier = Modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.SpaceBetween,
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.bodySmall,
-            color = cs.onSurfaceVariant,
-        )
-        Text(
-            text = value,
-            style = MaterialTheme.typography.bodySmall.copy(
-                fontFamily = JetBrainsMonoFontFamily,
-                fontWeight = FontWeight.SemiBold,
-            ),
-            color = cs.onSurface,
-        )
+        // 5. Clinical disclaimer
+        item {
+            Surface(
+                color = MaterialTheme.colorScheme.surfaceVariant,
+                shape = RoundedCornerShape(10.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Text(
+                    text = stringResource(R.string.clinical_disclaimer),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(12.dp),
+                )
+            }
+        }
+
+        item { Spacer(Modifier.height(16.dp)) }
     }
 }

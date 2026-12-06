@@ -1,0 +1,14 @@
+{
+  "id": "biperiden",
+  "generic_name": "Biperiden",
+  "drug_class": "Anticholinergic (EPS)",
+  "brands": [
+    "Akineton"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch01-extrapyramidal-symptoms"
+  ],
+  "is_example": false
+}

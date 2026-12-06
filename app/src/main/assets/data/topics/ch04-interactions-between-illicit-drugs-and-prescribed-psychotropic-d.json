@@ -1,0 +1,231 @@
+{
+  "id": "ch04-interactions-between-illicit-drugs-and-prescribed-psychotropic-d",
+  "title": "Interactions between illicit drugs and prescribed psychotropic drugs (Table 4.25): cannabis, opioids/methadone, stimulants/MDMA, alcohol & ketamine",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "drug-induced-excited-state",
+    "cyp-smoking-alcohol-interactions",
+    "opioid-dependence",
+    "alcohol-dependence"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "carbamazepine",
+    "citalopram",
+    "clozapine",
+    "diazepam",
+    "fluoxetine",
+    "gabapentin",
+    "haloperidol",
+    "ketamine",
+    "lamotrigine",
+    "lithium",
+    "methadone",
+    "moclobemide",
+    "olanzapine",
+    "paroxetine",
+    "pregabalin",
+    "quetiapine",
+    "reboxetine",
+    "risperidone",
+    "sertraline",
+    "sulpiride",
+    "valproate"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 4.25: concomitant aripiprazole + lamotrigine with cocaine/stimulants (esp. MDA, 6-APD) could precipitate serotonin syndrome",
+    "carbamazepine": "Table 4.25 CYP3A4 inducer: lowers THC, ketamine & METHADONE levels (danger of methadone overdose if carbamazepine is stopped suddenly!); monitor LFTs with alcohol",
+    "citalopram": "Table 4.25: listed as SSRI of choice with heroin/methadone (note small risk of additive QTc prolongation; see verify flag vs p.515 sertraline)",
+    "clozapine": "Table 4.25: tobacco in cannabis joints induces CYP1A2 lowering clozapine levels (stopping risks toxicity); may reduce cannabis & alcohol use; may raise cocaine levels while diminishing subjective response",
+    "diazepam": "Table 4.25 benzodiazepines: additive oversedation/respiratory depression & accidental fatal overdose with opioids/alcohol/ketamine; possible raised methadone levels; widely used after cocaine & in alcohol detox",
+    "fluoxetine": "Table 4.25: may increase cocaine levels (esp. fluoxetine); CYP3A4 inhibition lengthens ketamine half-life",
+    "gabapentin": "Table 4.25 gabapentinoids: LARGE increase in fatal overdose death with heroin/methadone; oversedation/respiratory depression with alcohol; does not reduce cocaine use",
+    "haloperidol": "Table 4.25: blocks dopamine reward of MDMA/drugs of abuse; methamphetamines increase risk of EPS with haloperidol",
+    "ketamine": "Table 4.25: sedative readily causes unconsciousness (rapid onset if snorted/injected); possible interaction with risperidone; CYP3A4 inhibitors lengthen t1/2; SNRIs/reboxetine risk hypertension; carbamazepine lowers levels via CYP3A4; BZDs cause oversedation/respiratory depression",
+    "lamotrigine": "Table 4.25: case report of serotonin syndrome with lamotrigine + aripiprazole + cocaine",
+    "lithium": "Table 4.25: VERY TOXIC if taken erratically; always consider dehydration precipitating toxicity (especially with alcohol or ecstasy/MDMA)",
+    "methadone": "Table 4.25: QTc prolongation; additive respiratory depression/fatal OD with BZDs & gabapentinoids; carbamazepine lowers levels (OD risk if stopped suddenly); HIV antiretrovirals alter levels; risperidone withdrawal report; quetiapine raised levels (CYP2D6); some SSRIs raise levels",
+    "moclobemide": "Table 4.25: combining moclobemide and MDMA (ecstasy) CAN BE FATAL (severe serotonin syndrome/hypertensive crisis)",
+    "olanzapine": "Table 4.25: tobacco in cannabis lowers levels via CYP1A2; may worsen cocaine dependency; increased risk of hypotension with alcohol (see verify flag on 'beta-blockers' slip)",
+    "paroxetine": "Table 4.25: listed as CYP3A4 inhibitor lengthening ketamine t1/2 (see verify flag — paroxetine is primarily CYP2D6 inhibitor)",
+    "pregabalin": "Table 4.25 gabapentinoids: LARGE increase in fatal overdose death with heroin/methadone; oversedation/respiratory depression with alcohol; does not reduce cocaine use",
+    "quetiapine": "Table 4.25: isolated report of quetiapine increasing (R)-methadone levels, especially in slowed CYP2D6 hepatic metabolism",
+    "reboxetine": "Table 4.25: beware HYPERTENSION when combined with ketamine",
+    "risperidone": "Table 4.25: case report of methadone withdrawal precipitated by risperidone; possible interaction between risperidone and ketamine",
+    "sertraline": "Table 4.25: case report of serotonin syndrome when sertraline prescribed with methadone in a palliative care patient",
+    "sulpiride": "Table 4.25: cardiotoxic/very sedative older antipsychotics best avoided initially — sulpiride is a reasonably safe first choice",
+    "valproate": "Table 4.25: less likely than carbamazepine to interact with methadone; monitor LFTs with alcohol"
+  },
+  "synonyms": [
+    "Table 4.25",
+    "MDMA",
+    "ecstasy",
+    "6-APD",
+    "MDA",
+    "THC",
+    "CBD",
+    "ritonavir",
+    "illicit drug interactions"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Interactions between illicit drugs and prescribed psychotropic drugs",
+    "book_pages": "545-548",
+    "pdf_pages": "569-572",
+    "tables_figures": [
+      "Table 4.25 Interactions between illicit drugs and psychotropics (pp.546-547)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Sulpiride (reasonably safe initial older antipsychotic) / Valproate (fewer methadone interactions than carbamazepine)",
+      "drug_id": "sulpiride",
+      "dose": "Limit take-home quantities; check HIV/Hep B/C status & avoid cardiotoxic, very sedative or anticholinergic drugs",
+      "evidence": "Table 4.25 harm-minimisation guidance (pp.545-547)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CHECK INFECTIOUS COMORBIDITIES, PRESCRIBING QUANTITIES & SYNERGISTIC RESPIRATORY DEPRESSION (p.545): In all patients who misuse illicit drugs: (1) Hepatitis B & C are common -> liver impairment reduces drug metabolism & heightens AE sensitivity; (2) HIV is relatively common -> antiretrovirals cause major PK interactions (e.g. ritonavir blocks MDMA metabolism precipitating toxicity, and antiretrovirals raise or lower methadone); (3) NEVER issue large take-home quantities (prescribed drugs may be taken erratically); (4) Beware additive/synergistic respiratory depression — BZDs and gabapentinoids contribute strongly to fatal methadone/opioid overdoses.",
+      "drug": "Limit dispensing quantities + check Hep B/C, HIV/ARV & CNS depressant load",
+      "drug_id": "",
+      "dose": "Small dispensing intervals; screen for ritonavir/ARV & sedative co-prescriptions",
+      "duration": "At every prescribing review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "AVOID FATAL SEROTONIN SYNDROME, CARDIAC & LITHIUM INTERACTIONS (Table 4.25, pp.546-547): MAOIs are CONTRAINDICATED with stimulants (hypertension) and MOCLOBEMIDE + MDMA CAN BE FATAL. SSRIs (or aripiprazole/lamotrigine) + stimulants/MDMA/MDA/6-APD can precipitate SEROTONIN SYNDROME (SSRIs also raise MDMA & cocaine [esp. fluoxetine] levels). Avoid TCAs with stimulants (arrhythmia) and monitor pulse with cannabis. LITHIUM is VERY TOXIC if taken erratically and dehydration (especially with alcohol or ecstasy/MDMA) precipitates lithium toxicity. Avoid anticholinergics (high misuse liability, hallucinations, elation, cognitive impairment) — choose an SGA if antipsychotic required.",
+      "drug": "Avoid MAOIs/moclobemide/TCAs/anticholinergics; monitor lithium hydration",
+      "drug_id": "moclobemide",
+      "dose": "Absolute avoidance of moclobemide/MAOIs with MDMA/stimulants",
+      "duration": "Ongoing risk management",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MANAGE ANTIPSYCHOTIC, MOOD STABILISER & SEDATIVE INTERACTIONS (Table 4.25, pp.546-547): Antipsychotics block dopamine reward (patients may escalate illicit intake to compensate; ecstasy users more prone to EPS; methamphetamines + haloperidol increase EPS; SULPIRIDE is a reasonably safe first-choice older antipsychotic). Cannabis + tobacco induces CYP1A2 lowering CLOZAPINE & OLANZAPINE (THC/CBD inhibit CYP3A4, CYP2C19, CYP2D6); clozapine may reduce cannabis/alcohol use but raise cocaine levels; olanzapine may worsen cocaine dependence & causes hypotension with alcohol; risperidone has case reports of precipitating methadone withdrawal & interacting with ketamine; quetiapine raised methadone levels (CYP2D6). CARBAMAZEPINE (CYP3A4 inducer) lowers THC, ketamine & methadone — SUDDENLY STOPPING CARBAMAZEPINE RISKS METHADONE OVERDOSE (valproate is less interactive; monitor LFTs with alcohol). BZDs & GABAPENTINOIDS markedly increase fatal opioid overdose risk.",
+      "drug": "Sulpiride / Valproate (safer options); monitor Clozapine/Olanzapine/Methadone PK",
+      "drug_id": "carbamazepine",
+      "dose": "Watch for methadone toxicity if carbamazepine is stopped or CYP1A2 toxicity if cannabis/tobacco is stopped",
+      "duration": "Continuous pharmacokinetic vigilance",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on methadone stops carbamazepine abruptly",
+      "action": "High risk of METHADONE OVERDOSE as CYP3A4 induction wears off — monitor closely for sedation/respiratory depression and reduce methadone dose proactively."
+    },
+    {
+      "condition": "Patient taking moclobemide or irreversible MAOI uses MDMA or stimulants",
+      "action": "Potentially FATAL interaction (hypertensive crisis / serotonin syndrome) — counsel explicitly and avoid MAOIs in active MDMA/stimulant users."
+    },
+    {
+      "condition": "Patient on clozapine or olanzapine stops smoking cannabis mixed with tobacco",
+      "action": "Loss of tobacco-driven CYP1A2 induction can cause clozapine/olanzapine intoxication — check plasma levels and reduce dose."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.25: Major Interactions Between Illicit Drugs and Prescribed Psychotropics (pp.546-547)",
+      "headers": [
+        "Psychotropic class",
+        "Cannabis",
+        "Heroin / Methadone",
+        "Cocaine, amfetamines, MDMA, MDA, 6-APD",
+        "Alcohol & Ketamine"
+      ],
+      "rows": [
+        [
+          "General illicit risks",
+          "Tobacco induces CYP1A2; sedation; dose-related tachycardia; THC/CBD inhibit CYP3A4, CYP2C19 & CYP2D6",
+          "Sedation / respiratory depression; methadone QTc prolongation",
+          "Stimulants (high-dose cocaine sedative); arrhythmias; fatal cerebral/cardiac ischaemia; MDMA inhibits CYP2D6/3A4; hyperthermia/dehydration",
+          "Alcohol: sedative, liver damage, enzyme induction. Ketamine: rapid unconsciousness (snorted/injected)"
+        ],
+        [
+          "Older antipsychotics",
+          "Block dopamine reward (may raise illicit use); avoid cardiotoxic/very sedative agents — sulpiride reasonably safe 1st choice",
+          "Same class rule (block reward; avoid cardiotoxic/very sedative agents)",
+          "Ecstasy increases EPS risk; methamphetamines increase EPS with haloperidol; haloperidol blunts MDMA",
+          "Same class rule (avoid very sedative / cardiotoxic agents)"
+        ],
+        [
+          "Second-generation antipsychotics",
+          "Additive sedation; tobacco+cannabis lowers olanzapine/clozapine (CYP1A2); clozapine may reduce cannabis & alcohol use",
+          "Additive sedation; risperidone precipitated methadone withdrawal (case report); quetiapine raised methadone (slowed CYP2D6)",
+          "May reduce craving/cocaine euphoria; olanzapine may worsen cocaine dependence; clozapine may raise cocaine levels (blunts subjective response)",
+          "Alcohol: hypotension risk with olanzapine. Ketamine: increased sedation; possible risperidone–ketamine interaction"
+        ],
+        [
+          "Antidepressants",
+          "Tachycardia (monitor pulse, caution TCAs); complex CYP induction (tobacco) vs inhibition (THC/CBD)",
+          "Avoid very sedative ADs; some SSRIs raise methadone (Table 4.25 suggests citalopram w/ QTc note; sertraline+methadone serotonin syndrome report)",
+          "Avoid TCAs (arrhythmia); MAOIs CONTRAINDICATED (HTN); moclobemide + MDMA CAN BE FATAL; SSRIs/aripiprazole/lamotrigine -> serotonin syndrome; fluoxetine raises cocaine; SSRIs raise MDMA",
+          "Alcohol: avoid sedative & OD-toxic ADs; impaired psychomotor skills (not SSRIs). Ketamine: CYP3A4 inhibitors lengthen t1/2; SNRIs/reboxetine risk HTN"
+        ],
+        [
+          "Anticholinergics & Lithium",
+          "Anticholinergics: misuse likely (hallucinations/elation/cognitive impairment — avoid). Lithium: very toxic if erratic",
+          "Same anticholinergic misuse & erratic lithium toxicity risks",
+          "Lithium: dehydration with ecstasy/MDMA precipitates toxicity; anticholinergics avoided",
+          "Lithium: dehydration with alcohol precipitates toxicity"
+        ],
+        [
+          "Carbamazepine / Valproate",
+          "Carbamazepine may decrease THC via CYP3A4 induction",
+          "Carbamazepine decreases methadone (OD danger if stopped suddenly!); valproate less likely to interact",
+          "—",
+          "Alcohol: monitor LFTs. Ketamine: carbamazepine lowers ketamine via CYP3A4 induction"
+        ],
+        [
+          "Benzodiazepines & Gabapentinoids",
+          "Monitor sedation (both BZDs & gabapentinoids)",
+          "BZDs: oversedation, respiratory depression, accidental OD, possible raised methadone. Gabapentinoids: LARGE increase in fatal overdose death",
+          "BZDs: oversedation after high-dose cocaine, widely used post-cocaine, misuse risk. Gabapentinoids: do NOT reduce cocaine use",
+          "Alcohol: oversedation & respiratory depression (BZDs used in alcohol detox). Ketamine: BZDs cause oversedation/resp. depression; gabapentinoids no interaction reported"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "HIV / Hepatitis B & C status, LFTs, QTc & plasma levels (lithium, clozapine, olanzapine)",
+      "when": "Baseline and whenever illicit drug or tobacco/cannabis patterns change",
+      "action_threshold": "Adjust doses proactively if carbamazepine or tobacco/cannabis is stopped; check ARV–psychotropic/methadone interactions."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Dehydration (alcohol, MDMA/ecstasy) precipitates acute lithium toxicity.",
+    "hepatic": "High prevalence of Hepatitis B & C impairs hepatic drug metabolism and increases adverse effect sensitivity; monitor LFTs with alcohol + carbamazepine/valproate.",
+    "cardiac": "Avoid cardiotoxic antipsychotics and TCAs (cocaine/stimulant arrhythmia & fatal cardiac ischaemia; methadone QTc prolongation).",
+    "substance_use": "Never prescribe large quantities to out-patients; avoid anticholinergics (misuse liability); HIV antiretrovirals (e.g. ritonavir) cause severe interactions with MDMA & methadone."
+  },
+  "warnings": [
+    "Combining moclobemide (or other MAOIs) with MDMA/ecstasy or stimulants CAN BE FATAL (hypertensive crisis / serotonin syndrome).",
+    "Gabapentinoids and benzodiazepines cause a LARGE synergistic increase in fatal overdose death with methadone and other opioids.",
+    "Carbamazepine lowers methadone levels via CYP3A4 — stopping carbamazepine suddenly can precipitate fatal METHADONE OVERDOSE.",
+    "Lithium is very toxic if taken erratically, and dehydration from alcohol or ecstasy/MDMA precipitates lithium toxicity.",
+    "HIV protease inhibitors (e.g. ritonavir) block MDMA metabolism precipitating toxicity and alter methadone levels."
+  ],
+  "notes": [
+    "Most data on illicit–psychotropic interactions come from case reports and theoretical pharmacokinetics rather than systematic trials.",
+    "Abbreviations: 6-APD = 6-(2-aminopropyl)benzofuran; MDA = 3,4-methylenedioxyamphetamine; MDMA = 3,4-methylenedioxymethamphetamine."
+  ],
+  "verify_flags": [
+    "Pharmacological error (Book p.546 | PDF p.570, Table 4.25 Second-generation antipsychotics x Alcohol): prints 'Increased risk of hypotension with olanzapine (and possibly other beta-blockers)' — olanzapine is an alpha-1-blocking antipsychotic, NOT a beta-blocker (intended 'alpha-blockers' or 'other antipsychotics').",
+    "CYP classification imprecision (Book p.547 | PDF p.571, Table 4.25 Antidepressants x Ketamine): lists paroxetine alongside fluoxetine as an example CYP3A4 inhibitor — paroxetine is primarily a potent CYP2D6 inhibitor with minimal CYP3A4 inhibition.",
+    "Intra-chapter recommendation variance (Book p.547 Table 4.25 vs p.515 Opioid dependence): Table 4.25 names citalopram as SSRI of choice with methadone (with additive QTc caution), whereas p.515 names sertraline as drug of choice in OST-treated patients.",
+    "Wrong citation numbers (Book p.547 | PDF p.571, Table 4.25): 'Carbamazepine decreases methadone levels' cites Ref 36 (cocaine SPECT study) and 'Gabapentinoids x Ketamine: No interaction reported' cites Ref 34 (citalopram + cocaine in rats)."
+  ],
+  "status": "approved"
+}

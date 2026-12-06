@@ -1,0 +1,37 @@
+{
+  "id": "fluphenazine",
+  "generic_name": "Fluphenazine",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Modecate",
+    "Prolixin"
+  ],
+  "synonyms": [
+    "fluphenazine decanoate"
+  ],
+  "topic_ids": [
+    "ch01-antipsychotic-depots-long-acting-injections-p1",
+    "ch01-antipsychotic-response-to-increase-the-dose-to-switch-to-add-or-p1",
+    "ch01-clozapine-serious-cardiovascular-adverse-effects",
+    "ch01-depot-antipsychotics-summary-of-pharmacokinetics",
+    "ch01-diabetes-and-impaired-glucose-tolerance-p1",
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-equivalent-doses",
+    "ch01-general-introduction",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch02-antipsychotic-long-acting-injections-in-bipolar-disorder",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p2",
+    "ch10-epilepsy-p2",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch11-smoking-and-psychotropic-drugs",
+    "ch12-nicotine",
+    "ch13-psychotropics-in-overdose-p1",
+    "ch14-site-of-administration-of-intramuscular-injections",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

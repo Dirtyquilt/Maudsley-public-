@@ -1,0 +1,147 @@
+{
+  "id": "ch03-ssris-and-bleeding-p2",
+  "title": "SSRIs and Bleeding (Part 2 of 2): Postpartum Warning, Surgical/Perioperative Bleeding & Safer Alternatives (Table 3.22)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "bupropion",
+    "duloxetine",
+    "mirtazapine",
+    "nortriptyline",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "bupropion": "Preferred noradrenergic alternative in high bleeding-risk patients (minimal effect on measurable clotting mechanisms; however one meta-analysis found no significant bleeding difference vs SSRIs)",
+    "duloxetine": "Perioperative bleeding section (p.437): Unlike venlafaxine/SSRIs, one analysis suggested duloxetine may not affect bleeding risk (though Table 3.19 classifies it as a strong SERT inhibitor)",
+    "mirtazapine": "Suggested non-SSRI alternative (minimal effect on measurable clotting mechanisms), but one meta-analysis found ↑UGIB vs no treatment and no difference vs SSRIs; also increases hip fracture risk",
+    "nortriptyline": "Preferred noradrenergic alternative in high bleeding-risk patients (minimal effect on measurable clotting mechanisms)",
+    "venlafaxine": "Perioperative bleeding section (p.437): May have similar perioperative bleeding effects to SSRIs"
+  },
+  "synonyms": [
+    "SSRI surgical bleeding",
+    "Table 3.22",
+    "SSRI perioperative transfusion",
+    "SSRI breast surgery bleeding",
+    "antidepressant bleeding alternatives nortriptyline bupropion"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "SSRIs and bleeding (Part 2 of 2)",
+    "book_pages": "436-439",
+    "pdf_pages": "460-463",
+    "tables_figures": [
+      "Table 3.22 Risk of perioperative blood loss and blood transfusion in SSRI users compared with non-SSRI users (p.436)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Avoid SSRIs/SNRIs With NSAIDs, Aspirin, Oral Anticoagulants, or Prior GI/Cerebral Bleeds -> Prefer Noradrenergic Alternatives (Nortriptyline, Bupropion) or Add PPI",
+      "drug_id": "nortriptyline",
+      "dose": "Where SSRI/SNRI cannot be avoided, monitor closely, prescribe a gastroprotective PPI, and consider lower-SERT-affinity agents (Table 3.19)",
+      "evidence": "Maudsley 15e (pp.436–437, Table 3.22 & Summary): SSRIs increase GI, uterine, cerebral, postpartum, and perioperative bleeding; noradrenergic alternatives (nortriptyline, bupropion) are preferred despite limited definitive comparative evidence."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "POSTPARTUM HAEMORRHAGE (CONTINUED) & SURGICAL / POSTOPERATIVE BLEEDING (pp.436–437, Table 3.22): (1) PPH -> In 2021, the UK MHRA issued a safety warning regarding SSRIs and postpartum blood loss (when used in the month before delivery), though a 2024 meta-analysis of 20 studies concluded SSRIs are a 'minor risk factor for postpartum haemorrhage'. (2) PERIOPERATIVE BLEEDING -> Preoperative SSRIs are linked to a 20% ↑inpatient mortality (absolute risk 1 in 1,000; patient confounding not excluded) and a 13-study review found OR 1.21–4.14 for perioperative bleeding. ORTHOPAEDIC SURGERY: one study found nearly 4-fold transfusion risk (1 additional transfusion per 10 SSRI patients, double NSAIDs alone; Table 3.22 OR 1.61 [0.97–2.68], absolute transfusion 5.7% vs 5.1% in 1 study); note SSRIs also raise hip fracture risk 2.4-fold (2-fold overall fracture in old age; mirtazapine and TCAs also raise hip fracture risk) -> advanced age + SSRI + orthopaedic surgery + NSAIDs is VERY HIGH RISK. BREAST SURGERY: 4.14-fold postoperative bleeding in cosmetic breast surgery and OR 2.7 (1.6–4.56) reoperation for bleeding in breast cancer surgery (one study suggested withholding SSRIs for 2 weeks before planned breast surgery, balancing relapse risk in psychologically vulnerable patients!). CABG: no increased bleeding/transfusion (OR 1.07 / 1.06), though higher mortality OR 1.53 (1.15–2.04). MAJOR SURGERY: transfusion OR 1.19 (1.15–1.23) & mortality OR 1.19 (1.03–1.37). Venlafaxine may have similar perioperative bleeding risk, whereas duloxetine may not affect bleeding risk.",
+      "drug": "Perform individualized perioperative risk–benefit review before elective high-bleed surgery (orthopaedic, breast); avoid stopping SSRIs abruptly in psychologically vulnerable patients without planning",
+      "drug_id": "venlafaxine",
+      "dose": "In planned high-risk surgery (e.g. elective breast surgery), weigh 2-week preoperative hold against psychiatric relapse/discontinuation risk; avoid combining NSAIDs with SSRIs in elderly orthopaedic patients",
+      "duration": "Perioperative period",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ALTERNATIVES TO SSRIs/SNRIs & OVERALL CLINICAL SUMMARY (p.437): Preliminary studies show MIRTAZAPINE, BUPROPION, and NORTRIPTYLINE have minimal effects on measurable clotting mechanisms. However, definitive proof of safety is limited — one meta-analysis found ↑UGIB with mirtazapine vs no treatment and NO significant bleeding difference between mirtazapine or bupropion and SSRIs. MAUDSLEY 15e SUMMARY RECOMMENDATIONS: (1) SSRIs increase GI, uterine, cerebral, postpartum, and perioperative bleeding — risk is further magnified with aspirin, NSAIDs, or oral anticoagulants of any kind; (2) TRY TO AVOID SSRIs/SNRIs in patients taking NSAIDs, aspirin, or oral anticoagulants, or with a history of cerebral or GI bleeds; (3) NORADRENERGIC ANTIDEPRESSANTS (NORTRIPTYLINE, BUPROPION) are preferred alternatives; (4) If SSRI/SNRI use CANNOT be avoided, MONITOR CLOSELY and PRESCRIBE GASTROPROTECTIVE PPIs; (5) Limited evidence suggests bleeding risks may be lower with less potent SERT inhibitors (Table 3.19).",
+      "drug": "Prefer noradrenergic antidepressants (nortriptyline, bupropion) when avoiding SSRIs/SNRIs; otherwise co-prescribe a PPI and monitor closely",
+      "drug_id": "bupropion",
+      "dose": "Nortriptyline or bupropion (check individual contraindications: cardiac/TCA toxicity for nortriptyline; seizure threshold for bupropion)",
+      "duration": "Ongoing treatment with regular bleeding & drug-interaction review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Older adult taking an SSRI requires elective orthopaedic surgery and postoperative analgesia",
+      "action": "Avoid adding NSAIDs (advanced age + SSRI + orthopaedic surgery + NSAIDs is very high bleeding risk), alert the surgical/anaesthetic team to transfusion risk, and review PPI gastroprotection."
+    },
+    {
+      "condition": "Patient on an SSRI is scheduled for elective breast surgery",
+      "action": "Breast surgery carries elevated bleeding/reoperation risk (OR 2.7 cancer surgery; 4.14x cosmetic); discuss carefully with patient and surgeon whether a planned 2-week preoperative hold is appropriate vs maintaining psychiatric stability."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.22 Risk of Perioperative Blood Loss, Transfusion & Mortality in Serotonergic Antidepressant Users vs Non-Users (p.436)",
+      "headers": [
+        "Surgical Procedure",
+        "Reoperation for Bleeding, OR (95% CI)",
+        "Blood / RBC Transfusion, OR (95% CI)",
+        "Mortality Risk, OR (95% CI)"
+      ],
+      "rows": [
+        [
+          "CABG (coronary artery bypass graft)",
+          "1.07 (0.66–1.74)",
+          "1.06 (0.90–1.24)",
+          "1.53 (1.15–2.04)"
+        ],
+        [
+          "Breast cancer-directed surgery",
+          "2.7 (1.6–4.56)",
+          "—",
+          "—"
+        ],
+        [
+          "Orthopaedic surgery",
+          "—",
+          "1.61 (0.97–2.68)* (5.7% vs 5.1% in 1 study)",
+          "0.83 (0.69–1.00)"
+        ],
+        [
+          "Major surgery",
+          "—",
+          "1.19 (1.15–1.23)",
+          "1.19 (1.03–1.37)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Preoperative medication reconciliation, surgical bleeding/transfusion readiness, haemoglobin/haematocrit, and postpartum blood loss monitoring",
+      "when": "Preoperatively (especially breast, orthopaedic, major surgery), postoperatively, and in the third trimester/peripartum period",
+      "action_threshold": "Excessive bleeding or high combined risk (SSRI + NSAID/anticoagulant/elderly) warrants PPI addition, NSAID avoidance, or planned switch to nortriptyline or bupropion."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "2021 UK MHRA safety warning highlights small increased risk of postpartum haemorrhage with SSRIs/SNRIs used in the month before delivery; 2024 meta-analysis of 20 studies concluded SSRI use is a 'minor risk factor for postpartum haemorrhage'.",
+    "breastfeeding": "",
+    "elderly": "Advanced age + SSRI + orthopaedic surgery + NSAIDs presents a very high bleeding risk; SSRIs also double fracture risk in old age (2.4-fold hip fracture risk; mirtazapine and TCAs also raise hip fracture risk).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "No increased bleeding or transfusion risk in CABG (OR 1.07 / 1.06), though perioperative mortality OR was 1.53 (1.15–2.04; patient confounding possible).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID SSRI + NSAID IN ELDERLY ORTHOPAEDIC SURGERY: The combination of advanced age, SSRI therapy, orthopaedic surgery, and NSAIDs carries a very high perioperative bleeding and transfusion risk.",
+    "BALANCE PERIOPERATIVE STOPPING AGAINST RELAPSE: Withholding SSRIs for 2 weeks before high-bleed elective surgery (e.g. breast surgery) must be balanced against discontinuation symptoms and psychiatric relapse in vulnerable patients.",
+    "NON-SSRI ALTERNATIVES NOT PROVEN RISK-FREE: Although nortriptyline and bupropion are preferred noradrenergic options, one meta-analysis showed ↑UGIB with mirtazapine vs no treatment and no significant bleeding difference between mirtazapine/bupropion and SSRIs."
+  ],
+  "notes": [
+    "Where SSRI/SNRI therapy cannot be avoided in high-risk patients, prescribe a gastroprotective PPI and consider an agent with weaker SERT affinity (Table 3.19 in Part 1).",
+    "Preoperative SSRIs, other antidepressants, and antipsychotics are all recognized independent risk factors for transfusion in elective fast-track hip/knee arthroplasty."
+  ],
+  "verify_flags": [
+    "SHIFTED CITATIONS & DUPLICATE REFERENCE NUMBERS (Book pp.436, 438–439 | PDF pp.460, 462–463): On p.436, hip fracture references for mirtazapine (cited as ref 52) and TCAs (cited as ref 50) are shifted — ref 53 is Leach 2017 (mirtazapine hip fracture), ref 51 is Liu 1998 (SSRIs/TCAs hip fracture), and ref 50 is Movig 2003 (orthopaedic transfusion). The reference list also duplicates numbers '33.' (p.438) and '43.' (p.439)."
+  ],
+  "status": "approved"
+}

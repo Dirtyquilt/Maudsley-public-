@@ -1,0 +1,142 @@
+{
+  "id": "ch01-clozapine-and-chemotherapy",
+  "title": "Clozapine and Chemotherapy: Risk–Benefit Analysis, Multidisciplinary Care Plan, Lithium/G-CSF & Monitoring Service Liaison",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "lithium"
+  ],
+  "drug_roles": {
+    "clozapine": "Formally contraindicated with myelosuppressive chemotherapy (standard label stops clozapine if WBC <3.0×10^9/L), YET risk–benefit almost always favours CONTINUING clozapine under an agreed multidisciplinary plan & UK 'unlicensed use' agreement (severe clozapine-induced neutropenia is very rare after >1 year; stopping risks psychotic relapse and loss of capacity to consent to chemotherapy)",
+    "lithium": "Pre-chemotherapy multidisciplinary plan should specify the place of lithium (alongside G-CSF) to support maintenance of normal neutrophil counts during concurrent chemotherapy and clozapine"
+  },
+  "synonyms": [
+    "clozapine chemotherapy",
+    "clozapine cancer treatment",
+    "clozapine oncology",
+    "clozapine G-CSF",
+    "clozapine haematological malignancy"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine and chemotherapy",
+    "book_pages": "273-274",
+    "pdf_pages": "297-298",
+    "tables_figures": [
+      "Summary box (pp.273-274)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue Clozapine During Chemotherapy in Almost All TRS Patients Under a Pre-Agreed Multidisciplinary Plan (Oncology, Psychiatry, Haematology, Pharmacy, Monitoring Service & Patient/Carers), Signing an 'Unlicensed Use' Agreement & Defining Lithium/G-CSF Triggers",
+      "drug_id": "clozapine",
+      "dose": "Severe clozapine-induced neutropenia is VERY RARE after >1 year of clozapine; pre-plan WBC/ANC thresholds (<3.0×10^9/L expected from chemotherapy), enhanced FBC frequency, and G-CSF / lithium support BEFORE Cycle 1",
+      "evidence": "Maudsley 15e (pp.273–274, Summary): Stopping clozapine risks severe psychotic relapse and retraction of consent for life-saving chemotherapy; predictable chemotherapy nadir timing helps differentiate chemotherapy vs clozapine neutropenia."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RISK–BENEFIT ASSESSMENT — WHY CLOZAPINE IS USUALLY CONTINUED (pp.273–274): Co-prescribing clozapine with myelosuppressive chemotherapy is FORMALLY CONTRAINDICATED, and standard product labelling requires stopping clozapine when WBC drops <3.0 × 10^9/L (an expected consequence of most chemotherapy regimens irrespective of clozapine). Clozapine is also associated with haematological malignancy, making this scenario clinically important. Although discontinuing clozapine before chemotherapy is theoretically ideal, stopping places almost all TRS patients at high risk of severe psychotic relapse — which may impair mental capacity and cause them to RETRACT CONSENT FOR CHEMOTHERAPY. Consequently, in almost all cases the risk–benefit analysis favours CONTINUING clozapine during chemotherapy. Crucially, severe clozapine-induced neutropenia is VERY RARE in patients taking clozapine for >1 YEAR, and chemotherapy produces predictable nadir timing and magnitude — helping clinicians attribute neutropenia accurately.",
+      "drug": "Perform formal risk–benefit assessment weighing psychiatric relapse and loss of oncology consent against manageable myelosuppression (lowest dyscrasia risk if on clozapine >1 year)",
+      "drug_id": "clozapine",
+      "dose": "Document capacity, psychiatric relapse risk, and clozapine duration (>1 year strongly reassuring against clozapine agranulocytosis)",
+      "duration": "Prior to Cycle 1 of chemotherapy",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MANDATORY PRE-CHEMOTHERAPY MULTIDISCIPLINARY TREATMENT PLAN & REGULATORY LIAISON (p.273): BEFORE initiating chemotherapy, establish a written, agreed plan involving ALL stakeholders: ONCOLOGIST/PHYSICIAN, PSYCHIATRIST, HAEMATOLOGIST, PHARMACIST, CLOZAPINE MONITORING SERVICE, PATIENT, AND FAMILY/CARERS. In the UK, the clozapine monitoring service will normally require the psychiatrist to sign an 'UNLICENSED USE' FORM and will request additional blood monitoring. The advance plan MUST explicitly specify: (1) Frequency of enhanced haematological monitoring; (2) Heightened clinical vigilance for clinical consequences of neutropenia/agranulocytosis (e.g. neutropenic sepsis); (3) Exact actions when WBC/ANC drops below normally accepted minimums, including IF AND WHEN clozapine should be stopped; (4) Role of LITHIUM and G-CSF.",
+      "drug": "Convene oncology, psychiatry, haematology, pharmacy, monitoring service, and patient/carers BEFORE chemotherapy starts; sign monitoring service 'unlicensed use' agreement",
+      "drug_id": "clozapine",
+      "dose": "Pre-define exact WBC/ANC hold/continue rules before Cycle 1 to prevent inadvertent automatic clozapine termination on expected chemo nadirs",
+      "duration": "Agreed before chemotherapy initiation and maintained throughout all cycles",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "NEUTROPHIL SUPPORT — LITHIUM & G-CSF & COMPLICATION VIGILANCE (p.273): Pre-define the place of LITHIUM (to boost/maintain neutrophil counts) and G-CSF (granulocyte colony-stimulating factor — used both to support normal neutrophil counts and to treat agranulocytosis caused by combined chemotherapy and clozapine). Note that although numerous case reports support safe continuation and complications appear rare (acknowledging publication bias), prolonged neutropenia CAN occur (e.g. one case persisted for 6 months after doxorubicin, radiotherapy, and clozapine).",
+      "drug": "Use pre-agreed lithium and/or G-CSF support to maintain neutrophils or treat chemotherapy + clozapine agranulocytosis",
+      "drug_id": "lithium",
+      "dose": "Coordinate G-CSF and/or lithium dosing with haematology and oncology; monitor closely for prolonged myelosuppression (e.g. with doxorubicin + radiotherapy)",
+      "duration": "Throughout chemotherapy cycles and post-chemotherapy recovery",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "WBC drops below 3.0 × 10^9/L at the expected chemotherapy nadir in a patient on clozapine >1 year",
+      "action": "Follow the pre-agreed multidisciplinary 'unlicensed use' protocol (oncology + haematology + psychiatry + monitoring service) rather than reflexively stopping clozapine; assess for sepsis, deploy G-CSF/lithium as planned, and confirm neutrophil recovery."
+    },
+    {
+      "condition": "Patient has been on clozapine for <1 year (especially first 18 weeks) when chemotherapy is required",
+      "action": "Recognise higher overlapping risk of true clozapine-induced agranulocytosis; intensify FBC monitoring, consult haematology/oncology closely on whether temporary clozapine cessation is feasible vs enhanced G-CSF support."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Pre-Chemotherapy Multidisciplinary Checklist for Patients Continuing Clozapine (pp.273–274)",
+      "headers": [
+        "Domain",
+        "Required Action Before Starting Chemotherapy"
+      ],
+      "rows": [
+        [
+          "Stakeholder collaboration",
+          "Agree written plan across oncologist/physician, psychiatrist, haematologist, pharmacist, clozapine monitoring service, patient, and relatives/carers."
+        ],
+        [
+          "Regulatory / monitoring service",
+          "Liaise early with clozapine monitoring service; psychiatrist signs UK 'unlicensed use' form and arranges enhanced blood monitoring."
+        ],
+        [
+          "Haematological thresholds",
+          "Anticipate WBC <3.0 × 10^9/L from chemotherapy; pre-define FBC frequency, expected chemo nadir timing, sepsis vigilance, and exact criteria for if/when to pause/stop clozapine."
+        ],
+        [
+          "Neutrophil support",
+          "Pre-specify indications and responsibility for lithium and G-CSF (prophylactic neutrophil support or treatment of combined agranulocytosis)."
+        ],
+        [
+          "Capacity & psychiatric stability",
+          "Document relapse risk and risk that mental state deterioration could lead the patient to retract consent for chemotherapy."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Enhanced FBC (WBC + ANC) aligned with chemotherapy cycle nadirs + clinical neutropenic sepsis vigilance + mental state/capacity reviews",
+      "when": "Baseline before Cycle 1, at pre-agreed enhanced intervals across every chemotherapy cycle, and until sustained marrow recovery post-chemotherapy",
+      "action_threshold": "Unexpectedly severe or prolonged neutropenia (outside expected chemotherapy nadir) or febrile neutropenia -> urgent oncology/haematology/psychiatry review, G-CSF, and decision per pre-agreed stop/continue protocol."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "If lithium is used to support neutrophil counts during chemotherapy, monitor renal function and lithium plasma levels closely (beware nephrotoxic chemotherapy or dehydration/emesis).",
+    "hepatic": "",
+    "cardiac": "Anthracyclines (e.g. doxorubicin) carry cardiotoxicity that may overlap with clozapine cardiac monitoring — coordinate baseline/serial cardiac review with oncology.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER STOP CLOZAPINE REFLEXIVELY WITHOUT PSYCHIATRIC RISK–BENEFIT REVIEW: Discontinuing clozapine before chemotherapy risks severe psychotic relapse and loss of capacity / retraction of consent for potentially curative cancer therapy.",
+    "ALWAYS SIGN MONITORING SERVICE AGREEMENT BEFORE CYCLE 1: Standard clozapine rules mandate stopping at WBC <3.0 × 10^9/L — proactive 'unlicensed use' authorisation prevents abrupt forced discontinuation during predictable chemotherapy nadirs.",
+    "PROLONGED NEUTROPENIA POSSIBLE: Although complications appear rare (with publication bias in case reports), neutropenia persisting up to 6 months has occurred with doxorubicin + radiotherapy + clozapine."
+  ],
+  "notes": [
+    "Clozapine is associated with an increased risk of haematological malignancies (VigiBase and Finnish nationwide cohort data, Refs 1–2).",
+    "Risks of life-threatening clozapine-induced blood dyscrasia are lowest in patients who have taken clozapine for >1 year."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

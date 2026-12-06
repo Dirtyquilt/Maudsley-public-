@@ -1,0 +1,269 @@
+{
+  "id": "ch01-clozapine-initiation-schedules",
+  "title": "Clozapine initiation schedules: stratified 20-day dosing regimens",
+  "is_example": false,
+  "type": "titration",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine"
+  ],
+  "drug_roles": {
+    "clozapine": "start with 6.25mg test dose; titrate over 20 days using sex- and smoking-stratified schedule (target 350mcg/L plasma level; reduce target for Asian ancestry 65-75% and age >70y ~50%)"
+  },
+  "synonyms": [
+    "clozapine titration",
+    "Table 1.50",
+    "6.25mg test dose",
+    "Laitman protocol",
+    "clozapine starting schedule",
+    "female non-smoker",
+    "male smoker"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine initiation schedules",
+    "book_pages": "214-218",
+    "pdf_pages": "238-242",
+    "tables_figures": [
+      "Table 1.50 (p.214)",
+      "Female non-smoker schedule 225mg/day (p.216)",
+      "Female smoker schedule 300mg/day (pp.216-217)",
+      "Male non-smoker schedule 250mg/day (p.217)",
+      "Male smoker schedule 375mg/day (p.218)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [
+    {
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "start_dose": "6.25mg (evening test dose on Day 1 for everyone)",
+      "usual_dose": "20-day stratified targets: Female non-smoker 225mg/day; Male non-smoker 250mg/day; Female smoker 300mg/day; Male smoker 375mg/day (aiming for ~350mcg/L plasma level)",
+      "max_dose": "Individualised by tolerability, ancestry, age, smoking status, and plasma level",
+      "route": "PO",
+      "frequency": "Evening only on Day 1 (and Day 2 in non-smokers), then divided BD (larger portion at night if sedated)",
+      "notes": "Reduce target dose to 65-75% for Asian ancestry (and lower CYP1A2 activity such as Native American heritage) and to ~50% for older adults (>70 years). Standard maintenance doses are fatal in clozapine-naive patients."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SELECT INDIVIDUALISED TITRATION SCHEDULE (Table 1.50 & genetic/demographic predictors): Aim to reach a minimum therapeutic plasma concentration of ~350mcg/L over ~20 days (~3 weeks) so the rate of plasma-level rise is uniform across metabolic capacities. Choose the schedule matching sex and smoking status (or nearest final dose if CYP pharmacogenetic prediction is available): Female non-smoker (225mg/day), Male non-smoker (250mg/day), Female smoker (300mg/day), Male smoker (375mg/day). Reduce target dose to 65-75% for Asian ancestry and ~50% for age >70 years.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Target ~350mcg/L over 20 days",
+      "duration": "20-day initiation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "GIVE 6.25mg TEST DOSE ON DAY 1 & ADVANCE FLEXIBLY: Start every patient on 6.25mg in the evening (Day 1). Divide subsequent doses (usually BD; give larger share at night if sedation occurs). Pause titration, step back temporarily to a previously tolerated dose, or slow/reduce increments if dose-related adverse effects emerge. Consider very slow titration (e.g. Laitman protocol: +25mg/week) in older, very young, physically compromised, or poorly tolerant patients.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Start 6.25mg Day 1 evening",
+      "duration": "Daily tolerability review",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "USE PLASMA CONCENTRATION MONITORING TO PREVENT OVERSHOOT: Where available (including point-of-care testing with results in minutes), combine plasma clozapine checks with adverse-effect monitoring during titration. If rapid testing is unavailable, check plasma levels upon completing titration or whenever adverse effects complicate titration.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Target minimum therapeutic trough ~350mcg/L",
+      "duration": "During or at completion of 20-day titration",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Asian or Native American heritage (lower CYP1A2 activity)",
+      "action": "Target dose for patients with Asian ancestry should be approximately 65-75% of the doses given in the 20-day tables (see also Reeves Asian column in Table 1.50)."
+    },
+    {
+      "condition": "Older adults (>70 years), very young, or physically compromised patients",
+      "action": "Target dose for age >70 years is approximately 50% of the table doses. Use slower titration (up to Laitman protocol: 25mg/week increments) if sedation, hypotension, or poor prior tolerability occurs."
+    },
+    {
+      "condition": "Faster titration schedules",
+      "action": "Although faster schedules have been used historically, they increase the risk of myocarditis (even if superficially tolerated) and titration failure due to patient intolerance."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.50 Estimated clozapine dose (mg/day) most likely to achieve 350mcg/L plasma concentration (p.214)",
+      "headers": [
+        "Patient group",
+        "Rostami-Hodjegan (unspecified ethnicity)",
+        "Schoretsanitis (White Europeans)",
+        "Reeves: Asian",
+        "Reeves: White",
+        "Reeves: Afro-Caribbean"
+      ],
+      "rows": [
+        ["Female non-smoker", "265", "236", "175", "225", "250"],
+        ["Female smoker", "435", "357", "25 [see verify_flag]", "300", "325"],
+        ["Male non-smoker", "325", "256", "225", "275", "300"],
+        ["Male smoker", "525", "368", "250", "375", "400"]
+      ]
+    },
+    {
+      "title": "Schedule 1: Female non-smoker – target dose 225mg/day (p.216)",
+      "headers": [
+        "Day",
+        "Morning dose (mg)",
+        "Evening dose (mg)",
+        "Total daily dose (mg)"
+      ],
+      "rows": [
+        ["1", "-", "6.25", "6.25"],
+        ["2", "-", "6.25", "6.25"],
+        ["3", "6.25", "6.25", "12.5"],
+        ["4", "6.25", "12.5", "18.75"],
+        ["5", "12.5", "12.5", "25"],
+        ["6", "12.5", "12.5", "25"],
+        ["7", "25", "25", "50"],
+        ["8", "25", "25", "50"],
+        ["9", "25", "50", "75"],
+        ["10", "25", "50", "75"],
+        ["11", "50", "50", "100"],
+        ["12", "50", "50", "100"],
+        ["13", "50", "75", "125"],
+        ["14", "50", "75", "125"],
+        ["15", "75", "75", "150"],
+        ["16", "75", "75", "150"],
+        ["17", "75", "100", "175"],
+        ["18", "75", "100", "175"],
+        ["19", "100", "100", "200"],
+        ["20", "100", "100 [see verify_flag]", "225 [see verify_flag]"]
+      ]
+    },
+    {
+      "title": "Schedule 2: Female smoker – target dose 300mg/day (pp.216-217)",
+      "headers": [
+        "Day",
+        "Morning dose (mg)",
+        "Evening dose (mg)",
+        "Total daily dose (mg)"
+      ],
+      "rows": [
+        ["1", "-", "6.25", "6.25"],
+        ["2", "6.25", "6.25", "12.5"],
+        ["3", "12.5", "12.5", "25"],
+        ["4", "12.5", "12.5", "25"],
+        ["5", "25", "25", "50"],
+        ["6", "25", "25", "50"],
+        ["7", "25", "50", "75"],
+        ["8", "25", "50", "75"],
+        ["9", "50", "50", "100"],
+        ["10", "50", "50", "100"],
+        ["11", "50", "75", "125"],
+        ["12", "50", "75", "125"],
+        ["13", "75", "75", "150"],
+        ["14", "75", "75", "150"],
+        ["15", "75", "100", "175"],
+        ["16", "100", "100", "200"],
+        ["17", "100", "125", "225"],
+        ["18", "125", "125", "250"],
+        ["19", "125", "150", "275"],
+        ["20", "150", "150", "300"]
+      ]
+    },
+    {
+      "title": "Schedule 3: Male non-smoker – target dose 250mg/day (p.217)",
+      "headers": [
+        "Day",
+        "Morning dose (mg)",
+        "Evening dose (mg)",
+        "Total daily dose (mg)"
+      ],
+      "rows": [
+        ["1", "-", "6.25", "6.25"],
+        ["2", "-", "6.25", "6.25"],
+        ["3", "6.25", "6.25", "12.5"],
+        ["4", "6.25", "12.5", "18.75"],
+        ["5", "12.5", "12.5", "25"],
+        ["6", "12.5", "12.5", "25"],
+        ["7", "25", "25", "50"],
+        ["8", "25", "25", "50"],
+        ["9", "25", "50", "75"],
+        ["10", "25", "50", "75"],
+        ["11", "50", "50", "100"],
+        ["12", "50", "50", "100"],
+        ["13", "50", "75", "125"],
+        ["14", "50", "75", "125"],
+        ["15", "75", "75", "150"],
+        ["16", "75", "75", "150"],
+        ["17", "75", "100", "175"],
+        ["18", "100", "100", "200"],
+        ["19", "100", "125", "225"],
+        ["20", "125", "125", "250"]
+      ]
+    },
+    {
+      "title": "Schedule 4: Male smoker – target dose 375mg/day (p.218)",
+      "headers": [
+        "Day",
+        "Morning dose (mg)",
+        "Evening dose (mg)",
+        "Total daily dose (mg)"
+      ],
+      "rows": [
+        ["1", "-", "6.25", "6.25"],
+        ["2", "6.25", "6.25", "12.5"],
+        ["3", "12.5", "12.5", "25"],
+        ["4", "12.5", "25", "37.5"],
+        ["5", "25", "25", "50"],
+        ["6", "25", "25", "50"],
+        ["7", "25", "50", "75"],
+        ["8", "25", "50", "75"],
+        ["9", "50", "50", "100"],
+        ["10", "50", "75", "125"],
+        ["11", "75", "75", "150"],
+        ["12", "75", "100", "175"],
+        ["13", "100", "100", "200"],
+        ["14", "100", "125", "225"],
+        ["15", "125", "125", "250"],
+        ["16", "125", "150", "275"],
+        ["17", "150", "150", "300"],
+        ["18", "150", "175", "325"],
+        ["19", "175", "175", "350"],
+        ["20", "175", "200", "375"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clozapine plasma concentration & daily adverse-effect surveillance",
+      "when": "During titration (if point-of-care/rapid assay available) or at titration completion / if adverse effects arise",
+      "action_threshold": "Minimum therapeutic target ~350mcg/L; pause or step back titration if adverse effects emerge"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "For patients >70 years, target dose is ~50% of table schedules; use slower titration.",
+    "children": "Slower titration may be required in the very young.",
+    "renal": "",
+    "hepatic": "CYP1A2 metaboliser status strongly dictates target dose; Asian/Native American heritage generally has lower CYP1A2 activity (65-75% target dose for Asian ancestry).",
+    "cardiac": "Rapid titration increases risk of myocarditis.",
+    "substance_use": "Smoking induces CYP1A2 and substantially raises clozapine dose requirements (compare smoker vs non-smoker schedules)."
+  },
+  "warnings": [
+    "Standard maintenance clozapine doses are FATAL in a clozapine-naive patient — always start with 6.25mg and titrate slowly.",
+    "Rapid dose escalation increases the risk of myocarditis and titration failure.",
+    "Reduce target dose to 65-75% for Asian ancestry and ~50% for older adults (>70 years)."
+  ],
+  "notes": [
+    "All four 20-day schedules are engineered to achieve an approximately uniform rate of plasma-concentration rise across patients with differing metabolic capacities.",
+    "The ultra-slow 'Laitman protocol' increases clozapine by only 25mg/week when extreme caution is needed."
+  ],
+  "verify_flags": [
+    "Table 1.50 (Book p.214 | PDF p.238): Reeves Asian Female smoker is printed as '25' mg/day, whereas Female non-smoker is 175, Male non-smoker is 225, and Male smoker is 250 — an evident typographical omission of the leading digit (likely 225 or 200 mg/day; verify against Reeves et al. 2024 before clinical use).",
+    "Schedule 1 Female non-smoker (Book p.216 | PDF p.240): Day 20 prints Morning 100mg + Evening 100mg = Total daily dose 225mg (arithmetic mismatch: 100 + 100 = 200mg; Evening dose was likely intended to be 125mg to reach the 225mg/day target)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,207 @@
+{
+  "id": "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p2",
+  "title": "Prescribing in HIV (Part 2 of 2): ART–Psychotropic Interactions (Table 10.1) & Psychiatric Adverse Effects of Antiretrovirals (Table 10.2)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "hiv-psychiatry"
+  ],
+  "drug_tags": [
+    "citalopram",
+    "clozapine",
+    "escitalopram",
+    "mirtazapine",
+    "naltrexone",
+    "valproate",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "citalopram": "Table 10.1 ECG/GI overlap & Refs 18, 21: Check QTc prolongation with efavirenz, rilpivirine & saquinavir/ritonavir; watch additive GI AEs with ART",
+    "clozapine": "Table 10.1 MAJOR OVERLAPPING TOXICITIES: Additive bone marrow suppression/neutropenia with ZIDOVUDINE, additive SEIZURE RISK with darunavir/efavirenz/maraviroc/ritonavir/saquinavir/zidovudine, & additive metabolic/weight gain with INSTIs/cART",
+    "escitalopram": "Table 10.1 ECG/GI overlap & Refs 20, 22: Check QTc prolongation with efavirenz, rilpivirine & saquinavir/ritonavir; watch additive GI AEs with ART",
+    "mirtazapine": "Refs 22-25: Trial evidence in HIV depression, wasting & methamphetamine use (check additive weight gain with dolutegravir/raltegravir/elvitegravir)",
+    "naltrexone": "Ref 39: Safe & effective for alcohol use disorder in HIV (verify liver/ART compatibility)",
+    "valproate": "Ref 29: UK MHRA Jan 2024 valproate safety measures & ART hepatotoxicity check",
+    "ziprasidone": "Table 10.1 ECG overlap & Ref 31: Check additive QTc prolongation with efavirenz, rilpivirine & saquinavir/ritonavir"
+  },
+  "synonyms": [
+    "Table 10.1",
+    "Table 10.2",
+    "efavirenz psychiatric",
+    "dolutegravir depression",
+    "hiv-druginteractions.org",
+    "ART pharmacodynamic interactions"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Prescribing in human immunodeficiency virus (HIV)",
+    "book_pages": "807-810",
+    "pdf_pages": "831-834",
+    "tables_figures": [
+      "Table 10.1 Potential pharmacodynamic interactions with antiretrovirals (pp.807-808)",
+      "Table 10.2 Summary of psychiatric adverse drug reactions (ADRs) with antiretroviral drugs (pp.808-809)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Mandatory Interaction Check (www.hiv-druginteractions.org) for EVERY Prescribed, Herbal & Recreational Drug",
+      "drug_id": "",
+      "dose": "Check BOTH pharmacokinetic (CYP/UGT/transporter) and pharmacodynamic (Table 10.1) overlaps before starting or changing any ART or psychotropic",
+      "evidence": "Liverpool HIV Drug Interactions resource (www.hiv-druginteractions.org / mobile app) is the authoritative live reference recommended by Maudsley 15e (p.807)."
+    },
+    {
+      "drug": "Avoid Efavirenz (and Consider Avoiding Rilpivirine / Monitoring Dolutegravir) in Patients with Psychiatric Comorbidity",
+      "drug_id": "",
+      "dose": "Discuss ART switching with HIV team if new/worsening insomnia, depression, vivid dreams, psychosis or suicidality emerges after ART initiation",
+      "evidence": "HIV guidelines advise avoiding efavirenz in psychiatric illness; a 2023 systematic review (Ref 46) found higher neuropsychiatric discontinuation rates on dolutegravir vs bictegravir/FTC/TAF (pp.808-809)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PHARMACOKINETIC & PHARMACODYNAMIC ART–PSYCHOTROPIC INTERACTIONS (pp.807-808, Table 10.1): Check www.hiv-druginteractions.org for ALL prescribed, herbal/alternative & recreational drugs. Nine key pharmacodynamic overlaps: (1) BONE MARROW SUPPRESSION: ZIDOVUDINE (anaemia/neutropenia) + CLOZAPINE -> additive myelosuppression; (2) BONE MINERAL DENSITY LOSS: TENOFOVIR DISOPROXIL FUMARATE (TDF; TAF causes less decline) & any NNRTI/PI/INSTI + prolactin-raising antipsychotics -> compounded osteoporosis; (3) CK ELEVATIONS: DOLUTEGRAVIR, EMTRICITABINE, RALTEGRAVIR -> crucial confounder when evaluating suspected NMS!; (4) ECG CHANGES: EFAVIRENZ, RILPIVIRINE, SAQUINAVIR/RITONAVIR (QTc prolongation) & ATAZANAVIR, LOPINAVIR, SAQUINAVIR (PR prolongation) + QTc-prolonging psychotropics -> arrhythmia risk; (5) CARDIOVASCULAR EVENTS (MI): ABACAVIR, DARUNAVIR/r, LOPINAVIR/r; (6) RENAL TOXICITY: TDF (worse w/ ritonavir; less w/ TAF -> proteinuria, hypophosphataemia, glycosuria, hypokalaemia, renal tubular dysfunction) & ATAZANAVIR (kidney stones, TIN) -> monitor electrolytes/lithium/renally cleared psychotropics; (7) GI DISTURBANCES: numerous PIs/INSTIs/NRTIs + SSRIs; (8) SEIZURES: DARUNAVIR, EFAVIRENZ, MARAVIROC, RITONAVIR, SAQUINAVIR, ZIDOVUDINE + proconvulsive psychotropics (e.g. clozapine); (9) METABOLIC / WEIGHT GAIN: ALL cART (especially RALTEGRAVIR, ELVITEGRAVIR, DOLUTEGRAVIR for weight gain) + SGAs.",
+      "drug": "Screen all 9 Table 10.1 pharmacodynamic overlaps + Liverpool HIV PK checker",
+      "drug_id": "clozapine",
+      "dose": "Watch clozapine + zidovudine (neutropenia) & clozapine + darunavir/ritonavir/efavirenz (seizures)",
+      "duration": "Re-check on every ART or psychotropic modification",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PSYCHIATRIC ADVERSE DRUG REACTIONS (ADRs) OF ANTIRETROVIRALS (pp.808-809, Table 10.2): (1) NNRTIs — HIGHEST RISK: EFAVIRENZ (somnolence, insomnia, abnormal dreams, poor concentration, depression, psychosis, suicidal ideation; usually eases after 2-4 weeks, though subtle long-term neuropsychiatric effects occur -> AVOID in psychiatric history!); RILPIVIRINE (similar profile to efavirenz at lower incidence -> consider avoiding in psychiatric history); NEVIRAPINE (rare visual hallucinations, persecutory delusions, vivid dreams/depression within first couple of weeks — resolved on stopping); ETRAVIRINE (sleep disturbance). (2) INSTIs: DOLUTEGRAVIR, ELVITEGRAVIR, RALTEGRAVIR (insomnia, depression, suicidal ideation — particularly dolutegravir within first months); BICTEGRAVIR (similar depression rate to dolutegravir, but lower suicidality; 2023 systematic review Ref 46 showed higher neuropsychiatric discontinuation on dolutegravir vs bictegravir/FTC/TAF); CABOTEGRAVIR (low apparent incidence, BUT long-acting so ADRs may be prolonged!). (3) NRTIs: ZIDOVUDINE (dose-related sleep disturbance, vivid dreams, agitation, mania, depression, psychosis, delirium; onset <24h to 7 months); ABACAVIR (rare depression, anxiety, nightmares, mania, psychosis — rapidly resolves on stopping); DIDANOSINE (very rare); EMTRICITABINE (confusion, irritability, insomnia); TAF (insomnia).",
+      "drug": "Identify ART-induced psychiatric symptoms & liaise with HIV team to switch regimen",
+      "drug_id": "",
+      "dose": "Avoid efavirenz; weigh bictegravir/FTC/TAF over dolutegravir in high neuropsychiatric-risk patients",
+      "duration": "Monitor closely during first 2-4 weeks (efavirenz/nevirapine) and first months (dolutegravir/zidovudine)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on dolutegravir, emtricitabine or raltegravir presents with elevated creatine kinase (CK) while taking an antipsychotic",
+      "action": "Recognise that dolutegravir, emtricitabine and raltegravir independently cause CK elevations (Table 10.1) — assess full clinical NMS criteria (rigidity, autonomic instability, fever, altered mental status) rather than relying on CK elevation alone."
+    },
+    {
+      "condition": "Patient starting or taking dolutegravir or efavirenz develops new-onset depression, insomnia or suicidal ideation",
+      "action": "Urgently liaise with the HIV specialist to evaluate switching the antiretroviral regimen (e.g. away from efavirenz, or from dolutegravir to a lower-neuropsychiatric-discontinuation regimen such as bictegravir/FTC/TAF, Ref 46) — NEVER stop ART abruptly without HIV guidance."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.1: Overlapping Pharmacodynamic Toxicities Between ART & Psychotropics (pp.807-808)",
+      "headers": [
+        "Adverse Effect",
+        "Implicated Antiretrovirals",
+        "Psychotropic Prescribing Implication"
+      ],
+      "rows": [
+        [
+          "Bone marrow suppression",
+          "Zidovudine (anaemia, neutropenia)",
+          "Additive myelosuppression/neutropenia with clozapine"
+        ],
+        [
+          "BMD reduction",
+          "TDF (TAF less impact); NNRTIs, PIs, INSTIs",
+          "Compounds BMD loss from prolactin-elevating antipsychotics"
+        ],
+        [
+          "CK elevation",
+          "Dolutegravir, emtricitabine, raltegravir",
+          "Important confounder when considering NMS diagnosis"
+        ],
+        [
+          "ECG changes",
+          "QTc: efavirenz, rilpivirine, saquinavir/r; PR: atazanavir, lopinavir, saquinavir",
+          "Additive arrhythmia risk with QTc/conduction-affecting psychotropics"
+        ],
+        [
+          "CV events (MI)",
+          "Abacavir, darunavir/r, lopinavir/r",
+          "Compounds cardiovascular risk of SGAs"
+        ],
+        [
+          "Renal effects",
+          "TDF (worse w/ ritonavir; TAF less), atazanavir (stones, TIN)",
+          "Proteinuria, hypophosphataemia, glycosuria, hypokalaemia, renal tubular dysfunction (check electrolytes/lithium/QTc)"
+        ],
+        [
+          "GI disturbances",
+          "Atazanavir, darunavir, dolutegravir, didanosine, elvitegravir/c, fosamprenavir, indinavir, lopinavir, nelfinavir, raltegravir, saquinavir, tipranavir, zidovudine",
+          "Compounds GI adverse effects of SSRIs & other psychotropics"
+        ],
+        [
+          "Seizures",
+          "Darunavir, efavirenz, maraviroc, ritonavir, saquinavir, zidovudine",
+          "Increases seizure risk with proconvulsive psychotropics (e.g. clozapine)"
+        ],
+        [
+          "Metabolic & weight gain",
+          "All cART; highest weight gain w/ raltegravir, elvitegravir, dolutegravir",
+          "Compounds metabolic syndrome & weight gain of SGAs"
+        ]
+      ]
+    },
+    {
+      "title": "Table 10.2: Psychiatric Adverse Drug Reactions of Antiretrovirals (pp.808-809)",
+      "headers": [
+        "ART Class & Drug",
+        "Key Psychiatric ADRs & Clinical Course"
+      ],
+      "rows": [
+        [
+          "NNRTI: Efavirenz",
+          "Somnolence, insomnia, abnormal dreams, poor concentration, depression, psychosis, suicidality (often eases 2-4w, subtle long-term effects persist) -> AVOID in psychiatric history"
+        ],
+        [
+          "NNRTI: Rilpivirine / Nevirapine / Etravirine",
+          "Rilpivirine: efavirenz-like at lower rate (consider avoiding); Nevirapine: hallucinations/delusions/depression in first weeks (resolves on stop); Etravirine: sleep disturbance"
+        ],
+        [
+          "INSTI: Dolutegravir / Elvitegravir / Raltegravir",
+          "Insomnia, depression, suicidal ideation (especially dolutegravir in first months; higher neuropsychiatric discontinuation than bictegravir/FTC/TAF)"
+        ],
+        [
+          "INSTI: Bictegravir / Cabotegravir",
+          "Bictegravir: depression similar to dolutegravir but less suicidality; Cabotegravir: low incidence, BUT long-acting -> prolonged ADRs"
+        ],
+        [
+          "NRTI: Zidovudine / Abacavir / FTC / TAF / Didanosine",
+          "Zidovudine: dose-related vivid dreams/agitation/mania/depression/psychosis/delirium (<24h-7m); Abacavir: rare mood/psychosis (rapidly resolves on stop); FTC: confusion/irritability/insomnia; TAF: insomnia"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Neuropsychiatric ADR screening, ECG, FBC, renal tubular electrolytes (K+, PO4), CK, lipids/glucose & BMD",
+      "when": "At ART initiation/switch (especially first 2-4w for NNRTIs & first months for INSTIs) and regularly thereafter",
+      "action_threshold": "Consult HIV team promptly if psychiatric ADRs, QTc prolongation, cytopenias or TDF tubular hypokalaemia/hypophosphataemia develop."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "TDF (especially boosted with ritonavir) causes proximal tubular dysfunction (proteinuria, glycosuria, hypokalaemia, hypophosphataemia); TAF has less renal impact; atazanavir causes nephrolithiasis & TIN.",
+    "hepatic": "",
+    "cardiac": "Efavirenz, rilpivirine & saquinavir/r prolong QTc; atazanavir, lopinavir & saquinavir prolong PR interval; abacavir, darunavir/r & lopinavir/r linked to MI.",
+    "substance_use": "Screen recreational drugs alongside ART on www.hiv-druginteractions.org (boosters strongly inhibit CYP3A4/2D6)."
+  },
+  "warnings": [
+    "AVOID EFAVIRENZ (and consider avoiding rilpivirine) in patients with psychiatric history; monitor closely for depression/suicidality in the first months of DOLUTEGRAVIR.",
+    "LONG-ACTING CABOTEGRAVIR: Although neuropsychiatric ADR incidence appears low, its long half-life means any psychiatric adverse effects can be prolonged.",
+    "CLOZAPINE OVERLAPS: Watch additive neutropenia with ZIDOVUDINE and additive seizure risk with darunavir, efavirenz, maraviroc, ritonavir, saquinavir & zidovudine.",
+    "CK CONFOUNDER: Dolutegravir, emtricitabine & raltegravir can raise CK independently — interpret carefully when ruling out NMS."
+  ],
+  "notes": [
+    "Pages 809-810 contain References 1–46 for Prescribing in HIV (including EACS, DHHS, BHIVA & WHO guidelines and Liverpool HIV interaction checker)."
+  ],
+  "verify_flags": [
+    "Truncated table cell in source (Book p.807 | PDF p.831, Table 10.1 'Renal effects' row): The right-hand 'Implications for psychotropic prescribing' cell cuts off mid-phrase at 'Proteinuria, hypophosphataemia, glycosuria, hypokalaemia, renal tubular' (missing 'dysfunction/acidosis' and omitting psychotropic prescribing implications such as lithium toxicity and hypokalaemia-aggravated QTc prolongation)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,207 @@
+{
+  "id": "ch05-depression-in-children-and-adolescents-p1",
+  "title": "Depression in children and adolescents (Part 1 of 2): assessment, mild vs moderate-severe pathways, fluoxetine 1st-line, 2nd-line SSRIs (Table 5.2) & acute monitoring",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-depression-bipolar-psychosis"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "citalopram",
+    "duloxetine",
+    "escitalopram",
+    "esketamine",
+    "fluoxetine",
+    "ketamine",
+    "lithium",
+    "mirtazapine",
+    "paroxetine",
+    "sertraline",
+    "st-johns-wort",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Unlicensed in youth; 10mg beat placebo in ages 7-11 (similar efficacy to fluoxetine) with LFT changes in 1%",
+    "citalopram": "2nd-line SSRI (Table 5.2: start 10mg/day, range 20-40mg/day); use with caution in cardiac or hepatic disease",
+    "duloxetine": "Poorly tolerated in children and adolescents; avoid as routine option",
+    "escitalopram": "2nd-line SSRI (FDA approved >=12 years; Table 5.2: start 5-10mg/day, range 10-20mg/day); shorter t1/2 in youth so consider BD dosing if withdrawal occurs",
+    "esketamine": "Very severe TRD only (2 small RCTs emerging); weigh against unknown effects on the developing brain",
+    "fluoxetine": "1st-line antidepressant (strongest evidence SMD 0.51; ONLY NICE-recommended agent; FDA/EMA/MHRA >=8 years; Table 5.2: start 10mg/day -> 20mg/day after 1 week, up to 40-60mg/day in older/heavier youth or severe illness)",
+    "ketamine": "Very severe TRD only (2 small RCTs emerging); weigh against unknown effects on the developing brain",
+    "lithium": "TRD / partial response option: SSRI augmentation extrapolated from adult data",
+    "mirtazapine": "TRD / partial response option: class switch extrapolated from adult data, particularly when poor sleep is prominent",
+    "paroxetine": "AVOID — NICE explicitly warns against paroxetine in children and adolescents",
+    "sertraline": "2nd-line SSRI (Table 5.2: start 25-50mg/day, range 50-200mg/day); shorter t1/2 in youth so consider BD dosing to prevent missed-dose withdrawal",
+    "st-johns-wort": "AVOID — NICE explicitly warns against St John's wort in children and adolescents",
+    "venlafaxine": "AVOID — NICE explicitly warns against venlafaxine in youth (poorly tolerated; TORDIA switch SSRI 47% vs venlafaxine 48% with better SSRI tolerability)",
+    "vortioxetine": "No more effective than placebo in 12-17-year-olds; do not use"
+  },
+  "synonyms": [
+    "Table 5.2",
+    "paediatric depression",
+    "adolescent depression",
+    "NICE NG134",
+    "TADS",
+    "ADAPT",
+    "TORDIA",
+    "CDRS-R",
+    "MFQ",
+    "RCADS",
+    "CGAS"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Depression in children and adolescents",
+    "book_pages": "566-569",
+    "pdf_pages": "590-593",
+    "tables_figures": [
+      "Table 5.2 Antidepressant dosing in children and adolescents (p.569)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Fluoxetine (moderate-to-severe depression; psychological therapy first-line in mild depression)",
+      "drug_id": "fluoxetine",
+      "dose": "Start 10mg/day -> increase to 20mg/day after 1 week (up to 40-60mg/day in older/heavier youth or severe illness)",
+      "evidence": "Strongest evidence (SMD 0.51; TADS 61% vs placebo 35%, NNT=4); ONLY NICE NG134-recommended antidepressant; FDA/EMA/MHRA licensed >=8 years; long t1/2 mitigates missed doses"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ASSESS SEVERITY, EXCLUDE DIFFERENTIALS & ESTABLISH SAFETY PLAN (pp.566-568): ~15% experience depression by age 18; youth present more with irritability, low energy, insomnia and weight change (less anhedonia/concentration change) than adults. Exclude bipolar disorder, endocrine causes and steroid use. Record baseline rating scales (CDRS-R, MFQ, RCADS, CGAS), obtain informed consent, and agree a safety plan naming a parent/carer responsible for secure medication storage.",
+      "drug": "Diagnostic assessment, baseline scales & safety plan",
+      "drug_id": "",
+      "dose": "Baseline CDRS-R, MFQ, RCADS, CGAS; secure home medication storage",
+      "duration": "Prior to prescribing",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MILD DEPRESSION — NO ANTIDEPRESSANTS (p.566): Both NICE NG134 and AACAP recommend supportive care / psychological therapy first-line. Do NOT prescribe antidepressants for mild depression in children and adolescents.",
+      "drug": "Psychological therapy / supportive care only",
+      "drug_id": "",
+      "dose": "No antidepressant medication",
+      "duration": "Initial management",
+      "if_no_response": "Reassess severity and progress to moderate-to-severe pathway if symptoms worsen or persist."
+    },
+    {
+      "n": 3,
+      "action": "MODERATE-TO-SEVERE DEPRESSION — FLUOXETINE 1ST-LINE (pp.566-569, Table 5.2): Offer psychological therapy alone OR combined with FLUOXETINE (AACAP permits antidepressant alone if severe, unable to engage, therapy unavailable, or family preference; network meta-analysis shows fluoxetine + CBT = fluoxetine alone > CBT alone; ADAPT did not replicate TADS's added CBT benefit over fluoxetine alone). Start fluoxetine 10mg/day, increasing to 20mg/day after 1 week (up to 40-60mg/day in older/heavier youth or severe illness). Monitor weekly for the first 4 weeks for suicidality, activation and manic switch; assess therapeutic response at 4 weeks.",
+      "drug": "Fluoxetine",
+      "drug_id": "fluoxetine",
+      "dose": "Start 10mg/day -> 20mg/day after 1 week (max 40-60mg/day in older/heavier youth or severe illness)",
+      "duration": "Assess response at 4 weeks on therapeutic dose (weekly AE/suicidality reviews for first 4 weeks)",
+      "if_no_response": "Check adherence, diagnosis and comorbidity; if fluoxetine not tolerated or failed fluoxetine + therapy, move to 2nd-line SSRI (Step 4)."
+    },
+    {
+      "n": 4,
+      "action": "2ND-LINE — SWITCH TO ANOTHER SSRI + ADD CBT (pp.568-569, Table 5.2): TORDIA showed switching SSRI (47%) matched venlafaxine (48%) with better tolerability, and adding CBT boosted response (55% vs 41%). Options: SERTRALINE (start 25-50mg/day, range 50-200mg/day), ESCITALOPRAM (FDA >=12y; start 5-10mg/day, range 10-20mg/day), or CITALOPRAM (start 10mg/day, range 20-40mg/day; caution in cardiac/hepatic disease). Because youth clear sertraline and escitalopram faster, consider BD dosing to avoid withdrawal symptoms. Avoid paroxetine, venlafaxine, duloxetine, TCAs, vortioxetine (failed RCT) and St John's wort.",
+      "drug": "Sertraline, Escitalopram, or Citalopram (+ CBT)",
+      "drug_id": "sertraline",
+      "dose": "Sertraline 25-50mg -> 50-200mg/day; Escitalopram 5-10mg -> 10-20mg/day; Citalopram 10mg -> 20-40mg/day",
+      "duration": "Assess at 4 weeks; full trial up to 8 weeks at max/tolerated dose (see Part 2)",
+      "if_no_response": "Proceed to TRD / partial response strategies (Step 5)."
+    },
+    {
+      "n": 5,
+      "action": "SUBSEQUENTLY / TREATMENT-RESISTANT DEPRESSION (p.569): Extrapolating from adult guidance, consider augmenting SSRI with a second-generation antipsychotic (SGA) or LITHIUM, OR switching antidepressant class (e.g. MIRTAZAPINE, especially if sleep is poor). Agomelatine 10mg beat placebo in ages 7-11 (unlicensed; 1% LFT changes). For very severe TRD, emerging/specialist options include ketamine/esketamine (2 small RCTs), ECT (1 adolescent RCT reduced depression and suicidality), or rTMS (larger RCT negative) — carefully weigh unknown effects on the developing brain.",
+      "drug": "SGA / Lithium augmentation, Mirtazapine switch, or specialist TRD options",
+      "drug_id": "mirtazapine",
+      "dose": "Adult-extrapolated dosing under specialist CAMHS supervision",
+      "duration": "Specialist review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Mild depression in a child or adolescent",
+      "action": "Do NOT prescribe antidepressants; offer supportive care and psychological therapy first-line (NICE NG134 & AACAP)."
+    },
+    {
+      "condition": "Failure or intolerance of fluoxetine + psychological therapy (TORDIA pathway)",
+      "action": "Switch to sertraline, escitalopram, or citalopram (consider BD dosing for sertraline/escitalopram due to shorter paediatric t1/2) and add CBT (response 55% with CBT vs 41% without)."
+    },
+    {
+      "condition": "Very severe treatment-resistant adolescent depression",
+      "action": "Consider specialist-level SGA or lithium augmentation, mirtazapine switch, or (for extreme severity) ECT or ketamine/esketamine while weighing unknown developing-brain risks."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.2: Antidepressant Dosing in Children and Adolescents (p.569)",
+      "headers": [
+        "Drug",
+        "Starting dose",
+        "Target / dose range",
+        "Key clinical notes"
+      ],
+      "rows": [
+        [
+          "Fluoxetine (1st-line)",
+          "10mg/day",
+          "20mg/day after 1 week (up to 40-60mg/day in older/heavier youth or severe illness)",
+          "Only NICE-recommended agent; FDA/EMA/MHRA >=8 years; long t1/2 reduces missed-dose withdrawal"
+        ],
+        [
+          "Sertraline (2nd-line)",
+          "25-50mg/day",
+          "50-200mg/day",
+          "Shorter t1/2 in youth — consider BD dosing if inter-dose/missed-dose withdrawal occurs"
+        ],
+        [
+          "Escitalopram (2nd-line)",
+          "5-10mg/day",
+          "10-20mg/day",
+          "FDA licensed >=12 years; shorter t1/2 in youth — consider BD dosing"
+        ],
+        [
+          "Citalopram (2nd-line)",
+          "10mg/day",
+          "20-40mg/day",
+          "Use with caution in cardiac or hepatic disease"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Suicidality, activation & manic switch",
+      "when": "Regularly — e.g. weekly for the first 4 weeks after initiation or dose change",
+      "action_threshold": "Activate safety plan immediately if suicidality worsens; distinguish transient activation from manic switch."
+    },
+    {
+      "test": "Therapeutic response (CDRS-R / MFQ / RCADS / CGAS)",
+      "when": "Baseline and 4 weeks on a therapeutic dose",
+      "action_threshold": "Most antidepressant effects appear by 4 weeks; if non-response, check adherence, diagnosis and comorbidity before titrating/switching."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Fluoxetine licensed >=8 years (FDA/EMA/MHRA); escitalopram FDA >=12 years. Antidepressants are NOT recommended in pre-school children (see Part 2). Parents/carers should oversee secure medication storage.",
+    "renal": "",
+    "hepatic": "Use citalopram with caution in hepatic disease; agomelatine associated with LFT changes in 1%.",
+    "cardiac": "Use citalopram with caution in cardiac disease.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NICE explicitly warns AGAINST prescribing paroxetine, venlafaxine, TCAs, or St John's wort for depression in children and adolescents.",
+    "Do NOT prescribe antidepressants for mild depression in children and adolescents.",
+    "Establish a written safety plan with a parent/carer responsible for secure medication storage and review weekly for the first 4 weeks for emergent suicidality or manic switch."
+  ],
+  "notes": [
+    "A 2021 Cochrane review described paediatric antidepressant effect sizes as 'small and unimportant', highlighting the need to reserve medication for moderate-to-severe illness with close monitoring.",
+    "See Part 2 (pp.570-572) for dose escalation, 8-week switch threshold, 6-12 month maintenance, hyperbolic discontinuation, suicidality NNH=112, and activation."
+  ],
+  "verify_flags": [
+    "Source factual error (Book p.566 | PDF p.590): Describes TADS as funded/run by the 'UK National Institute of Mental Health (NIMH)' — NIMH is the US National Institute of Mental Health, not UK.",
+    "Source typo (Book p.566 | PDF p.590): Prints duplicate words 'systematic reviews studies'."
+  ],
+  "status": "approved"
+}

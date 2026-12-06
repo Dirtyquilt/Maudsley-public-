@@ -1,0 +1,158 @@
+{
+  "id": "ch11-interpreting-postmortem-blood-concentrations",
+  "title": "Interpreting Postmortem Blood Concentrations: Postmortem Redistribution (PMR), Degradation & Forensic Caveats",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "plasma-level-monitoring-tdm",
+    "psychotropics-in-overdose"
+  ],
+  "drug_tags": [
+    "amitriptyline",
+    "aripiprazole",
+    "clonazepam",
+    "clozapine",
+    "duloxetine",
+    "lithium",
+    "methadone",
+    "mirtazapine",
+    "nitrazepam",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "zolpidem"
+  ],
+  "drug_roles": {
+    "amitriptyline": "Table 11.3: Metabolised postmortem by fungi (lowering levels); TCAs also exhibit tissue PMR (up to 10× higher) & uneven site distribution",
+    "aripiprazole": "Table 11.3: Tissue-to-blood postmortem redistribution (PMR) may NOT occur to any significant effect",
+    "clonazepam": "p.879: Degraded postmortem by bacteria (benzodiazepines invariably decrease postmortem)",
+    "clozapine": "Table 11.3: Large volume of distribution -> PMR up to 10× higher than in-life; uneven distribution across collection sites (femoral vs heart blood)",
+    "duloxetine": "Table 11.3: Uneven distribution in blood compartment/organs -> postmortem level varies several-fold by sampling site",
+    "lithium": "Table 11.3: Subject to tissue-to-blood redistribution (postmortem levels may exceed in-life levels)",
+    "methadone": "Table 11.3: Large volume of distribution -> PMR up to 10× higher than in-life levels",
+    "mirtazapine": "p.879: Concentrations generally appear to decrease postmortem; Table 11.3 lists both tissue PMR and fungal postmortem metabolism",
+    "nitrazepam": "p.879: Degraded postmortem by bacteria (benzodiazepines invariably decrease postmortem)",
+    "olanzapine": "Table 11.3: Subject BOTH to large-Vd tissue PMR (up to 10× higher) AND bacterial decay in postmortem tissue (may be lower)",
+    "quetiapine": "Table 11.3: Tissue PMR may not occur significantly, but shows uneven site-dependent distribution in blood/organs",
+    "risperidone": "Table 11.3: Tissue PMR may not occur significantly, but undergoes bacterial decay in postmortem tissue (may be lower)",
+    "zolpidem": "Table 11.3: Metabolised postmortem by fungi -> postmortem levels may be lower than in-life levels"
+  },
+  "synonyms": [
+    "postmortem blood concentration",
+    "postmortem redistribution",
+    "PMR",
+    "forensic toxicology",
+    "femoral vs heart blood",
+    "Table 11.3"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Interpreting postmortem blood concentrations",
+    "book_pages": "879-880",
+    "pdf_pages": "903-904",
+    "tables_figures": [
+      "Table 11.3 Factors affecting postmortem blood concentrations (p.880)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Never Interpret an Isolated Postmortem Blood Concentration as In-Life Dose or Overdose — Always Seek Specialist Forensic Advice",
+      "drug_id": "clozapine",
+      "dose": "Postmortem whole blood concentrations can be up to 10× higher (PMR) or much lower (bacterial/fungal decay) than in-life plasma levels; high postmortem levels alone do NOT prove death by overdose",
+      "evidence": "Maudsley 15e (pp.879–880, Table 11.3): Even when antemortem levels exist, interpreting postmortem blood concentrations is near impossible for most drugs. Consult Ketola & Kriikku (2019), Ketola & Ojanpera (2019) and a forensic toxicologist."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CORE MECHANISM — POSTMORTEM REDISTRIBUTION (PMR) & SAMPLING SITE (pp.879–880, Table 11.3): In-life TDM measures PLASMA concentration, whereas postmortem toxicology usually measures WHOLE BLOOD (typically peripheral femoral blood). After death, cell membrane breakdown allows passive diffusion of drugs concentrated in organs/tissues back into blood (PMR), producing postmortem concentrations up to 10× (or more) higher than in-life levels. PMR is temperature- and time-dependent (postmortem interval & storage conditions matter), greatest for drugs with large volumes of distribution (especially after long-term dosing — e.g. clozapine, olanzapine, methadone, SSRIs, TCAs, mirtazapine, lithium), and minimal for risperidone, aripiprazole and quetiapine. Central blood vessels near major organs (e.g. heart blood) show several-fold higher levels than distant peripheral (femoral) samples — especially for clozapine, TCAs, duloxetine, benzodiazepines and quetiapine.",
+      "drug": "Check sampling site (peripheral femoral vs central heart), postmortem interval & storage before drawing any inference",
+      "drug_id": "olanzapine",
+      "dose": "Never back-calculate ingested dose from a postmortem blood level ('just say no to postmortem drug dose calculations')",
+      "duration": "Compare against dedicated forensic femoral-blood reference datasets (Ketola & Kriikku 2019; Ketola & Ojanpera 2019)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "POSTMORTEM SYNTHESIS, BACTERIAL/FUNGAL DECAY & CHEMICAL INSTABILITY (pp.879–880, Table 11.3): Multiple non-PMR processes alter levels after death: (1) Postmortem synthesis — body can generate GHB endogenously, and trauma can introduce yeasts that ferment glucose into ethanol; (2) Bacterial degradation — lowers levels of olanzapine, risperidone and benzodiazepines (e.g. clonazepam, nitrazepam); (3) Fungal metabolism — fungi can metabolise amitriptyline, mirtazapine and zolpidem; (4) Ongoing metabolism / chemical instability — e.g. cocaine degrades postmortem. Overall net trends: ANTIDEPRESSANTS tend to INCREASE postmortem (exception: MIRTAZAPINE appears to decrease); BENZODIAZEPINES invariably DECREASE; ANTIPSYCHOTICS may increase OR decrease depending on the specific drug.",
+      "drug": "Account for class-specific directional shifts (benzos decrease; most antidepressants increase; antipsychotics vary)",
+      "drug_id": "mirtazapine",
+      "dose": "An isolated postmortem value tells you only that the in-life concentration was either higher or lower",
+      "duration": "Always seek expert forensic toxicology opinion when assessing medication's role in a death",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "High postmortem clozapine, olanzapine, methadone, TCA or SSRI concentration reported at inquest/review",
+      "action": "Do NOT assume overdose from concentration alone — drugs with large Vd routinely rise up to 10× postmortem via PMR and vary several-fold between heart and femoral blood; obtain specialist forensic interpretation and review full clinical/autopsy context."
+    },
+    {
+      "condition": "Low or absent benzodiazepine (clonazepam, nitrazepam), olanzapine, risperidone, mirtazapine or zolpidem postmortem level",
+      "action": "Do NOT assume non-adherence — bacterial decay (benzos, olanzapine, risperidone) and fungal metabolism (amitriptyline, mirtazapine, zolpidem) substantially lower postmortem concentrations."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 11.3 Factors Affecting Postmortem Blood Concentrations (p.880)",
+      "headers": [
+        "Factor",
+        "Examples",
+        "Consequences"
+      ],
+      "rows": [
+        [
+          "Redistribution of drug from tissues to blood compartment (PMR)",
+          "Most drugs with large Vd: clozapine, olanzapine, methadone, SSRIs, TCAs, mirtazapine, lithium (may NOT occur significantly with risperidone, aripiprazole or quetiapine)",
+          "Postmortem levels up to 10× higher than in-life levels, sometimes higher still"
+        ],
+        [
+          "Uneven distribution in blood compartment & organs (sampling site effect)",
+          "Most drugs, e.g. clozapine, TCAs, duloxetine, benzodiazepines, quetiapine",
+          "Concentrations may vary several-fold according to collection site (e.g. femoral blood vs heart blood)"
+        ],
+        [
+          "Decay of drugs in postmortem tissue (bacterial / fungal degradation)",
+          "Bacterial: olanzapine, risperidone, some benzodiazepines (clonazepam, nitrazepam) | Fungal: amitriptyline, mirtazapine, zolpidem",
+          "Postmortem levels may be lower than in-life levels"
+        ],
+        [
+          "Postmortem metabolism, instability or synthesis",
+          "Cocaine metabolised/degraded postmortem; yeasts produce ethanol after trauma; body can generate GHB",
+          "Postmortem levels may be lower (cocaine) or higher (alcohol, GHB) than in-life levels"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Forensic toxicology consultation (peripheral femoral blood + antemortem clinical history + postmortem interval/storage)",
+      "when": "Whenever evaluating postmortem drug concentrations in serious incident reviews or coroner inquests",
+      "action_threshold": "Never equate an isolated postmortem blood level with fatal overdose without corroborated autopsy, scene and forensic toxicology evidence."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Central (heart) blood samples typically show several-fold higher drug concentrations than peripheral (femoral) blood due to diffusion from adjacent myocardium and major organs.",
+    "substance_use": "Cocaine degrades postmortem (falsely low levels), while endogenous postmortem GHB synthesis and yeast fermentation of glucose to ethanol after trauma can produce falsely elevated levels."
+  },
+  "warnings": [
+    "DO NOT DIAGNOSE OVERDOSE FROM ISOLATED POSTMORTEM LEVELS: PMR can elevate whole-blood concentrations of clozapine, olanzapine, methadone, TCAs and SSRIs by 10× or more above in-life plasma levels.",
+    "DO NOT COMPARE DIRECTLY WITH THERAPEUTIC PLASMA RANGES: Postmortem samples are usually whole blood (not plasma) and are distorted by sampling site, postmortem interval, storage temperature and microbial decay.",
+    "EXPERT ADVICE MANDATORY: Always consult a forensic toxicologist and forensic femoral-blood reference tables (Ketola & Kriikku 2019; Ketola & Ojanpera 2019) when assessing a drug's role in death."
+  ],
+  "notes": [
+    "Summary directional trends (p.879): antidepressants generally increase postmortem (except mirtazapine, which appears to decrease), benzodiazepines invariably decrease, and antipsychotics may either increase or decrease depending on the drug."
+  ],
+  "verify_flags": [
+    "Sampling-site terminology & competing mirtazapine direction (Book pp.879–880 | PDF pp.903–904): (1) p.879 refers to whole-blood sampling from the 'femoral artery', whereas standard forensic toxicology samples peripheral femoral VENOUS blood (femoral vein); (2) p.879 states 'Mirtazapine concentrations also appear to decrease' postmortem, while Table 11.3 (p.880) lists mirtazapine both under tissue-to-blood PMR (raising levels up to 10×) and under fungal decay (lowering levels) — reflecting competing postmortem processes."
+  ],
+  "status": "approved"
+}

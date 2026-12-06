@@ -1,0 +1,14 @@
+{
+  "id": "molindone",
+  "generic_name": "Molindone",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Moban"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-equivalent-doses",
+    "ch01-quick-reference-for-licensed-maximum-doses"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,313 @@
+{
+  "id": "ch08-hepatic-impairment-p2",
+  "title": "Hepatic Impairment (Part 2 of 3): Antidepressants MAOIs–Vortioxetine (Table 8.2), Mood Stabilisers (Table 8.3), Stimulants (Table 8.4), Sedatives (Table 8.5), Others (Table 8.6) & Summary (Table 8.7)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "hepatic-impairment"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "amitriptyline",
+    "atomoxetine",
+    "carbamazepine",
+    "citalopram",
+    "clonazepam",
+    "daridorexant",
+    "desvenlafaxine",
+    "deutetrabenazine",
+    "dexamfetamine",
+    "diazepam",
+    "dosulepin",
+    "escitalopram",
+    "eszopiclone",
+    "gabapentin",
+    "imipramine",
+    "lamotrigine",
+    "lemborexant",
+    "lisdexamfetamine",
+    "lithium",
+    "lorazepam",
+    "melatonin",
+    "methylphenidate",
+    "midazolam",
+    "mirtazapine",
+    "moclobemide",
+    "oxazepam",
+    "paliperidone",
+    "paroxetine",
+    "phenelzine",
+    "pregabalin",
+    "promethazine",
+    "reboxetine",
+    "selegiline",
+    "sertraline",
+    "sulpiride",
+    "suvorexant",
+    "temazepam",
+    "tranylcypromine",
+    "trimipramine",
+    "valbenazine",
+    "valproate",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine",
+    "zaleplon",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 8.7 RECOMMENDED antipsychotic: no dose reduction if renal function normal",
+    "amitriptyline": "Table 8.2 TCAs: sedative TCAs (amitriptyline, imipramine, dosulepin, trimipramine) are highly protein bound, constipating & accumulate -> BEST AVOIDED",
+    "atomoxetine": "Table 8.4: Reduce initial & target dose by 50% in moderate impairment & 75% in severe impairment; STOP & DO NOT RESTART if jaundice or lab liver injury",
+    "carbamazepine": "Table 8.3: AVOID in acute liver disease; in chronic liver disease reduce starting dose by 50% & titrate slowly w/ TDM; modest GGT/ALP induction alone not a stop reason, but hepatitis/cholangitis/jaundice peak in first 2m -> STOP if LFTs worsen",
+    "citalopram": "Table 8.7 RECOMMENDED antidepressant: start low & cap at 20mg/day (see Part 1)",
+    "clonazepam": "Table 8.5 BZDs: active metabolites -> prolonged effect -> avoid; prefer lorazepam/oxazepam/temazepam",
+    "daridorexant": "Table 8.6 DORAs: Mild impairment no adjustment (watch somnolence); Moderate -> start & MAX 25mg; Severe -> NOT recommended",
+    "desvenlafaxine": "Table 8.2: 50% dose reduction advised in mild-moderate hepatic impairment; rare hepatitis",
+    "deutetrabenazine": "Table 8.6: CONTRAINDICATED in hepatic impairment (based on tetrabenazine experience)",
+    "dexamfetamine": "Table 8.4: Limited liver data -> cautious titration; rare abnormal LFTs (2 hepatotoxicity case reports w/ amfetamines)",
+    "diazepam": "Table 8.5 BZDs: active metabolites -> prolonged accumulation -> avoid; prefer lorazepam/oxazepam/temazepam",
+    "dosulepin": "Table 8.2 TCAs: sedative TCA -> BEST AVOIDED in hepatic impairment",
+    "escitalopram": "Table 8.7 RECOMMENDED antidepressant: start 5mg x2w -> max 10mg/day (see Part 1)",
+    "eszopiclone": "Table 8.5 Z-drugs: 1 case of acute liver injury reported with eszopiclone (zopiclone isomer); avoid Z-drugs in severe hepatic impairment",
+    "gabapentin": "Table 8.6: Largely renally excreted (minimal hepatic metabolism), though occasional cases of liver toxicity reported",
+    "imipramine": "Table 8.2 TCAs: sedative TCA -> BEST AVOIDED in hepatic impairment",
+    "lamotrigine": "Table 8.3: Reduce initial, escalation & maintenance doses by 50% in moderate impairment & 75% in severe impairment; STOP for serious rash; higher hepatotoxicity risk in women, children & valproate co-therapy",
+    "lemborexant": "Table 8.6 DORAs: Mild impairment no adjustment (watch somnolence); Moderate -> start & MAX 5mg; Severe -> NOT recommended",
+    "lisdexamfetamine": "Table 8.4: Limited liver data -> cautious titration; rare hepatotoxicity (eosinophilic hepatitis case)",
+    "lithium": "Table 8.3 & Table 8.7 RECOMMENDED mood stabiliser: NOT hepatically metabolised -> no dose cut if renal function normal; monitor levels MORE FREQUENTLY if ascites status changes (Vd shifts!)",
+    "lorazepam": "Table 8.5 & Table 8.7 RECOMMENDED sedative: short t1/2, NO active metabolites -> considered BEST TOLERATED BZD in advanced liver disease & alcohol withdrawal (still use low doses carefully — encephalopathy risk!)",
+    "melatonin": "Table 8.5: Complex impaired clearance (high daytime endogenous levels) -> manufacturer advises AVOIDING in moderate or severe liver disease (minimal direct toxicity, rare LFT changes)",
+    "methylphenidate": "Table 8.4: Limited liver data; mild transient LFT rises, rare liver dysfunction & hypersensitivity",
+    "midazolam": "Table 8.5 BZDs: active metabolites -> prolonged effect -> avoid",
+    "mirtazapine": "Table 8.2: Sedative -> 50% dose reduction based on PK; ALT >3x ULN in 2% healthy adults; rare cholestatic/hepatocellular injury; used safely in primary biliary cholangitis",
+    "moclobemide": "Table 8.2 MAOIs: Reduce dose to 1/2 or 1/3 in hepatic impairment; 1 isolated fatal hepatotoxicity case",
+    "oxazepam": "Table 8.5 & Table 8.7 RECOMMENDED sedative: short t1/2, NO active metabolites -> preferred BZD (low doses, caution encephalopathy)",
+    "paliperidone": "Table 8.7 RECOMMENDED depot antipsychotic if LAI needed in hepatic impairment",
+    "paroxetine": "Table 8.2 & Table 8.7 RECOMMENDED antidepressant: dose adjustments needed (accumulates); rare hepatitis; antipruritic benefit in cholestatic pruritus; watch GI bleeding",
+    "phenelzine": "Table 8.2 Non-selective MAOIs: CONTRAINDICATED in hepatic impairment (rare fatal hepatic necrosis, hepatotoxicity & jaundice)",
+    "pregabalin": "Table 8.6: NOT metabolised & largely renally excreted; rare hepatotoxicity cases",
+    "promethazine": "Table 8.5: Extensive hepatic metabolism -> caution advised; jaundice reported with high doses (safe LFT profile at lower doses)",
+    "reboxetine": "Table 8.2: 50% reduction in starting dose advised; not linked to hepatotoxicity",
+    "selegiline": "Table 8.2 MAOIs: Transdermal needs no cut in mild-moderate (no data severe); orodispersible start 1.25mg/d in mild-moderate, CONTRAINDICATED in severe; not linked to liver injury (though 1 study noted 41% enzyme rises)",
+    "sertraline": "Table 8.2 & Table 8.7: Use low/less frequent dose in mild impairment (also treats cholestatic pruritus; watch bleeding); AVOID in moderate (Child-Pugh B) or severe (Child-Pugh C) hepatic impairment (see verify_flags on Child-Pugh range!)",
+    "sulpiride": "Table 8.7 RECOMMENDED antipsychotic: no dose reduction if renal function normal",
+    "suvorexant": "Table 8.6 DORAs: No dose adjustment in mild-moderate impairment; Severe -> NOT recommended",
+    "temazepam": "Table 8.5 & Table 8.7 RECOMMENDED sedative: short t1/2, NO active metabolites -> preferred BZD (low doses, caution encephalopathy)",
+    "tranylcypromine": "Table 8.2 Non-selective MAOIs: CONTRAINDICATED in hepatic impairment (rare hepatitis)",
+    "trimipramine": "Table 8.2 TCAs: sedative TCA -> BEST AVOIDED in hepatic impairment",
+    "valbenazine": "Table 8.6: Hepatic pro-drug (alpha-DHTBZ); NOT contraindicated (unlike deutetrabenazine), BUT MAX 40mg/day in moderate-severe impairment; 1 hep C reactivation case",
+    "valproate": "Table 8.3: CONTRAINDICATED in severe and/or active hepatic impairment or family history of severe impairment! Highly protein bound -> monitor FREE levels (total may look normal!), reduce dose, avoid salicylates; fatal fulminant failure peaks in FIRST 3 MONTHS (mitochondrial disease, LD, very young children, polypharmacy high risk)",
+    "venlafaxine": "Table 8.2: 50% dose reduction advised in mild-moderate hepatic impairment; rare hepatitis",
+    "vilazodone": "Table 8.2: No dose adjustment required in hepatic impairment; no hepatotoxicity reported (limited data)",
+    "vortioxetine": "Table 8.2 & Table 8.7 RECOMMENDED antidepressant: PK studies suggest NO dose reduction required; not linked to hepatotoxicity (limited data)",
+    "zaleplon": "Table 8.5 Z-drugs: Significant first-pass metabolism -> reduce to 5mg in mild-moderate, AVOID in severe impairment; no hepatotoxicity reported",
+    "zolpidem": "Table 8.5 Z-drugs: Markedly increased levels/t1/2 -> reduce to 5mg in mild-moderate, AVOID in severe impairment; 1 case liver injury",
+    "zopiclone": "Table 8.5 & Table 8.7 RECOMMENDED Z-drug: 3.75mg with care in mild-moderate impairment (longer t1/2 clinically relevant mainly in severe); AVOID in severe impairment; no hepatotoxicity reported"
+  },
+  "synonyms": [
+    "Table 8.3",
+    "Table 8.4",
+    "Table 8.5",
+    "Table 8.6",
+    "Table 8.7",
+    "valproate free levels",
+    "lorazepam cirrhosis",
+    "lamotrigine hepatic reduction",
+    "atomoxetine liver injury"
+  ],
+  "source": {
+    "chapter": 8,
+    "section": "Hepatic impairment",
+    "book_pages": "758-761",
+    "pdf_pages": "782-785",
+    "tables_figures": [
+      "Table 8.2 Antidepressants in hepatic impairment — MAOIs to Vortioxetine (p.758)",
+      "Table 8.3 Mood stabilisers in hepatic impairment (p.759)",
+      "Table 8.4 Stimulants in hepatic impairment (p.760)",
+      "Table 8.5 Sedatives in hepatic impairment (p.760)",
+      "Table 8.6 Other psychotropics in hepatic impairment (p.761)",
+      "Table 8.7 Summary of recommended psychotropics in hepatic impairment (p.761)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Table 8.7 Summary Recommendations in Hepatic Impairment",
+      "drug_id": "lithium",
+      "dose": "Antipsychotics: Sulpiride/Amisulpride (Paliperidone if depot); Antidepressants: Paroxetine, Sertraline (mild only!), Citalopram, Escitalopram or Vortioxetine; Mood stabiliser: Lithium (watch ascites!); Sedatives: Lorazepam, Oxazepam, Temazepam (or Zopiclone 3.75mg in moderate)",
+      "evidence": "Minimises hepatic clearance dependence, active metabolite accumulation, intrinsic hepatotoxicity and encephalopathy risk (Tables 8.1-8.7)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIDEPRESSANTS (MAOIs–VORTIOXETINE, p.758, Table 8.2): NON-SELECTIVE MAOIs (phenelzine, tranylcypromine) -> CONTRAINDICATED (fatal hepatic necrosis w/ phenelzine); MOCLOBEMIDE cut to 1/2-1/3; SELEGILINE transdermal no cut mild-moderate, ODT start 1.25mg mild-moderate & CONTRAINDICATED in severe. SERTRALINE -> low/less frequent in mild (also treats cholestatic pruritus), AVOID in moderate (Child-Pugh B) or severe (Child-Pugh C) disease! PAROXETINE -> reduce dose (also helps cholestatic pruritus). MIRTAZAPINE, REBOXETINE, VENLAFAXINE/DESVENLAFAXINE -> 50% dose reduction (mirtazapine used safely in PBC). SEDATIVE TCAs (amitriptyline, imipramine, dosulepin, trimipramine) -> BEST AVOIDED (constipating/sedative/protein-bound). VORTIOXETINE & VILAZODONE -> PK studies suggest NO dose reduction required (limited data).",
+      "drug": "Vortioxetine / Paroxetine / low-dose Sertraline (mild only) — AVOID MAOIs & sedative TCAs",
+      "drug_id": "vortioxetine",
+      "dose": "50% cut for venlafaxine/desvenlafaxine/mirtazapine/reboxetine; avoid sertraline in Child-Pugh B/C",
+      "duration": "Monitor LFTs & SSRI GI bleeding",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MOOD STABILISERS IN HEPATIC IMPAIRMENT (p.759, Table 8.3): (1) LITHIUM (PREFERRED — Table 8.7): NOT metabolised -> no dose cut if renal function normal; monitor levels MORE FREQUENTLY if ascites changes (Vd shifts!). (2) LAMOTRIGINE: reduce initial, escalation & maintenance doses by 50% in moderate & 75% in severe impairment; STOP for serious rash; higher hepatotoxicity risk in women, children & valproate co-prescribing. (3) CARBAMAZEPINE: AVOID in acute liver disease; chronic liver disease -> reduce starting dose by 50% & titrate slowly w/ TDM (isolated mild GGT/ALP induction alone is not a stop reason, but hepatitis/jaundice peak in first 2m -> STOP if LFTs worsen). (4) VALPROATE: CONTRAINDICATED in severe/active liver disease or family history of severe impairment! Monitor FREE levels (total looks falsely normal in hypoalbuminaemia!); avoid salicylates; fatal fulminant liver failure peaks in FIRST 3 MONTHS (highest risk: mitochondrial disease, LD, polypharmacy, very young children).",
+      "drug": "Lithium (preferred) or dose-reduced Lamotrigine — AVOID Valproate in active/severe disease",
+      "drug_id": "lithium",
+      "dose": "Lamotrigine -50% moderate / -75% severe; Carbamazepine -50% start in chronic disease; Valproate FREE levels if ever used in mild disease",
+      "duration": "Watch first 2m (carbamazepine) & first 3m (valproate); re-check lithium whenever ascites changes",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "STIMULANTS, SEDATIVES & OTHER PSYCHOTROPICS (pp.760-761, Tables 8.4–8.6): (1) STIMULANTS: ATOMOXETINE reduce start & target by 50% (moderate) & 75% (severe) -> STOP & NEVER RESTART if jaundice or lab liver injury; DEXAMFETAMINE/LISDEXAMFETAMINE & METHYLPHENIDATE cautious titration (rare hepatotoxicity). (2) SEDATIVES: Benzodiazepines WITHOUT active metabolites (LORAZEPAM [best tolerated in advanced liver disease & alcohol withdrawal], OXAZEPAM, TEMAZEPAM) preferred at low doses (AVOID diazepam/midazolam/clonazepam; ALL sedatives risk hepatic encephalopathy!). Z-drugs: reduce in mild-moderate (ZOPICLONE 3.75mg [preferred in Table 8.7], ZOLPIDEM 5mg, ZALEPLON 5mg), AVOID in severe impairment (1 eszopiclone acute liver injury case). MELATONIN -> manufacturer advises avoiding in moderate-severe liver disease. PROMETHAZINE -> caution (high-dose jaundice). (3) OTHERS: GABAPENTIN, PREGABALIN & SOLRIAMFETOL -> largely renal/unmetabolised (rare gabapentin/pregabalin hepatotoxicity). DORAs -> SUVOREXANT no cut mild-mod; LEMBOREXANT mod start & max 5mg; DARIDOREXANT mod start & max 25mg; ALL THREE NOT recommended in severe impairment! VMAT-2 inhibitors -> DEUTETRABENAZINE CONTRAINDICATED; VALBENAZINE NOT contraindicated, MAX 40mg/d in mod-severe. PITOLISANT -> mod max 17.8mg (step at 2w, monitor QTc), CONTRAINDICATED in severe. BREMELANOTIDE -> no cut mild-mod, caution severe.",
+      "drug": "Lorazepam / Oxazepam / Temazepam / Zopiclone 3.75mg (low doses; caution encephalopathy)",
+      "drug_id": "lorazepam",
+      "dose": "Atomoxetine -50% mod / -75% sev; Lemborexant 5mg mod / Daridorexant 25mg mod (avoid all DORAs severe); Valbenazine max 40mg mod-sev",
+      "duration": "Monitor closely for sedation/encephalopathy & QTc (pitolisant)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with cirrhosis/ascites on Lithium develops worsening or resolving ascites",
+      "action": "Monitor serum lithium levels MORE FREQUENTLY — ascites alters the volume of distribution (Vd) of water-soluble lithium even when renal function is stable."
+    },
+    {
+      "condition": "Patient with liver disease needs a VMAT-2 inhibitor for tardive dyskinesia",
+      "action": "AVOID deutetrabenazine (contraindicated in hepatic impairment). Valbenazine is NOT contraindicated — cap at MAX 40mg/day in moderate-to-severe impairment."
+    },
+    {
+      "condition": "Patient on Atomoxetine develops jaundice or lab evidence of liver injury",
+      "action": "DISCONTINUE atomoxetine immediately and DO NOT RESTART."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 8.7: Summary of Recommended Psychotropics in Hepatic Impairment (p.761)",
+      "headers": [
+        "Drug Group",
+        "Recommended Agents & Key Caveats"
+      ],
+      "rows": [
+        [
+          "Antipsychotics",
+          "Sulpiride / Amisulpride (no dose reduction if renal function normal); Paliperidone (if depot required)"
+        ],
+        [
+          "Antidepressants",
+          "Paroxetine, Sertraline (mild only — avoid moderate/severe!), Citalopram (max 20mg), Escitalopram (max 10mg), or Vortioxetine — start low & titrate slowly"
+        ],
+        [
+          "Mood stabilisers",
+          "Lithium — guide by plasma levels; extra monitoring if ascites status changes"
+        ],
+        [
+          "Sedatives",
+          "Lorazepam, Oxazepam, Temazepam (short t1/2, no active metabolites; low doses — risk of encephalopathy in severe disease); Zopiclone 3.75mg with care in moderate impairment"
+        ]
+      ]
+    },
+    {
+      "title": "Tables 8.2–8.6 Key Dose Reductions & Contraindications in Moderate–Severe Hepatic Impairment (pp.758-761)",
+      "headers": [
+        "Drug",
+        "Moderate Hepatic Impairment",
+        "Severe Hepatic Impairment / Special Rule"
+      ],
+      "rows": [
+        [
+          "Non-selective MAOIs / Deutetrabenazine",
+          "CONTRAINDICATED",
+          "CONTRAINDICATED (phenelzine fatal hepatic necrosis)"
+        ],
+        [
+          "Valproate",
+          "Reduce dose; monitor FREE plasma levels; avoid salicylates",
+          "CONTRAINDICATED in severe/active disease or family history; peak fatal risk first 3 months"
+        ],
+        [
+          "Sertraline",
+          "AVOID (Child-Pugh B)",
+          "AVOID (Child-Pugh C); mild disease: low/less frequent dose (helps cholestatic pruritus)"
+        ],
+        [
+          "Lamotrigine & Atomoxetine",
+          "Reduce dose by 50%",
+          "Reduce dose by 75% (stop atomoxetine permanently if jaundice/liver injury)"
+        ],
+        [
+          "Venlafaxine / Desvenlafaxine / Mirtazapine / Reboxetine",
+          "50% dose reduction",
+          "50% reduction & extreme caution (mirtazapine sedative)"
+        ],
+        [
+          "Carbamazepine",
+          "Chronic disease: -50% starting dose, slow titration + TDM",
+          "AVOID in acute liver disease; stop if LFTs deteriorate (isolated mild GGT/ALP induction acceptable)"
+        ],
+        [
+          "Zopiclone / Zolpidem / Zaleplon",
+          "Zopiclone 3.75mg, Zolpidem 5mg, Zaleplon 5mg",
+          "AVOID in severe impairment (encephalopathy risk)"
+        ],
+        [
+          "Lemborexant / Daridorexant / Suvorexant",
+          "Lemborexant max 5mg; Daridorexant max 25mg; Suvorexant no cut",
+          "NONE recommended in severe impairment"
+        ],
+        [
+          "Valbenazine & Pitolisant",
+          "Valbenazine max 40mg; Pitolisant max 17.8mg (+QTc check)",
+          "Valbenazine max 40mg; Pitolisant CONTRAINDICATED in severe"
+        ],
+        [
+          "Melatonin",
+          "Manufacturer advises AVOIDING",
+          "Manufacturer advises AVOIDING (impaired clearance)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Free valproate levels (if valproate ever used in mild hepatic impairment)",
+      "when": "Baseline and during titration (peak hepatotoxicity in first 3 months)",
+      "action_threshold": "Hypoalbuminaemia makes TOTAL valproate appear falsely normal while FREE toxic levels climb -> measure FREE levels."
+    },
+    {
+      "test": "Serum lithium levels with ascites tracking + QTc on Pitolisant",
+      "when": "Whenever ascites develops/resolves (lithium); in hepatic impairment (pitolisant)",
+      "action_threshold": "Re-titrate lithium when Vd shifts with ascites; monitor QTc on pitolisant."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Very young children and patients with mitochondrial disease or learning disability have markedly elevated risk of fatal valproate hepatotoxicity; women/children also higher risk of lamotrigine hepatotoxicity.",
+    "renal": "Lithium, gabapentin, pregabalin, sulpiride, amisulpride & solriamfetol rely on renal clearance rather than liver metabolism.",
+    "hepatic": "Complete moderate/severe dosing rules for Antidepressants (Part B), Mood Stabilisers, Stimulants, Sedatives, DORAs, VMAT-2 inhibitors & Summary Table 8.7.",
+    "cardiac": "Monitor QTc in hepatic impairment with pitolisant.",
+    "substance_use": "Lorazepam (no active metabolites) is best tolerated in advanced liver disease and widely used for alcohol withdrawal."
+  },
+  "warnings": [
+    "CONTRAINDICATED in hepatic impairment: Non-selective MAOIs (phenelzine/tranylcypromine), deutetrabenazine, valproate (severe/active disease or family history), selegiline ODT (severe), pitolisant (severe).",
+    "AVOID sertraline in moderate or severe hepatic impairment (Child-Pugh B/C), avoid Z-drugs & DORAs in severe impairment, and avoid sedative TCAs.",
+    "ALWAYS measure FREE (not total) valproate levels in hepatic impairment/hypoalbuminaemia — total levels can appear falsely normal while free drug causes toxicity.",
+    "STOP atomoxetine permanently (do NOT restart) if jaundice or laboratory liver injury occurs."
+  ],
+  "notes": [
+    "Both sertraline (mild liver disease) and paroxetine have documented antipruritic effects in cholestatic pruritus, and mirtazapine has been used safely in primary biliary cholangitis.",
+    "See Part 3 (pp.762-765) for Hy's rule, drug-induced liver injury mechanisms, LFT monitoring thresholds & References 1-102."
+  ],
+  "verify_flags": [
+    "Overlapping Child-Pugh ranges (Book p.758 | PDF p.782, Table 8.2 Sertraline row): Prints 'moderate (Child-Pugh score 7-10) or severe hepatic impairment (Child-Pugh score 10-15)' — standard Child-Pugh Class B (moderate) is 7-9 and Class C (severe) is 10-15 (score 10 is erroneously placed in both categories).",
+    "Wrong citation in source (Book p.758 & p.764 | PDF pp.782 & 788, Table 8.2 Vortioxetine row): Cites Ref 78 (Ryan PB 2017: 'Atypical antipsychotics and the risks of acute kidney injury') in the vortioxetine hepatic row.",
+    "Source misspelling (Book p.761 | PDF p.785, Table 8.6 Lemborexant row): Misspells 'lemborexant' as 'lemorexant' ('For lemorexant and daridorexant...').",
+    "Minor classification slip (Book p.758 | PDF p.782, Table 8.2 Vilazodone & Vortioxetine rows): Both rows state 'and all other SSRIs' although vilazodone and vortioxetine are multimodal serotonergic antidepressants, not pure SSRIs."
+  ],
+  "status": "approved"
+}

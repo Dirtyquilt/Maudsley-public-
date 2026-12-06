@@ -1,0 +1,261 @@
+{
+  "id": "ch10-epilepsy-p1",
+  "title": "Epilepsy (Part 1 of 2): Peri-Ictal vs Interictal Classification (Table 10.3), Antiseizure Drug Psychiatric Effects (Table 10.4), Interactions & Antidepressants (Table 10.5A)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "epilepsy-psychiatry"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "carbamazepine",
+    "citalopram",
+    "clomipramine",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "gabapentin",
+    "lamotrigine",
+    "lithium",
+    "mirtazapine",
+    "moclobemide",
+    "oxcarbazepine",
+    "paroxetine",
+    "pregabalin",
+    "reboxetine",
+    "sertraline",
+    "topiramate",
+    "trazodone",
+    "valproate",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 10.5A Probably low risk (limited evidence): Not known to be proconvulsive; anticonvulsant in animal models",
+    "amitriptyline": "Table 10.5A HIGHER RISK — AVOID: Most TCAs are epileptogenic at higher doses (especially clomipramine & amitriptyline); SNRIs preferred over TCAs in PWE",
+    "bupropion": "Table 10.5A HIGHER RISK — AVOID: Dose-related seizure risk (especially IR formulations; lower risk with SR <300mg/day; one study found no excess risk)",
+    "carbamazepine": "Tables 10.4 & PK/PD (pp.812-814): Mood-stabilising/anti-manic (AE: insomnia); POTENT CYP enzyme inducer (lowers psychotropic levels -> treatment failure); narrow TI (raised by CYP-inhibiting SSRIs); weight gain, hyponatraemia (can provoke seizures!), osteoporosis & blood dyscrasias",
+    "citalopram": "Table 10.5A LOW RISK — GOOD CHOICE: Very weak CYP1A2/2D6 inhibitor (low ASM interaction risk); escitalopram preferred over citalopram in PWE due to lower seizure risk in overdose (fluoxetine may provoke fewer seizures in older adults)",
+    "clomipramine": "Table 10.5A HIGHER RISK — AVOID: Particularly epileptogenic TCA at higher doses; avoid in PWE",
+    "doxepin": "Table 10.5A TCA caveat (p.815): Possibly lower seizure risk than other TCAs (one small study in PWE), though SNRIs preferred over TCAs",
+    "duloxetine": "Table 10.5A LOW RISK — GOOD CHOICE: Recommended in PWE; seizure risk probably negligible (watch SSRI/SNRI hyponatraemia, Ref 31)",
+    "escitalopram": "Table 10.5A PREFERRED FIRST-LINE SSRI IN PWE: Very weak CYP1A2/2D6 inhibitor (minimal ASM interactions) AND preferred over citalopram due to lower seizure risk in overdose",
+    "fluoxetine": "Table 10.5A Low seizure risk BUT CYP INHIBITOR: Low seizure risk (may provoke fewer seizures in older adults than escitalopram/citalopram), BUT inhibits CYPs and can raise narrow-TI ASM levels (carbamazepine, phenytoin) -> monitor levels!",
+    "fluvoxamine": "PK interaction warning (p.813): CYP enzyme inhibitor — can elevate narrow-TI ASM plasma levels (carbamazepine, phenytoin)",
+    "gabapentin": "Table 10.4 & PD (pp.813-814): Psychiatric benefit: anxiolytic; AE: depression & anxiety ON CESSATION; PD overlap: weight gain",
+    "lamotrigine": "Table 10.4 (p.813): Psychiatric benefits: ANTIDEPRESSANT & MOOD STABILISING; AEs: anxiogenic in some, behavioural disturbance in cognitive impairment",
+    "lithium": "Table 10.5A Moderate risk — care required (p.815): Low seizure risk at standard plasma levels (anticonvulsant in animals), though limited data show both increases & decreases in PWE; for bipolar disorder, consider anticonvulsant mood stabilisers",
+    "mirtazapine": "Table 10.5A LOW RISK — GOOD CHOICE: Recommended in PWE; not known to be proconvulsive",
+    "moclobemide": "Table 10.5A Probably low risk (limited evidence): Not known to be proconvulsive; anticonvulsant in animal models",
+    "oxcarbazepine": "Table 10.4 & PK/PD (pp.812-814): Mood-stabilising/anti-manic (AE: insomnia); weak enzyme inducer at doses >=900mg/day; hyponatraemia (if severe, can provoke seizures!)",
+    "paroxetine": "PK interaction warning (p.813): CYP enzyme inhibitor — can elevate narrow-TI ASM plasma levels (carbamazepine, phenytoin)",
+    "pregabalin": "Table 10.4 & PD (pp.813-814): Psychiatric benefit: anxiolytic; AE: depression & anxiety ON CESSATION; PD overlap: weight gain",
+    "reboxetine": "Table 10.5A Probably low risk (limited evidence): Small open-label study suggests no problems in PWE",
+    "sertraline": "Table 10.5A LOW RISK — GOOD CHOICE: Recommended in PWE (low interaction risk after citalopram/escitalopram; safe & effective in PWE Ref 39 — watch mild CYP inhibition at higher doses)",
+    "topiramate": "Table 10.4 & PK (p.813): AEs: anxiety, behavioural disturbance, depression, psychosis; weak enzyme inducer at doses >=400mg/day; unclear possible anti-manic/antipsychotic benefit",
+    "trazodone": "Table 10.5A Moderate risk — care required: Limited data suggest some risk of seizures",
+    "valproate": "Table 10.4 & PD (pp.813-814): Psychiatric benefits: mood stabilising, anti-manic, anti-panic; AE: behavioural disturbance at high doses in children; PD overlaps: weight gain & blood dyscrasias",
+    "venlafaxine": "Table 10.5A Moderate risk — care required: Effective & recommended in PWE, though mixed evidence on seizure risk",
+    "vilazodone": "Table 10.5A Moderate risk — care required: Limited data; seizure exacerbation in a patient with epilepsy has been reported",
+    "vortioxetine": "Table 10.5A Probably low risk (limited evidence): Not known to be proconvulsive; successful use reported in 3 PWE"
+  },
+  "synonyms": [
+    "PWE",
+    "forced normalisation",
+    "postictal psychosis",
+    "Table 10.3",
+    "Table 10.4",
+    "Table 10.5",
+    "antidepressants epilepsy",
+    "ECT epilepsy"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Epilepsy",
+    "book_pages": "811-815",
+    "pdf_pages": "835-839",
+    "tables_figures": [
+      "Table 10.3 Possible causes of psychiatric symptoms in people with epilepsy (PWE) and their management (pp.811-812)",
+      "Table 10.4 Adverse and beneficial psychiatric side effects of antiseizure medications (pp.812-813)",
+      "Table 10.5 Psychotropics in epilepsy — Antidepressants & Lithium (p.815)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Escitalopram (preferred over Citalopram), Sertraline, Mirtazapine or Duloxetine — Low-Risk First-Line Antidepressants in PWE",
+      "drug_id": "escitalopram",
+      "dose": "Start low & titrate slowly (proconvulsive effects are dose-related); escitalopram/citalopram have minimal CYP1A2/2D6 inhibition (escitalopram has lower overdose seizure risk)",
+      "evidence": "Table 10.5 (p.815): SSRIs may actually be anticonvulsant at therapeutic doses (proconvulsant in overdose). Avoid bupropion, TCAs (especially clomipramine/amitriptyline), amoxapine & maprotiline."
+    },
+    {
+      "drug": "Optimise Antiseizure Medication FIRST & Rule Out Peri-Ictal / Iatrogenic Causes Before Adding Psychotropics",
+      "drug_id": "lamotrigine",
+      "dose": "Check folate levels (ASMs lower folate), switch psychotoxically adverse ASMs (e.g. levetiracetam, brivaracetam, topiramate, perampanel) to mood-beneficial ASMs (lamotrigine, valproate, carbamazepine)",
+      "evidence": "Tables 10.3–10.4 (pp.811-813): Peri-ictal depression does NOT respond to antidepressants; optimise ASMs first."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIFFERENTIATE INTERICTAL vs PERI-ICTAL, FORCED NORMALISATION & IATROGENIC SYMPTOMS (pp.811-812, Table 10.3): PWE have high psychiatric comorbidity (depression 13-37%, anxiety 20%, psychosis 5%, 3x suicide risk) with a BIDIRECTIONAL link (depression/psychosis/suicide attempts also predict new-onset epilepsy; RCT placebo arms show 15x baseline unprovoked seizure rates!). Before prescribing psychotropics, follow 6 rules: (1) Rule out peri-ictal/iatrogenic causes; (2) Optimise ASMs first; (3) Prefer psychotropics/ASMs with dual antiseizure + mood benefit; (4) Check bidirectional PK/PD interactions; (5) Start low, titrate slowly (proconvulsive risk is dose-related); (6) If seizures occur, change psychotropic or optimise ASM. CLASSIFY TIMING: PRE-ICTAL (dysphoria 30min–3d pre-seizure) & ICTAL (fear/panic/depression) -> optimise ASMs (antidepressants ineffective); POSTICTAL (hours–7d post-seizure; psychosis/depression/suicidality) -> may remit spontaneously or need short-term BZD/low-dose antipsychotic up to 3 MONTHS, then taper carefully; FORCED NORMALISATION (psychosis/severe mood after rapid seizure cessation, esp. TLE/rapid titration) -> shared decision-making + symptomatic antipsychotic/antidepressant; IATROGENIC -> switch offending ASM, check/replace FOLATE, check enzyme-inducer drops in psychotropic levels, or treat post-surgery depression/psychosis.",
+      "drug": "Classify timing (Table 10.3), optimise ASMs & check folate / enzyme-inducer interactions",
+      "drug_id": "",
+      "dose": "Postictal psychosis: short-term BZD or low-dose antipsychotic for <=3 months, then careful taper",
+      "duration": "Rule out iatrogenic ASM toxicity before adding chronic psychotropics",
+      "if_no_response": "Treat true interictal disorder per Table 10.5"
+    },
+    {
+      "n": 2,
+      "action": "PSYCHIATRIC EFFECTS & INTERACTIONS OF ANTISEIZURE MEDICATIONS (pp.812-814, Table 10.4): (1) NEGATIVE PSYCHIATRIC ASMs: LEVETIRACETAM & BRIVARACETAM (depression, aggression/rage, behavioural disturbance, suicidality), PERAMPANEL / ETHOSUXIMIDE / TOPIRAMATE / VIGABATRIN (psychosis, depression, behavioural disturbance), ZONISAMIDE / BARBITURATES / PRIMIDONE / PHENYTOIN / TIAGABINE / FELBAMATE / RUFINAMIDE (depression/behavioural/anxiety), GABAPENTIN & PREGABALIN (depression/anxiety ON CESSATION). (2) BENEFICIAL PSYCHIATRIC ASMs: LAMOTRIGINE (antidepressant, mood stabilising; occasionally anxiogenic), VALPROATE (mood stabilising, anti-manic, anti-panic), CARBAMAZEPINE/OXCARBAZEPINE/ESLICARBAZEPINE (mood stabilising, anti-manic), GABAPENTIN/PREGABALIN/TIAGABINE (anxiolytic), BENZODIAZEPINES (anxiolytic/hypnotic), LACOSAMIDE (no psychiatric AEs reported). (3) BIDIRECTIONAL INTERACTIONS: CYP-inhibiting SSRIs (fluoxetine, fluvoxamine, paroxetine, high-dose sertraline) RAISE narrow-TI ASMs (carbamazepine, phenytoin) -> monitor levels! Potent ASM inducers (phenytoin, carbamazepine, phenobarbital, primidone) & weak inducers (oxcarbazepine >=900mg/d, topiramate >=400mg/d) LOWER psychotropics -> treatment failure! Watch overlapping PD AEs: weight gain (CBZ/GBP/PGB/VPA), hyponatraemia provoking seizures (CBZ/OXC + SSRIs/antipsychotics!), osteoporosis (enzyme inducers), sexual AEs & blood dyscrasias (VPA/CBZ/felbamate).",
+      "drug": "Switch offending ASM if feasible (e.g. to Lamotrigine/Valproate/Lacosamide) & monitor ASM plasma levels",
+      "drug_id": "carbamazepine",
+      "dose": "Check Na+ (hyponatraemia!), folate, bone health & FBC on interacting ASMs",
+      "duration": "Monitor whenever starting/stopping any ASM or psychotropic",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIDEPRESSANTS, LITHIUM & ECT IN EPILEPSY (pp.814-815, Table 10.5A): Most antidepressants (e.g. SSRIs) actually showed LOWER seizure incidence than placebo in controlled trials (depression itself drives seizures), though most cause seizures in OVERDOSE and via HYPONATRAEMIA! (1) LOW RISK — GOOD CHOICES: SSRIs (ESCITALOPRAM preferred over citalopram [lower overdose seizure risk], followed by SERTRALINE; fluoxetine low seizure risk [may beat escitalopram/citalopram in older adults] but watch CYP inhibition), MIRTAZAPINE, DULOXETINE. (2) PROBABLY LOW RISK (limited data): AGOMELATINE, MAOIs, MOCLOBEMIDE, REBOXETINE, VORTIOXETINE. (3) MODERATE RISK — CARE REQUIRED: LITHIUM (probably non-proconvulsive at therapeutic levels, consider anticonvulsant mood stabilisers in BD), TRAZODONE, VENLAFAXINE (mixed data), VILAZODONE. (4) HIGHER RISK — AVOID: BUPROPION (dose-related, esp. IR; lower risk SR <300mg/d), TCAs (epileptogenic at higher doses, esp. CLOMIPRAMINE & AMITRIPTYLINE; doxepin possibly lower; prefer SNRIs), AMOXAPINE & MAPROTILINE. (5) ECT: Has ANTICONVULSIVE properties, does NOT worsen epilepsy, and is worth considering for depression in UNSTABLE epilepsy!",
+      "drug": "Escitalopram / Sertraline / Mirtazapine / Duloxetine (or ECT in unstable epilepsy); AVOID Bupropion & TCAs",
+      "drug_id": "mirtazapine",
+      "dose": "Start low & titrate gradually; avoid clomipramine, amitriptyline, bupropion, amoxapine & maprotiline",
+      "duration": "See Part 2 (pp.816-819) for Antipsychotics, ADHD, Anti-Dementia Drugs & UK Driving Law",
+      "if_no_response": "Consider ECT for severe depression in unstable epilepsy"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with epilepsy develops acute psychosis within 1–7 days after a seizure cluster (postictal psychosis)",
+      "action": "Optimise antiseizure control first. If symptomatic pharmacotherapy is needed, prescribe a short-term benzodiazepine or low-dose antipsychotic for up to 3 months, then taper off carefully after symptom resolution (Table 10.3)."
+    },
+    {
+      "condition": "Patient with unstable epilepsy has severe or treatment-resistant depression",
+      "action": "Consider Electroconvulsive Therapy (ECT) — ECT has anticonvulsive properties, does NOT cause or worsen epilepsy, and is specifically highlighted as an effective option in unstable epilepsy (p.814)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.4: Psychiatric Adverse Effects & Benefits of Antiseizure Medications (pp.812-813)",
+      "headers": [
+        "Antiseizure Medication",
+        "Adverse Psychiatric Symptoms",
+        "Psychiatric Benefits"
+      ],
+      "rows": [
+        [
+          "Levetiracetam / Brivaracetam",
+          "Levetiracetam: anxiety, behavioural disturbance, depression, suicidality; Brivaracetam: depression, aggression, rage, suicidality",
+          "None confirmed / None reported"
+        ],
+        [
+          "Perampanel / Ethosuximide / Vigabatrin / Topiramate",
+          "Behavioural disturbance, depression, PSYCHOSIS (plus anxiety w/ topiramate; ADHD symptoms w/ vigabatrin)",
+          "None reported (topiramate: unclear possible anti-manic/antipsychotic)"
+        ],
+        [
+          "Carbamazepine / Oxcarbazepine / Eslicarbazepine",
+          "Insomnia",
+          "Mood stabilising, anti-manic"
+        ],
+        [
+          "Lamotrigine",
+          "Anxiogenic in some; behavioural disturbance in cognitive impairment",
+          "Antidepressant, mood stabilising"
+        ],
+        [
+          "Valproate",
+          "Behavioural disturbance (at high doses in children)",
+          "Mood stabilising, anti-manic, anti-panic"
+        ],
+        [
+          "Gabapentin / Pregabalin",
+          "Depression and anxiety ON CESSATION",
+          "Anxiolytic"
+        ],
+        [
+          "Barbiturates, Primidone / Benzodiazepines",
+          "Behavioural disturbance/ADHD symptoms, depression, cognitive impairment",
+          "Anxiolytic, hypnotic"
+        ],
+        [
+          "Lacosamide",
+          "None reported",
+          "None reported"
+        ],
+        [
+          "Phenytoin / Tiagabine / Zonisamide / Felbamate / Rufinamide",
+          "Depression & behavioural disturbance (anxiety/insomnia w/ felbamate/rufinamide)",
+          "Phenytoin: anti-manic; Tiagabine: anxiolytic; others: none"
+        ]
+      ]
+    },
+    {
+      "title": "Table 10.5 (Part A): Antidepressants & Lithium Seizure-Risk Stratification in PWE (p.815)",
+      "headers": [
+        "Seizure Risk Tier",
+        "Medications",
+        "Key Clinical Guidance"
+      ],
+      "rows": [
+        [
+          "Low risk — GOOD CHOICES",
+          "Escitalopram, Citalopram, Sertraline, Mirtazapine, Duloxetine (Fluoxetine low seizure risk — watch CYP)",
+          "Escitalopram preferred over citalopram (lower overdose seizures) & minimal CYP inhibition; fluoxetine may beat citalopram/escitalopram in elderly"
+        ],
+        [
+          "Probably low risk (limited evidence)",
+          "Agomelatine, MAOIs, Moclobemide, Reboxetine, Vortioxetine",
+          "Not known to be proconvulsive; limited PWE clinical data"
+        ],
+        [
+          "Moderate risk — care required",
+          "Lithium, Trazodone, Venlafaxine, Vilazodone",
+          "Lithium low risk at target levels (prefer anticonvulsant mood stabilisers in BD); mixed data for venlafaxine"
+        ],
+        [
+          "Higher risk — AVOID",
+          "Bupropion, TCAs (esp. Clomipramine & Amitriptyline), Amoxapine, Maprotiline",
+          "Proconvulsive at therapeutic doses (bupropion lower if SR <300mg/d; doxepin possibly lower among TCAs; prefer SNRIs over TCAs)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ASM plasma levels (carbamazepine, phenytoin), serum sodium, folate, bone density (inducers), FBC & seizure diary",
+      "when": "Baseline and after adding/stopping any CYP-inhibiting psychotropic or enzyme-inducing ASM",
+      "action_threshold": "Severe hyponatraemia (CBZ/OXC + SSRIs/antipsychotics) can directly provoke seizures; correct low folate; adjust doses if enzyme induction causes relapse."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Fluoxetine may be less likely to provoke seizures in older people than escitalopram or citalopram (Ref 38), though check CYP interactions.",
+    "children": "High-dose valproate can cause behavioural disturbance in children (Table 10.4).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID PROCONVULSIVE ANTIDEPRESSANTS in PWE: Bupropion (especially IR / >=300mg/d), TCAs (especially clomipramine & amitriptyline), amoxapine and maprotiline.",
+    "HYPONATRAEMIA SEIZURE TRIGGER: Carbamazepine, oxcarbazepine AND almost all antidepressants/antipsychotics cause hyponatraemia — severe hyponatraemia directly precipitates seizures!",
+    "BIDIRECTIONAL CYP INTERACTIONS: Fluoxetine, fluvoxamine & paroxetine can raise carbamazepine/phenytoin to TOXIC levels; carbamazepine, phenytoin, phenobarbital & primidone (plus high-dose oxcarbazepine >=900mg / topiramate >=400mg) can slash psychotropic levels causing psychiatric relapse.",
+    "PERI-ICTAL DEPRESSION DOES NOT RESPOND TO ANTIDEPRESSANTS — always optimise antiseizure therapy and check for ASM-induced psychiatric toxicity (e.g. levetiracetam/brivaracetam/topiramate/perampanel) FIRST."
+  ],
+  "notes": [
+    "ECT is anticonvulsive, does not worsen epilepsy, and can be safely considered for severe depression in patients with unstable epilepsy.",
+    "See Part 2 (pp.816-819) for Antipsychotics, ADHD drugs, Cholinesterase inhibitors & UK DVLA Driving Regulations."
+  ],
+  "verify_flags": [
+    "Classification placement note (Book p.815 | PDF p.839, Table 10.5): Lithium (a mood stabiliser) is listed under the 'Antidepressants' section heading ('Moderate risk – care required') without a separate 'Mood stabilisers' subheading."
+  ],
+  "status": "approved"
+}

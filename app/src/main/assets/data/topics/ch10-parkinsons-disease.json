@@ -1,0 +1,181 @@
+{
+  "id": "ch10-parkinsons-disease",
+  "title": "Parkinson's Disease (PD): Depression (Table 10.13), Psychosis (Table 10.14), Clozapine vs Pimavanserin, Cholinesterase Inhibitors & Box 10.4",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "neurological-conditions-psychiatry"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "aripiprazole",
+    "benztropine",
+    "bupropion",
+    "citalopram",
+    "clozapine",
+    "donepezil",
+    "duloxetine",
+    "memantine",
+    "olanzapine",
+    "pimavanserin",
+    "quetiapine",
+    "risperidone",
+    "rivastigmine",
+    "selegiline",
+    "sertraline",
+    "venlafaxine",
+    "vortioxetine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "agomelatine": "Depression in PD (Table 10.13 & Box 10.4): Limited evidence supports safe and effective use (potential sleep/motor benefit)",
+    "aripiprazole": "Psychosis in PD — AVOID (Table 10.14): Likely to worsen motor function with NO proven therapeutic benefit",
+    "benztropine": "Comparator in Table 10.14 Step 7 (Ref 44): Clozapine has useful anti-tremor properties equivalent to benztropine in PD",
+    "bupropion": "Depression in PD (Table 10.13 & Box 10.4): Limited evidence supports safe and effective use",
+    "citalopram": "Depression in PD (Ref 26): RCT comparator vs pramipexole; SSRIs first-line though sertraline preferred",
+    "clozapine": "DRUG OF CHOICE FOR PD PSYCHOSIS (Table 10.14, p.842, Box 10.4): Unequivocally proven in placebo-controlled RCTs, effective in pimavanserin non-responders, anti-tremor equal to benztropine & safer than other antipsychotics in PD (yet only 1% receive it in Europe vs 72% quetiapine!). Start 6.25mg, usual dose 25-35mg/day; standard FBC monitoring (higher dyscrasia/aplastic anaemia risk in elderly; rare NMS)",
+    "donepezil": "PD dementia / psychosis adjunct (Table 10.14 Step 6 & p.842, Refs 41, 61, 64): Modest benefit in cognition, global functioning, behaviour & ADLs and reduces falls (does NOT prevent psychosis early; may worsen motor function/tremor)",
+    "duloxetine": "Depression in PD (Table 10.13 & Box 10.4): Second-line SNRI option with evidence of efficacy",
+    "memantine": "PD dementia / LBD (p.842, Refs 66-67): Mixed evidence in Parkinson's disease dementia",
+    "olanzapine": "Psychosis in PD — AVOID (Table 10.14): Several negative placebo-controlled RCTs, worsens motor function & inferior to pimavanserin",
+    "pimavanserin": "UNRESERVEDLY RECOMMENDED FOR PD PSYCHOSIS (p.842, Box 10.4, USA/selected countries): 5-HT2A inverse agonist with NO dopamine-receptor activity — does NOT worsen motor function or increase mortality; more effective & better tolerated than quetiapine & olanzapine; efficacy increases with age",
+    "quetiapine": "Pragmatic initial trial in PD psychosis (Table 10.14 & Box 10.4): Low-dose 25-200mg/day is least badly tolerated & reasonable to try before clozapine, BUT multiple RCTs are negative & success rate is minimal -> WITHDRAW IF INEFFECTIVE",
+    "risperidone": "Psychosis in PD — AVOID COMPLETELY (Table 10.14): Severe motor worsening with no proven benefit",
+    "rivastigmine": "PD dementia / psychosis adjunct (Table 10.14 Step 6 & p.842, Refs 42, 58-60): Improves cognition, delusions/hallucinations (LBD/PDD), behaviour & ADLs (watch motor/tremor worsening)",
+    "selegiline": "Depression interaction warning (Table 10.13 Step 2): Care required when combining SSRIs with MAO-B inhibitors selegiline (or rasagiline) due to increased SEROTONIN SYNDROME risk",
+    "sertraline": "FIRST-CHOICE ANTIDEPRESSANT IN PD (Table 10.13 & Box 10.4): Preferred SSRI in PD (modest effect size; watch occasional tremor/motor worsening & serotonin syndrome w/ selegiline/rasagiline)",
+    "venlafaxine": "Second-line antidepressant in PD (Table 10.13 & Box 10.4): SNRI with RCT efficacy (may modestly worsen motor symptoms)",
+    "vortioxetine": "Depression in PD (Table 10.13): Limited open-label evidence for safe/effective use in depression & cognition",
+    "ziprasidone": "Psychosis in PD — AVOID (Table 10.14): Likely to worsen motor function with no proven benefit"
+  },
+  "synonyms": [
+    "Parkinson's disease psychosis",
+    "PD depression",
+    "Table 10.13",
+    "Table 10.14",
+    "Box 10.4",
+    "low-dose clozapine PD",
+    "pimavanserin PD"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Parkinson's disease",
+    "book_pages": "840-844",
+    "pdf_pages": "864-868",
+    "tables_figures": [
+      "Table 10.13 Recommendations for treatment of depression in Parkinson's disease (PD) (p.840)",
+      "Table 10.14 Recommendations for treatment of psychosis in Parkinson's disease (PD) (p.841)",
+      "Box 10.4 Simplified summary of treatment in Parkinson's disease (p.842)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Depression in PD: Sertraline First-Choice (then Venlafaxine / Duloxetine / Agomelatine / Bupropion / Pramipexole)",
+      "drug_id": "sertraline",
+      "dose": "Standard titration; check hypothyroidism first; watch SSRI–selegiline/rasagiline serotonin syndrome & occasional tremor worsening; AVOID TCAs",
+      "evidence": "Table 10.13 & Box 10.4 (pp.840, 842): 2022 NMA shows SSRIs and dopamine agonists have the highest efficacy and acceptability in PD depression."
+    },
+    {
+      "drug": "Psychosis in PD: Clozapine (Start 6.25 mg -> 25–35 mg/day) OR Pimavanserin (where available) — Trial Low-Dose Quetiapine First ONLY If Withdrawn When Ineffective",
+      "drug_id": "clozapine",
+      "dose": "Clozapine start 6.25 mg, usual dose 25–35 mg/day (mandatory schizophrenia-level FBC monitoring); Pimavanserin (no D2 blockade, USA/selected countries); Quetiapine 25–200 mg/day pragmatic trial only",
+      "evidence": "Table 10.14, p.842 & Box 10.4: Clozapine and pimavanserin are the ONLY two drugs unreservedly recommended by NMA for PD psychosis with minimal motor worsening; AVOID risperidone, conventional antipsychotics, olanzapine, ziprasidone & aripiprazole!"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DEPRESSION IN PARKINSON'S DISEASE — 5-STEP ALGORITHM (p.840, Table 10.13 & Box 10.4): ~25% of PD patients have major depression, 25% milder depression, 25% anxiety & 25% psychosis (dementia risk 3.5-6x controls; depression also occurs after dopamine-agonist withdrawal or during levodopa on/off cycles). STEP 1: Exclude/treat organic causes — especially HYPOTHYROIDISM (relatively common in PD). STEP 2: SSRIs first-line (SERTRALINE preferred; modest effect size; watch occasional motor/tremor worsening & SEROTONIN SYNDROME with selegiline/rasagiline); next options SNRIs (VENLAFAXINE — may modestly worsen motor — or DULOXETINE); limited evidence for AGOMELATINE, BUPROPION & VORTIOXETINE; AVOID TCAs (anticholinergic cognition/constipation + alpha-blockade autonomic dysfunction). STEP 3: Consider augmentation or monotherapy with dopamine agonist PRAMIPEXOLE (if not already on a dopamine agonist; watch IMPULSE CONTROL DISORDERS & rare psychosis). STEP 4: Consider ECT (depression & motor symptoms both respond well, BUT HIGH DELIRIUM RISK esp. w/ cognitive impairment). STEP 5: Follow Chapter 3 TRD algorithm with high vigilance for AEs & interactions.",
+      "drug": "Sertraline -> Venlafaxine / Duloxetine -> Agomelatine / Bupropion / Pramipexole -> ECT",
+      "drug_id": "sertraline",
+      "dose": "Co-manage closely with neurology/anti-parkinsonian prescriber; screen hypothyroidism first",
+      "duration": "Monitor motor symptoms, impulse control (pramipexole) & serotonin syndrome (MAO-B inhibitors)",
+      "if_no_response": "Escalate stepwise through Steps 3–5"
+    },
+    {
+      "n": 2,
+      "action": "PSYCHOSIS IN PARKINSON'S DISEASE — 8-STEP ALGORITHM (pp.841-842, Table 10.14 & Box 10.4): Typically visual hallucinations (predominantly triggered by dopaminergic therapy — anticholinergics & dopamine agonists carry higher risk than levodopa/COMT inhibitors). STEP 1: Exclude delirium/organic cause. STEP 2: Optimise environment & caregiver interaction. STEP 3: If insight intact & hallucinations infrequent/non-troubling -> DO NOT TREAT. STEP 4: Reduce/stop ANTICHOLINERGICS and DOPAMINE AGONISTS (balance psychosis vs mobility — be prepared to re-adjust). STEP 5: Trial low-dose QUETIAPINE (25-200mg/day — least badly tolerated, minimal efficacy in negative RCTs -> WITHDRAW if ineffective); AVOID RISPERIDONE & ALL CONVENTIONAL ANTIPSYCHOTICS COMPLETELY, plus avoid OLANZAPINE, ZIPRASIDONE & ARIPIPRAZOLE (worsen motor function, no benefit; all antipsychotics linked to higher mortality/vascular events in PD/elderly). STEP 6: Consider a CHOLINESTERASE INHIBITOR (especially w/ comorbid dementia; also cuts falls). STEP 7: CLOZAPINE (drug of choice — unequivocally RCT-proven, anti-tremor = benztropine, safer than other antipsychotics; START 6.25mg, USUAL 25-35mg/day, full schizophrenia FBC monitoring; works in pimavanserin non-responders) OR PIMAVANSERIN (5-HT2A inverse agonist where licensed — no D2 blockade, no motor worsening, no mortality rise, beats quetiapine/olanzapine). STEP 8: ECT as last resort (both psychosis & motor respond, high delirium risk).",
+      "drug": "Reduce anticholinergics/DA agonists -> Trial Quetiapine 25-200mg -> Clozapine 6.25-35mg/day OR Pimavanserin",
+      "drug_id": "clozapine",
+      "dose": "Clozapine: start 6.25 mg, usual 25–35 mg/day (mandatory FBC); NEVER use risperidone or FGAs",
+      "duration": "Withdraw quetiapine promptly if ineffective rather than leaving on subtherapeutic therapy",
+      "if_no_response": "Clozapine for pimavanserin non-responders; ECT as last resort"
+    },
+    {
+      "n": 3,
+      "action": "CHOLINESTERASE INHIBITORS, ANTICHOLINERGIC DEPRESCRIBING & OTHER TREATMENTS (p.842): Cholinesterase inhibitors (RIVASTIGMINE, DONEPEZIL) provide modest improvements in cognition, global functioning, behavioural disturbance, ADLs & hallucinations (in LBD/PDD) and reduce falls, BUT can worsen motor function (especially TREMOR) and early use does NOT prevent psychosis onset. Evidence for MEMANTINE is mixed. Actively DEPRESCRIBE unnecessary ANTICHOLINERGIC drugs (high unrelated anticholinergic burden worsens both cognition & psychosis in PD!). Caffeine (and perhaps nicotine) may offer modest protection and motor benefit in established PD.",
+      "drug": "Rivastigmine / Donepezil (comorbid PDD/LBD) + Deprescribe Anticholinergics",
+      "drug_id": "rivastigmine",
+      "dose": "Monitor for tremor/motor worsening on cholinesterase inhibitors",
+      "duration": "Ongoing neurology–psychiatry shared care",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with PD psychosis fails to respond to pimavanserin (or lives where pimavanserin is unavailable)",
+      "action": "Initiate ultra-low-dose clozapine (start 6.25 mg/day, usual dose 25–35 mg/day) with full schizophrenia-standard FBC monitoring — clozapine is effective in pimavanserin non-responders (Ref 57), improves tremor, and is safer overall than other antipsychotics in PD psychosis."
+    },
+    {
+      "condition": "Patient with PD on selegiline or rasagiline requires an antidepressant",
+      "action": "Use caution when combining SSRIs (e.g. sertraline) or SNRIs with MAO-B inhibitors due to increased serotonin syndrome risk — monitor closely and consider non-serotonergic alternatives (e.g. agomelatine, bupropion, pramipexole) if clinically indicated."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 10.4 & Tables 10.13–10.14: Bedside Treatment Summary in Parkinson's Disease (pp.840-842)",
+      "headers": [
+        "PD Psychiatric Syndrome",
+        "Recommended Sequence",
+        "Key Avoidances & Warnings"
+      ],
+      "rows": [
+        [
+          "Depression in PD",
+          "1) Exclude hypothyroidism; 2) Sertraline (1st choice) -> Venlafaxine/Duloxetine -> Agomelatine/Bupropion/Vortioxetine; 3) Pramipexole (if not on DA agonist); 4) ECT; 5) TRD algorithm",
+          "AVOID TCAs (cognition, constipation, autonomic dysfunction); watch SSRI + selegiline/rasagiline serotonin syndrome, pramipexole ICDs & ECT delirium"
+        ],
+        [
+          "Psychosis in PD",
+          "1) Exclude delirium; 2) Environment; 3) Watchful waiting if insight intact; 4) Taper anticholinergics/DA agonists; 5) Quetiapine 25-200mg trial (withdraw if fails); 6) AChEI if dementia; 7) Clozapine (start 6.25mg -> 25-35mg/d) OR Pimavanserin; 8) ECT",
+          "AVOID COMPLETELY: Risperidone & ALL FGAs! Avoid olanzapine, ziprasidone & aripiprazole (motor worsening, no efficacy); mandatory clozapine FBC (elderly higher dyscrasia risk)"
+        ],
+        [
+          "Cognition / PDD",
+          "Deprescribe anticholinergics; Rivastigmine / Donepezil (mixed data for Memantine)",
+          "AChEIs can worsen tremor/motor function; early use does NOT prevent psychosis"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Thyroid function (depression), full schizophrenia-protocol FBC (clozapine), motor/tremor scores, impulse-control screen (pramipexole) & delirium watch (ECT)",
+      "when": "Baseline and regularly with neurology/movement-disorder team",
+      "action_threshold": "Withdraw quetiapine if ineffective; stop clozapine per red-result protocol (watch elderly blood dyscrasia/aplastic anaemia & rare NMS); review anticholinergic burden continuously."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Older PD patients carry higher risk of serious blood dyscrasias/aplastic anaemia on clozapine, vascular events/mortality on antipsychotics, and ECT-induced delirium (yet pimavanserin efficacy appears to increase with age).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Antipsychotics increase vascular events and mortality in elderly PD patients (pimavanserin has not shown increased mortality; clozapine mortality effect in PD unknown).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER PRESCRIBE RISPERIDONE OR CONVENTIONAL ANTIPSYCHOTICS IN PD PSYCHOSIS — severe motor deterioration with no benefit (also avoid olanzapine, ziprasidone & aripiprazole).",
+    "CLOZAPINE DOSE IN PD IS ULTRA-LOW: Start 6.25 mg/day, usual dose 25–35 mg/day (NOT schizophrenia doses!), with full mandatory FBC monitoring (elderly carry higher dyscrasia/aplastic anaemia risk; rare NMS reported).",
+    "SEROTONIN SYNDROME RISK when combining SSRIs/SNRIs with selegiline or rasagiline; IMPULSE CONTROL DISORDER risk with pramipexole; HIGH DELIRIUM RISK with ECT in cognitively impaired PD patients.",
+    "Only 1% of European PD psychosis patients receive clozapine despite unequivocal RCT superiority (72% receive quetiapine) — do NOT persist with ineffective quetiapine."
+  ],
+  "notes": [
+    "Pages 843-844 list References 1–72 for Parkinson's disease."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

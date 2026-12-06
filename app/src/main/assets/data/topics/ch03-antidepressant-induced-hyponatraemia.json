@@ -1,0 +1,202 @@
+{
+  "id": "ch03-antidepressant-induced-hyponatraemia",
+  "title": "Antidepressant-induced hyponatraemia (SIADH): relative risk (Table 3.14), Box 3.4 risk factors, Na+ thresholds & restarting",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "carbamazepine",
+    "citalopram",
+    "desvenlafaxine",
+    "duloxetine",
+    "escitalopram",
+    "esketamine",
+    "fluoxetine",
+    "ketamine",
+    "lofepramine",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "paroxetine",
+    "phenelzine",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Low risk of hyponatraemia (moderate evidence; 2018 French PV study found an association); alternative option when restarting treatment",
+    "amitriptyline": "TCA — Moderate risk of hyponatraemia (strong evidence)",
+    "bupropion": "Low risk of hyponatraemia (moderate evidence); alternative option when restarting treatment",
+    "carbamazepine": "well-known non-antidepressant cause of SIADH / hyponatraemia (additive risk in co-therapy)",
+    "citalopram": "SSRI — High risk of hyponatraemia (strong evidence); average ~1mmol/L Na+ fall across SSRIs/SNRIs linked to SERT affinity",
+    "desvenlafaxine": "SNRI — High risk of hyponatraemia; reported association",
+    "duloxetine": "SNRI — High risk of hyponatraemia (highest risk in a French database study)",
+    "escitalopram": "SSRI — High risk of hyponatraemia (strong evidence)",
+    "esketamine": "consider (es)ketamine or ECT if standard antidepressants cannot be given after recurrent hyponatraemia",
+    "fluoxetine": "SSRI — High risk of hyponatraemia (strong evidence)",
+    "ketamine": "consider (es)ketamine or ECT if standard antidepressants cannot be given after recurrent hyponatraemia",
+    "lofepramine": "noradrenergic TCA option to consider when restarting treatment after SSRI-induced hyponatraemia",
+    "mianserin": "NaSSA — Low risk of hyponatraemia (strong evidence)",
+    "mirtazapine": "NaSSA — Low risk of hyponatraemia (strong evidence; lowest alongside trazodone in 2024 MA, though one FDA database study flagged it — likely confounding by indication); key alternative when restarting",
+    "moclobemide": "MAOI/RIMA — Low risk (weak evidence); option to consider when restarting treatment",
+    "nortriptyline": "noradrenergic TCA option to consider when restarting treatment after SSRI-induced hyponatraemia",
+    "paroxetine": "SSRI — High risk of hyponatraemia (strong evidence)",
+    "phenelzine": "MAOI — Low risk (weak evidence; notably few reports)",
+    "sertraline": "SSRI — High risk of hyponatraemia (strong evidence)",
+    "tranylcypromine": "MAOI — Low risk (weak evidence; notably few reports)",
+    "trazodone": "Low risk of hyponatraemia (strong evidence; lowest alongside mirtazapine in 2024 meta-analysis)",
+    "venlafaxine": "SNRI — High risk of hyponatraemia (strong evidence)",
+    "vilazodone": "reported association with hyponatraemia despite newer status",
+    "vortioxetine": "reported association with hyponatraemia despite newer status"
+  },
+  "synonyms": [
+    "SIADH",
+    "low sodium",
+    "Table 3.14",
+    "Box 3.4",
+    "electrolyte monitoring",
+    "demeclocycline"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressant-induced hyponatraemia",
+    "book_pages": "416-419",
+    "pdf_pages": "440-443",
+    "tables_figures": [
+      "Table 3.14 Summary of risk of hyponatraemia with antidepressants (p.417)",
+      "Box 3.4 High-risk factors for drug-induced hyponatraemia (p.417)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "IDENTIFY HIGH-RISK PATIENTS & MONITOR SERUM SODIUM (Box 3.4, p.417): Onset is usually within 30 days of starting (highest in first 4 weeks; by 3-6 months risk equals untreated population — if hyponatraemia occurs after months/years, assume another cause). Appears NOT dose-related (mostly SIADH). Risk of hospitalisation with hyponatraemia rises from 1 in 1,600 (general population) to 1 in 300 on any antidepressant; ALL severities increase mortality. Inform & observe all patients for dizziness, nausea, lethargy, confusion, cramps, seizures. In high-risk patients (especially older frail women — Box 3.4), check serum Na+ at BASELINE, 2 WEEKS, 4 WEEKS, then 3-MONTHLY (note sodium can still drop precipitously between checks).",
+      "drug": "Serum sodium monitoring (high-risk patients)",
+      "drug_id": "sertraline",
+      "dose": "Check Na+ at baseline, 2 weeks, 4 weeks, then every 3 months",
+      "duration": "Highest vigilance in first 4 weeks",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "TREATMENT BY SERUM SODIUM THRESHOLD (normal range 136-145 mmol/L, p.418): (a) MILD (>130 mmol/L): may manage with fluid restriction (increasing sodium intake is likely impractical); if symptoms persist -> discontinue antidepressant. (b) MODERATE (>125 mmol/L [126-130]): monitor sodium DAILY until normal; symptoms include headache, nausea, vomiting, muscle cramps, restlessness, lethargy, confusion, disorientation; withdraw offending antidepressant as soon as possible. (c) SEVERE (<125 mmol/L [treat <=125 urgently]): DISCONTINUE antidepressant IMMEDIATELY and REFER URGENTLY to specialist medical care (risk of seizures, coma, respiratory arrest; beware over-rapid correction).",
+      "drug": "Stop offending antidepressant +/- fluid restriction / urgent medical referral",
+      "drug_id": "venlafaxine",
+      "dose": ">130: fluid restriction (stop if symptomatic) | >125: daily Na+ & withdraw ASAP | <125: immediate stop + URGENT medical care",
+      "duration": "Monitor daily until serum Na+ normalises",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "RESTARTING TREATMENT AFTER HYPONATRAEMIA (p.418): Hyponatraemia may recur on rechallenge with the same or another SSRI, but is less likely with a different class. First consider withdrawing other hyponatraemia-inducing drugs (risk rises exponentially with diuretics, carbamazepine, antipsychotics, NSAIDs, opiates, tramadol, cytotoxics, omeprazole, trimethoprim). Switch to a lower-risk/different class: noradrenergic TCAs (NORTRIPTYLINE, LOFEPRAMINE), MIRTAZAPINE, an MAOI such as MOCLOBEMIDE, or consider AGOMELATINE or BUPROPION. Start at a LOW dose, titrate slowly, and monitor Na+ closely.",
+      "drug": "Nortriptyline / Lofepramine / Mirtazapine / Moclobemide / Agomelatine / Bupropion",
+      "drug_id": "mirtazapine",
+      "dose": "Start low, increase slowly, and monitor serum Na+ closely",
+      "duration": "Close early monitoring (first 4 weeks)",
+      "if_no_response": "If hyponatraemia recurs and continued antidepressant use is essential -> consider water restriction and/or careful use of demeclocycline; if standard antidepressants cannot be given -> consider (es)ketamine or ECT."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Hyponatraemia occurring after several months or years of stable antidepressant therapy",
+      "action": "Assume another cause first — antidepressant-induced risk peaks in the first 4 weeks and returns to baseline by 3-6 months."
+    },
+    {
+      "condition": "Recurrent hyponatraemia despite switching class when antidepressant is essential",
+      "action": "Consider fluid/water restriction and/or careful use of demeclocycline; alternatively consider (es)ketamine or ECT if no standard antidepressant can be tolerated."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.14: Summary of Risk of Hyponatraemia with Antidepressants (p.417)",
+      "headers": [
+        "Drug / Drug group",
+        "Risk of ↓Na+",
+        "Level of supporting evidence"
+      ],
+      "rows": [
+        ["SNRIs (venlafaxine, duloxetine, desvenlafaxine)", "High", "Strong"],
+        ["SSRIs (citalopram, escitalopram, fluoxetine, paroxetine, sertraline)", "High", "Strong"],
+        ["Tricyclics (amitriptyline, nortriptyline, lofepramine, etc.)", "Moderate", "Strong"],
+        ["MAOIs (phenelzine, tranylcypromine, moclobemide)", "Low", "Weak"],
+        ["NaSSAs (mirtazapine, mianserin)", "Low", "Strong"],
+        ["Trazodone", "Low", "Strong"],
+        ["Bupropion", "Low", "Moderate"],
+        ["Agomelatine", "Low", "Moderate"]
+      ]
+    },
+    {
+      "title": "Box 3.4: High-Risk Factors & Serum Sodium Action Thresholds (pp.417-418)",
+      "headers": [
+        "Category",
+        "Clinical details / Action"
+      ],
+      "rows": [
+        [
+          "High-risk patient factors (Box 3.4)",
+          "Older age (perhaps the MOST important risk factor — monitoring essential in older people, especially women), female sex, low body weight, major surgery, prior hyponatraemia or low baseline Na+, reduced renal function (GFR <50 mL/min), comorbidities (hypothyroidism, diabetes, COPD, hypertension, head injury, CHF, CVA, cancers)"
+        ],
+        [
+          "High-risk co-therapies",
+          "Diuretics (esp. thiazides — exponential risk increase), NSAIDs, antipsychotics, carbamazepine (SIADH), cancer chemotherapy/cytotoxics, calcium antagonists, ACE inhibitors, laxatives, opiates, tramadol, omeprazole, trimethoprim"
+        ],
+        [
+          "Na+ >130 mmol/L (mild; normal 136-145)",
+          "May try fluid restriction; discontinue antidepressant if symptoms persist"
+        ],
+        [
+          "Na+ >125 mmol/L (moderate)",
+          "Monitor Na+ DAILY until normal; withdraw offending antidepressant ASAP"
+        ],
+        [
+          "Na+ <125 mmol/L (severe)",
+          "Discontinue antidepressant IMMEDIATELY + URGENT referral to specialist medical care (seizures, coma, respiratory arrest risk; avoid over-rapid correction)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Serum sodium (Na+)",
+      "when": "Baseline, 2 weeks, 4 weeks, then 3-monthly in high-risk patients (especially older women); DAILY if Na+ >125 mmol/L until normal",
+      "action_threshold": "Normal 136-145 mmol/L; >130 fluid restriction / stop if symptomatic; >125 daily Na+ & withdraw ASAP; <125 immediate stop & urgent medical referral."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Age is perhaps the most important risk factor — older women who are frail and/or on other sodium-lowering drugs are at highest risk; baseline, 2-week, 4-week, and 3-monthly Na+ monitoring is essential.",
+    "children": "",
+    "renal": "Reduced renal function (GFR <50 mL/min) is a Box 3.4 high-risk factor for antidepressant-induced hyponatraemia.",
+    "hepatic": "",
+    "cardiac": "Congestive heart failure and hypertension (and ACE inhibitors/diuretics/CCBs) are Box 3.4 risk factors.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Serum Na+ <125 mmol/L is a medical emergency: stop the antidepressant IMMEDIATELY and refer urgently to specialist medical care (risk of seizures, coma, respiratory arrest; avoid over-rapid correction).",
+    "Hospitalisation risk with hyponatraemia rises from 1 in 1,600 (general population) to 1 in 300 on any antidepressant; hyponatraemia of ALL severities increases mortality.",
+    "NO antidepressant is completely free of hyponatraemia risk (highest with SNRIs & SSRIs; lowest with mirtazapine & trazodone); routine 2/4-week monitoring may miss precipitous drops."
+  ],
+  "notes": [
+    "2022 Japanese study: SSRIs/SNRIs lowered plasma sodium by ~1 mmol/L on average, directly proportional to SERT binding affinity (suggesting clinical hyponatraemia is an extreme of a normal distribution).",
+    "CYP2D6 poor metabolisers may carry increased risk, though evidence is inconsistent.",
+    "Book pp.418-419 contain References 1-33."
+  ],
+  "verify_flags": [
+    "Minor boundary omission in Treatment thresholds (Book p.418 | PDF p.442): bullet points specify '>125mmol/L' and '<125 mmol/L', leaving exact '125 mmol/L' unaddressed by strict inequalities (clinically manage <=125 mmol/L as severe/urgent)."
+  ],
+  "status": "approved"
+}

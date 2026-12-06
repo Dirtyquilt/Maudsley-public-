@@ -1,0 +1,198 @@
+{
+  "id": "ch03-antidepressants-and-hyperprolactinaemia",
+  "title": "Antidepressants and Hyperprolactinaemia: Risk by Class, Monitoring & Switching (Table 3.15)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "hyperprolactinaemia-sexual-dysfunction",
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "aripiprazole",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "dosulepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "melatonin",
+    "mirtazapine",
+    "nortriptyline",
+    "paroxetine",
+    "phenelzine",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 3.15: No mention of prolactin changes in clinical trials; no case reports; melatonin itself may inhibit prolactin production",
+    "amitriptyline": "Table 3.15 (Tricyclics): Raised prolactin may be linked to antidepressant response to amitriptyline",
+    "aripiprazole": "Table 3.15 (SNRIs): Duloxetine-linked hyperprolactinaemia has been treated with aripiprazole",
+    "bupropion": "Table 3.15: Single doses up to 100 mg seem not to affect prolactin and may decrease prolactin; no case reports",
+    "citalopram": "Table 3.15: Galactorrhoea reported when trazodone was added to citalopram",
+    "clomipramine": "Table 3.15 (Tricyclics): Symptomatic hyperprolactinaemia reported",
+    "dosulepin": "Table 3.15 (Tricyclics): Symptomatic hyperprolactinaemia reported",
+    "duloxetine": "Table 3.15 (SNRIs): Clear association with prolactin elevation; galactorrhoea reported; duloxetine-linked hyperprolactinaemia treated with aripiprazole",
+    "escitalopram": "Table 3.15 (SSRIs): Euprolactinaemic galactorrhoea and amenorrhoea reported",
+    "fluoxetine": "Table 3.15 (SSRIs): Galactorrhoea reported",
+    "fluvoxamine": "Table 3.15 (SSRIs): Galactorrhoea and euprolactinaemic galactorrhoea/amenorrhoea reported",
+    "imipramine": "Table 3.15 (Tricyclics): Symptomatic hyperprolactinaemia reported",
+    "melatonin": "Table 3.15 (Agomelatine row): Melatonin itself may inhibit prolactin production",
+    "mirtazapine": "Recommended switch option when symptomatic antidepressant-induced hyperprolactinaemia is confirmed (strong evidence of no effect on prolactin, though occasional case reports of galactorrhoea and gynaecomastia exist)",
+    "nortriptyline": "Table 3.15 (Tricyclics): Galactorrhoea reported",
+    "paroxetine": "Table 3.15 (SSRIs): Galactorrhoea reported",
+    "phenelzine": "Table 3.15 (MAOIs): Small mean prolactin changes observed; very occasional reports of increased prolactin",
+    "sertraline": "Table 3.15 (SSRIs): Galactorrhoea and hyperprolactinaemia reported",
+    "tranylcypromine": "Table 3.15 (MAOIs): Small mean prolactin changes observed",
+    "trazodone": "Table 3.15: Galactorrhoea reported when trazodone was added to citalopram",
+    "venlafaxine": "Table 3.15 (SNRIs): Clear association with prolactin elevation; galactorrhoea reported",
+    "vortioxetine": "Table 3.15: No mention of prolactin changes in clinical trials; no case reports (one review suggests 'probable relation between vortioxetine and galactorrhoea')"
+  },
+  "synonyms": [
+    "antidepressant prolactin",
+    "Table 3.15",
+    "SSRI galactorrhoea",
+    "euprolactinaemic galactorrhoea",
+    "SNRI hyperprolactinaemia"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressants and hyperprolactinaemia",
+    "book_pages": "420-422",
+    "pdf_pages": "444-446",
+    "tables_figures": [
+      "Table 3.15 Reported associations between antidepressants and increased prolactin (p.420)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Do NOT Monitor Prolactin Routinely; Measure Only If Symptomatic -> Switch to Mirtazapine (or Alternative SSRI)",
+      "drug_id": "mirtazapine",
+      "dose": "Switch to mirtazapine (prolactin-neutral in prospective evidence; alternative options without prolactin elevation include bupropion or agomelatine) or switch to a different SSRI",
+      "evidence": "Maudsley 15e (p.420, Table 3.15): Antidepressant-induced prolactin rises are usually small, short-lived, and very rarely symptomatic; no association between SSRI use and breast cancer."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PATHOPHYSIOLOGY & EPIDEMIOLOGY (p.420): Prolactin release is controlled primarily by endogenous dopamine, with indirect serotonergic modulation via 5-HT1C (now 5-HT2C) and 5-HT2 receptors. Long-standing elevated plasma prolactin (symptomatic or asymptomatic) is very occasionally seen with antidepressants; when it occurs, rises are usually small and short-lived, so symptoms are very rare. Importantly, there is NO association between SSRI use and breast cancer. In a French pharmacovigilance study, 1.6% of SSRI adverse event reports involved hyperprolactinaemia, and prescription event monitoring suggests higher risk of non-puerperal lactation with SSRIs.",
+      "drug": "Avoid routine baseline or surveillance prolactin blood tests in asymptomatic antidepressant users",
+      "drug_id": "",
+      "dose": "Test plasma prolactin ONLY if suggestive clinical symptoms arise (galactorrhoea, amenorrhoea/oligomenorrhoea, gynaecomastia, sexual dysfunction)",
+      "duration": "Symptom-triggered assessment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MANAGEMENT OF CONFIRMED SYMPTOMATIC HYPERPROLACTINAEMIA (p.420, Table 3.15): Where symptoms suggest hyperprolactinaemia, measurement of plasma prolactin is ESSENTIAL (note euprolactinaemic galactorrhoea/amenorrhoea can also occur with escitalopram or fluvoxamine). Once symptomatic hyperprolactinaemia is confirmed: (1) RECOMMENDED SWITCH -> MIRTAZAPINE (strong prospective evidence of no effect on prolactin, though occasional case reports of galactorrhoea/gynaecomastia exist); (2) ALTERNATIVE -> switching to an ALTERNATIVE SSRI can also resolve symptoms; (3) OTHER LOW-RISK OPTIONS -> BUPROPION (no increase, may decrease prolactin) or AGOMELATINE (no trial signal; melatonin may inhibit prolactin); (4) ADJUNCTIVE CASE REPORT -> duloxetine-linked hyperprolactinaemia has been treated with ARIPIPRAZOLE.",
+      "drug": "Switch to mirtazapine (preferred) or an alternative SSRI when symptomatic hyperprolactinaemia is confirmed",
+      "drug_id": "mirtazapine",
+      "dose": "Standard cross-taper to mirtazapine (or alternative SSRI / bupropion / agomelatine); exclude non-drug pituitary causes if prolactin remains markedly elevated",
+      "duration": "Recheck prolactin and clinical symptoms after switching",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on an SSRI or SNRI develops galactorrhoea or amenorrhoea",
+      "action": "Measure plasma prolactin (essential; remember euprolactinaemic galactorrhoea also occurs with escitalopram/fluvoxamine). If symptomatic hyperprolactinaemia is confirmed, switch to mirtazapine (recommended) or an alternative SSRI."
+    },
+    {
+      "condition": "Patient develops hyperprolactinaemia on duloxetine or venlafaxine (SNRIs)",
+      "action": "SNRIs have a clear association with prolactin elevation and galactorrhoea; switch to mirtazapine (or bupropion/agomelatine) — adjunctive aripiprazole has also been reported for duloxetine-linked hyperprolactinaemia."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.15 Reported Associations Between Antidepressants and Increased Prolactin (p.420)",
+      "headers": [
+        "Drug / Group",
+        "Prospective Studies",
+        "Case Reports / Series"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "No mention of prolactin changes in clinical trials; melatonin itself may inhibit prolactin production",
+          "None"
+        ],
+        [
+          "Bupropion",
+          "Single doses up to 100 mg seem not to affect prolactin; may decrease prolactin",
+          "None"
+        ],
+        [
+          "Monoamine oxidase inhibitors",
+          "Small mean changes observed with phenelzine and tranylcypromine",
+          "Very occasional reports of increased prolactin"
+        ],
+        [
+          "Mirtazapine",
+          "Strong evidence that mirtazapine has no effect on prolactin",
+          "Occasional reports of galactorrhoea and gynaecomastia"
+        ],
+        [
+          "SNRIs",
+          "Clear association observed between venlafaxine and duloxetine and prolactin elevation",
+          "Galactorrhoea reported with venlafaxine and duloxetine; duloxetine-linked hyperprolactinaemia has been treated with aripiprazole"
+        ],
+        [
+          "SSRIs",
+          "Prospective studies generally show no change in prolactin; some prescription event monitoring evidence of higher risk of non-puerperal lactation; 1.6% of French SSRI ADR reports were hyperprolactinaemia",
+          "Galactorrhoea reported with fluoxetine, paroxetine, sertraline, fluvoxamine; euprolactinaemic galactorrhoea & amenorrhoea with escitalopram and fluvoxamine; hyperprolactinaemia with sertraline"
+        ],
+        [
+          "Tricyclics",
+          "Small mean changes seen in some studies, no changes in others",
+          "Symptomatic hyperprolactinaemia with imipramine, dosulepin, clomipramine; galactorrhoea with nortriptyline (and when trazodone was added to citalopram — see verify_flags); raised prolactin may be linked to amitriptyline response"
+        ],
+        [
+          "Vortioxetine",
+          "No mention of prolactin changes in clinical trials",
+          "None (one review suggests 'probable relation between vortioxetine and galactorrhoea')"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Plasma prolactin (ONLY when clinical symptoms suggest hyperprolactinaemia — NOT routine)",
+      "when": "When galactorrhoea, menstrual disturbance, gynaecomastia, or unexplained sexual dysfunction develops, and after switching",
+      "action_threshold": "Confirmed symptomatic hyperprolactinaemia -> switch to mirtazapine (recommended) or an alternative SSRI; investigate persistent elevation for non-drug causes."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "MEASURE PROLACTIN IF SYMPTOMATIC: Routine monitoring is not recommended, but plasma prolactin measurement is essential whenever symptoms suggest hyperprolactinaemia.",
+    "SNRIs CLEARLY ASSOCIATED WITH PROLACTIN ELEVATION: Both venlafaxine and duloxetine show a clear association with prolactin elevation and galactorrhoea.",
+    "EUPROLACTINAEMIC GALACTORRHOEA: Galactorrhoea and amenorrhoea can occur even with normal plasma prolactin (reported with escitalopram and fluvoxamine)."
+  ],
+  "notes": [
+    "There is no association between SSRI use and breast cancer (Mendelian randomisation evidence cited).",
+    "Bupropion may actually decrease prolactin and melatonin/agomelatine may inhibit prolactin secretion."
+  ],
+  "verify_flags": [
+    "MISPLACED DRUG ROW IN TABLE 3.15 (Book p.420 | PDF p.444): Inside the 'Tricyclics' row, prints 'Galactorrhoea reported with nortriptyline and when trazodone was added to citalopram' — neither trazodone (SARI) nor citalopram (SSRI) is a tricyclic antidepressant.",
+    "HISTORICAL RECEPTOR NOMENCLATURE (Book p.420 | PDF p.444): Main text refers to '5HT1C and 5HT2 receptors' (5-HT1C was formally reclassified as 5-HT2C in 1994)."
+  ],
+  "status": "approved"
+}

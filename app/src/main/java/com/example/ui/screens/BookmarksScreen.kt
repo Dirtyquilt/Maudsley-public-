@@ -1,7 +1,7 @@
 package com.example.ui.screens
 
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -11,165 +11,142 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.BookmarkBorder
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.FilterChip
+import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
-import com.example.data.MaudsleyDatabase
+import com.example.data.MaudsleyDataBundle
 import com.example.data.UserPrefsState
-import com.example.ui.components.ConditionListCard
-import com.example.ui.components.MedicationListCard
+import com.example.data.formatTopicTypeLabel
+import com.example.ui.components.SectionHeaderLabel
 
 @Composable
 fun BookmarksScreen(
-    db: MaudsleyDatabase,
+    bundle: MaudsleyDataBundle,
     prefs: UserPrefsState,
+    onOpenTopic: (String) -> Unit,
     onOpenCondition: (String) -> Unit,
-    onOpenMedication: (String) -> Unit,
+    onOpenDrug: (String) -> Unit,
+    onToggleTopicBookmark: (String) -> Unit,
     onToggleConditionBookmark: (String) -> Unit,
-    onToggleMedicationBookmark: (String) -> Unit,
+    onToggleDrugBookmark: (String) -> Unit,
 ) {
-    val cs = MaterialTheme.colorScheme
-    var tab by remember { mutableIntStateOf(0) } // 0 = Protocols, 1 = Medications
+    val savedTopics = prefs.bookmarkedTopicIds.mapNotNull { bundle.topicsById[it] }
+    val savedConditions = prefs.bookmarkedConditionIds.mapNotNull { bundle.conditionsById[it] }
+    val savedDrugs = prefs.bookmarkedMedicationIds.mapNotNull { bundle.drugsById[it] }
 
-    val savedConditions = remember(db, prefs.bookmarkedConditionIds) {
-        db.conditions.filter { it.id in prefs.bookmarkedConditionIds }
-    }
-    val savedMedications = remember(db, prefs.bookmarkedMedicationIds) {
-        db.medications.filter { it.id in prefs.bookmarkedMedicationIds }
-    }
-
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(cs.background)
-            .padding(horizontal = 16.dp, vertical = 12.dp),
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        Text(
-            text = "Saved Bookmarks",
-            style = MaterialTheme.typography.headlineSmall,
-            color = cs.onBackground,
-        )
-        Text(
-            text = "Pin high-frequency ward protocols & dosing monographs for instant offline recall",
-            style = MaterialTheme.typography.bodySmall,
-            color = cs.onSurfaceVariant,
-        )
-        Spacer(Modifier.height(12.dp))
-
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(
-                selected = tab == 0,
-                onClick = { tab = 0 },
-                label = { Text("Protocols (${savedConditions.size})") },
-            )
-            FilterChip(
-                selected = tab == 1,
-                onClick = { tab = 1 },
-                label = { Text("Medications (${savedMedications.size})") },
+        item {
+            Text(
+                text = "Bookmarks",
+                style = MaterialTheme.typography.headlineMedium,
             )
         }
 
-        Spacer(Modifier.height(10.dp))
-
-        if (tab == 0) {
-            if (savedConditions.isEmpty()) {
-                EmptyBookmarkCard(
-                    title = "No bookmarked protocols yet",
-                    subtitle = "Tap the bookmark icon on any Maudsley condition or treatment algorithm to keep it pinned here.",
-                )
-            } else {
-                LazyColumn(
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                    contentPadding = PaddingValues(bottom = 16.dp),
+        if (savedTopics.isEmpty() && savedConditions.isEmpty() && savedDrugs.isEmpty()) {
+            item {
+                Surface(
+                    color = MaterialTheme.colorScheme.surface,
+                    shape = RoundedCornerShape(10.dp),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    modifier = Modifier.fillMaxWidth(),
                 ) {
-                    items(savedConditions, key = { it.id }) { cond ->
-                        ConditionListCard(
-                            condition = cond,
-                            isBookmarked = true,
-                            onClick = { onOpenCondition(cond.id) },
-                            onToggleBookmark = { onToggleConditionBookmark(cond.id) },
-                        )
-                    }
+                    Text(
+                        text = "No bookmarks saved yet. Tap the bookmark icon on any topic, condition, or medication for rapid bedside access.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(14.dp),
+                    )
                 }
             }
         } else {
-            if (savedMedications.isEmpty()) {
-                EmptyBookmarkCard(
-                    title = "No bookmarked medications yet",
-                    subtitle = "Tap the bookmark icon on any drug monograph (e.g. Clozapine, Lithium, Valproate) for one-tap dosing access.",
-                )
-            } else {
-                LazyColumn(
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                    contentPadding = PaddingValues(bottom = 16.dp),
-                ) {
-                    items(savedMedications, key = { it.id }) { med ->
-                        MedicationListCard(
-                            medication = med,
-                            isBookmarked = true,
-                            onClick = { onOpenMedication(med.id) },
-                            onToggleBookmark = { onToggleMedicationBookmark(med.id) },
-                        )
-                    }
+            if (savedTopics.isNotEmpty()) {
+                item { SectionHeaderLabel("Topics (${savedTopics.size})") }
+                items(savedTopics, key = { "bm_topic_${it.id}" }) { t ->
+                    BookmarkItemRow(
+                        title = t.title,
+                        subtitle = "${formatTopicTypeLabel(t.type)} • ${t.status.replace('_', ' ')}",
+                        onClick = { onOpenTopic(t.id) },
+                        onRemove = { onToggleTopicBookmark(t.id) },
+                    )
+                }
+            }
+
+            if (savedConditions.isNotEmpty()) {
+                item { SectionHeaderLabel("Conditions (${savedConditions.size})") }
+                items(savedConditions, key = { "bm_cond_${it.id}" }) { c ->
+                    BookmarkItemRow(
+                        title = c.name,
+                        subtitle = "Chapter ${c.chapter}: ${c.chapterTitle.ifBlank { c.category }}",
+                        onClick = { onOpenCondition(c.id) },
+                        onRemove = { onToggleConditionBookmark(c.id) },
+                    )
+                }
+            }
+
+            if (savedDrugs.isNotEmpty()) {
+                item { SectionHeaderLabel("Medications (${savedDrugs.size})") }
+                items(savedDrugs, key = { "bm_drug_${it.id}" }) { d ->
+                    BookmarkItemRow(
+                        title = d.genericName,
+                        subtitle = d.drugClass,
+                        onClick = { onOpenDrug(d.id) },
+                        onRemove = { onToggleDrugBookmark(d.id) },
+                    )
                 }
             }
         }
+
+        item { Spacer(Modifier.height(12.dp)) }
     }
 }
 
 @Composable
-private fun EmptyBookmarkCard(title: String, subtitle: String) {
-    val cs = MaterialTheme.colorScheme
-    Card(
+private fun BookmarkItemRow(
+    title: String,
+    subtitle: String,
+    onClick: () -> Unit,
+    onRemove: () -> Unit,
+) {
+    Surface(
+        color = MaterialTheme.colorScheme.surface,
+        shape = RoundedCornerShape(10.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
         modifier = Modifier
             .fillMaxWidth()
-            .padding(top = 12.dp),
-        shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(containerColor = cs.surface),
-        border = BorderStroke(1.dp, cs.outlineVariant),
+            .clip(RoundedCornerShape(10.dp))
+            .clickable(onClick = onClick),
     ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(24.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(8.dp),
+        Row(
+            modifier = Modifier.padding(start = 14.dp, end = 6.dp, top = 8.dp, bottom = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
         ) {
-            Icon(
-                imageVector = Icons.Outlined.BookmarkBorder,
-                contentDescription = null,
-                tint = cs.primary,
-                modifier = Modifier.size(36.dp),
-            )
-            Text(
-                text = title,
-                style = MaterialTheme.typography.titleMedium,
-                color = cs.onSurface,
-                textAlign = TextAlign.Center,
-            )
-            Text(
-                text = subtitle,
-                style = MaterialTheme.typography.bodySmall,
-                color = cs.onSurfaceVariant,
-                textAlign = TextAlign.Center,
-            )
+            Column(modifier = Modifier.weight(1f)) {
+                Text(title, style = MaterialTheme.typography.titleSmall)
+                Text(subtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            IconButton(onClick = onRemove) {
+                Icon(
+                    imageVector = Icons.Filled.Bookmark,
+                    contentDescription = "Remove bookmark",
+                    tint = MaterialTheme.colorScheme.primary,
+                )
+            }
         }
     }
 }

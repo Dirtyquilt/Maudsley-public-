@@ -1,0 +1,17 @@
+{
+  "id": "liothyronine",
+  "generic_name": "Liothyronine (T3)",
+  "drug_class": "Thyroid Hormone (Augmentation)",
+  "brands": [
+    "Triiodothyronine"
+  ],
+  "synonyms": [
+    "T3"
+  ],
+  "topic_ids": [
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch03-management-of-treatment-resistant-depression-other-well-supporte",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

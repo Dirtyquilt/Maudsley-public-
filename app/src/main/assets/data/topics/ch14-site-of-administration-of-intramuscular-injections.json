@@ -1,0 +1,204 @@
+{
+  "id": "ch14-site-of-administration-of-intramuscular-injections",
+  "title": "Site of Administration of Intramuscular & Subcutaneous Injections: FGA/SGA Depots, Rapid Tranquillisation & IM Clozapine (Table 14.6)",
+  "is_example": false,
+  "type": "reference",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "adherence-restarting-off-label-mha-im",
+    "antipsychotic-lai-depots",
+    "acutely-disturbed-behaviour"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "clotiapine",
+    "clozapine",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "lorazepam",
+    "olanzapine",
+    "paliperidone",
+    "perphenazine",
+    "pipotiazine",
+    "promethazine",
+    "risperidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 14.6: Maintena LAI -> gluteal OR deltoid (alternate); Lauroxil (Aristada) -> DELTOID (441 mg ONLY!) OR GLUTEAL (all doses — CRITICAL source transposition flagged!); Initio nanocrystal -> deltoid OR gluteal (single initiation dose only); RT IM solution -> deltoid OR deep gluteus maximus avoiding adipose",
+    "clotiapine": "Table 14.6: 40 mg/4 mL IM injection (no specific site details beyond IM; available outside UK)",
+    "clozapine": "Table 14.6 (UNLICENSED 25 mg/mL IM): Deep GLUTEAL ONLY (lateral thigh/deltoid in 1 case series); 25 mg IM = 50 mg oral; max 4 mL (100 mg) per site — divide >100 mg into two sites & rotate",
+    "flupentixol": "Table 14.6 (decanoate in thin coconut vegetable oil): Deep IM into upper outer buttock (dorsogluteal) OR lateral thigh (vastus lateralis); aspirate before dorsogluteal oil injection",
+    "fluphenazine": "Table 14.6 (decanoate in sesame oil): Deep IM into GLUTEAL region (lateral thigh unlicensed; deltoid NOT recommended by manufacturer; US licensed IM or SC)",
+    "haloperidol": "Table 14.6: Decanoate (sesame oil) -> deep IM GLUTEAL (alternate sides; >3 mL uncomfortable/not recommended; deltoid unlicensed); RT IM solution -> gluteal preferred for high volume, deltoid for low dose",
+    "lorazepam": "Table 14.6 (RT IM): Gluteal, deltoid OR frontal thigh; 1:1 dilution of Ativan with normal saline or Sterile Water for Injection BP recommended to aid IM absorption",
+    "olanzapine": "Table 14.6: Pamoate LAI (Zypadhera) -> deep GLUTEAL ONLY with trained staff, mandatory post-injection observation & medical backup! RT IM powder -> deep IM (NOT IV [off-label] or SC; use within 1 hour of reconstitution)",
+    "paliperidone": "Table 14.6: 1M (Xeplion) -> FIRST 2 LOADING DOSES DELTOID ONLY (rapid therapeutic levels), maintenance deltoid or dorsogluteal (single injection, never divide); 3M (Trevicta) -> deltoid (weight-based needle) or upper outer gluteal (alternate); 6M (Byannli) -> GLUTEAL ONLY & ONLY with Byannli pack needle!",
+    "perphenazine": "Table 14.6: Decanoate (sesame oil) -> deep IM; Enanthate (sesame oil) -> deep IM GLUTEAL (Nordic/Belgium/Portugal/Netherlands)",
+    "pipotiazine": "Table 14.6 (palmitate in sesame oil): Deep IM into GLUTEAL region (variable availability)",
+    "promethazine": "Table 14.6 (RT IM): Deep IM into a large muscle — thigh, upper arm OR gluteal region (ensure adequate muscle mass for volume)",
+    "risperidone": "Table 14.6: Consta & ISM (Okedi) -> deep IM deltoid OR gluteal; 2-weekly (Rykindo) -> GLUTEAL IM; SC LAIs -> Perseris (RBP-7000: mix syringes back-and-forth; abdomen ONLY per FDA!) & Uzedy (TV-46000: SC abdomen OR upper arm)",
+    "zuclopenthixol": "Table 14.6 (decanoate in thin coconut vegetable oil): Deep IM into upper outer buttock (dorsogluteal) OR lateral thigh (vastus lateralis); aspirate before oil injection"
+  },
+  "synonyms": [
+    "Table 14.6",
+    "IM injection sites",
+    "depot injection sites",
+    "gluteal vs deltoid",
+    "Byannli needle",
+    "IM clozapine conversion",
+    "lorazepam IM dilution"
+  ],
+  "source": {
+    "chapter": 14,
+    "section": "Site of administration of intramuscular injections",
+    "book_pages": "954-958",
+    "pdf_pages": "978-982",
+    "tables_figures": [
+      "Table 14.6 Sites of administration of intramuscular injections (pp.954-957)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Strict Site & Needle Mandates: Paliperidone 1M Loading (Deltoid ONLY), Paliperidone 6M & Olanzapine Pamoate (Gluteal ONLY) & Aripiprazole Lauroxil (441 mg Deltoid/Gluteal; Higher Doses Gluteal ONLY)",
+      "drug_id": "paliperidone",
+      "dose": "Paliperidone 6M (Byannli): GLUTEAL ONLY & NEVER substitute 1M/3M or generic needles | Olanzapine pamoate: GLUTEAL ONLY + post-injection PDSS observation",
+      "evidence": "Maudsley 15e (pp.954-957, Table 14.6): Reflects formally permitted EU/US licensed sites — alternative sites lack PK validation and risk erratic absorption or systemic toxicity."
+    },
+    {
+      "drug": "Rapid Tranquillisation & IM Clozapine Key Practicals: Lorazepam 1:1 Dilution, Olanzapine Use Within 1 h, IM Clozapine 25 mg = 50 mg Oral (Max 4 mL / 100 mg per Site)",
+      "drug_id": "clozapine",
+      "dose": "Lorazepam IM: dilute 1:1 with NS or Water for Injection BP | Olanzapine IM: deep IM within 1 h (NOT IV/SC) | IM Clozapine: deep gluteal ONLY, divide >100 mg into 2 sites",
+      "evidence": "Maudsley 15e (pp.956-957, Table 14.6): Ensures reliable IM absorption and avoids sterile abscess, vascular injury or dosing error."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "FIRST-GENERATION (FGA) OIL-BASED & MICROCRYSTALLINE DEPOTS (pp.954-955, Table 14.6): (1) FLUPENTIXOL & ZUCLOPENTHIXOL decanoates (thin coconut vegetable oil): Deep IM into UPPER OUTER BUTTOCK (dorsogluteal) or LATERAL THIGH (vastus lateralis) — aspirate before dorsogluteal oil injection to avoid inadvertent intravascular entry (unnecessary at sites without adjacent major vessels). (2) HALOPERIDOL decanoate (sesame oil): Deep IM GLUTEAL (alternate sides; >3 mL uncomfortable & not recommended; deltoid is unlicensed though one trial suggests safe/effective). (3) FLUPHENAZINE decanoate (sesame oil): Deep IM GLUTEAL (thigh unlicensed; deltoid NOT recommended by manufacturer; US licensed IM or SC — lower leakage SC). (4) BROMPERIDOL decanoate (sesame oil), FLUSPIRILENE (microcrystalline — alternate sides due to local irritation), PERPHENAZINE enanthate & PIPOTIAZINE palmitate (sesame oil): Deep IM GLUTEAL (Perphenazine decanoate: deep IM, site unspecified).",
+      "drug": "FGA depots: Gluteal standard (Flupentixol & Zuclopenthixol also vastus lateralis); aspirate dorsogluteal oil injections; Haloperidol max 3 mL",
+      "drug_id": "haloperidol",
+      "dose": "Avoid deltoid for fluphenazine decanoate; alternate gluteal sides for bromperidol, fluspirilene & haloperidol",
+      "duration": "Check national SPC availability for non-UK depots",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SECOND-GENERATION (SGA) LAIs — IM & SUBCUTANEOUS (pp.955-956, Table 14.6): (1) PALIPERIDONE PALMITATE 1M (Xeplion): FIRST TWO LOADING DOSES MUST BE DELTOID ONLY (rapid therapeutic levels); maintenance deltoid or dorsogluteal; SINGLE injection (never divide!). (2) PALIPERIDONE 3M (Trevicta): Deltoid (weight-determined needle!) or upper outer gluteal — alternate sides. (3) PALIPERIDONE 6M (Byannli): GLUTEAL ONLY (upper outer quadrant, slow deep single injection; NEVER other routes & NEVER use 1M/3M or commercial needles!). (4) OLANZAPINE PAMOATE (Zypadhera): Deep GLUTEAL ONLY by trained staff in facilities guaranteeing post-injection observation & emergency overdose care! (5) ARIPIPRAZOLE: Maintena -> gluteal or deltoid (alternate); Initio nanocrystal -> deltoid or gluteal (single initiation dose only); Lauroxil (Aristada) -> DELTOID (441 mg ONLY) or GLUTEAL (441/662/882/1064 mg — see critical verify_flag!). (6) RISPERIDONE: Consta & ISM (Okedi) -> deep IM deltoid or gluteal; Rykindo (2-weekly) -> GLUTEAL IM; SC LAIs -> Perseris (mix liquid/powder syringes back-and-forth; abdomen ONLY per FDA) & Uzedy (SC abdomen or upper arm).",
+      "drug": "Strict SGA rules: Xeplion loading = deltoid; Byannli & Zypadhera = gluteal ONLY; Perseris/Uzedy = subcutaneous!",
+      "drug_id": "paliperidone",
+      "dose": "Always use exact manufacturer-supplied weight-appropriate needle (especially Trevicta & Byannli)",
+      "duration": "Observe olanzapine pamoate patients per mandatory post-injection protocol",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "RAPID TRANQUILLISATION & OTHER IM INJECTIONS (pp.956-957, Table 14.6): (1) ARIPIPRAZOLE IM (RT): Deltoid or deep gluteus maximus avoiding adipose tissue. (2) HALOPERIDOL IM (RT): Gluteal preferred for high volume; deltoid preferred for low doses. (3) LORAZEPAM IM (RT): Gluteal, deltoid or frontal thigh — DILUTE Ativan 1:1 with normal saline or Sterile Water for Injection BP to facilitate IM absorption! (4) OLANZAPINE IM (RT): Deep IM (exact site clinical decision); NOT IV (off-label reports exist) or SC; USE IMMEDIATELY WITHIN 1 HOUR of reconstitution! (5) PROMETHAZINE IM (RT): Deep IM into large muscle (thigh, upper arm or gluteal — ensure adequate muscle mass). (6) CLOTIAPINE 40 mg/4 mL: IM (non-UK). (7) CLOZAPINE IM 25 mg/mL (UNLICENSED): Deep GLUTEAL ONLY (lateral thigh/deltoid in 1 case series); 25 mg IM = 50 mg ORAL; MAX 4 mL (100 mg) PER SITE -> divide >100 mg/day into two sites & rotate!",
+      "drug": "RT & IM Clozapine: Lorazepam 1:1 dilute; Olanzapine IM use <=1 h; IM Clozapine 25 mg = 50 mg oral (gluteal, max 4 mL/100 mg per site)",
+      "drug_id": "lorazepam",
+      "dose": "Check bioequivalence before giving IM clozapine (2:1 oral-to-IM potency!)",
+      "duration": "Rotate injection sites and monitor post-injection vitals",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Administering Paliperidone 6-monthly (Byannli) or 1-monthly (Xeplion) loading doses",
+      "action": "For Xeplion loading doses (Day 1 & Day 8), inject DELTOID ONLY to achieve rapid therapeutic levels. For Byannli (6-monthly), inject deep GLUTEAL ONLY using ONLY the needle provided inside the Byannli pack."
+    },
+    {
+      "condition": "Patient requires >100 mg/day of unlicensed IM clozapine (25 mg/mL)",
+      "action": "Remember 25 mg IM = 50 mg oral (so 100 mg IM = 200 mg oral), and NEVER inject >4 mL (100 mg) into one site — divide doses >100 mg across two separate gluteal sites and rotate."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 14.6: Licensed Administration Sites & Critical Rules for Injectable Psychotropics (pp.954-957)",
+      "headers": [
+        "Formulation",
+        "Permitted Site(s)",
+        "Critical Technique / Safety Rule"
+      ],
+      "rows": [
+        [
+          "Flupentixol / Zuclopenthixol decanoate (oil)",
+          "Dorsogluteal OR vastus lateralis",
+          "Aspirate before dorsogluteal oil injection"
+        ],
+        [
+          "Haloperidol / Fluphenazine / Pipotiazine / Bromperidol / Perphenazine enanthate / Fluspirilene",
+          "Deep GLUTEAL (alternate sides)",
+          "Haloperidol max 3 mL (deltoid unlicensed); Fluphenazine deltoid NOT recommended"
+        ],
+        [
+          "Aripiprazole Maintena / Initio",
+          "Gluteal OR deltoid",
+          "Alternate sides; Initio = single initiation dose only"
+        ],
+        [
+          "Aripiprazole lauroxil (Aristada)",
+          "Deltoid (441 mg ONLY*) OR Gluteal (all doses*)",
+          "*CRITICAL source text reversal corrected per FDA label (see verify_flags!)"
+        ],
+        [
+          "Olanzapine pamoate (Zypadhera)",
+          "Deep GLUTEAL ONLY",
+          "Trained staff + mandatory post-injection observation & medical backup"
+        ],
+        [
+          "Paliperidone 1M / 3M / 6M",
+          "1M: Deltoid loading -> Deltoid/Gluteal; 3M: Deltoid/Gluteal; 6M: GLUTEAL ONLY",
+          "1M: never divide; 3M: weight-based needle; 6M: NEVER use 1M/3M/other needles!"
+        ],
+        [
+          "Risperidone Consta / Okedi / Rykindo / Perseris / Uzedy",
+          "Consta & Okedi: Deltoid/Gluteal IM; Rykindo: Gluteal IM; Perseris: SC abdomen*; Uzedy: SC abdomen/upper arm",
+          "Perseris requires back-and-forth syringe mixing (*abdomen-only per FDA label)"
+        ],
+        [
+          "RT IM: Aripiprazole / Haloperidol / Lorazepam / Olanzapine / Promethazine",
+          "Gluteal or deltoid (Lorazepam & Promethazine also thigh)",
+          "Lorazepam: dilute 1:1 (NS/WFI); Olanzapine: NOT IV/SC, use <=1 h"
+        ],
+        [
+          "Clozapine IM 25 mg/mL (unlicensed)",
+          "Deep GLUTEAL ONLY",
+          "25 mg IM = 50 mg oral; max 4 mL (100 mg) per site (divide >100 mg)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Injection-site inspection, aspiration (oil dorsogluteal), needle-gauge/length verification & post-injection observation (mandatory for olanzapine pamoate; vitals for RT/IM clozapine)",
+      "when": "Before, during and after every injectable administration",
+      "action_threshold": "Never administer a depot into an unlicensed muscle or with an incompatible needle; monitor immediately for PDSS (olanzapine pamoate), orthostasis or respiratory depression."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Verify adequate muscle mass before large-volume IM injections (especially promethazine & deltoid sites).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CRITICAL SOURCE ERROR CORRECTED — ARIPIPRAZOLE LAUROXIL (Table 14.6, p.955): Book prints 'deltoid or gluteal (441mg dose only)', reversing the FDA Aristada label (Ref 21) — 441 mg may be given deltoid OR gluteal, whereas 662/882/1064 mg are GLUTEAL ONLY!",
+    "PALIPERIDONE 6-MONTHLY (BYANNLI): GLUTEAL ONLY — NEVER administer by another route and NEVER use needles from 1M/3M packs or commercial needles!",
+    "OLANZAPINE PAMOATE (ZYPADHERA): Deep GLUTEAL ONLY in settings guaranteeing mandatory post-injection observation and access to emergency overdose care.",
+    "IM CLOZAPINE (UNLICENSED): 25 mg IM = 50 mg oral (2× oral potency!); deep gluteal ONLY; max 4 mL (100 mg) per site."
+  ],
+  "notes": [
+    "Intramuscular olanzapine has off-label intravenous case reports in ICU/ED agitation (Refs 38–39) but is licensed strictly for deep IM use within 1 hour of reconstitution."
+  ],
+  "verify_flags": [
+    "CRITICAL SITE-RESTRICTION REVERSAL (Book p.955 | PDF p.979, Table 14.6 Aripiprazole lauroxil): Prints 'Intramuscular administration into the deltoid or gluteal (441mg dose only) muscle' — inverting the FDA Aristada label (Ref 21), which actually specifies 'deltoid (441 mg dose only) or gluteal (441 mg, 662 mg, 882 mg, or 1064 mg)'. Higher doses (662–1064 mg) MUST NOT be injected into the deltoid; corrected in this protocol.",
+    "Licensing nuance & vehicle error (Book pp.954 & 956 | PDF pp.978 & 980, Table 14.6): (1) Pools Perseris (RBP-7000) and Uzedy (TV-46000) as 'abdomen or upper arm', whereas Perseris (Ref 30) is FDA-licensed for ABDOMEN ONLY (Uzedy permits abdomen or upper arm); (2) Lists 'Fluspirilene in vegetable oil' on p.954, whereas fluspirilene depot is an aqueous microcrystalline suspension (not vegetable oil)."
+  ],
+  "status": "approved"
+}

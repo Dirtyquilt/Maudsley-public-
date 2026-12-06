@@ -1,0 +1,25 @@
+{
+  "id": "midazolam",
+  "generic_name": "Midazolam",
+  "drug_class": "Benzodiazepine",
+  "brands": [
+    "Buccolam",
+    "Hypnovel"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-acutely-disturbed-or-violent-behaviour-p1",
+    "ch01-acutely-disturbed-or-violent-behaviour-p2",
+    "ch01-acutely-disturbed-or-violent-behaviour-p3",
+    "ch01-akathisia",
+    "ch03-benzodiazepines-and-disinhibition",
+    "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+    "ch04-drug-induced-excited-state",
+    "ch05-rapid-tranquillisation-rt-in-children-and-adolescents",
+    "ch08-hepatic-impairment-p2",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch10-bariatric-surgery-p2",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1"
+  ],
+  "is_example": false
+}

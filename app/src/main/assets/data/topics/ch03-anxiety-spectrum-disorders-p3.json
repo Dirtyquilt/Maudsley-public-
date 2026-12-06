@@ -1,0 +1,110 @@
+{
+  "id": "ch03-anxiety-spectrum-disorders-p3",
+  "title": "Anxiety spectrum disorders (Part 3): landmark guidelines, dose-response & evidence references index (pp.456-459)",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "anxiety-spectrum-disorders"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "alprazolam",
+    "clomipramine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "ketamine",
+    "memantine",
+    "mirtazapine",
+    "paroxetine",
+    "prazosin",
+    "pregabalin",
+    "sertraline",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "supported by GAD meta-analysis & 6-month relapse-prevention trial (Refs 47-49)",
+    "alprazolam": "not superior to other BZDs in panic disorder; unpublished alprazolam XR trials highlighted (Refs 71-72)",
+    "clomipramine": "OCD first/second-line & IV refractory trial (Refs 15, 55-57, 81, 144)",
+    "escitalopram": "high-dose OCD trial (Ref 127) and social anxiety disorder meta-analysis (Ref 150)",
+    "fluoxetine": "panic relapse-prevention (Ref 23) and PTSD relapse-prevention trials (Ref 26)",
+    "fluvoxamine": "social anxiety meta-analysis (Ref 149) and panic/OCD studies (Refs 56, 84, 135)",
+    "ketamine": "emerging anxiety/PTSD/OCD/social anxiety RCTs & meta-analyses (Refs 65, 105-109, 145-146, 158-159)",
+    "memantine": "top-ranked SRI add-on in 2023 OCD network meta-analysis (Refs 129-130)",
+    "mirtazapine": "PTSD NMA & GAD/panic/OCD studies (Refs 60-61, 77, 99-100, 134)",
+    "paroxetine": "anxiety remission rates & OCD/PTSD evidence (Refs 9, 18, 91)",
+    "prazosin": "PTSD nightmares meta-analysis & systematic review (Refs 93, 102-103)",
+    "pregabalin": "GAD meta-analysis & gabapentinoid misuse/opioid fatality surveillance (Refs 36-39, 46, 139)",
+    "sertraline": "PTSD 28-week relapse prevention (Ref 24), high-dose OCD trial (Ref 128), social phobia trial (Ref 31)",
+    "venlafaxine": "PTSD 6-month ER RCT (Ref 95) & social anxiety meta-analysis (Ref 152)",
+    "vortioxetine": "GAD review noting uncertain efficacy (Ref 45)"
+  },
+  "synonyms": [
+    "NICE CG113",
+    "NICE CG31",
+    "NICE NG116",
+    "NICE CG159",
+    "BAP anxiety guidelines",
+    "anxiety references"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Anxiety spectrum disorders",
+    "book_pages": "456-459",
+    "pdf_pages": "480-483",
+    "tables_figures": [
+      "References 19-161 supporting Anxiety spectrum disorders (pp.456-459)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "REFERENCE-ONLY SOURCE PAGES (Book pp.456-459 | PDF pp.480-483): These four pages consist exclusively of References 19-161 for the Anxiety spectrum disorders section. Consult ch03-anxiety-spectrum-disorders-p1 (pp.446-450) and ch03-anxiety-spectrum-disorders-p2 (pp.451-455) for full bedside dosing, algorithms, and Boxes 3.6-3.10.",
+      "drug": "See Anxiety spectrum disorders Parts 1 & 2",
+      "drug_id": "sertraline",
+      "dose": "Refer to Parts 1 & 2 for disorder-specific dosing",
+      "duration": "Refer to Parts 1 & 2 for maintenance durations",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [],
+  "tables": [
+    {
+      "title": "Key Clinical Guidelines & Landmark Evidence Sources Indexed on pp.456-459",
+      "headers": [
+        "Disorder / Topic",
+        "Key guidelines & landmark meta-analyses cited (Refs 19-161)"
+      ],
+      "rows": [
+        ["SSRI vs SNRI dose-response", "Jakubovski et al. 2019 (Ref 19): SSRI efficacy increases across licensed dose range in anxiety disorders (unlike SNRIs)."],
+        ["OCD & BDD", "NICE CG31 (Ref 30); Levy et al. 2024 high-dose SRIs (Ref 29); Maiti et al. 2023 NMA (Ref 130 — memantine #1 add-on); Veale 2014 / Dold 2015 antipsychotic augmentation (Refs 116-117)."],
+        ["GAD & Panic Disorder", "NICE CG113 (Ref 6, p.455); Chawla et al. 2022 BMJ panic NMA (Ref 76); Guaiana et al. 2023 Cochrane panic NMA (Ref 70); Wang 2020 & Hood 2024 agomelatine in GAD (Refs 47, 49); Kalk et al. 2022 gabapentinoid fatalities in England (Ref 38)."],
+        ["PTSD", "NICE NG116 (Ref 89); Williams et al. 2022 Cochrane (Ref 94); Cipriani et al. 2018 NMA (Ref 100 — phenelzine #1, mirtazapine #2); Astill Wright et al. 2019 acute prevention (Ref 88 — hydrocortisone); George et al. 2016 prazosin MA (Ref 102); Mitchell et al. 2023 MDMA phase 3 (Ref 113)."],
+        ["Social Anxiety Disorder", "NICE CG159 (Ref 148); Mayo-Wilson et al. 2014 Lancet Psychiatry NMA (Ref 33 — CBT first-line); Liu 2018 fluvoxamine MA (Ref 149); Baldwin 2016 escitalopram MA (Ref 150); Mitsui 2022 antidepressant review (Ref 152)."]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Ref 38 (Kalk et al. 2022) documents rising gabapentinoid-associated fatalities in England (2004-2020), predominantly alongside opioids."
+  },
+  "warnings": [
+    "Book pp.456-459 contain References 19-161 only; always open ch03-anxiety-spectrum-disorders-p1 and ch03-anxiety-spectrum-disorders-p2 for active prescribing protocols."
+  ],
+  "notes": [
+    "Includes NICE guidance citations for GAD/Panic (CG113), OCD/BDD (CG31), PTSD (NG116), Social Anxiety (CG159), and Depression (NG222)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

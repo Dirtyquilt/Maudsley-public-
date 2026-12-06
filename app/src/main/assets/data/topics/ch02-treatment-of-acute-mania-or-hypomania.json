@@ -1,0 +1,291 @@
+{
+  "id": "ch02-treatment-of-acute-mania-or-hypomania",
+  "title": "Treatment of acute mania or hypomania: algorithm (Figure 2.1), suggested doses (Table 2.6) & alternatives (Table 2.7)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "acute-mania-hypomania"
+  ],
+  "drug_tags": [
+    "olanzapine",
+    "risperidone",
+    "paliperidone",
+    "haloperidol",
+    "quetiapine",
+    "aripiprazole",
+    "asenapine",
+    "cariprazine",
+    "lithium",
+    "valproate",
+    "carbamazepine",
+    "lamotrigine",
+    "lorazepam",
+    "clonazepam",
+    "clozapine",
+    "clonidine",
+    "gabapentin",
+    "melatonin",
+    "memantine",
+    "oxcarbazepine",
+    "topiramate",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "olanzapine": "first-line antimanic antipsychotic (10mg/day -> 15-20mg/day); Cochrane reviews suggest superior monotherapy efficacy vs lithium & valproate; best efficacy/acceptability tier",
+    "risperidone": "first-line antimanic antipsychotic (2-3mg/day -> 6mg/day); best efficacy/acceptability tier",
+    "paliperidone": "use in acute mania is NOT well supported (Table 2.6)",
+    "haloperidol": "first-line antimanic FGA (5-10mg/day -> 15mg/day); best efficacy/acceptability tier in early NMA",
+    "quetiapine": "first-line antimanic antipsychotic (IR: 100mg/day -> 800mg/day; XL: 300mg day 1 -> 600mg day 2); best efficacy/acceptability tier",
+    "aripiprazole": "licensed antimanic antipsychotic (15mg/day -> 30mg/day; doses <15mg/day may NOT be effective)",
+    "asenapine": "licensed antimanic antipsychotic (5mg BD -> 10mg BD; olanzapine may be more effective)",
+    "cariprazine": "antimanic antipsychotic (3mg/day -> up to 12mg/day)",
+    "lithium": "primary mood stabiliser in acute mania (400mg/day, increasing every 3-4 days per levels; acute target 1.0-1.2mmol/L in Fig 2.1; less effective in mixed/psychotic/rapid-cycling/substance-use mania)",
+    "valproate": "mood stabiliser for acute mania (semi-sodium 250mg TDS or MR sodium 500mg/day or oral/IV loading 20-30mg/kg/day; acute target up to 125mg/L if tolerated) — HEAVILY RESTRICTED / AVOID in women of childbearing potential",
+    "carbamazepine": "alternative mood stabiliser (400mg MR BD -> 800-1600mg/day; check after 2w for auto-induction; teratogenic; reduces co-prescribed antipsychotic levels)",
+    "lamotrigine": "NO activity in acute mania — DO NOT USE for acute mania",
+    "lorazepam": "short-term adjunctive benzodiazepine for ALL acute mania patients if needed (up to 4mg/day; some centres higher)",
+    "clonazepam": "short-term adjunctive benzodiazepine for ALL acute mania patients if needed (up to 8mg/day)",
+    "clozapine": "established option for refractory mania / treatment-resistant bipolar disorder (Table 2.7; rapid titration reported)",
+    "clonidine": "other possible antimanic option (450-900mcg/day; limited data — Table 2.7)",
+    "gabapentin": "other possible option (up to 2.4g/day; probably anxiolytic effect only; rarely used — Table 2.7)",
+    "melatonin": "other possible adjunct (6mg/day; preliminary evidence, one small negative study — Table 2.7)",
+    "memantine": "other possible option (10-30mg/day; conflicting evidence — Table 2.7)",
+    "oxcarbazepine": "other possible option (~300-3000mg/day; probably effective acutely & prophylactically, though one youth RCT negative — Table 2.7)",
+    "topiramate": "other possible option (up to 300mg/day; probably NOT effective, less effective than lithium — Table 2.7)",
+    "ziprasidone": "other possible option (3 positive RCTs; widely used outside UK — Table 2.7)"
+  },
+  "synonyms": [
+    "Figure 2.1",
+    "Table 2.6",
+    "Table 2.7",
+    "acute mania",
+    "hypomania",
+    "antimanic",
+    "valproate loading",
+    "tamoxifen mania",
+    "endoxifen",
+    "allopurinol"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Treatment of acute mania or hypomania",
+    "book_pages": "310-315",
+    "pdf_pages": "334-339",
+    "tables_figures": [
+      "Figure 2.1 (p.310)",
+      "Table 2.6 (p.311)",
+      "Table 2.7 (p.312)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Olanzapine",
+      "drug_id": "olanzapine",
+      "start_dose": "10mg/day",
+      "usual_dose": "10-20mg/day",
+      "max_dose": "20mg/day",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Among the best efficacy/acceptability combinations (with risperidone, haloperidol, quetiapine); Cochrane reviews suggest superiority over lithium & valproate monotherapy."
+    },
+    {
+      "drug": "Risperidone",
+      "drug_id": "risperidone",
+      "start_dose": "2-3mg/day",
+      "usual_dose": "2-6mg/day",
+      "max_dose": "6mg/day",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "Top-tier efficacy/acceptability combination in acute mania. Note: paliperidone is NOT well supported in mania."
+    },
+    {
+      "drug": "Quetiapine",
+      "drug_id": "quetiapine",
+      "start_dose": "IR: 100mg/day (higher starts used); XL: 300mg day 1 -> 600mg day 2",
+      "usual_dose": "400-800mg/day",
+      "max_dose": "800mg/day",
+      "route": "PO",
+      "frequency": "BD (IR) / OD (XL)",
+      "notes": "Top-tier efficacy/acceptability combination."
+    },
+    {
+      "drug": "Haloperidol",
+      "drug_id": "haloperidol",
+      "start_dose": "5-10mg/day",
+      "usual_dose": "5-15mg/day",
+      "max_dose": "15mg/day",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "Top-tier acute antimanic efficacy/acceptability; watch EPS, QTc, and risk of depressive switch/TD if continued long-term."
+    },
+    {
+      "drug": "Aripiprazole",
+      "drug_id": "aripiprazole",
+      "start_dose": "15mg/day",
+      "usual_dose": "15-30mg/day",
+      "max_dose": "30mg/day",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Doses LOWER than 15mg/day may NOT be effective in acute mania."
+    },
+    {
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "start_dose": "400mg/day (at least one study started at 800mg)",
+      "usual_dose": "Increase every 3-4 days according to plasma levels (Fig 2.1 acute target: 1.0-1.2mmol/L; p.280: 0.8-1.0mmol/L)",
+      "max_dose": "Guided by plasma levels",
+      "route": "PO",
+      "frequency": "Once daily at night",
+      "notes": "Most commonly used mood stabiliser given heavy valproate restrictions; initiate only if future adherence is likely. Somewhat less effective in mixed states, substance misuse, rapid cycling, or psychotic mania."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "IMMEDIATE FIRST STEP FOR ALL PATIENTS (Figure 2.1): STOP ANTIDEPRESSANT TREATMENT immediately.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Discontinue any antidepressant",
+      "duration": "Immediate",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "NOT TAKING ANTIMANIC MEDICATION (Figure 2.1 — Left Branch): Consider starting: (a) An antipsychotic licensed for mania (especially if symptoms are severe or behaviour disturbed: olanzapine, risperidone, haloperidol, quetiapine, aripiprazole, asenapine, or cariprazine), OR (b) Valproate (AVOID in women of childbearing potential — now heavily restricted), OR (c) Lithium (if future adherence is likely). Note: combination antipsychotic + mood stabiliser is more effective and faster-acting than either alone (first choice in most formal guidelines, though monotherapy may be considered initially in untreated patients). DO NOT use lamotrigine (no activity in mania).",
+      "drug": "Antipsychotic OR Lithium OR Valproate (if not childbearing potential)",
+      "drug_id": "olanzapine",
+      "dose": "See Table 2.6 suggested doses",
+      "duration": "Assess at 1-2 weeks",
+      "if_no_response": "If response is inadequate after 1-2 weeks -> COMBINE an antipsychotic with lithium or valproate."
+    },
+    {
+      "n": 3,
+      "action": "ALREADY TAKING ANTIMANIC MEDICATION (Figure 2.1 — Right Branch): (a) On antipsychotic -> check adherence & dose, increase if necessary, consider adding lithium or valproate. (b) On lithium -> check plasma level, consider raising dose to target 1.0-1.2mmol/L for the acute episode and/or adding an antipsychotic. (c) On valproate -> check plasma level, raise dose to give up to 125mg/L if tolerated, consider adding an antipsychotic. (d) On lithium or valproate with SEVERE mania -> check level AND ADD an antipsychotic immediately. (e) On carbamazepine -> consider adding an antipsychotic (HIGHER antipsychotic doses may be required because carbamazepine lowers antipsychotic plasma levels).",
+      "drug": "Optimise current agent + add partner (Antipsychotic + Mood Stabiliser)",
+      "drug_id": "lithium",
+      "dose": "Acute levels: Li 1.0-1.2mmol/L; Valproate up to 125mg/L if tolerated",
+      "duration": "Acute episode",
+      "if_no_response": "If refractory mania -> consult specialist & consider Clozapine or Table 2.7 alternatives."
+    },
+    {
+      "n": 4,
+      "action": "ADJUNCTIVE SHORT-TERM BENZODIAZEPINE (ALL PATIENTS — Figure 2.1): Consider adding a short-term benzodiazepine (lorazepam up to 4mg/day [some centres higher] OR clonazepam up to 8mg/day) for acute sedation, anxiety, and sleep restoration alongside antimanic therapy.",
+      "drug": "Lorazepam or Clonazepam",
+      "drug_id": "lorazepam",
+      "dose": "Lorazepam <=4mg/day; Clonazepam <=8mg/day",
+      "duration": "Short-term only",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "REFRACTORY MANIA / ALTERNATIVE TREATMENTS (Table 2.7): Clozapine is an established option for refractory mania/bipolar disorder (rapid titration reported). Other specialist options with trial evidence include tamoxifen (20-140mg/day; 2024 NMA ranked it most effective individual drug, large effect size, but may provoke switch to depression), endoxifen (4-8mg/day, active tamoxifen metabolite), ziprasidone (3 RCTs), oxcarbazepine (300-3000mg/day), levetiracetam (<=1500mg/day, 2 adjunctive RCTs; 1 case of mania reported), allopurinol (300-600mg/day, ES <0.3), celecoxib (400mg/day + valproate), ritanserin (10mg/day), and melatonin (6mg/day). Topiramate (<=300mg/day) is probably NOT effective.",
+      "drug": "Clozapine (or specialist Table 2.7 option)",
+      "drug_id": "clozapine",
+      "dose": "Standard / specialist dosing",
+      "duration": "Refractory mania",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Severe mania or disturbed behaviour",
+      "action": "Start an antipsychotic immediately (or add an antipsychotic straight away if already on lithium or valproate), plus consider short-term lorazepam or clonazepam."
+    },
+    {
+      "condition": "Mixed states, substance misuse, rapid cycling, or psychotic mania",
+      "action": "Note Figure 2.1 footnote: lithium may be somewhat less effective in these presentations — prioritise an antipsychotic or antipsychotic + mood stabiliser combination."
+    },
+    {
+      "condition": "Breakthrough mania on carbamazepine",
+      "action": "Add an antipsychotic and anticipate needing HIGHER antipsychotic doses because carbamazepine potently induces CYP enzymes and lowers antipsychotic levels."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.6 Mania: suggested drug doses (p.311)",
+      "headers": [
+        "Drug",
+        "Class",
+        "Suggested dose & titration"
+      ],
+      "rows": [
+        ["Carbamazepine", "Mood stabiliser", "400mg MR twice daily increasing to 800-1600mg/day. Dose may need increasing after 2 weeks due to auto-induction."],
+        ["Lithium", "Mood stabiliser", "400mg/day, increasing every 3-4 days according to plasma levels. At least one study used 800mg as a starting dose."],
+        ["Valproate", "Mood stabiliser", "Semi-sodium: 250mg TDS increasing by tolerability/levels (SR semi-sodium 15-30mg/kg/day may work; 1 failed study). Slow-release sodium valproate: 500mg/day increasing as above. Oral or IV loading doses: 20-30mg/kg/day."],
+        ["Aripiprazole", "Antipsychotic", "15mg/day increasing up to 30mg/day as required. Doses <15mg may NOT be effective."],
+        ["Asenapine", "Antipsychotic", "5mg twice daily increasing to 10mg twice daily as required."],
+        ["Cariprazine", "Antipsychotic", "3mg/day increasing up to 12mg/day as required."],
+        ["Olanzapine", "Antipsychotic", "10mg/day increasing to 15 or 20mg/day as required."],
+        ["Risperidone", "Antipsychotic", "2 or 3mg/day increasing to 6mg/day as required. (Paliperidone is NOT well supported in mania.)"],
+        ["Quetiapine", "Antipsychotic", "IR: 100mg/day increasing to 800mg/day as required (higher starts used). XL: 300mg/day increasing to 600mg/day on day 2."],
+        ["Haloperidol", "Antipsychotic", "5-10mg/day increasing to 15mg/day if required."],
+        ["Lorazepam", "Benzodiazepine", "Up to 4mg/day (some centres use higher doses)."],
+        ["Clonazepam", "Benzodiazepine", "Up to 8mg/day."]
+      ]
+    },
+    {
+      "title": "Table 2.7 Mania: other possible treatments (alphabetical, consult specialist first, p.312)",
+      "headers": [
+        "Drug / Treatment",
+        "Dose",
+        "Evidence & clinical comment"
+      ],
+      "rows": [
+        ["Allopurinol", "300-600mg/day", "Meta-analysis of 5 adjunct studies: effect size just <0.3."],
+        ["Celecoxib", "400mg/day", "Small RCT (n=46) suggests benefit as adjunct to valproate."],
+        ["Clonidine", "450-900mcg/day", "Limited data."],
+        ["Clozapine", "Standard / rapid titration reported", "Established option for refractory mania / bipolar disorder."],
+        ["Endoxifen", "4-8mg/day", "RCT evidence of efficacy; major active metabolite of tamoxifen."],
+        ["Gabapentin", "Up to 2.4g/day", "Probably only anxiolytic effect; rarely used; possibly useful as prophylaxis."],
+        ["Levetiracetam", "Up to 1500mg/day", "Effective adjunct in 2 RCTs; one case report of causing mania."],
+        ["Melatonin", "6mg/day", "Preliminary adjunctive benefit; one small negative study."],
+        ["Memantine", "10-30mg/day", "Conflicting evidence."],
+        ["Oxcarbazepine", "~300-3000mg/day", "Probably effective acutely & as prophylaxis (one controlled youth study negative)."],
+        ["Phenytoin", "300-400mg/day", "Rarely used; limited data; complex kinetics & narrow therapeutic range."],
+        ["Ritanserin", "10mg/day", "Supported by single RCT; well tolerated; may protect against EPS."],
+        ["Tamoxifen", "20-140mg/day", "Good evidence as adjunct & monotherapy with large effect size (2024 NMA top individual drug); may provoke switch to depression."],
+        ["Topiramate", "Up to 300mg/day", "Probably NOT effective; less effective than lithium."],
+        ["Tryptophan depletion", "Protocol", "Supported by a small RCT."],
+        ["Ziprasidone", "Standard", "Supported by 3 RCTs; widely used outside UK."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Plasma lithium / valproate levels in acute breakthrough mania",
+      "when": "Urgently on presentation if already taking mood stabiliser, and during acute upward titration",
+      "action_threshold": "Figure 2.1 acute targets: lithium 1.0-1.2mmol/L; valproate up to 125mg/L if tolerated (watch sharply rising toxicity above 100mg/L for valproate and >1.2mmol/L for lithium)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Valproate and carbamazepine are teratogenic — avoid valproate in women of childbearing potential (and note heavy regulatory restrictions in younger men and women).",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "One controlled study of oxcarbazepine in youths with mania was negative.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Lithium may be somewhat less effective in acute mania complicated by substance misuse."
+  },
+  "warnings": [
+    "ALWAYS stop antidepressants immediately in acute mania or hypomania.",
+    "Lamotrigine has NO activity in acute mania — do NOT use.",
+    "Valproate is heavily restricted and MUST be avoided in women of childbearing potential; carbamazepine is also teratogenic.",
+    "Aripiprazole doses below 15mg/day may NOT be effective in acute mania.",
+    "Paliperidone is NOT well supported in acute mania, and topiramate is probably NOT effective.",
+    "Tamoxifen shows large antimanic efficacy but may provoke a switch into depression."
+  ],
+  "notes": [
+    "Most (possibly all) antipsychotics have antimanic activity and most mood stabilisers reduce psychotic symptoms in mania.",
+    "Early NMA identified olanzapine, risperidone, haloperidol, and quetiapine as having the best balance of efficacy and acceptability; a 2024 NMA ranked tamoxifen as the most effective individual drug.",
+    "Book pp.313-315 contain References."
+  ],
+  "verify_flags": [
+    "Typographical error in Table 2.6 (Book p.311 | PDF p.335): printed as 'Clonzapam' instead of 'Clonazepam'.",
+    "Dosing range wording in Table 2.6 (Book p.311 | PDF p.335): Carbamazepine states '400mg MR twice daily increasing to 800-1600mg/day' — 400mg BD is already 800mg/day (and markedly higher than the 100-200mg BD starting dose in Table 2.4, p.298).",
+    "Acute plasma targets in Figure 2.1 (Book p.310 | PDF p.334) are higher than routine chapter profiles: lithium 1.0-1.2mmol/L (vs 0.8-1.0mmol/L on p.280) and valproate up to 125mg/L if tolerated (vs adverse effects increasing sharply >100mg/L on p.291); Table 2.6 also lists lithium titration every 3-4 days (vs 7-day checks in Table 2.1, p.284)."
+  ],
+  "status": "approved"
+}

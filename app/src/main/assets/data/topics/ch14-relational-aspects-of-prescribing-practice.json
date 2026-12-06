@@ -1,0 +1,132 @@
+{
+  "id": "ch14-relational-aspects-of-prescribing-practice",
+  "title": "Relational Aspects of Prescribing Practice: Transference, Ambivalence, Nocebo, Attachment & Prescribing Checklist",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "first_line",
+  "condition_tags": [
+    "adherence-restarting-off-label-mha-im",
+    "borderline-personality-disorder",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [],
+  "drug_roles": {},
+  "synonyms": [
+    "relational prescribing",
+    "psychodynamic psychopharmacology",
+    "transference countertransference",
+    "nocebo effect",
+    "placebo effect",
+    "attachment style prescribing",
+    "pharmacotherapeutic alliance"
+  ],
+  "source": {
+    "chapter": 14,
+    "section": "Relational aspects of prescribing practice",
+    "book_pages": "939-944",
+    "pdf_pages": "963-968",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Cultivate a Pharmacotherapeutic Partnership — Apply the 3-Part Relational Checklist (Patient, Clinician & Relationship) in Complex Prescribing",
+      "drug_id": "",
+      "dose": "Up to 95% of goal-directed actions are unconscious; check guideline adherence & countertransference whenever deviating from your usual prescribing practice",
+      "evidence": "Maudsley 15e (pp.939–944): Strong doctor–patient relationships (trust and regard) measurably improve clinical outcomes across psychopharmacology, mitigating nocebo effects, ambivalence and attachment-driven non-adherence."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "THREE CORE PSYCHODYNAMIC CONCEPTS (p.939): (1) OBJECT RELATIONS / TRANSFERENCE: Early experiences shape how both patient and clinician perceive interactions (e.g. uncaring parents -> patient distrust; demanding parents -> clinician struggles with treatment-resistant patients). (2) PROCEDURAL VS WORKING MEMORY: Up to 95% of goal-directed activities execute unconsciously via procedural habits rather than active working memory — consciously noticing automatic habits improves individualised prescribing. (3) TREATMENT FRAMEWORK & COUNTERTRANSFERENCE: Knowing your usual evidence-based practice (e.g. Maudsley guidelines) acts as a mirror — noticing 'I do not usually start such a high antipsychotic dose' helps catch unconscious acting out in the countertransference (e.g. anxiety to placate the patient).",
+      "drug": "Use guideline deviations as a clinical red flag to pause and examine unconscious countertransference",
+      "drug_id": "",
+      "dose": "Ask: 'Am I following guidelines and doing what I normally do, or acting out to avoid uncomfortable feelings?'",
+      "duration": "Review complex cases in supervision/MDT (including specialist pharmacists) outside the heat of the consultation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SEVEN PATIENT FACTORS SHAPING MEDICATION USE (pp.940–942): (1) PERSONAL & CULTURAL BELIEFS (~50% adherence across conditions): reflect on your own cultural biases, enquire about patient beliefs, collaborate with families/communities. (2) READINESS TO CHANGE (transtheoretical model): match intervention timing to stage of change to avoid prematurely timed prescribing (shown in panic disorder & personality disorder). (3) AMBIVALENCE: symptoms can serve protective/relational functions (e.g. eliciting care, avoiding loss) or act as neuropsychoanalytic 'error signals' of unmet emotional needs — explore & validate ambivalence rather than escalating drugs blindly. (4) EXPECTATIONS (PLACEBO & NOCEBO): patients fearing antidepressant dependence/loss of control experience nocebo harms; paradoxically, patients who DISCUSS adverse effects with doctors are LESS likely to discontinue -> disclose side effects honestly and work through mistrust. (5) ATTACHMENT STYLE: dismissive patients fear dependence and avoid adherence (mitigated by better communication); fearful-anxious patients need steady reassurance; disorganised attachment can evoke chaotic staff responses -> prioritise coherence & reliability. (6) TREATMENT PREFERENCE: RCTs in MDD show superior outcomes when matched to patient preference -> factor preference into shared decisions. (7) COUNTERTHERAPEUTIC USE: non-adherence or overdose can signal anger, helplessness or submission -> stay curious about alliance ruptures & system failures.",
+      "drug": "Explore cultural beliefs, stage of change, ambivalence, attachment patterns, expectations & treatment preferences collaboratively",
+      "drug_id": "",
+      "dose": "Discuss adverse effects openly and clearly to reduce nocebo discontinuation",
+      "duration": "Maintain consistent, reliable appointment structures (avoid unnecessary cancellations that echo abandonment)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "THREE-PART SUMMARY CHECKLIST FOR COMPLEX PRESCRIBING (pp.942–943): (1) THE PATIENT FACTOR — 'What is my patient's story and what are they communicating via words and actions?' Formulate attachment/authority pattern, ambivalence about getting well, and meaning attached to medication. (2) THE CLINICIAN FACTOR — 'How do I feel (helpless, frustrated, incompetent, guilty) and am I prescribing to avoid unwanted feelings?' Accept countertransference without immediate action; self-review (within guidelines? usual practice? strong feelings or suspicious absence of feelings? external scrutiny from managers/colleagues/family?); seek supervision & MDT/pharmacist triangulation. (3) THE CLINICIAN–PATIENT RELATIONSHIP — 'What does prescribing (or not prescribing) represent?' Reframe as a partnership; keep consultations stable; set realistic therapeutic limits (humility on what drugs can/cannot achieve); show warmth, emotional presence & honesty; agree clear recovery goals, target symptoms, duration & adverse effects; include collaborative crisis planning.",
+      "drug": "Run the Patient / Clinician / Relationship checklist and seek MDT/pharmacist triangulation before unusual prescribing",
+      "drug_id": "",
+      "dose": "Set realistic expectations & limits alongside collaborative crisis planning",
+      "duration": "Revisit alliance whenever non-adherence or overdose signals a relational rupture",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clinician feels urged to prescribe an unusually high dose, polypharmacy or off-guideline agent during a tense consultation",
+      "action": "Pause before acting out in countertransference — ask whether you are prescribing to relieve your own helplessness/anxiety/guilt, and triangulate the decision with supervision and a specialist mental health pharmacist."
+    },
+    {
+      "condition": "Patient repeatedly stops medication or takes overdoses of prescribed drugs despite technically sound prescribing",
+      "action": "Treat as a possible alliance rupture or countertherapeutic emotional communication rather than simple 'non-compliance'; explore attachment fears, ambivalence and systemic factors (e.g. cancelled clinics)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Relational Prescribing Checklist: Patient, Clinician & Relationship Factors (pp.940–943)",
+      "headers": [
+        "Focus Area",
+        "Key Questions & Practical Recommendations"
+      ],
+      "rows": [
+        [
+          "Patient factors (beliefs, readiness, ambivalence, preference)",
+          "Enquire about cultural beliefs & stage of change; validate ambivalence about recovery; disclose side effects honestly (reduces nocebo dropout); incorporate treatment preference"
+        ],
+        [
+          "Attachment styles",
+          "Dismissive -> fear dependence (improve communication) | Fearful-anxious -> steady reassurance | Disorganised -> maintain team coherence & avoid chaotic prescribing"
+        ],
+        [
+          "Clinician self-review",
+          "Am I within guidelines & usual practice? Do I feel strong emotions (helpless, guilty, frustrated) or no feelings at all? Am I under external scrutiny? Seek supervision & MDT/pharmacist input"
+        ],
+        [
+          "Pharmacotherapeutic alliance",
+          "Reframe as partnership; keep consistent consultation frame; maintain humility about drug limits; align recovery goals, target symptoms & collaborative crisis plan"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Reflective supervision, MDT/pharmacist triangulation & therapeutic alliance review",
+      "when": "Whenever departing from standard guidelines, managing treatment-resistant illness, or following non-adherence/overdose ruptures",
+      "action_threshold": "Unusual prescribing driven by clinician anxiety, helplessness, guilt, or team splitting warrants pausing and seeking formal peer/pharmacist review."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "COUNTERTRANSFERENCE PRESCRIBING: Straying from usual guideline-based dosing may reflect unconscious acting out of clinician anxiety, guilt or helplessness rather than optimal pharmacology.",
+    "AVOIDING SIDE-EFFECT DISCUSSION BACKFIRES: Patients who discuss antidepressant adverse effects openly with their doctor are LESS likely to discontinue than those who do not.",
+    "CANCELLED CLINICS & INCONSISTENCY: Limited time and cancelled appointments reinforce rejection/abandonment and can trigger alliance ruptures, non-adherence or overdose."
+  ],
+  "notes": [
+    "Draws on psychodynamic psychopharmacology (Mintz 2012, 2022), neuropsychoanalysis, attachment theory and shared decision-making."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

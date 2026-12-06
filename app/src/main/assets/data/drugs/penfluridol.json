@@ -1,0 +1,16 @@
+{
+  "id": "penfluridol",
+  "generic_name": "Penfluridol",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Semap"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-penfluridol-weekly",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+    "ch14-working-towards-adherence-p2"
+  ],
+  "is_example": false
+}

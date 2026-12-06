@@ -1,0 +1,16 @@
+{
+  "id": "procyclidine",
+  "generic_name": "Procyclidine",
+  "drug_class": "Anticholinergic (EPS)",
+  "brands": [
+    "Kemadrin"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-acutely-disturbed-or-violent-behaviour-p2",
+    "ch01-acutely-disturbed-or-violent-behaviour-p3",
+    "ch01-extrapyramidal-symptoms",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1"
+  ],
+  "is_example": false
+}

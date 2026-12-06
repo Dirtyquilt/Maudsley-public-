@@ -1,0 +1,204 @@
+{
+  "id": "ch01-antipsychotic-depots-long-acting-injections-p1",
+  "title": "Antipsychotic Depots / Long-Acting Injections (Part 1 of 2): Evidence, Prescribing Principles & Adult Dosing (Table 1.8)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "olanzapine",
+    "paliperidone",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 1.8 & 2021 NMA: Among top LAIs for relapse prevention & acceptability; Abilify Maintena 300–400 mg monthly (no prolactin rise), Abilify Asimtufii 720–960 mg q2m (q8w), Aristada Initio 675 mg single dose (+ 30 mg oral), Aristada 441/662 mg monthly, 882 mg q4–6w, 1064/1062 mg q2m (loading required; no test dose)",
+    "flupentixol": "Table 1.8 (Depixol): Test dose 20 mg; 50 mg q4w to 400 mg/wk (q2–4w, buttock or thigh); licensed max is very high relative to other LAIs",
+    "fluphenazine": "Table 1.8 (Modecate): Test dose 12.5 mg; 12.5 mg q2w to 100 mg q2w (q2–5w, gluteal); high EPS risk; 2020 Cochrane noted strong placebo-controlled efficacy",
+    "haloperidol": "Table 1.8 (Haldol): Test dose 25 mg; 50–300 mg every 4 weeks (gluteal); high EPS risk; 2020 Cochrane noted strong placebo-controlled efficacy",
+    "olanzapine": "Table 1.8 (ZypAdhera) & 2021 NMA: Top-ranked for relapse prevention/acceptability; 150 mg q4w to 300 mg q2w (q2–4w, gluteal; no test dose); significant weight gain & RISK OF POST-INJECTION DELIRIUM/SEDATION SYNDROME (intravascular injection/vessel injury)",
+    "paliperidone": "Table 1.8 & 2021 NMA: 3-month (Trevicta 175–525 mg q3m; not for acute agitation) & 1-month (Xeplion 50–150 mg monthly; loading required) top-ranked for relapse prevention/acceptability; 6-month (Byannli 700–1000 mg q6m; avoid in mild/any renal impairment CrCl <80 mL/min); substantial prolactin rise; ≤10 monthly doses/yr markedly ↑relapse vs 11–12/yr",
+    "risperidone": "SGA LAI comparable in efficacy to aripiprazole, paliperidone, and olanzapine LAIs (full Table 1.8 row continues in Part 2)"
+  },
+  "synonyms": [
+    "LAI prescribing principles",
+    "Table 1.8",
+    "depot test dose",
+    "Abilify Maintena Asimtufii",
+    "Xeplion Trevicta Byannli",
+    "ZypAdhera post-injection syndrome",
+    "Depixol Modecate Haldol depot"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotic depots/long-acting injections (Part 1 of 2)",
+    "book_pages": "74-77",
+    "pdf_pages": "98-101",
+    "tables_figures": [
+      "Table 1.8 Long-acting injectable antipsychotic medications – doses and frequencies (p.77, continued on p.78)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Offer LAIs Proactively (Not Only After Relapse); Top 2021 NMA Relapse-Prevention LAIs: 3-Monthly Paliperidone, Aripiprazole, Olanzapine & 1-Monthly Paliperidone",
+      "drug_id": "paliperidone",
+      "dose": "Begin with lowest therapeutic dose, give at longest licensed interval, wait ≥1 month (steady state ≥6–8 weeks) before increasing doses, and avoid routine oral + LAI co-prescription",
+      "evidence": "Maudsley 15e (pp.74–77, Table 1.8): 2021 meta-analysis across RCTs, cohort, and mirror-image studies confirmed lower hospitalisation/relapse with LAIs vs oral; 2021 86-RCT NMA ranked 3-monthly paliperidone, aripiprazole, olanzapine, and 1-monthly paliperidone highest."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "WHY & WHEN TO USE LAIs (pp.74–75): Real-world cohorts, mirror-image studies, and a 2021 comprehensive meta-analysis confirm LAIs reduce relapse and hospitalisation vs oral antipsychotics (head-to-head double-blind RCTs often miss this because they recruit less-ill, adherent patients). LAIs do NOT guarantee 100% relapse protection — missed/delayed injections strongly drive relapse (2 UK studies: ≤10 monthly paliperidone doses/year markedly increased relapse vs 11–12 doses/year; very long-acting injections given on time may protect best). KEY CLINICAL ADVANTAGES: (1) Recommended for ALL patients — especially those preferring convenience or needing avoidance of covert non-adherence; (2) Immediately reveals non-adherence (missed appointment -> prompt intervention); (3) Clarifies pseudo-resistance vs true treatment resistance; (4) Ensures regular mental-state and adverse-effect review. Low US uptake reflects clinician reluctance rather than patient refusal (FEP patients are largely willing to accept LAIs).",
+      "drug": "Recommend LAIs proactively across schizophrenia care (including early/FEP) and ensure on-time administration (≥11–12 doses/year for monthly LAIs)",
+      "drug_id": "aripiprazole",
+      "dose": "Avoid missed/delayed injections; treat every missed injection as an early relapse signal",
+      "duration": "Long-term maintenance",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "FIVE CORE PRESCRIBING RULES FOR LAIs (pp.75–76): (1) TEST DOSES & PRIOR ORAL TOLERABILITY -> Avoid LAIs after serious adverse reactions needing immediate withdrawal (e.g. NMS). For OIL-BASED FGA LAIs, give a TEST DOSE (checks EPS & oil sensitivity: flupentixol 20 mg, fluphenazine 12.5 mg, haloperidol 25 mg). For aqueous SGA LAIs, test doses are usually NOT required (though may be considered if suspected oral non-adherence means LAI is first guaranteed exposure); prior oral equivalent is advised to confirm tolerability, and loading doses are usually needed (e.g. paliperidone, aripiprazole). (2) BEGIN AT LOWEST THERAPEUTIC DOSE -> Low FGA LAI doses within licensed range are often as effective as high doses. (3) ADMINISTER AT LONGEST LICENSED INTERVAL -> Shortening intervals does NOT improve efficacy and increases IM injection pain (especially oil-based); apparent 'end-of-cycle wear-off' makes little pharmacokinetic sense because steady-state troughs remain well above threshold and plasma levels continue falling for hours/days post-injection. (4) WAIT BEFORE INCREASING DOSES -> Steady state takes AT LEAST 6–8 WEEKS; reduce promptly for side effects, but ONLY INCREASE after careful assessment over AT LEAST 1 MONTH (preferably longer). (5) AVOID ROUTINE ORAL + LAI POLYPHARMACY -> Risks inadvertent high-dose prescribing and extra physical-health monitoring.",
+      "drug": "Use test doses for oil-based FGA LAIs, start low, keep longest licensed interval, wait ≥1 month (steady state ≥6–8 wk) before dose increases, and avoid routine oral add-ons",
+      "drug_id": "flupentixol",
+      "dose": "See Table 1.8 for exact adult test doses, maintenance ranges, and intervals",
+      "duration": "Allow ≥6–8 weeks to reach steady state before judging full efficacy",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DIFFERENCES BETWEEN SGA LAIs (p.76, Table 1.8): Aripiprazole, paliperidone, risperidone, and olanzapine LAIs have broadly comparable efficacy (2021 86-RCT NMA favoured 3-monthly paliperidone, aripiprazole, olanzapine, and 1-monthly paliperidone), so selection hinges on ADVERSE EFFECTS & LOGISTICS: (1) ARIPIPRAZOLE (Abilify Maintena monthly / Asimtufii 2-monthly / Aristada q4–8w) -> does NOT raise prolactin, lower metabolic risk; (2) PALIPERIDONE (Xeplion monthly / Trevicta 3-monthly / Byannli 6-monthly) -> SUBSTANTIAL PROLACTIN RISE; Trevicta not for acute agitation; Byannli avoid in renal impairment (CrCl <80 mL/min); (3) OLANZAPINE PAMOATE (ZypAdhera) -> SIGNIFICANT WEIGHT GAIN & POST-INJECTION DELIRIUM/SEDATION SYNDROME (caused by unintended partial intravascular injection/vessel injury — requires post-injection observation); (4) FGA LAIs (flupentixol, fluphenazine, haloperidol) -> higher EPS risk (Table 1.8 continues in Part 2).",
+      "drug": "Match SGA LAI choice to prolactin, weight, renal, and observation constraints (e.g. avoid ZypAdhera if post-injection monitoring infeasible; avoid Byannli in renal impairment)",
+      "drug_id": "olanzapine",
+      "dose": "Respect loading requirements (paliperidone, aripiprazole) and mandatory post-injection observation (olanzapine pamoate)",
+      "duration": "Ongoing mental-state and physical-health review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient has a history of neuroleptic malignant syndrome (NMS) or severe drug reaction requiring immediate discontinuation",
+      "action": "AVOID LAI antipsychotics — because of their prolonged half-life, any serious adverse reaction will be long-lived and cannot be rapidly reversed."
+    },
+    {
+      "condition": "Patient on an LAI appears to worsen 1–2 weeks after initiation or reports brief deterioration just before their next injection",
+      "action": "Do NOT prematurely increase dose (steady state takes ≥6–8 weeks; wait ≥1 month before dose escalation) and do NOT shorten the dosing interval (steady-state troughs remain above threshold and shortening intervals does not improve efficacy)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.8 Long-Acting Injectable Antipsychotic Medications — Adult Doses & Frequencies (p.77, Part 1)",
+      "headers": [
+        "Drug (Brand)",
+        "Site & Test Dose",
+        "Dose Range & Interval",
+        "Key Comments"
+      ],
+      "rows": [
+        [
+          "Aripiprazole (Abilify Maintena)",
+          "Buttock [also deltoid licensed] | Test: Not required",
+          "300–400 mg monthly (Monthly)",
+          "Does not increase prolactin"
+        ],
+        [
+          "Aripiprazole (Abilify Asimtufii)",
+          "Gluteal | Test: Not required",
+          "720–960 mg every 2 months (8 wk)",
+          "Can be started after oral loading or as continuation of monthly injections"
+        ],
+        [
+          "Aripiprazole (Aristada Initio — US)",
+          "Deltoid or gluteal | Test: Not required",
+          "675 mg (Single dose, not for repeat dosing)",
+          "Given with 30 mg oral aripiprazole; first Aristada injection same day or up to 10 days after Aristada Initio"
+        ],
+        [
+          "Aripiprazole (Aristada — US)",
+          "Deltoid (441 mg) or gluteal | Test: Not required",
+          "441 mg, 662 mg monthly; 882 mg q4–6w; 1062 mg q2m (4–8 wk)",
+          "Give with 30 mg oral aripiprazole + 675 mg Aristada Initio, OR continue oral aripiprazole ×21 consecutive days"
+        ],
+        [
+          "Flupentixol decanoate (Depixol)",
+          "Buttock or thigh | Test: 20 mg",
+          "50 mg q4w to 400 mg/wk (2–4 wk)",
+          "Maximum licensed dose is high relative to other LAIs"
+        ],
+        [
+          "Fluphenazine decanoate (Modecate)",
+          "Gluteal region | Test: 12.5 mg",
+          "12.5 mg q2w to 100 mg q2w (2–5 wk)",
+          "High risk of EPS"
+        ],
+        [
+          "Haloperidol decanoate (Haldol)",
+          "Gluteal region | Test: 25 mg",
+          "50–300 mg every 4 weeks (4 wk)",
+          "High risk of EPS"
+        ],
+        [
+          "Olanzapine pamoate (ZypAdhera)",
+          "Gluteal | Test: Not required",
+          "150 mg q4w to 300 mg q2w (2–4 wk)",
+          "Risk of post-injection delirium/sedation syndrome"
+        ],
+        [
+          "Paliperidone palmitate monthly (Xeplion)",
+          "Deltoid or gluteal | Test: Not required",
+          "50–150 mg monthly (Monthly)",
+          "Loading dose required at treatment initiation"
+        ],
+        [
+          "Paliperidone palmitate 3-monthly (Trevicta)",
+          "Deltoid or gluteal | Test: Not required",
+          "175–525 mg every 3 months (3 months)",
+          "Not suitable for acutely agitated patients"
+        ],
+        [
+          "Paliperidone palmitate 6-monthly (Byannli)",
+          "Gluteal region | Test: Not required",
+          "700–1000 mg every 6 months (6 months)",
+          "Not recommended/contraindicated in mild (and moderate/severe) renal impairment (CrCl <80 mL/min)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Injection-site reactions, on-time attendance tracking, post-injection delirium/sedation observation (olanzapine pamoate), prolactin, metabolic panel, renal function (paliperidone), EPS & efficacy",
+      "when": "At every injection visit and systematically during maintenance (clinical practice often under-monitors LAI adverse effects)",
+      "action_threshold": "Missed/delayed injection -> proactive outreach; post-injection sedation/delirium -> emergency medical observation; adverse effects -> reduce dose (never escalate before ≥1 month)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Paliperidone palmitate 6-monthly (Byannli) must NOT be used in renal impairment (Table 1.8 flags mild renal impairment CrCl ≥50 to ≤80 mL/min; avoid across CrCl <80 mL/min).",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID LAIs AFTER NMS: Never use long-acting injections in patients with a history of serious reactions requiring immediate cessation (e.g. neuroleptic malignant syndrome).",
+    "OLANZAPINE PAMOATE POST-INJECTION SYNDROME: Risk of post-injection delirium/sedation syndrome from unintended partial intravascular injection or blood vessel injury.",
+    "DO NOT ESCALATE BEFORE STEADY STATE: LAI plasma levels accumulate over 6–8 weeks — wait at least 1 month (preferably longer) before increasing doses, and avoid routine oral + LAI polypharmacy."
+  ],
+  "notes": [
+    "Missing even 2+ monthly paliperidone injections per year (≤10 vs 11–12 doses/year) substantially increases relapse risk.",
+    "Table 1.8 continues in Part 2 (pp.78–80) with remaining LAIs (pipotiazine, risperidone formulations, zuclopenthixol) and table footnotes."
+  ],
+  "verify_flags": [
+    "TABLE 1.8 TYPOS & JURISDICTIONAL QUIRKS (Book p.77 | PDF p.101): (1) Under Aristada Initio, Comments misspells brand name 'Aristata' twice (should be 'Aristada'); (2) Aristada and Aristada Initio (aripiprazole lauroxil) are listed under column header 'UK trade name' despite being US-only brands unlicensed in the UK (and note Aristada top US strength is 1064 mg, printed here as '1062mg'); (3) Abilify Maintena lists injection site as 'Buttock' only (it is licensed for both gluteal and deltoid IM injection); (4) Byannli (6-monthly paliperidone) notes 'Contraindicated in mild renal impairment (CrCl ≥50 to ≤80 mL/minute)' — per UK/EU SmPC, Byannli is not recommended across all renal impairment (CrCl <80 mL/min)."
+  ],
+  "status": "approved"
+}

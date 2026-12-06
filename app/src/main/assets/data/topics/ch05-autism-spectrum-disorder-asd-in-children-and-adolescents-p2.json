@@ -1,0 +1,162 @@
+{
+  "id": "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p2",
+  "title": "Autism Spectrum Disorder (ASD) in Children & Adolescents (Part 2 of 2): Sleep Disturbance (Melatonin), Anxiety/OCD & Liquid Fluoxetine Dosing (Box 5.3)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-asd-tics",
+    "child-adolescent-insomnia-rt-doses",
+    "child-adolescent-anxiety-ocd-ptsd"
+  ],
+  "drug_tags": [
+    "buspirone",
+    "clomipramine",
+    "clonazepam",
+    "clonidine",
+    "fluoxetine",
+    "melatonin",
+    "propranolol",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "buspirone": "Preliminary data suggesting potential efficacy for anxiety in ASD — requires further evaluation",
+    "clomipramine": "Little or no solid evidence for treating anxiety or OCD symptoms in ASD",
+    "clonazepam": "Mentioned as option for ASD insomnia specifically driven by hyper-arousal",
+    "clonidine": "Mentioned as option for ASD insomnia specifically driven by hyper-arousal",
+    "fluoxetine": "Preliminary RCT data for OCD symptoms in ASD (confounded); if used for repetitive behaviours, use very low liquid doses (Box 5.3: 2.5 mg/day week 1 -> 0.3 -> 0.5 -> max 0.8 mg/kg/day) and monitor for suicidality, hostility & hyponatraemia",
+    "melatonin": "First-line pharmacotherapy for ASD sleep disturbance (17 studies; 5-study meta-analysis 1–10 mg, 14 days to >4 years; very well tolerated; melatonin + CBT superior to either alone or placebo)",
+    "propranolol": "Preliminary data showing positive cognitive effects in ASD — requires further evaluation",
+    "risperidone": "May benefit sleep in extreme irritability; reported OCD/anxiety reductions were confounded by high baseline irritability (insufficient evidence for primary anxiety/OCD in ASD)"
+  },
+  "synonyms": [
+    "ASD sleep",
+    "autism insomnia",
+    "melatonin ASD",
+    "Box 5.3",
+    "liquid fluoxetine autism",
+    "ASD OCD",
+    "ASD anxiety"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Autism spectrum disorder (ASD) in children and adolescents (Part 2 of 2)",
+    "book_pages": "610-613",
+    "pdf_pages": "634-637",
+    "tables_figures": [
+      "Box 5.3 Use of fluoxetine in children and adolescents (p.610)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Melatonin Combined with Cognitive Behavioural Therapy (CBT) for ASD Sleep Disturbance",
+      "drug_id": "melatonin",
+      "dose": "1–10 mg (studied for 14 days to >4 years); usually very well tolerated. Combining melatonin with CBT outperforms melatonin alone, CBT alone, and placebo",
+      "evidence": "Maudsley 15e (p.610): Beneficial across 17 paediatric ASD studies and a 5-study meta-analysis; understand sleep aetiology first (sleep-onset, sleep-maintenance, or circadian irregularity)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SLEEP DISTURBANCE IN ASD (pp.609–610): Children with ASD frequently experience sleep-onset insomnia, sleep-maintenance insomnia, and sleep–wake cycle irregularities (linked to melatonin-system abnormalities). Always clarify the underlying aetiology before medicating. MELATONIN has shown benefit in 17 ASD studies and a 5-study meta-analysis at 1–10 mg for 14 days to >4 years, with very good tolerability. Note that one RCT showed improved sleep onset without improving daytime behaviour, whereas MELATONIN + CBT was superior to melatonin alone, CBT alone, and placebo. Target underlying drivers when insomnia persists: RISPERIDONE may help sleep in extreme irritability; antidepressants may help in anxious/depressed children; and CLONIDINE or CLONAZEPAM may benefit insomnia driven by hyper-arousal.",
+      "drug": "Melatonin (1–10 mg) combined with CBT; match alternatives to underlying driver (risperidone for irritability, clonidine/clonazepam for hyper-arousal)",
+      "drug_id": "melatonin",
+      "dose": "Melatonin 1–10 mg (combine with behavioural/CBT sleep intervention)",
+      "duration": "Studied from 14 days to >4 years; review ongoing need periodically",
+      "if_no_response": "Reassess sleep hygiene/aetiology; consider clonidine or clonazepam if driven by hyper-arousal, or treat co-occurring irritability, anxiety, or depression"
+    },
+    {
+      "n": 2,
+      "action": "ANXIETY, OCD & DEPRESSION IN ASD (p.610): SSRIs have not yet established specific efficacy in ASD. A randomised trial showed preliminary benefit of FLUOXETINE for OCD symptoms in children with ASD, though confounding factors precluded firm conclusions. Similarly, although RISPERIDONE reduced OCD/anxiety in several studies, participant selection for high irritability prevents attributing a specific anti-OCD/anxiolytic effect. Overall, there is little or no firm evidence for treating anxiety or OCD in ASD with risperidone, CLOMIPRAMINE, or an SSRI. Preliminary data suggest BUSPIRONE may target anxiety in ASD and PROPRANOLOL may improve cognitive effects, though both require further evaluation.",
+      "drug": "Recognise limited evidence for SSRIs, clomipramine, and risperidone in ASD anxiety/OCD; prioritise adapted psychological care and cautious individualised trials",
+      "drug_id": "buspirone",
+      "dose": "If an SSRI is trialled for severe OCD/repetitive symptoms, use ultra-low liquid fluoxetine dosing (Box 5.3)",
+      "duration": "Monitor systematically with rating scales and discontinue if ineffective or poorly tolerated",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "LOW-DOSE LIQUID FLUOXETINE PROTOCOL FOR REPETITIVE BEHAVIOURS IN ASD (p.610, Box 5.3): Much lower fluoxetine doses are normally needed for repetitive behaviours in ASD than for depression. Use LIQUID FLUOXETINE (hydrochloride 20 mg/5 mL) starting at the lowest possible dose: 2.5 mg/day for Week 1 (note: 2.5 mg = 0.625 mL, which is difficult to measure accurately!), then flexible weight- and tolerability-based titration up to a MAXIMUM of 0.8 mg/kg/day — specifically 0.3 mg/kg/day for Week 2, 0.5 mg/kg/day for Week 3, and 0.8 mg/kg/day subsequently. Reduce dose if adverse effects become problematic. Actively monitor for treatment-emergent SUICIDAL BEHAVIOUR, SELF-HARM, AND HOSTILITY (especially at initiation) as well as HYPONATRAEMIA.",
+      "drug": "Liquid fluoxetine (20 mg/5 mL) ultra-low weight-based titration (Box 5.3)",
+      "drug_id": "fluoxetine",
+      "dose": "Week 1: 2.5 mg/day (= 0.625 mL); Week 2: 0.3 mg/kg/day; Week 3: 0.5 mg/kg/day; thereafter up to max 0.8 mg/kg/day (reduce if AEs emerge)",
+      "duration": "Flexible titration guided by weight, tolerability, and target behaviour tracking",
+      "if_no_response": "Reduce dose or taper off if adverse effects (activation, hostility, suicidality) or lack of efficacy occur"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "ASD insomnia fails to respond to melatonin + CBT and is driven by marked hyper-arousal",
+      "action": "Consider clonidine or clonazepam for hyper-arousal-related sleep disturbance after reviewing sleep aetiology and behavioural routines."
+    },
+    {
+      "condition": "Treatment-emergent hostility, agitation, self-harm, or suicidal behaviour appears after starting fluoxetine in ASD",
+      "action": "Urgently review safety and reduce or discontinue fluoxetine — autistic youth are particularly vulnerable to SSRI behavioural activation and adverse effects."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 5.3 Use of Liquid Fluoxetine (20 mg/5 mL) for Repetitive Behaviours in Paediatric ASD (p.610)",
+      "headers": [
+        "Timepoint / Parameter",
+        "Dose & Clinical Notes"
+      ],
+      "rows": [
+        [
+          "Formulation",
+          "Liquid fluoxetine hydrochloride 20 mg/5 mL"
+        ],
+        [
+          "Week 1 (starting dose)",
+          "2.5 mg/day (= 0.625 mL — note measuring accuracy challenge)"
+        ],
+        [
+          "Week 2",
+          "0.3 mg/kg/day (flexible based on weight & tolerability)"
+        ],
+        [
+          "Week 3",
+          "0.5 mg/kg/day"
+        ],
+        [
+          "Week 4+ (maximum)",
+          "Up to 0.8 mg/kg/day maximum; reduce if adverse effects are problematic"
+        ],
+        [
+          "Key safety monitoring",
+          "Treatment-emergent suicidal behaviour, self-harm, and hostility (especially early in treatment); hyponatraemia (see Chapter 3)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Sleep-onset/maintenance diary (melatonin); suicidal behaviour, self-harm, hostility, activation & serum sodium/hyponatraemia (fluoxetine)",
+      "when": "Baseline, closely during initial weeks of fluoxetine titration, and periodically on long-term melatonin",
+      "action_threshold": "Any emergent suicidality, self-harm, hostility, or hyponatraemia on fluoxetine requires immediate clinical review and dose reduction or cessation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Melatonin + CBT is first-line for ASD insomnia (well tolerated 1–10 mg); fluoxetine for ASD repetitive behaviours uses much lower liquid weight-based doses (starting 2.5 mg = 0.625 mL) with close early monitoring for suicidality and hostility.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "LIQUID FLUOXETINE MEASUREMENT RISK: Starting dose 2.5 mg/day equals 0.625 mL of 20 mg/5 mL oral solution — counsel parents carefully using an appropriate oral syringe to avoid dosing errors.",
+    "TREATMENT-EMERGENT SUICIDALITY & HOSTILITY: Monitor closely for suicidal behaviour, self-harm, hostility, and hyponatraemia, especially early in fluoxetine treatment.",
+    "DAYTIME BEHAVIOUR EXPECTATION WITH MELATONIN: Melatonin reliably improves sleep onset in ASD (best paired with CBT), but RCT data show daytime behaviour may not automatically improve."
+  ],
+  "notes": [
+    "See Part 1 (pp.605–609) for ASD core symptoms, comorbid ADHD pharmacotherapy, and Box 5.2 risperidone/aripiprazole dosing for irritability."
+  ],
+  "verify_flags": [
+    "TEXT TYPOS (Book p.610 | PDF p.634): Prints 'a randomised placebo-blind clinical trial' instead of 'placebo-controlled double-blind clinical trial' under Anxiety, OCD and depression, and Box 5.3 prints '2.5mg/day a day for 1 week' (duplicated 'a day')."
+  ],
+  "status": "approved"
+}

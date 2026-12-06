@@ -1,0 +1,214 @@
+{
+  "id": "ch10-epilepsy-p2",
+  "title": "Epilepsy (Part 2 of 2): Antipsychotics, ADHD & Anti-Dementia Drugs (Table 10.5B) & UK/International Driving Regulations",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "epilepsy-psychiatry"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "atomoxetine",
+    "brexpiprazole",
+    "carbamazepine",
+    "cariprazine",
+    "chlorpromazine",
+    "clozapine",
+    "dexamfetamine",
+    "donepezil",
+    "flupentixol",
+    "fluphenazine",
+    "galantamine",
+    "haloperidol",
+    "lamotrigine",
+    "loxapine",
+    "lurasidone",
+    "methylphenidate",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "rivastigmine",
+    "sulpiride",
+    "trifluoperazine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 10.5B LOW RISK — GOOD CHOICE: Safe in PWE; renally excreted -> minimal PK interactions with antiseizure drugs; seizures uncommon even in overdose",
+    "aripiprazole": "Table 10.5B LOW RISK — GOOD CHOICE: Rarely lowers seizure threshold; RCT seizure incidence similar to placebo",
+    "asenapine": "Table 10.5B Probably low risk (limited evidence): RCT seizure rate similar to placebo; very limited clinical experience in PWE",
+    "atomoxetine": "Table 10.5B ADHD Probably low risk (limited data): Small retrospective study in PWE showed high discontinuation (NONE due to seizure exacerbation); non-epilepsy seizure rate similar to placebo",
+    "brexpiprazole": "Table 10.5B Probably low risk (limited evidence): RCT seizure rate similar to placebo; very limited clinical experience in PWE",
+    "carbamazepine": "Table 10.5B Clozapine CONTRAINDICATION (p.816): NEVER combine carbamazepine with clozapine (blood dyscrasias + slashed clozapine levels — use lamotrigine)",
+    "cariprazine": "Table 10.5B Probably low risk (limited evidence): RCT seizure rate similar to placebo; very limited clinical experience in PWE",
+    "chlorpromazine": "Table 10.5B HIGHER RISK — AVOID: Low-potency FGA best avoided in PWE; doses >1g/day carry a 9% incidence of seizures",
+    "clozapine": "Table 10.5B HIGHER RISK — CARE REQUIRED: MOST proconvulsive antipsychotic, BUT can be used successfully in PWE stable on ASMs & even treatment-resistant epilepsy; NEVER combine w/ carbamazepine -> LAMOTRIGINE is the ASM of choice",
+    "dexamfetamine": "Table 10.5B ADHD Probably low risk (limited data): Small retrospective PWE study showed NO seizure increase in well-controlled epilepsy; historically used as adjunctive antiseizure agent",
+    "donepezil": "Table 10.5B Anti-Dementia LOW RISK: No increased risk of seizures observed (Ref 70)",
+    "flupentixol": "Table 10.5B LOW RISK — GOOD CHOICE: High-potency FGA with low risk of lowering seizure threshold (avoid depots where possible)",
+    "fluphenazine": "Table 10.5B LOW RISK — GOOD CHOICE: High-potency FGA with low risk of lowering seizure threshold",
+    "galantamine": "Table 10.5B Anti-Dementia LOW RISK: No increased risk of seizures observed (Ref 70)",
+    "haloperidol": "Table 10.5B LOW RISK — GOOD CHOICE: High-potency FGA with low risk of lowering seizure threshold (avoid depots where possible)",
+    "lamotrigine": "Table 10.5B Clozapine ASM OF CHOICE (p.816): Recommended antiseizure medication of choice when clozapine is needed in PWE (avoid carbamazepine!)",
+    "loxapine": "Table 10.5B HIGHER RISK — AVOID: Highest rate of seizures among all FGAs (Ref 59)",
+    "lurasidone": "Table 10.5B Probably low risk (limited evidence): RCT seizure rate similar to placebo; very limited clinical experience in PWE",
+    "methylphenidate": "Table 10.5B ADHD LOW RISK: Supported by 3 paediatric epilepsy RCTs (0.3-1mg/kg/day) & adult single-dose/open-label studies; case-control showed transient early post-start seizure rise (not long-term) -> use caution & watch higher doses",
+    "olanzapine": "Table 10.5B Moderate risk — care required: Linked to seizures in RCTs (overall risk considered low & recommended by some; EEG changes variable, both anticonvulsant & proconvulsant reports)",
+    "quetiapine": "Table 10.5B Moderate risk — care required: Linked to seizures in RCTs (overall threshold risk low), BUT carries HIGH RISK OF DRUG INTERACTIONS in PWE (CYP3A4 induction by ASMs!)",
+    "risperidone": "Table 10.5B LOW RISK — GOOD CHOICE: Unlikely to lower seizure threshold; RCT seizure rate similar to placebo; recommended for PWE (safe in adolescent epilepsy case series)",
+    "rivastigmine": "Table 10.5B Anti-Dementia LOW RISK: No increased risk of seizures observed (Ref 70)",
+    "sulpiride": "Table 10.5B LOW RISK — GOOD CHOICE: Safe in PWE; renally excreted -> minimal PK interactions with ASMs; seizures uncommon in overdose",
+    "trifluoperazine": "Table 10.5B LOW RISK — GOOD CHOICE: High-potency FGA with low risk of lowering seizure threshold",
+    "ziprasidone": "Table 10.5B LOW RISK — GOOD CHOICE: Rarely lowers seizure threshold; RCT seizure incidence similar to placebo"
+  },
+  "synonyms": [
+    "antipsychotics epilepsy",
+    "clozapine epilepsy",
+    "ADHD epilepsy",
+    "methylphenidate epilepsy",
+    "epilepsy driving DVLA",
+    "Table 10.5"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Epilepsy",
+    "book_pages": "816-819",
+    "pdf_pages": "840-843",
+    "tables_figures": [
+      "Table 10.5 Psychotropics in epilepsy — Antipsychotics, ADHD & Acetylcholinesterase Inhibitors (pp.816-817)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Low-Risk Antipsychotics in PWE: Amisulpride / Sulpiride, Aripiprazole, Risperidone, Ziprasidone or High-Potency FGAs (Haloperidol, Trifluoperazine, Flupentixol, Fluphenazine)",
+      "drug_id": "amisulpride",
+      "dose": "Start low & titrate slowly; amisulpride/sulpiride are renally cleared -> avoid CYP enzyme-induction losses with ASMs; avoid low-potency FGAs (chlorpromazine), loxapine, zotepine & depots",
+      "evidence": "Table 10.5 (p.816): Aripiprazole, risperidone & ziprasidone show placebo-level seizure rates in RCTs; amisulpride/sulpiride avoid ASM CYP interactions and rarely cause seizures even in overdose."
+    },
+    {
+      "drug": "ADHD & Dementia in PWE: Methylphenidate (0.3–1 mg/kg/day) & Cholinesterase Inhibitors (Donepezil, Rivastigmine, Galantamine)",
+      "drug_id": "methylphenidate",
+      "dose": "Methylphenidate supported by 3 paediatric epilepsy RCTs (0.3-1mg/kg/day) & adult studies; caution at initiation & high doses; AChEIs carry NO observed excess seizure risk",
+      "evidence": "Table 10.5 (pp.816-817, Refs 11, 60-70): Well-controlled epilepsy is NOT a contraindication to methylphenidate, amfetamines, atomoxetine or AChEIs."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIPSYCHOTICS IN PEOPLE WITH EPILEPSY (p.816, Table 10.5B): (1) LOW RISK — GOOD CHOICES: AMISULPRIDE & SULPIRIDE (renally excreted -> minimal ASM PK interactions; seizures uncommon even in overdose!), ARIPIPRAZOLE & ZIPRASIDONE (RCT seizure rates similar to placebo), RISPERIDONE (recommended for PWE; safe in adolescent epilepsy), HIGH-POTENCY FGAs (haloperidol, fluphenazine, trifluoperazine, flupentixol). (2) PROBABLY LOW RISK (very limited PWE data): ASENAPINE, BREXPIPRAZOLE, CARIPRAZINE, LURASIDONE (placebo-like RCT seizure rates). (3) MODERATE RISK — CARE REQUIRED: OLANZAPINE & QUETIAPINE (both linked to seizures in RCTs though overall risk low; QUETIAPINE has HIGH CYP3A4 interaction risk with enzyme-inducing ASMs!). (4) HIGHER RISK — CARE REQUIRED: CLOZAPINE (MOST proconvulsive antipsychotic — YET usable in PWE stable on ASMs and even treatment-resistant epilepsy; NEVER combine with carbamazepine [blood dyscrasias + slashed clozapine levels]; LAMOTRIGINE is the ASM of choice!). (5) HIGHER RISK — AVOID: LOW-POTENCY FGAs (e.g. CHLORPROMAZINE — >1g/day carries 9% seizure incidence!), LOXAPINE (highest seizure rate among FGAs!), ZOTEPINE (dose-related proconvulsive effect) & DEPOT ANTIPSYCHOTICS (complex kinetics, delayed seizures & cannot be rapidly withdrawn -> extreme care only).",
+      "drug": "Amisulpride / Sulpiride / Aripiprazole / Risperidone (if Clozapine needed -> pair with Lamotrigine, NEVER Carbamazepine)",
+      "drug_id": "clozapine",
+      "dose": "Avoid chlorpromazine (>1g/d = 9% seizures), loxapine, zotepine & depots",
+      "duration": "Monitor seizure frequency & psychotropic levels if enzyme-inducing ASM present",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ADHD MEDICATIONS & CHOLINESTERASE INHIBITORS IN PWE (pp.816-817, Table 10.5B): (1) METHYLPHENIDATE (Low risk): 3 RCTs confirm safety & efficacy in children with epilepsy (0.3-1mg/kg/day), plus adult RCT/open-label support; one self-controlled case series (Ref 62) saw an early post-initiation seizure rise (NOT long-term) -> use caution on starting & avoid unnecessarily high doses. (2) AMFETAMINES (Probably low risk — limited data): small retrospective PWE study showed NO seizure rise in well-controlled epilepsy (dexamfetamine historically used as adjunctive ASM). (3) ATOMOXETINE (Probably low risk — limited data): high discontinuation in small PWE study, though NONE due to seizure worsening; placebo-like seizure rate in non-epilepsy cohorts. (4) ACETYLCHOLINESTERASE INHIBITORS (DONEPEZIL, RIVASTIGMINE, GALANTAMINE — Low risk): NO increased seizure risk observed (Ref 70).",
+      "drug": "Methylphenidate (0.3-1mg/kg/d) / Amfetamines / Atomoxetine | Donepezil / Rivastigmine / Galantamine",
+      "drug_id": "methylphenidate",
+      "dose": "Start cautiously and monitor early post-initiation period & high doses for methylphenidate",
+      "duration": "Ongoing seizure monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "EPILEPSY & DRIVING LEGAL CONSEQUENCES (p.817): Inducing a breakthrough seizure with an antidepressant or antipsychotic carries MAJOR legal/lifestyle consequences! Under UK DVLA regulations (www.gov.uk/epilepsy-and-driving), a person with epilepsy CANNOT drive a car if they have had an AWAKE SEIZURE within the previous 1 YEAR (they may remain eligible ONLY if seizures occur exclusively during sleep with an established nocturnal pattern for at least 3 YEARS). Most other countries mandate a seizure-free period of 6 to 36 months. Always counsel PWE on driving implications before starting or adjusting any drug that lowers seizure threshold!",
+      "drug": "Counsel on UK DVLA (1-year awake seizure ban / >=3-year sleep-only rule) before altering psychotropics",
+      "drug_id": "",
+      "dose": "Document seizure-risk & driving discussion in clinical notes",
+      "duration": "Pages 817-819 list References 1–71 for Epilepsy",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with epilepsy and treatment-resistant schizophrenia requires clozapine",
+      "action": "Clozapine can be used successfully in PWE stable on antiseizure therapy (even in drug-resistant epilepsy, Ref 58). Strictly AVOID carbamazepine (additive agranulocytosis + severe clozapine level reduction) — use LAMOTRIGINE as the antiseizure medication of choice (Table 10.5), titrate clozapine slowly and monitor plasma levels."
+    },
+    {
+      "condition": "Patient with epilepsy taking an enzyme-inducing ASM (carbamazepine, phenytoin, phenobarbital) requires an antipsychotic",
+      "action": "Prefer AMISULPRIDE or SULPIRIDE (renally excreted, avoiding CYP induction) — avoid quetiapine where possible because CYP3A4 induction severely reduces quetiapine plasma levels and causes treatment failure."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.5 (Part B): Antipsychotics, ADHD & Anti-Dementia Drugs in PWE (pp.816-817)",
+      "headers": [
+        "Risk Tier & Class",
+        "Medications",
+        "Key Clinical Notes"
+      ],
+      "rows": [
+        [
+          "Antipsychotics: Low risk — GOOD CHOICES",
+          "Amisulpride, Sulpiride, Aripiprazole, Ziprasidone, Risperidone, High-potency FGAs (haloperidol, fluphenazine, trifluoperazine, flupentixol)",
+          "Amisulpride/sulpiride avoid ASM CYP interactions & rare overdose seizures; aripiprazole/ziprasidone/risperidone = placebo in RCTs"
+        ],
+        [
+          "Antipsychotics: Probably low risk (limited data)",
+          "Asenapine, Brexpiprazole, Cariprazine, Lurasidone",
+          "RCT seizure rate similar to placebo; very limited PWE clinical experience"
+        ],
+        [
+          "Antipsychotics: Moderate risk — care required",
+          "Olanzapine, Quetiapine",
+          "Seizures seen in RCTs (low overall threshold risk); quetiapine has HIGH CYP interaction risk in PWE"
+        ],
+        [
+          "Antipsychotics: Higher risk — care required",
+          "Clozapine",
+          "Most proconvulsive antipsychotic, usable w/ stable ASMs; NEVER w/ carbamazepine -> LAMOTRIGINE is ASM of choice"
+        ],
+        [
+          "Antipsychotics: Higher risk — AVOID",
+          "Low-potency FGAs (chlorpromazine >1g/d = 9% seizures), Loxapine (highest FGA rate), Zotepine, Depot antipsychotics",
+          "Avoid depots (delayed seizures & cannot be rapidly withdrawn)"
+        ],
+        [
+          "ADHD Drugs: Low / Probably low risk",
+          "Methylphenidate (low), Amfetamines (probably low), Atomoxetine (probably low)",
+          "MPH: 3 paediatric RCTs (0.3-1mg/kg/d) + adult data (watch early start & high doses); no excess seizures in controlled epilepsy"
+        ],
+        [
+          "Anti-Dementia: Low risk",
+          "Donepezil, Rivastigmine, Galantamine",
+          "No increased risk of seizures observed"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Seizure frequency, clozapine/psychotropic TDM (especially with enzyme-inducing ASMs) & driving eligibility review",
+      "when": "Baseline, during initiation/titration (including early methylphenidate start) & after any dose/ASM change",
+      "action_threshold": "Any breakthrough awake seizure triggers a 1-year UK car driving ban — reassess psychotropic dose/choice and optimise ASM immediately."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Cholinesterase inhibitors (donepezil, rivastigmine, galantamine) show no increased seizure risk in dementia cohorts.",
+    "children": "Three RCTs confirm safety & efficacy of methylphenidate (0.3-1mg/kg/day) in children with epilepsy; risperidone case series supports safety in adolescents with epilepsy.",
+    "renal": "Amisulpride & sulpiride depend on normal renal function for their CYP-free advantage in PWE.",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER COMBINE CLOZAPINE WITH CARBAMAZEPINE (blood dyscrasias + slashed clozapine levels) — use LAMOTRIGINE as the ASM of choice in PWE requiring clozapine.",
+    "AVOID CHLORPROMAZINE (>1g/day = 9% seizure incidence), LOXAPINE (highest FGA seizure rate), ZOTEPINE & DEPOT ANTIPSYCHOTICS (delayed seizures, cannot be rapidly withdrawn) in PWE.",
+    "DRIVING IMPACT: A single drug-induced awake seizure triggers a 1-YEAR UK DVLA car driving ban (or 6–36 months internationally) — always counsel PWE beforehand.",
+    "Table 10.5 reflects THERAPEUTIC doses only — supratherapeutic/overdose seizure risk is substantially higher (see Chapter 13)."
+  ],
+  "notes": [
+    "Pages 817-819 contain References 1–71 for Epilepsy."
+  ],
+  "verify_flags": [
+    "Missing subheading in source table (Book p.817 | PDF p.841, Table 10.5): 'Acetylcholinesterase inhibitors: donepezil/rivastigmine/galantamine' is appended under the 'Drugs for ADHD' section heading without a separate 'Anti-dementia drugs' subheading."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,267 @@
+{
+  "id": "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p3",
+  "title": "Psychotropic Medication Doses in Older Adults (Part 3 of 3): Risperidone LAI, Mood Stabilisers, Anxiolytics/Hypnotics (incl. DORAs & Pregabalin) & Footnotes/References",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "older-adults-depression-dosing",
+    "bpsd-inappropriate-sexual-behaviour"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "clonazepam",
+    "daridorexant",
+    "diazepam",
+    "lamotrigine",
+    "lemborexant",
+    "lithium",
+    "lorazepam",
+    "melatonin",
+    "pregabalin",
+    "risperidone",
+    "valproate",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "carbamazepine": "Bipolar disorder: start 50mg bd or 100mg bd* -> maintenance 200-400mg/day* -> max 600-800mg/day*; caution drug interactions; check LFTs, FBC, U&Es & consider plasma levels",
+    "clonazepam": "Agitation: start 0.5mg daily -> maintenance 1-2mg/day* -> max 4mg/day*",
+    "daridorexant": "Insomnia (DORA): start 25mg nocte -> maintenance 25-50mg nocte -> max 50mg nocte; take within 30 minutes before bed with >=7 hours remaining before planned awakening",
+    "diazepam": "Agitation: start 1mg tds -> maintenance 1mg tds* -> max 7.5-15mg/day in divided doses (for anxiety)",
+    "lamotrigine": "Bipolar disorder (titrate as in young adults; check DDIs): monotherapy 25mg od -> +25mg q14d -> max 200mg/d*; with valproate 25mg alternate days -> +25mg q14d -> max 100mg/d*; with carbamazepine 50mg od -> +50mg q14d -> max 100mg bd*",
+    "lemborexant": "Insomnia (DORA): start 5mg nocte (max once/night, immediately before bed) -> 5-10mg nocte -> max 10mg nocte; CAUTION >5mg in >=65y (higher fall risk); max 5mg nocte with weak CYP3A inhibitors or moderate hepatic impairment (AVOID in severe hepatic impairment)",
+    "lithium": "Lithium carbonate MR (Bipolar disorder, mania/depression): start 100-200mg nocte* -> maintenance 200-600mg/d* -> max 600-1200mg/d (AIM FOR PLASMA LEVELS 0.4-0.7mmol/L in elderly); caution DDIs; monitor renal, thyroid & regular levels",
+    "lorazepam": "PRN ONLY — avoid regular use (short t1/2 & dependence risk): start 0.5mg daily -> 0.5-2mg daily* -> max 2mg/day",
+    "melatonin": "Insomnia (short-term up to 13 weeks): start 2mg MR once daily (1-2h before bedtime) -> maintenance 2mg od -> occasionally 10mg/day MR used successfully in dementia",
+    "pregabalin": "GAD (adjust for renal function): usually start 25mg bd (+25mg bd weekly; up to 75mg bd if healthy/normal renal) -> usually 150mg/d* (up to 150mg bd if healthy/normal renal) -> max 150-300mg/day*",
+    "risperidone": "Long-acting injection (monitor renal function): start 25mg q2w -> maintenance 25mg q2w -> max 25mg q2w (consider 37.5mg q2w in patients treated with oral risperidone >4mg/day)",
+    "valproate": "Bipolar: sodium valproate 100-200mg bd* -> 200-400mg bd* -> max 400mg bd*; semi-sodium valproate 250mg od/bd* -> 500mg-1g/d* -> max 1g/d* (check LFTs/levels). Dementia agitation (NOT licensed & NOT recommended): sodium valproate 50mg bd liquid or 100mg bd* -> 100-200mg bd* -> max 200mg bd*",
+    "zolpidem": "Insomnia (short-term up to 4 weeks): start 5mg nocte -> maintenance 5mg nocte -> max 5mg nocte",
+    "zopiclone": "Insomnia (short-term up to 4 weeks): start 3.75mg nocte -> maintenance 3.75-7.5mg nocte -> max 7.5mg nocte"
+  },
+  "synonyms": [
+    "elderly lithium target 0.4-0.7",
+    "elderly mood stabiliser doses",
+    "elderly hypnotic doses",
+    "daridorexant elderly",
+    "lemborexant elderly",
+    "risperidone LAI elderly"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "A guide to medication doses of commonly used psychotropics in older adults",
+    "book_pages": "709-712",
+    "pdf_pages": "733-736",
+    "tables_figures": [
+      "Risperidone LAI & Mood Stabilisers dosing table in older adults (p.709)",
+      "Anxiolytics & Hypnotics dosing table in older adults + Footnotes & References 1-32 (pp.710-712)"
+    ]
+  },
+  "provenance": "verbatim",
+  "first_line": [
+    {
+      "drug": "Lower elderly lithium plasma target (0.4-0.7mmol/L) & strict hypnotic/BZD ceilings",
+      "drug_id": "lithium",
+      "dose": "Lithium carbonate MR 100-200mg nocte* -> target plasma level 0.4-0.7mmol/L; Zolpidem max 5mg nocte; Zopiclone 3.75-7.5mg nocte; Lorazepam PRN only (max 2mg/d)",
+      "evidence": "Compiled from BNF October 2023, UK SmPCs, US prescribing information & geriatric psychiatry studies (Refs 1-32, pp.711-712)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RISPERIDONE LAI & MOOD STABILISERS IN OLDER ADULTS (p.709): (1) RISPERIDONE LAI (monitor renal function): 25mg every 2 weeks (start, maintenance & usual max; consider 37.5mg q2w if previously on oral risperidone >4mg/day). (2) LITHIUM CARBONATE MR (bipolar/mania/depression): 100-200mg nocte* -> 200-600mg/d* -> max 600-1200mg/d — AIM FOR PLASMA LEVELS 0.4-0.7mmol/L in elderly; caution DDIs; monitor renal, thyroid & levels regularly. (3) CARBAMAZEPINE (bipolar): 50-100mg bd* -> 200-400mg/d* -> max 600-800mg/d*; check LFTs, FBC, U&Es & consider levels; caution DDIs. (4) LAMOTRIGINE (bipolar — titrate as in young adults & adjust for DDIs): monotherapy 25mg od -> +25mg q14d -> max 200mg/d*; with valproate 25mg alternate days -> +25mg q14d -> max 100mg/d*; with carbamazepine 50mg od -> +50mg q14d -> max 100mg bd*. (5) SODIUM / SEMI-SODIUM VALPROATE: bipolar — sodium valproate 100-200mg bd* -> 200-400mg bd* -> max 400mg bd*; semi-sodium valproate 250mg od/bd* -> 500mg-1g/d* -> max 1g/d* (check LFTs & levels); agitation in dementia (NOT licensed & NOT recommended) — sodium valproate 50mg bd liquid or 100mg bd* -> 100-200mg bd* -> max 200mg bd*.",
+      "drug": "Lithium / Carbamazepine / Lamotrigine / Valproate / Risperidone LAI",
+      "drug_id": "lithium",
+      "dose": "Lithium aim 0.4-0.7mmol/L; Risperidone LAI 25mg q2w; see Table 1 for full mood stabiliser doses",
+      "duration": "Regular renal, thyroid, FBC, LFT, U&E & plasma level surveillance",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANXIOLYTICS & HYPNOTICS IN OLDER ADULTS (pp.710-711): Minimise fall, cognitive & dependence hazards: (1) BENZODIAZEPINES — LORAZEPAM PRN ONLY (avoid regular use: short t1/2 & dependence): 0.5mg -> 0.5-2mg/d* -> max 2mg/d; CLONAZEPAM (agitation): 0.5mg -> 1-2mg/d* -> max 4mg/d*; DIAZEPAM (agitation): 1mg tds -> 1mg tds* -> max 7.5-15mg/d divided (for anxiety). (2) Z-DRUGS (short-term <=4 weeks) — ZOLPIDEM 5mg nocte (start, maintenance & max); ZOPICLONE 3.75mg -> 3.75-7.5mg -> max 7.5mg nocte. (3) MELATONIN (short-term <=13 weeks) — 2mg MR once daily (1-2h before bed; occasionally up to 10mg/d MR used successfully in dementia). (4) DUAL OREXIN RECEPTOR ANTAGONISTS (DORAs) — DARIDOREXANT 25mg -> 25-50mg -> max 50mg nocte (take within 30 min of bed with >=7h before waking); LEMBOREXANT 5mg -> 5-10mg -> max 10mg nocte (CAUTION >5mg in >=65y due to higher fall risk; max 5mg nocte with weak CYP3A inhibitors or moderate hepatic impairment; AVOID in severe hepatic impairment). (5) PREGABALIN (GAD — adjust for renal function) — usually 25mg bd (+25mg bd weekly; up to 75mg bd if healthy/normal renal) -> usually 150mg/d* (up to 150mg bd if healthy/normal renal) -> max 150-300mg/day*.",
+      "drug": "Daridorexant / Lemborexant / Melatonin / Pregabalin / Z-drugs / BZDs",
+      "drug_id": "melatonin",
+      "dose": "See Table 2 below for exact older-adult starting, maintenance & maximum ceilings",
+      "duration": "Z-drugs <=4 weeks; Melatonin <=13 weeks; Lorazepam PRN only",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Older adult (>=65y) prescribed Lemborexant for insomnia",
+      "action": "Start 5mg nocte immediately before bed; use CAUTION with doses >5mg due to higher fall risk. Cap at 5mg nocte with weak CYP3A inhibitors or moderate hepatic impairment; AVOID in severe hepatic impairment."
+    },
+    {
+      "condition": "Older adult on Lamotrigine with concurrent Valproate or Carbamazepine",
+      "action": "With valproate: start 25mg alternate days (max 100mg/day*). With carbamazepine: start 50mg daily, increase by 50mg q14d (max 100mg bd*)."
+    },
+    {
+      "condition": "Older adult with bipolar disorder on Lithium",
+      "action": "Start 100-200mg MR nocte* and target LOWER elderly plasma levels of 0.4-0.7mmol/L; monitor renal, thyroid and drug interactions (NSAIDs, ACEi/ARBs, thiazides)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Risperidone LAI & Mood Stabilisers: Older-Adult Dosing Guide (p.709)",
+      "headers": [
+        "Drug & Indication",
+        "Starting Dose",
+        "Usual Maintenance",
+        "Maximum Dose & Monitoring"
+      ],
+      "rows": [
+        [
+          "Risperidone LAI",
+          "25mg every 2 weeks",
+          "25mg every 2 weeks",
+          "25mg q2w (consider 37.5mg q2w if oral risperidone >4mg/d); monitor renal function"
+        ],
+        [
+          "Carbamazepine (Bipolar)",
+          "50mg bd or 100mg bd*",
+          "200-400mg/day*",
+          "600-800mg/day*; check LFTs, FBC, U&Es & consider levels; caution DDIs"
+        ],
+        [
+          "Lamotrigine (Bipolar — monotherapy)",
+          "25mg daily",
+          "+25mg every 14 days",
+          "200mg/day* (check interactions per BNF)"
+        ],
+        [
+          "Lamotrigine (with Valproate)",
+          "25mg alternate days",
+          "+25mg every 14 days (check BNF for intermediate 25mg od step)",
+          "100mg/day*"
+        ],
+        [
+          "Lamotrigine (with Carbamazepine)",
+          "50mg daily",
+          "+50mg every 14 days",
+          "100mg bd*"
+        ],
+        [
+          "Lithium carbonate MR (Bipolar / mania / depression)",
+          "100-200mg nocte*",
+          "200-600mg daily*",
+          "600-1200mg daily — AIM 0.4-0.7mmol/L; monitor renal, thyroid & levels"
+        ],
+        [
+          "Sodium / Semi-sodium valproate (Bipolar)",
+          "Sodium: 100-200mg bd*; Semi-sodium: 250mg od or bd*",
+          "Sodium: 200-400mg bd*; Semi-sodium: 500mg-1g daily*",
+          "Sodium: 400mg bd*; Semi-sodium: 1g daily*; check LFTs & consider levels"
+        ],
+        [
+          "Sodium valproate (Dementia agitation — NOT licensed & NOT recommended)",
+          "50mg bd (liquid) or 100mg bd*",
+          "100-200mg bd*",
+          "200mg bd* (check response, tolerability & levels)"
+        ]
+      ]
+    },
+    {
+      "title": "Anxiolytics & Hypnotics: Older-Adult Dosing Guide (pp.710-711)",
+      "headers": [
+        "Drug & Indication",
+        "Starting Dose",
+        "Usual Maintenance",
+        "Maximum Dose & Notes"
+      ],
+      "rows": [
+        [
+          "Clonazepam (Agitation)",
+          "0.5mg daily",
+          "1-2mg/day*",
+          "4mg/day*"
+        ],
+        [
+          "Daridorexant (Insomnia)",
+          "25mg nocte",
+          "25-50mg nocte",
+          "50mg nocte (take <=30min pre-bed with >=7h before waking)"
+        ],
+        [
+          "Diazepam (Agitation)",
+          "1mg tds",
+          "1mg tds*",
+          "7.5-15mg/day divided (for anxiety)"
+        ],
+        [
+          "Lemborexant (Insomnia)",
+          "5mg nocte (max 1x/night, immediately pre-bed)",
+          "5-10mg nocte",
+          "10mg nocte (caution >5mg >=65y — falls; max 5mg w/ weak CYP3A inhibitors or mod hepatic; AVOID severe hepatic)"
+        ],
+        [
+          "Lorazepam (PRN only)",
+          "0.5mg daily",
+          "0.5-2mg daily*",
+          "2mg/day (avoid regular use — short t1/2 & dependence)"
+        ],
+        [
+          "Melatonin (Insomnia <=13w)",
+          "2mg MR od (1-2h pre-bed)",
+          "2mg once daily",
+          "Occasionally 10mg/day MR used successfully in dementia"
+        ],
+        [
+          "Pregabalin (GAD)",
+          "Usually 25mg bd (+25mg bd weekly; up to 75mg bd if healthy/normal renal)",
+          "Usually 150mg daily* (up to 150mg bd if healthy/normal renal)",
+          "150-300mg/day* (adjust for renal function)"
+        ],
+        [
+          "Zolpidem (Insomnia <=4w)",
+          "5mg nocte",
+          "5mg nocte",
+          "5mg nocte"
+        ],
+        [
+          "Zopiclone (Insomnia <=4w)",
+          "3.75mg nocte",
+          "3.75-7.5mg nocte",
+          "7.5mg nocte"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Lithium plasma levels, eGFR/U&Es & TFTs",
+      "when": "Regularly during titration & maintenance",
+      "action_threshold": "Target lower older-adult lithium plasma range of 0.4-0.7mmol/L; screen for nephrotoxic/interacting drugs."
+    },
+    {
+      "test": "LFTs, FBC, U&Es & plasma levels (Carbamazepine / Valproate) + Renal function (Risperidone LAI / Pregabalin)",
+      "when": "Baseline and periodically during therapy",
+      "action_threshold": "Adjust pregabalin & risperidone LAI for renal impairment; check LFTs on valproate and FBC/LFTs/Na+ on carbamazepine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Target lithium 0.4-0.7mmol/L; zolpidem max 5mg nocte; zopiclone start 3.75mg nocte; lemborexant caution >5mg >=65y (falls); lorazepam PRN only; sodium valproate NOT licensed & NOT recommended for dementia agitation.",
+    "children": "",
+    "renal": "Monitor renal function on risperidone LAI, lithium and pregabalin (dose-adjust pregabalin per CrCl).",
+    "hepatic": "Lemborexant: max 5mg nocte in moderate hepatic impairment and AVOID in severe hepatic impairment. Check LFTs on valproate & carbamazepine.",
+    "cardiac": "",
+    "substance_use": "Avoid regular lorazepam (short half-life and high risk of dependence); limit Z-drugs to <=4 weeks."
+  },
+  "warnings": [
+    "Lithium target plasma level in older adults is LOWER: aim for 0.4-0.7mmol/L (start 100-200mg MR nocte*).",
+    "Sodium valproate is NOT licensed and NOT recommended for agitation in dementia (listed solely for dose reference where encountered).",
+    "Lemborexant >5mg carries higher fall risk in patients >=65 years; cap at 5mg with weak CYP3A inhibitors or moderate hepatic impairment and AVOID in severe hepatic impairment.",
+    "Use lorazepam PRN ONLY (avoid regular dosing due to short half-life and dependence risk) and restrict Z-drugs to <=4 weeks."
+  ],
+  "notes": [
+    "Guide footnotes (p.711): Where no references are given, BNF October 2023 (Ref 1) was used. Asterisk (*) denotes no specific elderly literature — stated maximum doses are conservative and may be exceeded if well tolerated following clinician assessment.",
+    "References 1-32 on pp.711-712 cover all three parts of the Older Adults Psychotropic Dosing Guide (pp.700-712)."
+  ],
+  "verify_flags": [
+    "Titration ambiguity (Book p.709 | PDF p.733, Lamotrigine with valproate): Lists starting dose '25mg on alternate days' followed directly by 'Increase by 25mg steps every 14 days' without explicitly stating the standard BNF/SmPC intermediate step of 25mg daily for 2 weeks before stepping by 25mg (jumping straight from 25mg alt days to 25mg daily is +12.5mg/day, not +25mg/day).",
+    "Minor reference typos (Book p.711 | PDF p.735): Ref 2 prints '(last assessed October 2023)' instead of '(last accessed October 2023)'; Ref 8 URL appends stray ';%202022.' artifact."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,201 @@
+{
+  "id": "ch04-substance-misuse-in-pregnancy",
+  "title": "Substance misuse in pregnancy & breastfeeding (Table 4.27): alcohol, tobacco/NRT, opioids/OST & detox, cannabis, benzodiazepines & stimulants",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "substance-misuse-in-pregnancy",
+    "pregnancy-prescribing",
+    "breastfeeding-prescribing"
+  ],
+  "drug_tags": [
+    "acamprosate",
+    "buprenorphine",
+    "bupropion",
+    "chlordiazepoxide",
+    "diazepam",
+    "disulfiram",
+    "methadone",
+    "naltrexone",
+    "nicotine-replacement-therapy",
+    "varenicline"
+  ],
+  "drug_roles": {
+    "acamprosate": "Table 4.27 Alcohol: NOT advised in pregnancy (lack of safety data; high-dose animal malformations/stillbirth; retrospective cohort showed no excess anomalies, small unpublished n=32 confounded by alcohol)",
+    "buprenorphine": "Table 4.27 Opioids: commence/continue OST in pregnancy (lower NAS, preterm/SGA/LBW & congenital malformation risk vs methadone; DO NOT switch from methadone to buprenorphine in pregnancy — withdrawal risk); Suboxone 2020/2023 reviews no less safe than buprenorphine alone; pregnancy increases metabolism -> increase dosing frequency; Buvidal very limited safety data; encourage breastfeeding (low milk levels, reduces NAS; wean gradually)",
+    "bupropion": "Table 4.27 Tobacco: NOT recommended for smoking cessation in pregnancy (if prescribed for depression, may continue after risk-benefit analysis; human data show no consistent excess risk)",
+    "chlordiazepoxide": "Table 4.27 Alcohol: benzodiazepine of choice (alongside diazepam) for short-duration medically assisted alcohol withdrawal in pregnancy",
+    "diazepam": "Table 4.27 Alcohol & Benzodiazepines: benzodiazepine of choice (with chlordiazepoxide) for short alcohol detox in pregnancy; for illicit BZD dependence, stabilise on lowest effective diazepam & gradually reduce (do NOT stop abruptly; no breastfeeding on high-dose BZDs)",
+    "disulfiram": "Table 4.27 Alcohol: NOT advised in pregnancy (very limited data; concerns over autonomic instability from alcohol-disulfiram reaction; animal safety not shown)",
+    "methadone": "Table 4.27 Opioids: commence/continue OST in pregnancy (much safer than illicit opioids; DO NOT switch to buprenorphine in pregnancy); 3rd-trimester metabolism increases -> split BD or increase dose; if patient elects detox, 2nd trimester safest (small drops 2-3mg q3-5d); encourage breastfeeding (low milk levels, reduces NAS; wean gradually)",
+    "naltrexone": "Table 4.27 Alcohol & Opioids: NOT advised for AUD in pregnancy (animal early fetal loss >human doses; implant linked to pregnancy/labour complications in OUD); limited human OUD data suggest safety similar to methadone/buprenorphine",
+    "nicotine-replacement-therapy": "Table 4.27 Tobacco: probably NO adverse fetal/infant effects — offer at earliest opportunity alongside behavioural support throughout pregnancy",
+    "varenicline": "Table 4.27 Tobacco: NOT recommended for smoking cessation in pregnancy (human data have not indicated excess malformation/miscarriage/preterm risk, but still not recommended)"
+  },
+  "synonyms": [
+    "Table 4.27",
+    "FASD",
+    "fetal alcohol spectrum disorder",
+    "NAS",
+    "neonatal abstinence syndrome",
+    "floppy baby syndrome",
+    "UKTIS",
+    "NICE CG110"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Substance misuse in pregnancy",
+    "book_pages": "554-559",
+    "pdf_pages": "578-583",
+    "tables_figures": [
+      "Table 4.27 Risks and management of various drugs in pregnancy (pp.555-558)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Nicotine replacement therapy (NRT) + behavioural support (Tobacco)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Offer at earliest opportunity and continue throughout pregnancy if desired (avoid varenicline & bupropion for smoking cessation)",
+      "evidence": "Table 4.27: NRT probably has no adverse fetal/infant effects; avoids miscarriage, LBW, prematurity & stillbirth from smoking"
+    },
+    {
+      "drug": "Methadone or Buprenorphine OST (Opioids — MDT care)",
+      "drug_id": "buprenorphine",
+      "dose": "Commence or continue OST (3rd-trimester methadone split BD/increase; buprenorphine increase frequency); NEVER switch methadone -> buprenorphine in pregnancy",
+      "evidence": "Table 4.27: dramatically safer than illicit heroin/opioids; buprenorphine carries lower NAS, preterm/SGA/LBW & malformation risk; encourage breastfeeding"
+    },
+    {
+      "drug": "Diazepam or Chlordiazepoxide (short alcohol detox / lowest-dose BZD stabilisation)",
+      "drug_id": "diazepam",
+      "dose": "Short-duration assisted alcohol withdrawal (specialist advice) OR lowest effective diazepam for illicit BZD dependence with gradual reduction",
+      "evidence": "Table 4.27: BZDs are not major teratogens; prevents maternal/fetal withdrawal & alcohol substitution"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ALCOHOL & TOBACCO IN PREGNANCY (Table 4.27, pp.555-556): Alcohol is a TERATOGEN (even 1-2 units raises preterm, LBW & SGA; causes FASD & neonatal withdrawal) -> encourage complete abstinence. Offer short BZD-assisted withdrawal (DIAZEPAM or CHLORDIAZEPOXIDE; risk-assess trimester; specialist advice). Relapse prevention meds (acamprosate, naltrexone, disulfiram) are NOT advised (lack of safety data, disulfiram autonomic instability). Breastfeeding: milk equals maternal blood (peaks 30-60 min, reduces lactation) -> safest is no alcohol; otherwise wait before feeding & stay within weekly limits. Tobacco causes miscarriage, LBW, prematurity & stillbirth -> offer NRT + behavioural support at earliest opportunity throughout pregnancy (probably no fetal harm). Vaping lacks established fetal safety (some evidence no birthweight impact). Bupropion & varenicline are NOT recommended for smoking cessation (bupropion for depression may continue after risk-benefit).",
+      "drug": "Diazepam / Chlordiazepoxide (alcohol detox) | NRT (smoking cessation)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Short BZD detox for alcohol; NRT throughout pregnancy; NO alcohol relapse meds, varenicline or bupropion for quitting",
+      "duration": "Short alcohol detox; NRT throughout pregnancy if needed",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "OPIOID DEPENDENCE IN PREGNANCY — OST, TRIMESTER DOSING & DETOXIFICATION (Table 4.27, pp.556-557): Heroin carries 6x maternal obstetric complications, LBW, NAS & SIDS (other opioids 74x SIDS). Deliver MDT care (obstetrics, anaesthetics [antenatal anaesthetic review for analgesia & venous access], neonatology, addictions). COMMENCE OR CONTINUE OST (methadone or buprenorphine — far safer than illicit opioids or abstinence/relapse cycling). Buprenorphine has lower NAS, preterm/SGA/LBW & congenital malformation risk than methadone (methadone-exposed infants show higher 2-year mortality), BUT DO NOT SWITCH FROM METHADONE TO BUPRENORPHINE IN PREGNANCY (withdrawal risk!). Suboxone (2020/2023 systematic reviews) is NO LESS SAFE than buprenorphine alone (lower NAS treatment need). Pregnancy accelerates OST metabolism: split methadone BD or raise dose in 3rd trimester; increase buprenorphine dosing frequency. Buvidal has very limited pregnancy safety data. Detoxification (higher relapse/mortality -> patient-choice only): SAFEST IN 2ND TRIMESTER (1st = spontaneous abortion; 3rd = preterm/fetal distress/stillbirth) via small frequent drops (e.g. 2-3mg methadone q3-5 days). Breastfeeding: ENCOURAGE breastfeeding on methadone or buprenorphine (even if ongoing illicit opioids; low milk levels reduce NAS & hospital stay) — WEAN BREASTFEEDING GRADUALLY to prevent delayed NAS!",
+      "drug": "Methadone or Buprenorphine (including Suboxone); MDT + anaesthetic review",
+      "drug_id": "methadone",
+      "dose": "3rd-trimester methadone: split BD / increase; buprenorphine: increase frequency; elective 2nd-trimester detox: -2 to -3mg methadone q3-5d",
+      "duration": "Throughout pregnancy & postpartum; gradual breastfeeding weaning",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CANNABIS, BENZODIAZEPINES & STIMULANTS IN PREGNANCY (Table 4.27, p.558): Cannabis (stillbirth, FGR, neurodevelopmental harm, NICU, SGA, neonatal withdrawal-like syndrome): NO pharmacotherapy -> encourage abstinence via CBT, MET & contingency incentives; avoid/reduce during breastfeeding. Benzodiazepines (no conclusive congenital defects; spontaneous abortion/preterm links; near-term high doses -> neonatal withdrawal & 'floppy baby syndrome'): ideally stop pre-conception, NEVER stop abruptly in pregnancy (risk of destabilisation & alcohol substitution!); stabilise illicit BZD dependence on lowest effective DIAZEPAM and gradually reduce without triggering illicit use; NO breastfeeding on high-dose BZDs. Stimulants (miscarriage, placental abruption, preterm, LBW, disturbed neurobehaviour): NO effective pharmacotherapy -> detoxification is primary aim; BREASTFEEDING NOT ADVISED.",
+      "drug": "Diazepam (lowest dose stabilisation for illicit BZD dependence); psychosocial for cannabis/stimulants",
+      "drug_id": "diazepam",
+      "dose": "Lowest diazepam dose preventing withdrawal; gradual reduction",
+      "duration": "Throughout pregnancy with specialist obstetric/addictions input",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Pregnant patient stable on methadone asks to switch to buprenorphine",
+      "action": "Do NOT switch from methadone to buprenorphine during pregnancy because of the risk of precipitating fetal/maternal opioid withdrawal."
+    },
+    {
+      "condition": "Pregnant patient on OST chooses opioid detoxification",
+      "action": "Counsel on higher relapse/mortality risk; if she proceeds, perform detoxification in the SECOND TRIMESTER (1st = miscarriage risk; 3rd = preterm/fetal distress/stillbirth) using small, frequent decrements (e.g. 2-3mg methadone every 3-5 days)."
+    },
+    {
+      "condition": "Postpartum mother on methadone or buprenorphine wants to breastfeed",
+      "action": "ENCOURAGE breastfeeding (low drug transfer reduces NAS severity and hospital stay) and advise GRADUAL weaning when stopping breastfeeding so abrupt cessation does not trigger delayed NAS."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.27: Substance Misuse Risks, Pregnancy Management & Breastfeeding (pp.555-558)",
+      "headers": [
+        "Substance",
+        "Key maternal / fetal / neonatal risks",
+        "Pregnancy management",
+        "Breastfeeding"
+      ],
+      "rows": [
+        [
+          "Alcohol",
+          "Teratogen (even 1-2 units -> preterm, LBW, SGA); FASD; neonatal withdrawal (tremors, seizures, irritability, poor sucking)",
+          "Encourage abstinence; short diazepam or chlordiazepoxide assisted withdrawal (specialist advice); NO relapse prevention meds advised",
+          "Milk mirrors blood (peaks 30-60 min, lowers lactation) -> safest none; otherwise wait before feeding"
+        ],
+        [
+          "Tobacco",
+          "Miscarriage, LBW, prematurity, stillbirth",
+          "Complete cessation; offer NRT + behavioural support throughout pregnancy; vaping fetal safety unestablished; bupropion & varenicline NOT recommended for quitting",
+          "NRT safe (see Nicotine Part 1)"
+        ],
+        [
+          "Opioids",
+          "Heroin 6x maternal obstetric complications, LBW, NAS, SIDS (74x other opioids), toxaemia, 3rd-trimester bleeding, microcephaly",
+          "MDT care + antenatal anaesthetic review; start/continue OST (buprenorphine lower NAS/preterm/malformations than methadone; Suboxone no less safe; DO NOT switch methadone -> buprenorphine); split/increase methadone in T3 & increase buprenorphine frequency; elective detox safest in T2 (-2 to -3mg q3-5d)",
+          "ENCOURAGE on methadone or buprenorphine (low milk levels reduce NAS); discontinue GRADUALLY to prevent delayed NAS"
+        ],
+        [
+          "Cannabis",
+          "Stillbirth, FGR, neurodevelopmental impairment, preterm, NICU, SGA, withdrawal-like syndrome, aggression/attention deficits",
+          "Encourage abstinence; CBT, motivational enhancement therapy & incentives (no pharmacotherapy)",
+          "Limited data -> avoid or reduce use"
+        ],
+        [
+          "Benzodiazepines",
+          "No conclusive congenital defects; miscarriage/preterm associations; near-term high doses -> neonatal withdrawal & 'floppy baby syndrome'",
+          "Ideally stop pre-conception; DO NOT stop abruptly (destabilisation / alcohol substitution); stabilise illicit BZD on lowest diazepam & gradually taper",
+          "People taking HIGH doses of BZDs should NOT breastfeed"
+        ],
+        [
+          "Stimulants",
+          "Miscarriage, placental abruption, preterm, LBW, disturbed neurobehaviour & cognitive/motor problems",
+          "No effective pharmacotherapy; detoxification is primary aim",
+          "Breastfeeding is NOT advised"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Antenatal MDT, obstetric growth, anaesthetic review & OST dose adequacy",
+      "when": "Early pregnancy through 3rd trimester and postpartum",
+      "action_threshold": "Split/increase methadone in 3rd trimester or increase buprenorphine frequency as pregnancy metabolism rises; monitor newborn for NAS (and delayed NAS if breastfeeding stopped abruptly)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Primary topic — consult UKTIS, NICE CG110 and WHO guidelines; MDT obstetric/addictions/neonatology/anaesthetic care essential.",
+    "breastfeeding": "Encourage on methadone/buprenorphine (wean gradually); avoid on high-dose BZDs & stimulants; avoid/reduce cannabis; safest no alcohol (or wait after peaks at 30-60 min).",
+    "elderly": "",
+    "children": "Monitor exposed neonates for FASD, NAS, delayed NAS (post-abrupt breastfeeding cessation) & floppy baby syndrome.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Cycling between abstinence, relapse & intoxication causes fluctuating opioid levels that increase maternal, obstetric, fetal & neonatal complications."
+  },
+  "warnings": [
+    "Do NOT switch a pregnant patient from methadone to buprenorphine — risks precipitating maternal and fetal withdrawal.",
+    "If a pregnant patient on OST elects detoxification, avoid 1st trimester (spontaneous abortion) and 3rd trimester (preterm labour, fetal distress, stillbirth) — 2nd trimester is safest with small decrements (2-3mg methadone q3-5d).",
+    "Do NOT abruptly stop benzodiazepines in pregnancy — risks destabilisation and substitution with teratogenic alcohol.",
+    "Advise mothers on methadone/buprenorphine to stop breastfeeding GRADUALLY — abrupt cessation can precipitate delayed neonatal abstinence syndrome (NAS).",
+    "Breastfeeding is NOT advised with stimulants or high-dose benzodiazepines."
+  ],
+  "notes": [
+    "UK key references: UK Teratology Information Service (UKTIS), NICE CG110 (pregnancy & complex social factors), and WHO guidelines.",
+    "Evidence quality overall is limited (small observational studies); Buvidal has very limited pregnancy safety data."
+  ],
+  "verify_flags": [
+    "Minor wording slip (Book p.555 | PDF p.579, Table 4.27 Alcohol -> Breastfeeding): prints 'Therefore, pregnant patients are advised to wait before breastfeeding' (intended 'breastfeeding patients').",
+    "Swapped reference citations (Book pp.556-557 | PDF pp.580-581, Table 4.27 Opioids): Ref 16 (HalesMeds breast milk database) and Ref 18 (Suarez et al. NEJM 2022 pregnancy outcomes) appear swapped across the NAS/preterm bullets (p.556) and breast milk concentration bullet (p.557)."
+  ],
+  "status": "approved"
+}

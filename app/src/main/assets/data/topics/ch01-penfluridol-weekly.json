@@ -1,0 +1,143 @@
+{
+  "id": "ch01-penfluridol-weekly",
+  "title": "Penfluridol Weekly: Ultra-Long-Acting Oral Diphenylbutylpiperidine Alternative to LAIs, Dosing & QT Monitoring",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "schizophrenia",
+    "antipsychotic-lai-depots"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "cariprazine",
+    "penfluridol",
+    "pimozide"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Cited alongside pimozide and cariprazine as another oral antipsychotic potentially suitable for once-weekly supervised administration",
+    "cariprazine": "Cited alongside pimozide and aripiprazole as another oral antipsychotic potentially suitable for once-weekly supervised administration",
+    "penfluridol": "Diphenylbutylpiperidine FGA with ≥60-hour plasma half-life (detectable at 168 h via adipose reservoir); given ONCE WEEKLY orally (usual 20–40 mg/week; start 20 mg, max 40 mg in practice); efficacy at least equal to FGA depots; minimal sedation; prolongs QT interval",
+    "pimozide": "Fellow diphenylbutylpiperidine sharing QT-prolongation risk; also cited among oral antipsychotics potentially suitable for once-weekly administration"
+  },
+  "synonyms": [
+    "once-weekly oral antipsychotic",
+    "Semap",
+    "supervised weekly penfluridol",
+    "oral depot alternative"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Penfluridol weekly",
+    "book_pages": "106-107",
+    "pdf_pages": "130-131",
+    "tables_figures": [
+      "Summary box (p.106)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Penfluridol Once-Weekly Supervised Oral Therapy (Alternative to LAI Depots When Injections Are Refused/Unsuitable)",
+      "drug_id": "penfluridol",
+      "dose": "Start 20 mg orally ONCE WEEKLY; increase after assessment to usual maximum 40 mg/week (usual effective dose 20–40 mg/week; 30 mg/week considered adequately effective; steady state reached in 2–3 weeks)",
+      "evidence": "Maudsley 15e (pp.106–107): At least as effective as depot FGAs (and possibly better tolerated overall), with similar discontinuation rates to depots in a Dutch cohort (n=8,257); unlicensed/imported in UK (licensed in Brazil, China, India, Israel, Netherlands)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PHARMACOKINETICS & PLACE IN THERAPY (pp.106–107): Penfluridol is a diphenylbutylpiperidine FGA (same class as pimozide) available in Brazil, China, India, Israel, and the Netherlands and importable elsewhere. It has a very long plasma half-life (AT LEAST 60 HOURS; peak ≤12 h; still detectable 168 HOURS after a single oral dose) because it distributes rapidly into ADIPOSE TISSUE, which acts as a sustained-release drug reservoir (note: steady-state levels and elimination half-life vary markedly with individual adiposity!). This enables ONCE-WEEKLY SUPERVISED ORAL ADMINISTRATION as an underused alternative to LAI injections. Other oral drugs potentially suitable for once-weekly dosing include PIMOZIDE, ARIPIPRAZOLE, and CARIPRAZINE.",
+      "drug": "Consider supervised once-weekly oral penfluridol (import/unlicensed in UK) for non-adherent patients who decline depot injections",
+      "drug_id": "penfluridol",
+      "dose": "Start 20 mg once weekly; titrate after clinical assessment up to 40 mg once weekly",
+      "duration": "Steady state reached after 2–3 weeks; continue long-term with weekly supervised ingestion",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "EFFICACY & DOSING DETAILS (pp.106–107): Clinical trials studied 5–160 mg/week and showed penfluridol is AT LEAST AS EFFECTIVE as depot FGAs (and may be better tolerated overall); a Dutch retrospective cohort (n=8,257) showed similar discontinuation trends to depot formulations, and a small case series (n=19, mostly TRS) reported nearly half (n=9) remaining on penfluridol at 1 year. Usual clinical dose is 20–40 mg/week (30 mg/week thought adequately effective; historical acute study used up to 120 mg/day = 840 mg/week; an early unlicensed loading schedule of 80 mg first dose / 200 mg total week 1 remains untested in large trials). Start at 20 mg/week and increase to max 40 mg/week after assessment.",
+      "drug": "Use standard 20–40 mg once-weekly regimen (avoid untested high-dose/loading regimens outside specialist governance)",
+      "drug_id": "penfluridol",
+      "dose": "20 mg once weekly initially -> up to 40 mg once weekly (allow 2–3 weeks to reach steady state)",
+      "duration": "Ongoing maintenance",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ADVERSE EFFECTS & MANDATORY MONITORING (pp.106–107): Typical FGA adverse-effect profile — acute EPS, raised prolactin, and tardive dyskinesia — with MINIMAL SEDATION. CRITICAL CARDIAC RISK: Like pimozide (fellow diphenylbutylpiperidine), penfluridol APPEARS TO PROLONG THE QT INTERVAL. (Also noted as a cytotoxic agent with potential anticancer properties). MANDATORY MONITORING: renal function, hepatic function, cardiometabolic parameters (lipids, blood glucose), ECG (QTc), and general adverse-effect screening (EPS/TD/prolactin).",
+      "drug": "Perform baseline & periodic ECG (QTc), renal/hepatic panels, lipids, glucose, and EPS/TD screening",
+      "drug_id": "pimozide",
+      "dose": "Screen carefully for QT prolongation and interacting QT-prolonging drugs (analogous to pimozide precautions)",
+      "duration": "Baseline and regularly throughout weekly therapy",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient refuses LAI injections yet struggles with daily oral adherence",
+      "action": "Consider supervised once-weekly oral penfluridol (20–40 mg/week; imported/unlicensed where unavailable) or explore other long-half-life once-weekly candidates (aripiprazole, cariprazine, pimozide)."
+    },
+    {
+      "condition": "Baseline or follow-up ECG shows QTc prolongation",
+      "action": "Penfluridol (like pimozide) prolongs the QT interval — avoid or discontinue and switch to a QT-neutral antipsychotic."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Penfluridol Once-Weekly Clinical Profile (pp.106–107)",
+      "headers": [
+        "Feature",
+        "Clinical Detail"
+      ],
+      "rows": [
+        [
+          "Class & availability",
+          "Diphenylbutylpiperidine FGA; licensed in Brazil, China, India, Israel, Netherlands (importable elsewhere)"
+        ],
+        [
+          "Pharmacokinetics",
+          "Half-life ≥60 h; peak ≤12 h; detectable at 168 h; adipose-tissue reservoir (levels vary with adiposity); steady state 2–3 weeks"
+        ],
+        [
+          "Practical dosing",
+          "Start 20 mg orally once weekly -> usual range 20–40 mg/week (max 40 mg/week in routine practice; 30 mg/wk thought adequately effective)"
+        ],
+        [
+          "Adverse effects & monitoring",
+          "Acute EPS, hyperprolactinaemia, TD, QT PROLONGATION; minimal sedation. Monitor ECG, renal/hepatic function, lipids, glucose, EPS/TD"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (QTc), renal function, hepatic function, blood lipids, blood glucose & general adverse-effect screening (EPS, TD, prolactin)",
+      "when": "Baseline, after reaching steady state (2–3 weeks), and periodically during maintenance",
+      "action_threshold": "QTc prolongation, emergent TD, or significant organ/metabolic derangement requires dose review or discontinuation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Monitor renal function at baseline and periodically during penfluridol therapy.",
+    "hepatic": "Monitor hepatic function at baseline and periodically during penfluridol therapy.",
+    "cardiac": "Penfluridol (like pimozide) prolongs the QT interval — baseline and ongoing ECG monitoring is essential.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "QT PROLONGATION: Like pimozide, penfluridol prolongs the QT interval — perform baseline and follow-up ECG monitoring and avoid QT-prolonging combinations.",
+    "UNLICENSED IMPORT IN UK & VARIABLE ADIPOSITY KINETICS: Not UK-licensed (must be imported); elimination half-life and steady-state levels vary markedly with body fat.",
+    "FGA MOVEMENT & PROLACTIN RISKS: Causes acute EPS, hyperprolactinaemia, and tardive dyskinesia despite minimal sedation."
+  ],
+  "notes": [
+    "Other oral antipsychotics potentially suitable for once-weekly supervised administration include pimozide, aripiprazole, and cariprazine.",
+    "Penfluridol is a cytotoxic agent under investigation for possible anticancer properties."
+  ],
+  "verify_flags": [
+    "ARITHMETIC ERROR IN MAIN TEXT (Book p.106 | PDF p.130): States 'In a small retrospective observational study of 19 patients... Dunnett and colleagues found just over half of the people prescribed penfluridol (n=9) continued taking it during a 1-year follow-up' — 9 of 19 is 47.4% (just UNDER half, not just over half)."
+  ],
+  "status": "approved"
+}

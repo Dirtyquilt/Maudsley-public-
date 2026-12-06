@@ -1,0 +1,236 @@
+{
+  "id": "ch03-anxiety-spectrum-disorders-p1",
+  "title": "Anxiety spectrum disorders (Part 1): general principles, NICE stepped care, GAD (Box 3.6) & Panic crisis/first-line (Box 3.7)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "anxiety-spectrum-disorders",
+    "benzodiazepines-z-drugs-gabapentinoids"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "alprazolam",
+    "aripiprazole",
+    "bupropion",
+    "buspirone",
+    "citalopram",
+    "clomipramine",
+    "clonazepam",
+    "duloxetine",
+    "fluoxetine",
+    "hydroxyzine",
+    "imipramine",
+    "ketamine",
+    "lorazepam",
+    "mirtazapine",
+    "paroxetine",
+    "phenelzine",
+    "pregabalin",
+    "propranolol",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "GAD second-line (10-50mg/day; prevents relapse over 6 months; one recent NMA ranked it most effective alongside bupropion)",
+    "alprazolam": "widely used for panic disorder outside UK, but NOT superior to other benzodiazepines and effects may have been overestimated; NICE recommends against BZDs in panic disorder",
+    "aripiprazole": "second-line augmentation of SSRI in OCD (alongside risperidone)",
+    "bupropion": "ranked most effective drug in GAD in a recent NMA (alongside agomelatine)",
+    "buspirone": "GAD second-line (15-60mg/day divided doses; delayed onset up to 6 weeks to match BZDs); also may augment SSRI in BDD (no RCT)",
+    "citalopram": "low-end antidepressant doses give best efficacy/AE balance in panic disorder; NICE option for refractory OCD combined with clomipramine",
+    "clomipramine": "low-end doses give good balance in panic disorder; NICE option in panic if SSRI CI/fails and in OCD if SSRIs fail; GAD second-line (50-250mg/day, start 10mg/day)",
+    "clonazepam": "augmentation in panic disorder speeds initial response (but not overall magnitude)",
+    "duloxetine": "GAD first-line SNRI (start at half normal antidepressant dose; titrate as tolerated)",
+    "fluoxetine": "preferred GAD SSRI (ranked most effective SSRI in early NMA); higher doses (60mg) often needed in PTSD and OCD",
+    "hydroxyzine": "GAD second-line (50-100mg/day; unclear if direct anxiolytic or broader sedative effect)",
+    "imipramine": "GAD second-line (75-200mg/day divided doses; start 25mg/day q4d then +50mg steps from 100mg); NICE option in panic if SSRI CI/fails",
+    "ketamine": "GAD experimental (seemingly rapidly effective)",
+    "lorazepam": "neither recent GAD NMA found clear benefit over placebo for lorazepam",
+    "mirtazapine": "GAD second-line (15-30mg at night)",
+    "paroxetine": "higher doses (>=40mg) may be needed in panic disorder; 40-60mg licensed in OCD",
+    "phenelzine": "GAD second-line MAOI (45-90mg/day divided doses; mixed anxiety/depressive states; avoid high-tyramine foods)",
+    "pregabalin": "GAD first-line (Box 3.6; NICE third-choice after SSRI & SNRI): start 150mg/day, titrate to max 600mg/day in 2-3 divided doses; onset comparable to BZD (response in week 1); widely misused (esp. with opioids -> worsens opiate OD toxicity); do NOT stop abruptly (seizure risk)",
+    "propranolol": "GAD second-line (40-120mg/day divided doses; start 40mg); useful for somatic tachycardia only; limited overall efficacy; HIGHLY TOXIC IN OVERDOSE",
+    "quetiapine": "GAD second-line (MR 50-300mg as monotherapy; probably ineffective as SSRI/SNRI adjunct); note NICE says antipsychotics should NOT be offered in GAD",
+    "risperidone": "second-line augmentation of SSRI in OCD (alongside aripiprazole)",
+    "sertraline": "NICE first-line SSRI across anxiety disorders & best-tolerated SSRI in GAD; low-end doses optimal in panic; very high doses (e.g. 650mg/day) tried in OCD without major safety issues",
+    "venlafaxine": "GAD first-line SNRI (start half normal dose); Panic disorder first-line MR 75-225mg (initiate 37.5mg for 7 days)",
+    "vortioxetine": "neither recent GAD NMA found clear benefit over placebo (may not be effective in GAD)"
+  },
+  "synonyms": [
+    "GAD",
+    "generalised anxiety disorder",
+    "panic disorder",
+    "Box 3.6",
+    "Box 3.7",
+    "NICE stepped care",
+    "BDD",
+    "body dysmorphic disorder"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Anxiety spectrum disorders",
+    "book_pages": "446-450",
+    "pdf_pages": "470-474",
+    "tables_figures": [
+      "NICE stepped-care summary for GAD, panic disorder & OCD (pp.448-449)",
+      "Box 3.6 Generalised anxiety disorder (pp.449-450)",
+      "Box 3.7 Panic disorder – Crisis & First-line (p.450)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "SSRI (Sertraline / Fluoxetine preferred in GAD; any SSRI in Panic/OCD)",
+      "drug_id": "sertraline",
+      "start_dose": "HALF normal antidepressant starting dose in GAD, Panic & PTSD (standard dose tolerated in social phobia)",
+      "usual_dose": "Standard antidepressant dose (efficacy of SSRIs — NOT SNRIs — increases across licensed dose range)",
+      "max_dose": "Maximum licensed dose (higher doses often needed in panic [paroxetine >=40mg], PTSD [fluoxetine 60mg], OCD)",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Initial anxiety worsening common — start low & titrate gradually. Continue >=1 year in GAD/OCD/social phobia, >=8 months (up to >=3 years) in panic, >=6 months in PTSD. Taper over several months."
+    },
+    {
+      "drug": "SNRI (Venlafaxine MR / Duloxetine)",
+      "drug_id": "venlafaxine",
+      "start_dose": "Half normal starting dose (e.g. venlafaxine MR 37.5mg/day for 7 days in panic)",
+      "usual_dose": "Venlafaxine MR 75-225mg/day",
+      "max_dose": "Maximum licensed dose",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Second choice after SSRI per NICE in GAD; first-line alternative in panic disorder (Box 3.7)."
+    },
+    {
+      "drug": "Pregabalin (GAD first-line / NICE third-choice)",
+      "drug_id": "pregabalin",
+      "start_dose": "150mg/day in 2-3 divided doses",
+      "usual_dose": "150-600mg/day in 2-3 divided doses",
+      "max_dose": "600mg/day",
+      "route": "PO",
+      "frequency": "2-3 divided doses daily",
+      "notes": "Onset comparable to benzodiazepines (response in week 1). High misuse/diversion risk; worsens opiate overdose toxicity; NEVER stop abruptly (severe withdrawal including seizures)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ASSESSMENT, COMORBIDITY & STEPPED CARE (pp.446, 448): Exclude physical causes (e.g. thyrotoxicosis) and drug-induced anxiety (e.g. caffeine). Treat the primary disorder first (comorbid depression is very common). Follow NICE stepped care: psychological therapy (CBT / exposure therapy) is more effective and should be offered first-line where possible (NICE recommends CBT first-line for social anxiety and BDD; add SSRI in moderate-to-severe BDD, with buspirone as optional unstudied adjunct).",
+      "drug": "Psychological therapy (CBT) +/- SSRI (Sertraline first-line)",
+      "drug_id": "sertraline",
+      "dose": "Start SSRI at HALF normal depression dose in GAD, panic & PTSD",
+      "duration": "Onset: 6 weeks (GAD/panic), 8-12 weeks (PTSD), 10-12 weeks (OCD), 8 weeks (social phobia)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CRISIS BENZODIAZEPINE RULES (pp.446, 448-450): Restrict benzodiazepines to severe, disabling, or extreme-distress crises at lowest effective dose for shortest time (maximum 2-4 weeks) while longer-term treatment takes effect. NICE recommends benzodiazepines should NOT be used in GAD or panic disorder except in crisis (in panic, symptoms return rapidly on withdrawal; alprazolam is NOT superior to other BZDs). Use with care in PTSD. A very small minority with severely disabling anxiety may benefit from long-term BZDs and should not normally be denied treatment.",
+      "drug": "Short-term Benzodiazepine (crisis ONLY)",
+      "drug_id": "lorazepam",
+      "dose": "Lowest effective dose",
+      "duration": "Maximum 2-4 weeks",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "GAD PHARMACOTHERAPY (Box 3.6, pp.449-450): First-line (order of preference): (1) SSRIs (fluoxetine & sertraline preferred; vortioxetine may be ineffective); (2) SNRIs (venlafaxine, duloxetine); (3) Pregabalin 150-600mg/day divided. Second-line (no order of preference): Agomelatine 10-50mg/day, Propranolol 40-120mg/day (somatic tachycardia only — highly toxic in OD), Buspirone 15-60mg/day (up to 6 weeks onset), Hydroxyzine 50-100mg/day, Quetiapine MR 50-300mg monotherapy (NOT as SSRI/SNRI adjunct; NICE advises against antipsychotics in GAD), Clomipramine 50-250mg/day (start 10mg), Imipramine 75-200mg/day, Phenelzine 45-90mg/day (low-tyramine diet), Mirtazapine 15-30mg ON. Experimental: cannabidiol, chamomile 220-1500mg, ginkgo biloba 240-480mg, ketamine, lavender oil 80-160mg, riluzole 50-100mg (monitor LFTs).",
+      "drug": "SSRI -> SNRI -> Pregabalin -> Second-line (Box 3.6)",
+      "drug_id": "pregabalin",
+      "dose": "Titrate to tolerated effective dose; continue >=1 year",
+      "duration": "At least 1 year (may prevent development of MDD)",
+      "if_no_response": "Escalate through Box 3.6 second-line options or combine CBT + pharmacotherapy."
+    },
+    {
+      "n": 4,
+      "action": "DURATION & SLOW DISCONTINUATION ACROSS ANXIETY DISORDERS (pp.446-447): GAD: >=1 year. Panic disorder: >=8 months (naturalistic data support >=3 years; <50% remain well after stopping). PTSD: >=6 months and probably longer. OCD: >=1 year (2-year continuation halves relapse: 25-40% vs 80%). Social phobia: >=1 year and probably longer. NEVER stop SSRIs abruptly — anxiety patients are particularly sensitive to withdrawal; reduce as slowly as tolerated over several months.",
+      "drug": "Maintenance SSRI/SNRI & slow multi-month taper",
+      "drug_id": "fluoxetine",
+      "dose": "Maintain effective dose; taper slowly over several months when discontinuing",
+      "duration": "6-12+ months (up to 2-3 years in OCD/panic)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "NICE summary for Panic Disorder (p.448) & Box 3.7 First-line (p.450)",
+      "action": "No BZDs except crisis. First-line: SSRI (low-end citalopram/sertraline doses balance efficacy/AEs; paroxetine >=40mg may be needed) OR Venlafaxine MR 75-225mg (start 37.5mg for 7 days). If SSRIs contraindicated/ineffective: imipramine or clomipramine. Encourage CBT/self-help. (See Part 2 for Box 3.7 second-line & experimental)."
+    },
+    {
+      "condition": "NICE summary for OCD (moderate/severe functional impairment, p.449)",
+      "action": "Use SSRI or intensive CBT -> combine SSRI + CBT if suboptimal -> clomipramine if SSRIs fail -> if still suboptimal, add antipsychotic (aripiprazole or risperidone) or combine clomipramine + citalopram."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 3.6: Drug Treatments for Generalised Anxiety Disorder (GAD, pp.449-450)",
+      "headers": [
+        "Tier",
+        "Drug & Dose",
+        "Clinical notes"
+      ],
+      "rows": [
+        ["Crisis", "Benzodiazepines", "Short-term only (max 2-4 weeks); NICE restricts to crisis."],
+        ["1st-line (1)", "SSRIs (up to max licensed dose)", "Start at HALF normal dose (initial worsening). Fluoxetine & sertraline preferred; vortioxetine may be ineffective."],
+        ["1st-line (2)", "SNRIs: Venlafaxine / Duloxetine (up to max licensed dose)", "Start at half normal dose (initial worsening)."],
+        ["1st-line (3)", "Pregabalin 150-600mg/day (2-3 divided doses)", "Week-1 response. High misuse/diversion; worsens opiate OD toxicity; severe withdrawal (seizures) if stopped abruptly."],
+        ["2nd-line", "Agomelatine 10-50mg/day", "Prevents relapse over 6 months (ranked top in recent NMA)."],
+        ["2nd-line", "Propranolol 40-120mg/day divided (start 40mg)", "Somatic tachycardia only; limited overall efficacy; HIGHLY TOXIC IN OVERDOSE."],
+        ["2nd-line", "Buspirone 15-60mg/day divided", "Delayed onset (up to 6 weeks to match BZDs)."],
+        ["2nd-line", "Hydroxyzine 50-100mg/day divided", "Unclear if direct anxiolytic vs broad sedation."],
+        ["2nd-line", "Quetiapine MR 50-300mg", "Monotherapy only (probably ineffective as SSRI/SNRI adjunct). Note NICE advises against antipsychotics in GAD."],
+        ["2nd-line", "Clomipramine 50-250mg/day | Imipramine 75-200mg/day", "Clomipramine start 10mg/day; Imipramine start 25mg/day q4d (+50mg steps after 100mg)."],
+        ["2nd-line", "Phenelzine 45-90mg/day divided | Mirtazapine 15-30mg ON", "Phenelzine for mixed anxiety/depression (low-tyramine diet). Mirtazapine 15-30mg at night."],
+        ["Experimental", "Cannabidiol; Chamomile 220-1500mg; Ginkgo biloba 240-480mg; Ketamine; Lavender oil 80-160mg; Riluzole 50-100mg", "CBD large effect; lavender oil substantial evidence; ketamine rapid; riluzole requires LFT monitoring."]
+      ]
+    },
+    {
+      "title": "SSRI Starting Doses, Time to Response & Maintenance Duration Across Anxiety Disorders (pp.446-447)",
+      "headers": [
+        "Disorder",
+        "SSRI starting / target dose",
+        "Typical onset",
+        "Recommended duration"
+      ],
+      "rows": [
+        ["GAD", "Half normal starting dose -> standard range", "Modest benefit <=6 weeks (grows over time)", ">=1 year (may prevent MDD)"],
+        ["Panic disorder", "Half normal starting dose -> lower citalopram/sertraline/clomipramine; paroxetine >=40mg", "Up to 6 weeks (clonazepam adjunct speeds onset)", ">=8 months (naturalistic data support >=3 years)"],
+        ["PTSD", "Lower starting dose -> high doses usually needed (e.g. fluoxetine 60mg)", "Usually <=8 weeks (up to 12 weeks)", ">=6 months (probably longer)"],
+        ["OCD", "Higher licensed doses (fluoxetine 60mg, paroxetine 40-60mg; lower doses may work in maintenance)", "Slower than MDD (10-12 weeks)", ">=1 year (2 years halves relapse: 25-40% vs 80%)"],
+        ["Social phobia", "Standard starting doses well tolerated", "Usually <=8 weeks", ">=1 year (probably longer); CBT first-line per NICE"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Akathisia, paradoxical anxiety worsening & emergent suicidal ideation",
+      "when": "At SSRI initiation and dose increases (highest risk: age <30 years, comorbid depression, prior suicide risk)",
+      "action_threshold": "Monitor closely in early weeks; adjust dose or support promptly."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Monitor all SSRI-treated patients for akathisia, increased anxiety, and emergent suicidal ideation — risk is greatest in patients under 30 years.",
+    "renal": "",
+    "hepatic": "Riluzole (experimental in GAD) requires liver function monitoring.",
+    "cardiac": "Propranolol is highly toxic in overdose (cardiotoxicity/bradycardia/hypotension).",
+    "substance_use": "Pregabalin is widely misused (often with opioids), carries significant diversion risk, and worsens opiate overdose toxicity."
+  },
+  "warnings": [
+    "NEVER stop pregabalin abruptly — may precipitate a severe withdrawal syndrome including seizures; worsens opiate overdose toxicity.",
+    "Start SSRIs/SNRIs at HALF the normal depression starting dose in GAD, panic disorder, and PTSD due to high sensitivity to initial anxiety worsening; monitor for akathisia and suicidality (especially age <30).",
+    "Propranolol is highly toxic in overdose and has limited efficacy beyond somatic tachycardia.",
+    "Do NOT stop SSRIs abruptly in anxiety disorders — patients are especially sensitive to discontinuation symptoms; taper slowly over several months."
+  ],
+  "notes": [
+    "Efficacy of SSRIs (but NOT SNRIs) increases across the licensed dose range in anxiety disorders; women may respond better to SSRIs than men in panic disorder.",
+    "See ch03-anxiety-spectrum-disorders-p2 for Box 3.7 (second-line/experimental), Box 3.8 (PTSD), Box 3.9 (OCD), and Box 3.10 (Social phobia)."
+  ],
+  "verify_flags": [
+    "Layout/classification error & typo in Box 3.6 (Book p.450 | PDF p.474): 'Mirtazapine 15-30mg at night' is placed directly under the 'Monoamine oxidase inhibitors' subheading beneath Phenelzine without a separating heading; 'Gingko biloba' is misspelled (should be 'Ginkgo biloba')."
+  ],
+  "status": "approved"
+}

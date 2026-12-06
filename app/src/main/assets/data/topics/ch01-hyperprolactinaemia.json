@@ -1,0 +1,236 @@
+{
+  "id": "ch01-hyperprolactinaemia",
+  "title": "Hyperprolactinaemia: drug risk tiers, monitoring & stepwise management algorithm",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "hyperprolactinaemia-sexual-dysfunction",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "clozapine",
+    "iloperidone",
+    "lumateperone",
+    "pimavanserin",
+    "quetiapine",
+    "xanomeline-trospium",
+    "lurasidone",
+    "olanzapine",
+    "ziprasidone",
+    "amisulpride",
+    "paliperidone",
+    "risperidone",
+    "sulpiride",
+    "amantadine",
+    "bromocriptine",
+    "metformin"
+  ],
+  "drug_roles": {
+    "aripiprazole": "prolactin-sparing antipsychotic (Table 1.43) AND first-choice adjunct (5mg/day; 3mg effective, 6mg more so; higher doses unnecessary; may not normalise amisulpride-induced elevation)",
+    "asenapine": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "brexpiprazole": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "cariprazine": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "clozapine": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "iloperidone": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "lumateperone": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "pimavanserin": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "quetiapine": "prolactin-sparing antipsychotic — prolactin increase very rare (Table 1.43)",
+    "xanomeline-trospium": "prolactin-sparing antipsychotic (listed as Xanomeline in Table 1.43) — prolactin increase very rare",
+    "lurasidone": "prolactin-elevating — low risk, minor changes only (Table 1.43)",
+    "olanzapine": "prolactin-elevating — low risk, minor changes only (Table 1.43)",
+    "ziprasidone": "prolactin-elevating — low risk, minor changes only (Table 1.43)",
+    "amisulpride": "prolactin-elevating — HIGH risk, major changes (Table 1.43); note adjunctive aripiprazole may not normalise amisulpride-induced hyperprolactinaemia",
+    "paliperidone": "prolactin-elevating — HIGH risk, major changes (Table 1.43)",
+    "risperidone": "prolactin-elevating — HIGH risk, major changes (Table 1.43)",
+    "sulpiride": "prolactin-elevating — HIGH risk, major changes (Table 1.43)",
+    "amantadine": "third-choice dopamine agonist adjunct if aripiprazole not tolerated (theoretical psychosis risk, not reported in trials)",
+    "bromocriptine": "third-choice dopamine agonist adjunct if aripiprazole not tolerated (theoretical psychosis risk, not reported in trials)",
+    "metformin": "third-choice adjunct at high daily dose (2.5-3g/day; studied in women with diabetes on antipsychotics)"
+  },
+  "synonyms": [
+    "prolactin",
+    "Table 1.43",
+    "Figure 1.5",
+    "galactorrhoea",
+    "amenorrhoea",
+    "prolactinoma",
+    "vitamin B6",
+    "Peony-Glycyrrhiza",
+    "cabergoline"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Hyperprolactinaemia",
+    "book_pages": "190-194",
+    "pdf_pages": "214-218",
+    "tables_figures": [
+      "Table 1.43 (p.190)",
+      "Figure 1.5 (p.192)",
+      "Summary of management table (p.191)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Switch to Prolactin-Sparing Antipsychotic OR Add Adjunctive Aripiprazole",
+      "drug_id": "aripiprazole",
+      "start_dose": "3-5mg/day (when used as adjunct; 3mg/day effective, 6mg/day more so; 5mg/day listed as first-choice summary dose)",
+      "usual_dose": "5mg/day (up to 6mg/day; higher doses appear unnecessary)",
+      "max_dose": "6mg/day (for adjunctive prolactin lowering)",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Switching to a lower-liability antipsychotic is usually first choice when treatment is required (balancing relapse risk). If switching is inappropriate/unsuccessful, adjunctive aripiprazole is the most effective adjunct; if successful, consider slowly tapering the prolactin-raising drug towards aripiprazole monotherapy. May NOT normalise prolactin in amisulpride-induced hyperprolactinaemia."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PREVENT & AVOID HIGH-RISK DRUGS IN VULNERABLE GROUPS: Avoid high-risk prolactin-elevating antipsychotics (amisulpride, paliperidone, risperidone, sulpiride, FGAs) if possible in: patients <25 years (before peak bone mass), patients with osteoporosis, patients with a history of hormone-dependent breast cancer, and young women.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "At initial drug selection",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "BASELINE & 3-MONTH PROLACTIN SCREENING (Figure 1.5): Measure plasma prolactin at baseline for ALL patients (sample early morning; minimise venepuncture stress; exclude pregnancy, lactation, seizures, renal impairment, stress, prolactinoma). At 3 months: ask systematically about prolactin symptoms (sexual dysfunction, menstrual disturbance, breast growth/galactorrhoea, delusions of pregnancy), and recheck plasma prolactin if hyperprolactinaemia is suspected OR patient takes a prolactin-elevating antipsychotic.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Baseline & 3 months",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "INTERPRET PROLACTIN CONCENTRATION (Figure 1.5): Normal = Women 0-25ng/mL (~0-530mIU/L), Men 0-20ng/mL (~0-424mIU/L). Elevated = 25-118ng/mL (530-2500mIU/L) -> systematically assess adverse effects & discuss long-term consequences (reduced BMD/osteoporosis, possible breast cancer risk). Highly elevated = >118ng/mL (>2500mIU/L) -> REFER for tests to rule out prolactinoma.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Immediate triage on lab result",
+      "if_no_response": "Treatment depends more on symptoms and long-term risk than on the absolute prolactin number alone."
+    },
+    {
+      "n": 4,
+      "action": "SWITCH TO LOWER-LIABILITY ANTIPSYCHOTIC (first choice if symptomatic or joint decision when asymptomatic): Switch to a prolactin-sparing agent (Table 1.43). For asymptomatic elevation, take a joint decision with the patient on continuing current treatment with annual monitoring vs switching. Discuss bone protection (smoking cessation, weight-bearing exercise, adequate calcium & vitamin D3).",
+      "drug": "Prolactin-sparing antipsychotic (e.g. Aripiprazole, Quetiapine, Cariprazine, Brexpiprazole)",
+      "drug_id": "aripiprazole",
+      "dose": "Standard switch titration",
+      "duration": "Assess clinical stability & prolactin",
+      "if_no_response": "If switching is not appropriate or not successful, proceed to Step 5 (adjunctive aripiprazole)."
+    },
+    {
+      "n": 5,
+      "action": "FIRST-CHOICE ADJUNCT — ARIPIPRAZOLE 5mg/day (3-6mg/day): Add adjunctive aripiprazole (most effective adjunct in network meta-analyses; 3mg effective, 6mg more so; higher doses unnecessary). If successful, consider slowly reducing the prolactin-raising antipsychotic and aiming for aripiprazole monotherapy (use long-term dual antipsychotics only if monotherapy fails or is clinically inappropriate). Note: may not normalise amisulpride-induced elevation.",
+      "drug": "Aripiprazole",
+      "drug_id": "aripiprazole",
+      "dose": "5mg/day (range 3-6mg/day)",
+      "duration": "Trial & recheck prolactin",
+      "if_no_response": "If aripiprazole is not tolerated, proceed to Step 6 (Vitamin B6 600mg/day)."
+    },
+    {
+      "n": 6,
+      "action": "SECOND- & THIRD-CHOICE ADJUNCTS (when aripiprazole not tolerated): Second-choice = high-dose Vitamin B6 600mg/day (well tolerated; 2022 NMA confirmed efficacy when baseline prolactin >50ng/mL). Third-choice (no particular order) if Vitamin B6 fails = dopamine agonists (cabergoline, bromocriptine, amantadine — theoretical risk of worsening psychosis though not reported in trials), Peony-Glycyrrhiza Decoction (limited data), or high-dose Metformin 2.5-3g/day (studied in women with diabetes on antipsychotics).",
+      "drug": "Vitamin B6 600mg/day -> DA agonists / Metformin / Peony-Glycyrrhiza",
+      "drug_id": "metformin",
+      "dose": "Vitamin B6 600mg/day; Metformin 2.5-3g/day",
+      "duration": "Monitor symptoms & prolactin",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Highly elevated prolactin (>118ng/mL or >2500mIU/L)",
+      "action": "Refer promptly for specialist investigation to exclude a prolactinoma (and rule out pregnancy, renal impairment, seizures, or other medical causes)."
+    },
+    {
+      "condition": "Elevated prolactin (25-118ng/mL; 530-2500mIU/L) — Asymptomatic",
+      "action": "Explain clinical implications (BMD loss, possible breast cancer risk) and make a shared decision with the patient either to continue current therapy with annual prolactin/symptom monitoring or switch to a prolactin-sparing antipsychotic."
+    },
+    {
+      "condition": "Amisulpride-induced hyperprolactinaemia",
+      "action": "Adjunctive aripiprazole may NOT normalise prolactin levels in hyperprolactinaemia caused by amisulpride (benzamide antipsychotics) — consider switching or alternative adjuncts if symptoms/risks persist."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.43 Effects of antipsychotic medication on prolactin concentration (p.190)",
+      "headers": [
+        "Drug",
+        "Effect",
+        "Risk"
+      ],
+      "rows": [
+        ["Aripiprazole", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Asenapine", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Brexpiprazole", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Cariprazine", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Clozapine", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Iloperidone", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Lumateperone", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Pimavanserin", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Quetiapine", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Xanomeline (xanomeline-trospium)", "Prolactin-sparing", "Prolactin increase very rare"],
+        ["Lurasidone", "Prolactin-elevating", "Low risk, minor changes only"],
+        ["Olanzapine", "Prolactin-elevating", "Low risk, minor changes only"],
+        ["Ziprasidone", "Prolactin-elevating", "Low risk, minor changes only"],
+        ["Amisulpride", "Prolactin-elevating", "High risk; major changes"],
+        ["Paliperidone", "Prolactin-elevating", "High risk; major changes"],
+        ["Risperidone", "Prolactin-elevating", "High risk; major changes"],
+        ["Sulpiride", "Prolactin-elevating", "High risk; major changes"],
+        ["First-generation antipsychotics (FGAs)", "Prolactin-elevating", "High risk; major changes"]
+      ]
+    },
+    {
+      "title": "Summary of adjunct management for antipsychotic-induced hyperprolactinaemia (p.191)",
+      "headers": [
+        "Tier",
+        "Treatment & dose"
+      ],
+      "rows": [
+        ["First-choice adjunct treatment", "Aripiprazole 5mg/day (3mg effective, 6mg more so; higher doses unnecessary)"],
+        ["Second-choice adjunct", "Vitamin B6 600mg/day (confirmed in 2022 NMA when baseline >50ng/mL)"],
+        ["Third-choice adjunct (no particular order)", "DA agonists (cabergoline, bromocriptine, amantadine); Peony-Glycyrrhiza Decoction; Metformin 2.5-3g/day"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Plasma prolactin (early morning, low-stress venepuncture)",
+      "when": "Baseline for all patients; at 3 months if symptomatic or on a prolactin-elevating antipsychotic; annually if continuing with asymptomatic elevation",
+      "action_threshold": "Normal: Women 0-25ng/mL (~0-530mIU/L), Men 0-20ng/mL (~0-424mIU/L). Elevated: 25-118ng/mL (530-2500mIU/L) -> assess symptoms & manage. Highly elevated: >118ng/mL (>2500mIU/L) -> refer to rule out prolactinoma."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Pregnancy and lactation physiologically raise prolactin — exclude before attributing elevation to antipsychotics.",
+    "breastfeeding": "Lactation elevates prolactin; consider in differential diagnosis.",
+    "elderly": "",
+    "children": "Avoid high-risk prolactin-elevating drugs in patients under 25 years of age (before peak bone mass) and in young women.",
+    "renal": "Renal impairment is a medical cause of raised prolactin.",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Discuss smoking cessation to reduce long-term bone mineral density loss."
+  },
+  "warnings": [
+    "Avoid high-risk prolactin-elevating antipsychotics (amisulpride, paliperidone, risperidone, sulpiride, FGAs) where possible in patients <25 years, osteoporosis, history of hormone-dependent breast cancer, and young women.",
+    "ALWAYS refer prolactin >118ng/mL (>2500mIU/L) to exclude prolactinoma.",
+    "Patients rarely report prolactin symptoms spontaneously — ask proactively about sexual dysfunction, menstrual changes, breast growth/galactorrhoea, and bone health.",
+    "Adjunctive aripiprazole may NOT normalise prolactin in amisulpride-induced hyperprolactinaemia.",
+    "Dopamine agonists (cabergoline, bromocriptine, amantadine) carry a theoretical risk of worsening psychosis (though not reported in trials)."
+  ],
+  "notes": [
+    "For most antipsychotics, the D2 receptor occupancy threshold for prolactin elevation is very close to that for therapeutic efficacy; elevation is probably dose-related.",
+    "Long-term complications of persistent hyperprolactinaemia: hypothalamic-pituitary-gonadal axis suppression, reduced bone mineral density/osteoporosis, and a possible increased risk of breast cancer.",
+    "Book pp.193-194 contain References. Non-indexed adjuncts (cabergoline, vitamin B6, Peony-Glycyrrhiza Decoction) are preserved in steps and tables."
+  ],
+  "verify_flags": [
+    "Figure 1.5 (Book p.192 | PDF p.216) footnote '*May not normalise prolactin levels in amisulpride-induced hyperprolactinaemia' cites Ref 34 (Krysiak metformin paper) instead of Ref 39 (Chen CK et al. 2010 on differential aripiprazole effects in risperidone vs benzamide hyperprolactinaemia).",
+    "Figure 1.5 (Book p.192 | PDF p.216) lists Male Normal as 0-20ng/mL (~0-424mIU/L) and Elevated starting at 25-118ng/mL (530-2500mIU/L), leaving 20-25ng/mL (424-530mIU/L) in men outside both printed ranges."
+  ],
+  "status": "approved"
+}

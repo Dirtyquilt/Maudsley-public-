@@ -1,0 +1,224 @@
+{
+  "id": "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p1",
+  "title": "Autism Spectrum Disorder (ASD) in Children & Adolescents (Part 1 of 2): Core Symptoms, ADHD & Irritability (Box 5.2)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-asd-tics",
+    "child-adolescent-adhd",
+    "neurodevelopmental-genetic-conditions"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "amitriptyline",
+    "aripiprazole",
+    "atomoxetine",
+    "clomipramine",
+    "clonidine",
+    "clozapine",
+    "guanfacine",
+    "lisdexamfetamine",
+    "lithium",
+    "loxapine",
+    "lurasidone",
+    "melatonin",
+    "methylphenidate",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "topiramate",
+    "valproate",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amantadine": "NOT recommended for ASD irritability without better double-blind RCT evidence",
+    "amitriptyline": "Mentioned alongside loxapine as BDNF stimulator warranting further RCTs for ASD irritability",
+    "aripiprazole": "First-line SGA for severe ASD irritability (US FDA approved 6–17y): start 2 mg/day, maintenance 5–15 mg/day; NO prolactin rise (preferred on prolactin) but may be ineffective for self-injury; review continuation after 6–12 months",
+    "atomoxetine": "Evidence-based ADHD treatment in ASD (similar efficacy to methylphenidate; atomoxetine + parent training superior in 24-week extension; AEs: nausea, fatigue, sleep difficulties)",
+    "clomipramine": "2022 meta-analysis on RRBIs: higher efficacy than SSRIs (adults responded better than youth); behavioural therapy remains first-line",
+    "clonidine": "α2-agonist alternative for ADHD symptoms in ASD",
+    "clozapine": "Lacks adequately powered RCTs for ASD irritability",
+    "guanfacine": "Extended-release guanfacine: 8-week multisite RCT (mean age 8.5y) showed safety and efficacy for hyperactivity in ASD (AEs: drowsiness, fatigue, ↓appetite)",
+    "lisdexamfetamine": "Effective in general paediatric ADHD but NO specific published efficacy data in ASD",
+    "lithium": "Controlled evidence for persistent aggression in children, but LESS effective than SGAs for ASD irritability",
+    "loxapine": "Mentioned alongside amitriptyline as BDNF stimulator warranting further RCTs for ASD irritability",
+    "lurasidone": "INEFFECTIVE for ASD irritability in a 6-week double-blind RCT at fixed doses of 20 or 60 mg/day",
+    "melatonin": "Overview (p.605): Supported for sleep problems in ASD (detailed in Part 2)",
+    "methylphenidate": "Largest controlled ASD ADHD evidence (RUPP trial, 2021 meta-analysis): lower efficacy & higher AE burden than ADHD alone -> start low (~0.125 mg/kg TDS), titrate slowly, stop immediately if behaviour worsens",
+    "olanzapine": "Lacks adequately powered RCTs for ASD irritability",
+    "quetiapine": "Lacks adequately powered RCTs for ASD irritability",
+    "risperidone": "First-line SGA for severe ASD irritability (Box 5.2 weight-based dosing: <20 kg start 0.25 mg -> 0.5–3 mg; ≥20 kg start 0.5 mg -> 1.0–3 mg); monitor weight, hyperglycaemia & hyperprolactinaemia; review after 6–12 months",
+    "topiramate": "Limited data suggesting risperidone + topiramate may outperform risperidone alone for ASD irritability",
+    "valproate": "Controlled evidence for persistent aggression in children, but LESS effective than SGAs for ASD irritability",
+    "ziprasidone": "Lacks adequately powered RCTs for ASD irritability"
+  },
+  "synonyms": [
+    "ASD",
+    "autism spectrum disorder",
+    "autism irritability",
+    "RRBIs",
+    "Box 5.2",
+    "risperidone autism dosing",
+    "aripiprazole autism",
+    "ADHD in autism"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Autism spectrum disorder (ASD) in children and adolescents (Part 1 of 2)",
+    "book_pages": "605-609",
+    "pdf_pages": "629-633",
+    "tables_figures": [
+      "Box 5.2 US Food and Drug Administration guidance for risperidone dosing in children and adolescents (p.609)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Rule Out Physical Pain/Medical Causes & Use Behavioural Interventions First-Line — NO Licensed Drugs for Core ASD Symptoms",
+      "drug_id": "",
+      "dose": "Perform comprehensive physical exam (e.g. exclude pain, gastro-oesophageal reflux) before prescribing. Initiate psychotropics at low doses, increase roughly every 5 half-lives (4–6 weeks titration), and track with standardised behaviour & AE checklists",
+      "evidence": "Maudsley 15e (pp.605–606): 69–79% lifetime psychiatric comorbidity; individuals with ASD experience more severe adverse effects than typically developing peers."
+    },
+    {
+      "drug": "Risperidone or Aripiprazole (First-Line SGAs for Severe/Dangerous ASD Irritability)",
+      "drug_id": "risperidone",
+      "dose": "Risperidone (Box 5.2): <20 kg start 0.25 mg (Days 1–3) -> 0.5 mg (Days 4–18), +0.25 mg ≥q2w (range 0.5–3 mg, plateau 1 mg); ≥20 kg start 0.5 mg -> 1.0 mg, +0.5 mg ≥q2w (range 1.0–3 mg). Aripiprazole: start 2 mg/day, maintenance 5–15 mg/day. Review stopping at 6–12 months",
+      "evidence": "Maudsley 15e (pp.608–609, Box 5.2): 46-RCT meta-analysis & Cochrane review show moderate–large effects on irritability & self-injury (though Cochrane found no effect on aggression); US FDA approved."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "GENERAL ASD PRESCRIBING PRINCIPLES & CORE SYMPTOMS (pp.605–606): ICD-11 and DSM-5 removed ASD subtypes (e.g. Asperger's discontinued) and specify accompanying intellectual impairment. 69–79% have lifetime psychiatric comorbidity (ADHD, disruptive behaviour, anxiety, OCD, mood, epilepsy, sleep disturbance, self-harm, irritability, aggression). NO validated or licensed drugs alleviate core ASD symptoms: (1) Always exclude physical pain/medical illness (e.g. GORD) via full physical examination before medicating problem behaviour; (2) Expect MORE SEVERE adverse effects -> start small, increase about every 5 half-lives over 4–6 weeks, and monitor via standardised behaviour scales and AE checklists; (3) RRBIs: behavioural therapy first-line; 2013 Cochrane found no SSRI benefit in children + emerging harm; 2022 meta-analysis showed small antidepressant effect (clomipramine > SSRIs, adults > youth); BAP cautions against routine antipsychotics for RRBIs (if severe/risky, use small time-limited monitored doses); (4) SOCIAL/COMMUNICATION: no consistent drug efficacy (oxytocin trials negative; acetylcysteine probably ineffective; sulforaphane mixed; IGF-1/glutamatergics unproven; 3 small folinic acid language RCTs encouraging; little evidence for diets/supplements/microbiome).",
+      "drug": "Exclude pain/GORD, use behavioural interventions first-line for core symptoms/RRBIs, and titrate any adjunct slowly (every ~5 half-lives)",
+      "drug_id": "",
+      "dose": "Allow 4–6 weeks titration using standardised rating scales and AE checklists",
+      "duration": "Avoid routine pharmacotherapy for core ASD social/communication deficits or uncomplicated RRBIs",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "COMORBID ADHD SYMPTOMS IN ASD (~1/3 OF PATIENTS) (pp.607–608): (1) METHYLPHENIDATE has the largest RCT base (RUPP trial; 2021 meta-analysis), but response is variable, efficacy is lower than in ADHD alone, and AEs are MORE COMMON (decreased appetite, insomnia, abdominal discomfort, social withdrawal, irritability, emotional outbursts). Counsel parents beforehand; start low (~0.125 mg/kg three times daily depending on preparation) and increase by small increments; STOP IMMEDIATELY if behaviour deteriorates or AEs are unacceptable. (2) AMFETAMINES / LISDEXAMFETAMINE: no published ASD efficacy data. (3) ATOMOXETINE: similar efficacy to methylphenidate (AEs: nausea, fatigue, sleep difficulty); a large RCT + 24-week extension showed atomoxetine + parent training was superior to atomoxetine alone. (4) α2 AGONISTS (clonidine, guanfacine): 8-week multisite RCT of extended-release GUANFACINE (mean age 8.5y) proved safe and effective for hyperactivity (AEs: drowsiness, fatigue, ↓appetite).",
+      "drug": "Methylphenidate (low initial ~0.125 mg/kg TDS), atomoxetine (+ parent training), or extended-release guanfacine/clonidine",
+      "drug_id": "methylphenidate",
+      "dose": "Methylphenidate ~0.125 mg/kg TDS with small increments; stop immediately on behavioural deterioration",
+      "duration": "Monitor response and irritability closely; pair atomoxetine with parent training",
+      "if_no_response": "Switch between methylphenidate, atomoxetine, and α2-agonists (guanfacine ER or clonidine)"
+    },
+    {
+      "n": 3,
+      "action": "IRRITABILITY, AGGRESSION & SELF-INJURIOUS BEHAVIOUR (pp.608–609, Box 5.2): Behavioural/environmental interventions are first-line; pharmacotherapy is warranted for severe/dangerous behaviour. SGAs are first-line: RISPERIDONE and ARIPIPRAZOLE have moderate–large effect sizes (46-RCT meta-analysis; similar efficacy/tolerability in head-to-head trial; Cochrane found large effect on irritability/self-injury but no effect on aggression). ARIPIPRAZOLE starts at 2 mg/day (maintenance 5–15 mg/day), causes NO prolactin rise (preferred advantage), though still causes weight gain/metabolic changes/somnolence and may be ineffective for self-injury. RISPERIDONE follows Box 5.2 weight-based dosing (<20 kg: 0.25 mg Days 1–3 -> 0.5 mg Days 4–18, +0.25 mg ≥q2w, range 0.5–3 mg [plateau 1 mg]; ≥20 kg: 0.5 mg -> 1.0 mg, +0.5 mg ≥q2w, range 1.0–3 mg [>45 kg plateau 3 mg]; OD or BD, or bedtime if somnolent) and usually causes hyperprolactinaemia (monitor closely) plus weight gain/hyperglycaemia. Treatment appears beneficial up to 6–12 MONTHS -> strongly consider gradual dose reduction/discontinuation trial at 6–12 months (long-term aripiprazole discontinuation RCT showed no difference in relapse vs placebo).",
+      "drug": "Risperidone (Box 5.2 weight-based dosing) or aripiprazole (2 mg -> 5–15 mg/day) for severe irritability",
+      "drug_id": "aripiprazole",
+      "dose": "Aripiprazole 2 mg/day -> 5–15 mg/day; Risperidone 0.25–0.5 mg start per Box 5.2 (<20 kg vs ≥20 kg)",
+      "duration": "Review at 6–12 months and strongly consider gradual reduction/discontinuation trial",
+      "if_no_response": "Do NOT use lurasidone (proven ineffective at 20 or 60 mg/day); avoid routine benzodiazepines (disinhibition risk), minocycline, arbaclofen, and amantadine"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Behaviour deteriorates or marked irritability/emotional outbursts emerge on methylphenidate in ASD",
+      "action": "Stop methylphenidate immediately and consider non-stimulant alternatives (atomoxetine + parent training, or guanfacine ER)."
+    },
+    {
+      "condition": "Patient requires SGA for ASD irritability but hyperprolactinaemia is a concern",
+      "action": "Prefer aripiprazole (no effect on prolactin), noting it may be less effective for self-injurious behaviour and still carries weight-gain/somnolence risk."
+    },
+    {
+      "condition": "ASD irritability has been stably controlled on risperidone or aripiprazole for 6–12 months",
+      "action": "Strongly consider a planned, gradual dose reduction and possible discontinuation trial."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 5.2 US FDA Guidance for Risperidone Dosing in Paediatric ASD (Total mg/day) (p.609)",
+      "headers": [
+        "Weight Category",
+        "Days 1–3",
+        "Days 4–18",
+        "Increments (if needed)",
+        "Dose Range & Notes"
+      ],
+      "rows": [
+        [
+          "<20 kg (caution <15 kg — no data)",
+          "0.25 mg",
+          "0.5 mg",
+          "+0.25 mg at ≥2-week intervals",
+          "0.5–3 mg/day (therapeutic effect plateaus at 1 mg/day)"
+        ],
+        [
+          "≥20 kg",
+          "0.5 mg",
+          "1.0 mg",
+          "+0.5 mg at ≥2-week intervals",
+          "1.0–3 mg/day (>45 kg may need higher doses; effect plateaus at 3 mg/day)"
+        ]
+      ]
+    },
+    {
+      "title": "Evidence Summary for Non-First-Line Agents in ASD Irritability (pp.608–609)",
+      "headers": [
+        "Agent / Class",
+        "Clinical Status in ASD Irritability"
+      ],
+      "rows": [
+        [
+          "Lurasidone (20 or 60 mg/day)",
+          "Proven INEFFECTIVE in 6-week double-blind RCT"
+        ],
+        [
+          "Olanzapine, quetiapine, ziprasidone, clozapine",
+          "Not tested in adequately powered RCTs"
+        ],
+        [
+          "Lithium & sodium valproate",
+          "Evidence for persistent childhood aggression, but LESS effective than SGAs for ASD irritability"
+        ],
+        [
+          "Risperidone + topiramate",
+          "Limited data suggesting superiority over risperidone alone"
+        ],
+        [
+          "Benzodiazepines",
+          "NOT recommended for chronic irritability/aggression (acute aggression only; watch paradoxical behavioural disinhibition)"
+        ],
+        [
+          "Minocycline, arbaclofen, amantadine",
+          "NOT recommended unless supported by future double-blind RCTs"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Standardised behaviour rating scales, adverse effect checklists, weight/BMI, glucose/metabolic markers, somnolence, and prolactin (especially on risperidone)",
+      "when": "Baseline (including full physical exam to exclude pain/GORD), during 4–6 week titration, regularly on maintenance, and formal deprescribing review at 6–12 months",
+      "action_threshold": "Behavioural worsening on methylphenidate -> stop immediately; somnolence on risperidone -> shift total daily dose to bedtime; metabolic/prolactin adverse effects or 6–12 months stability -> reduce/discontinue or switch."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Caution with risperidone in children <15 kg (no dosing data available); avoid SSRIs for RRBIs in autistic children due to lack of efficacy and emerging evidence of harm.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "EXCLUDE PAIN & MEDICAL CAUSES FIRST: Always perform a comprehensive physical examination (e.g. gastro-oesophageal reflux, dental/other pain) before attributing behavioural deterioration to ASD.",
+    "HEIGHTENED ADVERSE-EFFECT SENSITIVITY: Autistic youth experience more severe AEs (including stimulant-induced irritability/social withdrawal and SGA weight gain, hyperglycaemia, somnolence, and risperidone hyperprolactinaemia).",
+    "BENZODIAZEPINE DISINHIBITION: Avoid routine benzodiazepines in ASD irritability — paradoxical behavioural disinhibition can worsen aggression.",
+    "TIME-LIMITED SGA USE: Long-term safety of risperidone/aripiprazole in paediatric ASD remains incompletely established — strongly review dose reduction/discontinuation after 6–12 months."
+  ],
+  "notes": [
+    "Continued in Part 2 (pp.610–613) covering ASD sleep disturbance (melatonin), anxiety, depression, and summary prescribing recommendations."
+  ],
+  "verify_flags": [
+    "LICENSING INCONSISTENCY (Book p.609 | PDF p.633, Box 5.2): First bullet states risperidone is indicated for ASD irritability in children ≥5 years 'in the UK/EU and USA', which conflicts with Table 5.1 (pp.563–564) and UK MHRA/EMA SmPCs (where risperidone is licensed for short-term persistent aggression in conduct disorder/subaverage IQ ages 5–18, whereas ASD irritability is a US FDA indication only)."
+  ],
+  "status": "approved"
+}

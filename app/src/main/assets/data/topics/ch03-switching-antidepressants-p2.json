@@ -1,0 +1,213 @@
+{
+  "id": "ch03-switching-antidepressants-p2",
+  "title": "Switching antidepressants (Part 2): Table 3.7 (Trazodone, SSRIs, Vortioxetine, SNRIs, TCAs & Viloxazine) and footnotes",
+  "is_example": false,
+  "type": "switching",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "switching-stopping-antidepressants",
+    "major-depressive-disorder",
+    "antidepressant-adverse-effects-interactions"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "desvenlafaxine",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "lofepramine",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "paroxetine",
+    "phenelzine",
+    "reboxetine",
+    "selegiline",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "trimipramine",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "target in Table 3.7 Part 2; wait 48 hours after stopping viloxazine before starting agomelatine",
+    "amitriptyline": "TCA (except clomipramine) in Table 3.7 Part 2 — halve dose & add SSRI/bupropion/fluoxetine/trazodone then slow withdrawal; direct switch between TCAs; wait 2 weeks before MAOIs",
+    "bupropion": "CYP2D6 inhibitor — take particular care when switching to/from vortioxetine (footnote g); halve TCA dose & add bupropion then slow withdrawal",
+    "citalopram": "Other SSRI in Table 3.7 Part 2 — direct switch possible to other SSRIs/vortioxetine/SNRIs/fluvoxamine/fluoxetine^; wait 1 week before MAOIs/moclobemide",
+    "clomipramine": "taper & stop SSRI/SNRI/vortioxetine before starting low-dose clomipramine; direct switch possible from other TCAs; cross-taper cautiously with low-dose clomipramine from trazodone",
+    "desvenlafaxine": "SNRI in Table 3.7 Part 2 — direct switch possible to other SNRIs/SSRIs/vortioxetine/fluvoxamine/fluoxetine^; wait 1 week before MAOIs/moclobemide",
+    "dosulepin": "TCA (except clomipramine) in Table 3.7 Part 2",
+    "doxepin": "TCA (except clomipramine) in Table 3.7 Part 2",
+    "duloxetine": "SNRI in Table 3.7 Part 2 — footnote i: abrupt switch from SSRIs and venlafaxine to duloxetine 60mg/day is possible",
+    "escitalopram": "Other SSRI in Table 3.7 Part 2 — direct switch possible to other SSRIs/vortioxetine/SNRIs/fluvoxamine/fluoxetine^; wait 1 week before MAOIs/moclobemide",
+    "fluoxetine": "direct switch possible^ from SSRIs/SNRIs/vortioxetine (few days' overlap advisable except from long-half-life vortioxetine); CYP2D6 inhibitor caution with vortioxetine; halve TCA dose & add fluoxetine then slow withdrawal",
+    "fluvoxamine": "direct switch possible from Other SSRIs/vortioxetine/SNRIs; cross-taper cautiously from trazodone, TCAs, viloxazine",
+    "imipramine": "TCA requiring 3-week washout before MAOIs (footnote j) instead of standard 2 weeks",
+    "lofepramine": "TCA (except clomipramine) in Table 3.7 Part 2",
+    "mirtazapine": "cross-taper cautiously from trazodone, SSRIs/vortioxetine, SNRIs, TCAs, and viloxazine",
+    "moclobemide": "taper & stop then wait 1 week before starting moclobemide from trazodone, SSRIs/vortioxetine, SNRIs, TCAs, and viloxazine",
+    "nortriptyline": "TCA (except clomipramine) in Table 3.7 Part 2",
+    "paroxetine": "Other SSRI & CYP2D6 inhibitor — caution switching to/from vortioxetine (footnote g); direct switch to other SSRIs/SNRIs; wait 1 week before MAOIs/moclobemide",
+    "phenelzine": "irreversible MAOI — wait 1 week from trazodone/SSRIs/SNRIs, 2 weeks from TCAs/viloxazine, 3 weeks from vortioxetine (footnote h) or imipramine (footnote j)",
+    "reboxetine": "cross-taper cautiously from Part 2 classes (footnote e: switching to reboxetine monotherapy no longer recommended)",
+    "selegiline": "MAOI — wait 1 week from trazodone/SSRIs/SNRIs, 2 weeks from TCAs/viloxazine, 3 weeks from vortioxetine (footnote h) or imipramine (footnote j)",
+    "sertraline": "Other SSRI in Table 3.7 Part 2 — direct switch possible to other SSRIs/vortioxetine/SNRIs/fluvoxamine/fluoxetine^; wait 1 week before MAOIs/moclobemide",
+    "tranylcypromine": "irreversible MAOI — wait 1 week from trazodone/SSRIs/SNRIs, 2 weeks from TCAs/viloxazine, 3 weeks from vortioxetine (footnote h) or imipramine (footnote j)",
+    "trazodone": "cross-taper cautiously with low-dose clomipramine/TCA; wait 1 week before MAOIs/moclobemide; from TCAs halve TCA dose & add trazodone then slow withdrawal",
+    "trimipramine": "TCA (except clomipramine) in Table 3.7 Part 2",
+    "venlafaxine": "SNRI in Table 3.7 Part 2 — abrupt switch to duloxetine 60mg/day possible (footnote i); direct switch to SSRIs/SNRIs; wait 1 week before MAOIs/moclobemide",
+    "vortioxetine": "extra caution (limited experience; CYP2D6 interaction with bupropion/fluoxetine/paroxetine — footnote g); WAIT 3 WEEKS before MAOIs (footnote h); long half-life makes direct switch to fluoxetine a probable exception to overlap rule"
+  },
+  "synonyms": [
+    "Table 3.7 continued",
+    "SSRI to SNRI switch",
+    "vortioxetine washout",
+    "imipramine washout",
+    "duloxetine abrupt switch",
+    "TCA to SSRI switch"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Switching antidepressants",
+    "book_pages": "370-372",
+    "pdf_pages": "394-396",
+    "tables_figures": [
+      "Table 3.7 (Continued): Trazodone to Viloxazine & Notes a-k (pp.370-371)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SWITCHING FROM OTHER SSRIs (citalopram, escitalopram, paroxetine, sertraline) OR VORTIOXETINE: Direct switch is possible to Fluvoxamine, Other SSRIs/Vortioxetine, SNRIs, or Fluoxetine (with a few days' overlap for Fluoxetine except from long-half-life Vortioxetine). For Clomipramine: taper & stop then start low-dose clomipramine. For TCAs: cross-taper cautiously with low-dose TCA. For MAOIs: wait 1 week — EXCEPT wait 3 weeks in the case of VORTIOXETINE (footnote h). For Moclobemide: wait 1 week.",
+      "drug": "SSRIs / Vortioxetine",
+      "drug_id": "vortioxetine",
+      "dose": "Direct switch to SSRI/SNRI; 1-week washout (SSRI -> MAOI/moclobemide) or 3-week washout (vortioxetine -> MAOI)",
+      "duration": "Immediate (within-class/SNRI) to 3 weeks (vortioxetine -> MAOI)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SWITCHING FROM SNRIs (duloxetine, venlafaxine, desvenlafaxine): Direct switch is possible to Fluvoxamine, Other SSRIs/Vortioxetine, SNRIs (abrupt switch from SSRIs or venlafaxine to duloxetine 60mg/day is possible — footnote i), or Fluoxetine (brief overlap advisable). Taper & stop before low-dose Clomipramine. Cross-taper cautiously with low-dose TCA. Wait 1 week before MAOIs or Moclobemide. Caution when cross-tapering with Viloxazine (increases HR and DBP).",
+      "drug": "SNRIs (Duloxetine, Venlafaxine, Desvenlafaxine)",
+      "drug_id": "duloxetine",
+      "dose": "Direct switch to SSRI/SNRI (duloxetine 60mg/day possible from SSRIs/venlafaxine); 1-week washout before MAOIs/moclobemide",
+      "duration": "Immediate to 1-week washout",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SWITCHING FROM TRICYCLICS (except clomipramine): Direct switch is possible to Clomipramine or another TCA. When switching to Bupropion, Fluoxetine, Trazodone, or Other SSRIs/Vortioxetine -> HALVE the TCA dose, ADD the new antidepressant, then slowly withdraw the TCA. For SNRIs: cross-taper cautiously starting with low-dose SNRI. For MAOIs: taper & stop then wait 2 weeks — EXCEPT wait 3 weeks in the case of IMIPRAMINE (footnote j). For Moclobemide: wait 1 week.",
+      "drug": "Tricyclics (amitriptyline, imipramine, nortriptyline, etc.)",
+      "drug_id": "amitriptyline",
+      "dose": "Halve TCA dose + add SSRI/bupropion/trazodone then slow withdrawal; wait 2 weeks before MAOIs (3 weeks for imipramine)",
+      "duration": "2-4 weeks slow taper; 2-3 week washout before MAOIs",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "SWITCHING FROM TRAZODONE OR VILOXAZINE: From Trazodone, cross-taper cautiously with most classes (low-dose clomipramine/TCA) and wait 1 week before MAOIs/moclobemide. From Viloxazine (selective NRI; raises HR & DBP), taper & stop then wait 48 hours before Agomelatine (CYP1A2), wait 2 weeks before MAOIs, wait 1 week before Moclobemide, and cross-taper cautiously with all others.",
+      "drug": "Trazodone",
+      "drug_id": "trazodone",
+      "dose": "Cross-taper cautiously (low-dose TCA/clomipramine); 1-week washout before MAOIs/moclobemide",
+      "duration": "2-4 weeks cross-taper; 1-week washout before MAOIs/moclobemide",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching FROM Vortioxetine to an MAOI",
+      "action": "Taper and stop vortioxetine and wait 3 WEEKS before starting phenelzine, tranylcypromine, or selegiline (footnote h — longer than the standard 1-week SSRI washout due to vortioxetine's long half-life)."
+    },
+    {
+      "condition": "Switching FROM Imipramine to an MAOI",
+      "action": "Taper and stop imipramine and wait 3 WEEKS before starting an irreversible MAOI (footnote j — longer than the standard 2-week TCA washout)."
+    },
+    {
+      "condition": "Switching TO or FROM Vortioxetine with CYP2D6 inhibitors",
+      "action": "Exercise extra caution (limited experience with vortioxetine) especially when switching to or from CYP2D6 inhibitors such as bupropion, fluoxetine, and paroxetine (footnote g)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.7 (Part 2): Switching Antidepressants — FROM Trazodone to Viloxazine (pp.370-371)",
+      "headers": [
+        "From antidepressant",
+        "Direct switch / Cross-taper cautiously",
+        "Stop & washout / Special low-dose or halve-dose rules",
+        "Key PK & footnote cautions"
+      ],
+      "rows": [
+        [
+          "Trazodone",
+          "Cross-taper cautiously: Agomelatine, Bupropion, Fluoxetine, Fluvoxamine, Mirtazapine, Reboxetine, Other SSRIs & Vortioxetine, SNRIs, Viloxazine",
+          "Cross-taper cautiously with low-dose: Clomipramine; TCAs. Taper & stop then wait 1 week: MAOIs; Moclobemide",
+          "Standard 2-4 week cautious cross-taper with most non-MAOI classes."
+        ],
+        [
+          "Other SSRIs (citalopram, escitalopram, paroxetine, sertraline) & Vortioxetine",
+          "Direct switch possible: Fluoxetine^, Fluvoxamine, Other SSRIs & Vortioxetine, SNRIs. Cross-taper cautiously: Agomelatine, Bupropion, Mirtazapine, Reboxetine, Trazodone, Viloxazine",
+          "Taper & stop then start low-dose: Clomipramine. Cross-taper cautiously with low-dose: TCAs. Taper & stop then wait 1 week: MAOIs (WAIT 3 WEEKS for Vortioxetine — footnote h); Moclobemide",
+          "Footnote g: take particular care switching to/from vortioxetine with CYP2D6 inhibitors (bupropion, fluoxetine, paroxetine). ^Overlap a few days when switching directly to fluoxetine (vortioxetine is a probable exception)."
+        ],
+        [
+          "SNRIs (Duloxetine, Venlafaxine, Desvenlafaxine)",
+          "Direct switch possible: Fluoxetine^, Fluvoxamine, Other SSRIs & Vortioxetine, SNRIs. Cross-taper cautiously: Agomelatine, Bupropion, Mirtazapine, Reboxetine, Trazodone, Viloxazine (caution — footnote k)",
+          "Taper & stop then start low-dose: Clomipramine. Cross-taper cautiously with low-dose: TCAs. Taper & stop then wait 1 week: MAOIs; Moclobemide",
+          "Footnote i: Abrupt switch from SSRIs and venlafaxine to duloxetine is possible, starting at 60mg/day. Footnote k: Viloxazine raises HR and DBP — caution with SNRIs."
+        ],
+        [
+          "Tricyclics (except clomipramine: amitriptyline, dosulepin, doxepin, imipramine, lofepramine, nortriptyline, trimipramine)",
+          "Direct switch possible: Clomipramine, TCAs. Cross-taper cautiously: Agomelatine, Fluvoxamine, Mirtazapine, Reboxetine, Viloxazine",
+          "Halve dose and add new drug then slow withdrawal: Bupropion; Fluoxetine; Trazodone; Other SSRIs & Vortioxetine. Cross-taper cautiously starting with low-dose: SNRIs. Taper & stop then wait 1 week: Moclobemide. Wait 2 weeks: MAOIs (WAIT 3 WEEKS for Imipramine — footnote j)",
+          "Halving the TCA dose before adding CYP2D6-inhibiting or serotonergic agents prevents TCA accumulation and toxicity."
+        ],
+        [
+          "Viloxazine (selective NRI; US ADHD licence)",
+          "Cross-taper cautiously: Bupropion, Clomipramine, Fluoxetine, Fluvoxamine, Mirtazapine, Reboxetine, Trazodone, Other SSRIs & Vortioxetine, SNRIs, TCAs",
+          "Taper & stop then wait 48 hours: Agomelatine. Taper & stop then wait 1 week: Moclobemide. Taper & stop then wait 2 weeks: MAOIs",
+          "Footnote k: Increases in heart rate and diastolic blood pressure reported — caution with SNRIs. Potent CYP1A2 inhibitor -> 48h washout before agomelatine."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Cardiovascular & serotonin toxicity monitoring during cross-taper",
+      "when": "When switching involving TCAs, SNRIs, vortioxetine, or viloxazine",
+      "action_threshold": "Monitor HR/DBP (SNRIs + viloxazine), anticholinergic/TCA toxicity signs (TCAs + CYP2D6 inhibitors), and withdrawal symptoms."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Caution combining SNRIs with viloxazine due to increases in heart rate and diastolic blood pressure; halve TCA doses before adding CYP2D6-inhibiting SSRIs/bupropion to prevent TCA accumulation and cardiotoxicity.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Wait 3 WEEKS (not 1 week) after stopping vortioxetine before starting an irreversible MAOI (footnote h).",
+    "Wait 3 WEEKS (not 2 weeks) after stopping imipramine before starting an irreversible MAOI (footnote j).",
+    "When switching from a TCA (other than clomipramine) to an SSRI, bupropion, fluoxetine, or trazodone, HALVE the TCA dose before adding the new agent and withdrawing slowly.",
+    "Wait 48 hours after stopping viloxazine before starting agomelatine (CYP1A2 inhibition), and monitor HR/DBP if cross-tapering viloxazine with SNRIs."
+  ],
+  "notes": [
+    "All footnotes a-k and ^ from Table 3.7 (p.371) are incorporated across ch03-switching-antidepressants-p1 and ch03-switching-antidepressants-p2.",
+    "Book p.372 contains References 1-16."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

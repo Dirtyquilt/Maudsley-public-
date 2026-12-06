@@ -1,0 +1,221 @@
+{
+  "id": "ch03-cardiac-effects-of-antidepressants-summary",
+  "title": "Cardiac effects of antidepressants – summary (Table 3.13) & post-MI prescribing",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "qt-prolongation-ecg",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "desvenlafaxine",
+    "dextromethorphan-bupropion",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "levomilnacipran",
+    "lofepramine",
+    "milnacipran",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "paroxetine",
+    "phenelzine",
+    "reboxetine",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "trimipramine",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "no HR/BP changes reported; single case of QTc prolongation; no arrhythmia; cautiously recommended",
+    "amitriptyline": "TCA — increases HR, postural hypotension, QTc/QRS prolongation, ventricular arrhythmia/TdP in overdose, slows conduction (Na/K channels); contraindicated post-recent MI; avoid in IHD",
+    "bupropion": "slight HR & BP increase (occasionally significant; monitor BP); QTc shortening (prolongation reported in overdose); well tolerated for smoking cessation post-MI",
+    "citalopram": "small HR/SBP decrease; dose-related QTc increase (minor metabolite); TdP mainly in overdose; caution post-MI/uncompensated HF (some safety data in CVD)",
+    "clomipramine": "TCA — contraindicated post-recent MI; avoid in IHD",
+    "desvenlafaxine": "assumed same cardiac profile as venlafaxine in Table 3.13",
+    "dextromethorphan-bupropion": "cardiac profile as per bupropion; QTc prolongation reported in dextromethorphan overdose",
+    "dosulepin": "TCA — contraindicated post-recent MI; avoid in IHD",
+    "doxepin": "TCA — contraindicated post-recent MI; avoid in IHD",
+    "duloxetine": "slight HR increase; important BP effect (caution in hypertension); isolated QT/toxicity reports; NOT recommended in cardiac disease",
+    "escitalopram": "assumed same cardiac profile as citalopram in Table 3.13 (dose-related QTc increase)",
+    "fluoxetine": "small HR decrease, minimal BP effect, no QTc/arrhythmia/conduction effect; evidence of safety post-MI",
+    "fluvoxamine": "minimal HR effect, small SBP drop, no significant QTc/arrhythmia/conduction effect; limited ECG changes observed",
+    "imipramine": "TCA — contraindicated post-recent MI; avoid in IHD",
+    "levomilnacipran": "slight HR & small BP increase (monitor HR & BP); no QTc effect (small Bazett artefact only); treat pre-existing tachyarrhythmias before starting",
+    "lofepramine": "modest HR increase, less postural hypotension than other TCAs; may prolong QTc & rare arrhythmia at higher doses; less cardiotoxic than other TCAs (reasons unclear); coronary insufficiency in recent MI",
+    "milnacipran": "slight HR increase (~10 bpm), small SBP/DBP increase; no QTc/arrhythmia effect; avoid in hypertension and heart failure",
+    "mirtazapine": "minimal HR/BP effect, no QTc/arrhythmia/conduction effect; evidence of safety post-MI (good alternative to SSRIs, though also associated with bleeding disorders)",
+    "moclobemide": "marginal HR decrease, minimal BP effect (isolated hypertensive episodes); no QTc effect at normal doses (prolongation in overdose; possibly arrhythmogenic in overdose)",
+    "nortriptyline": "TCA — contraindicated post-recent MI; avoid in IHD",
+    "paroxetine": "small HR decrease, minimal BP effect, no QTc/arrhythmia/conduction effect; probably safe post-MI",
+    "phenelzine": "MAOI — decreases HR, postural hypotension, hypertensive crisis risk; may cause arrhythmia & decrease LVF; NOT recommended in CVD",
+    "reboxetine": "significant HR increase, marginal SBP/DBP increase (postural drop at higher doses); rhythm abnormalities & atrial/ventricular ectopics (especially elderly); probably best avoided in IHD",
+    "sertraline": "DRUG OF CHOICE post-MI and safe in heart failure (SADHART / SADHART-CHF); minimal HR/BP effect; no QTc effect at standard doses (<10ms at 400mg/day); no arrhythmia/conduction disturbance",
+    "tranylcypromine": "MAOI — postural hypotension, hypertensive crisis risk; NOT recommended in CVD",
+    "trazodone": "HR decrease more common (increase can occur); significant postural hypotension; can prolong QTc with several case reports of prolonged QT/arrhythmia; CONTRAINDICATED in acute MI; may be arrhythmogenic in pre-existing cardiac disease",
+    "trimipramine": "TCA — contraindicated post-recent MI; avoid in IHD",
+    "venlafaxine": "marginally increased HR; BP increase at higher doses; possible QTc prolongation/rare arrhythmia/conduction abnormality in overdose; evidence for arrhythmogenicity slim, but avoid in IHD",
+    "vilazodone": "HR & BP increased only in overdose; no QTc/arrhythmia/conduction effect even in overdose; probably no CV effect in clinical doses",
+    "vortioxetine": "no effect on HR, BP, QTc, arrhythmia, conduction, or coagulation parameters in trial data"
+  },
+  "synonyms": [
+    "Table 3.13",
+    "post-MI antidepressant",
+    "cardiac safety",
+    "SADHART",
+    "antidepressants in heart disease",
+    "IHD"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Cardiac effects of antidepressants – summary",
+    "book_pages": "406-410",
+    "pdf_pages": "430-434",
+    "tables_figures": [
+      "Table 3.13 Cardiac effects of antidepressants (pp.406-408)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Sertraline (drug of choice post-MI & safe in heart failure)",
+      "drug_id": "sertraline",
+      "start_dose": "Standard depression starting dose",
+      "usual_dose": "50-200mg/day",
+      "max_dose": "200mg/day (small <10ms QTc rise only at supratherapeutic 400mg/day)",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Drug of choice post-MI and safe in heart failure. Formal labelling notes QT caution in patients with additional QTc risk factors."
+    },
+    {
+      "drug": "Mirtazapine (suitable alternative post-MI)",
+      "drug_id": "mirtazapine",
+      "start_dose": "15mg at night",
+      "usual_dose": "15-30mg at night",
+      "max_dose": "45mg/day",
+      "route": "PO",
+      "frequency": "Once daily at night",
+      "notes": "Evidence of safety post-MI (neutral/beneficial effect on mortality alongside SSRIs); note mirtazapine is also associated with bleeding disorders."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DO NOT WITHHOLD ANTIDEPRESSANT TREATMENT POST-MI: Untreated depression worsens prognosis in cardiovascular disease. SSRIs may protect against MI, and post-MI both SSRIs and mirtazapine have a neutral or beneficial effect on mortality (possibly via anticoagulant/anti-platelet effect or indirect reduction in arrhythmia frequency; CBT may be ineffective in this respect). Choose SERTRALINE first-line post-MI and in heart failure (fluoxetine, paroxetine, and mirtazapine also have supportive safety data).",
+      "drug": "Sertraline (or Mirtazapine / Fluoxetine)",
+      "drug_id": "sertraline",
+      "dose": "Standard therapeutic dose",
+      "duration": "Standard depression course",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "AVOID CARDIOTOXIC / CONTRAINDICATED AGENTS IN CVD & POST-MI: Avoid Tricyclics (contraindicated in recent MI; affect cardiac contractility; linked to IHD and sudden cardiac death), Trazodone (contraindicated in acute MI; significant postural hypotension; QTc/arrhythmia reports), MAOIs (not recommended in CVD; may decrease LVF & cause arrhythmia), Duloxetine (not recommended in cardiac disease), Milnacipran (avoid in hypertension and HF), Venlafaxine (avoid in IHD), and Reboxetine (probably best avoided in IHD; tachycardia & ectopics).",
+      "drug": "Avoid TCAs, Trazodone, MAOIs, Duloxetine, Venlafaxine, Reboxetine in CVD/post-MI",
+      "drug_id": "amitriptyline",
+      "dose": "Contraindicated / avoid",
+      "duration": "N/A",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ACCOUNT FOR ANTI-PLATELET & CYP INTERACTIONS WITH CARDIAC DRUGS: While SSRIs are generally recommended in cardiac disease, check for CYP-mediated interactions with cardiac medications (e.g. clopidogrel, beta-blockers, anticoagulants) and increased bleeding risk from SSRI anti-platelet activity (and bleeding disorder risk with mirtazapine).",
+      "drug": "Check CYP & bleeding interactions",
+      "drug_id": "citalopram",
+      "dose": "Review concurrent cardiac medications",
+      "duration": "At initiation and on any cardiac drug change",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Hypertension or heart failure",
+      "action": "Sertraline is safe in heart failure. Avoid milnacipran (hypertension & HF), duloxetine (not recommended in cardiac disease; caution in hypertension), and monitor BP closely on bupropion, venlafaxine (higher doses), and levomilnacipran."
+    },
+    {
+      "condition": "Smoking cessation post-MI",
+      "action": "Bupropion is well tolerated for smoking cessation in post-MI patients; monitor blood pressure and check drug interactions."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.13: Cardiac Effects of Antidepressants (pp.406-408)",
+      "headers": [
+        "Drug",
+        "HR & BP",
+        "QTc / Arrhythmia / Conduction",
+        "Post-MI status & Clinical comments"
+      ],
+      "rows": [
+        ["Agomelatine", "HR: no changes; BP: no changes", "QTc: single case prolongation; Arrhythmia: none; Conduction: unclear", "No specific post-MI CI. Cautiously recommended."],
+        ["Bupropion", "HR: slight increase; BP: slight increase (sometimes significant; rare postural hypotension)", "QTc: shortening (prolongation in overdose); Arrhythmia: none (rare in OD); Conduction: none", "Well tolerated for smoking cessation post-MI. Monitor BP & interactions."],
+        ["Brexanolone", "HR: 1 tachycardia case in trials; BP: small drop possible", "QTc: no effect; Arrhythmia: none; Conduction: none", "No specific post-MI CI. Minimal cardiac effect in trials."],
+        ["Citalopram (assume same for Escitalopram)", "HR: small decrease; BP: slight SBP drop", "QTc: dose-related increase (minor metabolite); Arrhythmia: TdP mainly in OD; Conduction: none", "Caution in recent MI or uncompensated HF, though some safety evidence in CVD; no clear increased arrhythmia risk at any licensed dose."],
+        ["Dextromethorphan + bupropion", "As per bupropion", "As per bupropion; QTc prolongation in dextromethorphan overdose", "No specific post-MI CI. As per bupropion."],
+        ["Duloxetine", "HR: slight increase; BP: important effect (caution in hypertension)", "QTc/Arrhythmia/Conduction: isolated reports of QT prolongation & toxicity", "Caution if HR/BP increase compromises condition. NOT recommended in cardiac disease."],
+        ["Fluoxetine", "HR: small decrease; BP: minimal effect", "QTc: no effect; Arrhythmia: none; Conduction: none", "Caution in acute MI or HF (SPC), but evidence of safety post-MI."],
+        ["Fluvoxamine", "HR: minimal effect; BP: small SBP drop", "QTc: no significant effect; Arrhythmia: none; Conduction: none", "Caution. Limited ECG changes observed."],
+        ["Levomilnacipran", "HR: slight increase; BP: small increase", "QTc: no effect* (small Bazett rise only, not Fridericia); Arrhythmia: treat pre-existing tachyarrhythmias first; Conduction: none", "Caution in cardiac disease. Monitor HR and BP."],
+        ["Lofepramine", "HR: modest increase; BP: less postural drop than other TCAs", "QTc: may prolong at higher doses; Arrhythmia: rare at higher doses; Conduction: unclear", "Coronary insufficiency in recent MI. Less cardiotoxic than other TCAs (reasons unclear)."],
+        ["MAOIs (phenelzine, tranylcypromine)", "HR: decrease; BP: postural hypotension; hypertensive crisis risk", "QTc: unclear (may shorten); Arrhythmia: may cause arrhythmia & decrease LVF; Conduction: no clear effect", "Use with caution in CVD; NOT recommended in CVD."],
+        ["Milnacipran", "HR: slight increase (~10 bpm); BP: small SBP & DBP increase", "QTc: no effect; Arrhythmia: none; Conduction: none", "Caution. Avoid in hypertension and heart failure."],
+        ["Mirtazapine", "HR: minimal change; BP: minimal effect", "QTc: no effect; Arrhythmia: none; Conduction: none", "Caution in recent MI (SPC), but evidence of safety post-MI; good alternative to SSRIs."],
+        ["Moclobemide", "HR: marginal decrease; BP: minimal effect (isolated hypertensive episodes)", "QTc: no effect at normal doses (prolongation in OD); Arrhythmia: none (possibly arrhythmogenic in OD); Conduction: none", "General caution in history of cardiac disorders."],
+        ["Paroxetine", "HR: small decrease; BP: minimal effect", "QTc: no effect; Arrhythmia: none; Conduction: none", "General caution in cardiac disease; probably safe post-MI."],
+        ["Reboxetine", "HR: significant increase; BP: marginal SBP/DBP increase (postural drop at higher doses)", "QTc: no effect; Arrhythmia: rhythm abnormalities may occur; Conduction: atrial & ventricular ectopics, esp. elderly", "Caution in cardiac disease. Probably best avoided in IHD."],
+        ["Sertraline", "HR: minimal effect; BP: minimal effect", "QTc: no effect at standard doses (<10ms at 400mg/day); Arrhythmia: none; Conduction: none", "DRUG OF CHOICE post-MI and safe in heart failure (formal label notes QT caution if extra QTc risk factors)."],
+        ["Trazodone", "HR: decrease more common (increase can occur); BP: significant postural hypotension", "QTc: can prolong; Arrhythmia: several case reports of prolonged QT & arrhythmia; Conduction: unclear", "CONTRAINDICATED in acute MI. May be arrhythmogenic in pre-existing cardiac disease."],
+        ["Tricyclics (amitriptyline, clomipramine, dosulepin, doxepin, imipramine, nortriptyline, trimipramine)", "HR: increase; BP: postural hypotension", "QTc† & QRS prolongation (†Bazett may overestimate at high resting HR); Arrhythmia: ventricular arrhythmia common in OD, TdP reported; Conduction: slows conduction (blocks cardiac Na+/K+ channels)", "CONTRAINDICATED in recent MI. Affect cardiac contractility; some TCAs linked to IHD & sudden cardiac death. Avoid in IHD."],
+        ["Venlafaxine (assume same for Desvenlafaxine)", "HR: marginally increased; BP: postural BP note (see verify_flags) & BP increase at higher doses", "QTc: possible prolongation in OD (very rare); Arrhythmia/Conduction: rare reports in OD", "Not evaluated post-MI (caution). Arrhythmogenic evidence slim, but avoid in IHD."],
+        ["Vilazodone", "HR & BP: increased only in overdose", "QTc/Arrhythmia/Conduction: no effect even in overdose", "No specific post-MI CI. Probably no CV effect at clinical doses."],
+        ["Vortioxetine", "HR: no effect; BP: no effect", "QTc/Arrhythmia/Conduction: no effect", "No specific post-MI CI. Trial data show no effect on QTc or coagulation parameters."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Blood pressure, heart rate, and ECG (when indicated by agent or cardiac risk)",
+      "when": "At baseline and during titration for BP/HR-elevating agents (bupropion, venlafaxine, duloxetine, levomilnacipran, milnacipran, reboxetine) or QTc-affecting drugs",
+      "action_threshold": "Treat pre-existing tachyarrhythmias before starting levomilnacipran; avoid TCAs/trazodone post-MI and duloxetine/MAOIs in CVD."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Reboxetine causes atrial and ventricular ectopic beats, especially in the elderly.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Sertraline is drug of choice post-MI and in heart failure; mirtazapine, fluoxetine, and paroxetine are safe alternatives. Avoid TCAs, trazodone, MAOIs, duloxetine, venlafaxine, milnacipran (HTN/HF), and reboxetine in IHD/CVD.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Do NOT withhold SSRI treatment for depression post-MI — untreated depression worsens cardiovascular prognosis, and SSRIs/mirtazapine have neutral or beneficial effects on post-MI mortality.",
+    "TCAs (recent MI) and trazodone (acute MI) are contraindicated post-MI; duloxetine and MAOIs are not recommended in cardiovascular disease.",
+    "Beware SSRI anti-platelet bleeding effects (and bleeding disorders with mirtazapine) plus CYP-mediated interactions with cardiac drugs."
+  ],
+  "notes": [
+    "Table 3.13 footnotes: *Levomilnacipran small QTc rise seen with Bazett's formula but not Fridericia's; †Tricyclics QTc prolongation may be partly overestimated by Bazett's formula at high resting heart rates.",
+    "Book pp.409-410 contain References 1-68."
+  ],
+  "verify_flags": [
+    "Typo (Book p.409 | PDF p.433, para 1): prints 'CYP-medicated interactions' instead of 'CYP-mediated interactions'.",
+    "Likely wording error in Table 3.13 (Book p.408 | PDF p.432): Venlafaxine Blood pressure cell prints 'Some increase in postural blood pressure. At higher doses increase in B.P.' (likely intended postural hypotension / drop in postural blood pressure)."
+  ],
+  "status": "approved"
+}

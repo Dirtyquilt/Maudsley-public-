@@ -1,0 +1,14 @@
+{
+  "id": "dantrolene",
+  "generic_name": "Dantrolene",
+  "drug_class": "Muscle Relaxant (NMS)",
+  "brands": [
+    "Dantrium"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-neuroleptic-malignant-syndrome",
+    "ch06-dementia-p3"
+  ],
+  "is_example": false
+}

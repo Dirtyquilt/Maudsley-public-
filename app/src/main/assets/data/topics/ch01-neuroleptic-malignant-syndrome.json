@@ -1,0 +1,190 @@
+{
+  "id": "ch01-neuroleptic-malignant-syndrome",
+  "title": "Neuroleptic malignant syndrome (NMS): recognition, acute management & antipsychotic rechallenge",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "neuroleptic-malignant-syndrome",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "lorazepam",
+    "bromocriptine",
+    "dantrolene",
+    "carbamazepine",
+    "quetiapine",
+    "clozapine",
+    "aripiprazole",
+    "lurasidone",
+    "ziprasidone",
+    "iloperidone",
+    "paliperidone",
+    "asenapine",
+    "risperidone",
+    "pimavanserin",
+    "cariprazine",
+    "brexpiprazole",
+    "lumateperone",
+    "valproate",
+    "lithium"
+  ],
+  "drug_roles": {
+    "lorazepam": "acute psychiatric-unit treatment option (IM lorazepam has been used) and sedation in medical unit",
+    "bromocriptine": "acute medical/emergency unit dopamine-agonist treatment for NMS (used with dantrolene)",
+    "dantrolene": "acute medical/emergency unit muscle relaxant for NMS (used with bromocriptine)",
+    "carbamazepine": "alternative drug used in NMS (alongside L-dopa and apomorphine)",
+    "quetiapine": "preferred low-dopamine-affinity antipsychotic for post-NMS rechallenge",
+    "clozapine": "preferred low-dopamine-affinity antipsychotic for post-NMS rechallenge",
+    "aripiprazole": "may be considered for rechallenge, BUT long plasma half-life and linked to increased NMS risk",
+    "lurasidone": "NMS cases reported",
+    "ziprasidone": "NMS cases reported",
+    "iloperidone": "NMS cases reported",
+    "paliperidone": "NMS cases reported (including paliperidone palmitate LAI)",
+    "asenapine": "NMS cases reported",
+    "risperidone": "NMS cases reported (including risperidone injection)",
+    "pimavanserin": "no NMS reports identified through mid-2024",
+    "cariprazine": "no NMS reports identified through mid-2024",
+    "brexpiprazole": "no NMS reports identified through mid-2024",
+    "lumateperone": "no NMS reports identified through mid-2024",
+    "valproate": "non-antipsychotic drug occasionally associated with NMS",
+    "lithium": "non-antipsychotic drug occasionally associated with NMS"
+  },
+  "synonyms": [
+    "NMS",
+    "Table 1.33",
+    "neuroleptic rechallenge",
+    "restarting antipsychotics after NMS",
+    "atypical NMS",
+    "CK elevation"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Neuroleptic malignant syndrome",
+    "book_pages": "150-153",
+    "pdf_pages": "174-177",
+    "tables_figures": [
+      "Table 1.33 (p.150)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Immediate Antipsychotic Withdrawal + Supportive Care + Benzodiazepine (e.g. IM Lorazepam)",
+      "drug_id": "lorazepam",
+      "start_dose": "STOP ALL antipsychotics immediately; monitor T, P, BP closely; transfer to medical/emergency unit",
+      "usual_dose": "Medical/emergency unit: IV rehydration + Bromocriptine + Dantrolene + benzodiazepine sedation + mechanical ventilation if needed",
+      "max_dose": "Guided by medical/ICU team",
+      "route": "IM/IV/PO per medical unit",
+      "frequency": "Emergency continuous management",
+      "notes": "ECT can be effective even when pharmacotherapy fails. Failing to stop the antipsychotic is a key predictor of mortality."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RECOGNISE NMS EARLY (including atypical SGA presentations where rigidity or fever may be less prominent): Look for fever, diaphoresis, muscle rigidity, confusion/fluctuating consciousness, labile or high BP, tachycardia, elevated CK (often >1000 units/L), leukocytosis, and altered LFTs.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Urgent assessment",
+      "if_no_response": "Do NOT rely on CK alone to diagnose or exclude NMS — asymptomatic CK rises are common on antipsychotics."
+    },
+    {
+      "n": 2,
+      "action": "IMMEDIATE PSYCHIATRIC UNIT ACTION: Withdraw antipsychotic medication IMMEDIATELY. Monitor temperature, pulse, and blood pressure closely. Consider benzodiazepines if not already prescribed (IM lorazepam has been used). Arrange prompt medical/emergency transfer.",
+      "drug": "Lorazepam",
+      "drug_id": "lorazepam",
+      "dose": "IM lorazepam if benzodiazepine not already prescribed",
+      "duration": "Immediate",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MEDICAL / EMERGENCY UNIT TREATMENT: Rehydration, Bromocriptine + Dantrolene, benzodiazepine sedation, and artificial ventilation if required. Other reported agents: L-dopa, apomorphine, carbamazepine. Consider ECT if pharmacotherapy fails.",
+      "drug": "Bromocriptine + Dantrolene",
+      "drug_id": "bromocriptine",
+      "dose": "Per acute medical/ICU protocol",
+      "duration": "Until full resolution",
+      "if_no_response": "ECT is effective for NMS even after pharmacotherapy has failed."
+    },
+    {
+      "n": 4,
+      "action": "RESTARTING ANTIPSYCHOTICS (RECHALLENGE): Stop all antipsychotics for AT LEAST 5 DAYS (preferably longer) and allow ALL NMS signs and symptoms to resolve completely.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Washout >=5 days (preferably longer)",
+      "duration": "Minimum 5 days + full clinical resolution",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "SELECT & TITRATE RECHALLENGE AGENT: Choose a drug structurally unrelated to the prior agent OR a low-dopamine-affinity antipsychotic (Quetiapine or Clozapine). Start at a VERY small dose and increase VERY slowly with close monitoring of temperature, pulse, and BP (avoid ALL depot/LAI preparations and high-potency FGAs).",
+      "drug": "Quetiapine or Clozapine",
+      "drug_id": "quetiapine",
+      "dose": "Very small initial dose; very slow titration",
+      "duration": "Close physical & biochemical monitoring throughout",
+      "if_no_response": "Aripiprazole may be considered, but carries a long plasma half-life and has been linked to increased NMS risk."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "SGA + SSRI co-prescription presenting with NMS-like features",
+      "action": "Co-prescribing SSRIs or cholinesterase inhibitors with antipsychotics increases NMS risk; SGA + SSRI syndromes may overlap clinically and pathophysiologically with serotonin syndrome."
+    },
+    {
+      "condition": "Non-antipsychotic triggers of NMS",
+      "action": "Occasionally reported with antidepressants, valproate, phenytoin, lithium, non-psychotropic dopamine antagonists (metoclopramide, prochlorperazine), and abrupt withdrawal of antiparkinsonian/anticholinergic drugs or benzodiazepines."
+    },
+    {
+      "condition": "Risk stratification & mortality predictors",
+      "action": "Risk highest in young adult males, dehydration, exhaustion, agitation, high-potency FGAs, rapid dose escalation OR reduction, polypharmacy, organic brain disease, Parkinson's, alcoholism, hyperthyroidism. Mortality (~5.6%) is higher in older adults, respiratory difficulty, severe hyperthermia, and failing to stop the antipsychotic."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.33 Neuroleptic malignant syndrome rapid reference (p.150)",
+      "headers": [
+        "Domain",
+        "Key clinical details"
+      ],
+      "rows": [
+        ["Signs & symptoms", "Fever, diaphoresis, muscle rigidity, confusion/fluctuating consciousness, labile/high BP, tachycardia, CK often >1000 U/L, leukocytosis, altered LFTs (atypical SGA cases may lack rigidity/fever)"],
+        ["Risk factors", "High-potency FGAs, rapid dose increase OR decrease, abrupt anticholinergic withdrawal, polypharmacy, young males, dehydration, agitation, organic brain disease, alcoholism, Parkinson's, hyperthyroidism"],
+        ["Psychiatric unit action", "STOP antipsychotic immediately; monitor T, P, BP; consider benzodiazepine (e.g. IM lorazepam)"],
+        ["Medical / ICU action", "IV rehydration, bromocriptine + dantrolene, benzodiazepine sedation, ventilation if needed; L-dopa/apomorphine/carbamazepine reported; ECT effective even if drugs fail"],
+        ["Rechallenge rules", "Wait >=5 days (preferably longer) until COMPLETE resolution -> very low dose + very slow titration of structurally unrelated or low-D2-affinity drug (quetiapine, clozapine) -> AVOID all depots/LAIs and high-potency FGAs"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Temperature, pulse, blood pressure (and optional CK)",
+      "when": "Closely during acute NMS AND throughout post-NMS antipsychotic rechallenge",
+      "action_threshold": "Close physical/biochemical monitoring reduces progression to full-blown NMS; routine CK monitoring during rechallenge is controversial because asymptomatic elevations are common"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "NMS is more likely to be lethal in older people.",
+    "children": "Young adult males are at particularly high incidence risk.",
+    "renal": "",
+    "hepatic": "Altered LFTs may occur as part of acute NMS.",
+    "cardiac": "Autonomic instability causes tachycardia and labile/high blood pressure.",
+    "substance_use": "Alcoholism is an established risk factor for NMS."
+  },
+  "warnings": [
+    "FAILING TO STOP THE ANTIPSYCHOTIC is a major predictor of NMS mortality — withdraw immediately upon suspicion.",
+    "NEVER use depot/LAI antipsychotics (of any kind) or high-potency FGAs when rechallenging after NMS.",
+    "Do NOT rechallenge before >=5 days off antipsychotics AND complete resolution of all NMS signs and symptoms.",
+    "Atypical NMS with SGAs may lack classic fever or muscle rigidity; conversely, isolated asymptomatic CK elevation does NOT diagnose NMS.",
+    "Co-prescribing SSRIs or cholinesterase inhibitors with antipsychotics increases NMS risk; abrupt withdrawal of anticholinergics can also trigger NMS."
+  ],
+  "notes": [
+    "Estimated NMS incidence: 0.02–0.16%; mortality ~5.6% (probably lower with SGAs than FGAs).",
+    "Through mid-2024, no NMS reports were identified for pimavanserin, cariprazine, brexpiprazole, or lumateperone."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

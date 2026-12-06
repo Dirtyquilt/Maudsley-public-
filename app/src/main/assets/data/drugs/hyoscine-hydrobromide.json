@@ -1,0 +1,20 @@
+{
+  "id": "hyoscine-hydrobromide",
+  "generic_name": "Hyoscine hydrobromide",
+  "drug_class": "Anticholinergic (Hypersalivation)",
+  "brands": [
+    "Kwells",
+    "Scopoderm"
+  ],
+  "synonyms": [
+    "scopolamine"
+  ],
+  "topic_ids": [
+    "ch01-clozapine-induced-hypersalivation",
+    "ch03-treatment-resistant-depression-other-reported-treatments",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3"
+  ],
+  "is_example": false
+}

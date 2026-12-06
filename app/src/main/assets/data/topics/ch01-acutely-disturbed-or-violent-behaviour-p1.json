@@ -1,0 +1,176 @@
+{
+  "id": "ch01-acutely-disturbed-or-violent-behaviour-p1",
+  "title": "Acutely disturbed or violent behaviour: rapid tranquillisation evidence & consensus (Part 1)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "acutely-disturbed-behaviour",
+    "schizophrenia",
+    "qt-prolongation-ecg"
+  ],
+  "drug_tags": [
+    "midazolam",
+    "droperidol",
+    "olanzapine",
+    "lorazepam",
+    "promethazine",
+    "haloperidol",
+    "aripiprazole",
+    "ziprasidone",
+    "asenapine",
+    "loxapine",
+    "chlorpromazine",
+    "diazepam",
+    "ketamine"
+  ],
+  "drug_roles": {
+    "midazolam": "fastest-acting single-drug IM agent (5mg or 7.5–15mg IM; buccal option in PICU); respiratory depression risk especially at high/IV doses",
+    "droperidol": "fastest-acting single-drug IM agent alongside midazolam (QTc >500ms <2% in RT studies; no TdP in 1,009 ED patients)",
+    "olanzapine": "IM olanzapine 10mg as effective as haloperidol+promethazine short-term with fewer EPS; IV olanzapine carries high hypoxia/intubation risk",
+    "lorazepam": "established IM agent (4mg in TREC 2; combination haloperidol+lorazepam similar to IM olanzapine); also IV in alcohol intoxication",
+    "promethazine": "co-administered with haloperidol (25–50mg) to improve tolerability/reduce acute dystonia (6% dystonia with haloperidol alone in TREC 3); may inhibit haloperidol metabolism on repeat dosing",
+    "haloperidol": "consensus advises AVOIDING haloperidol alone (5% acute dystonia, QTc +up to 15ms, mandatory pretreatment ECG); combine if used",
+    "aripiprazole": "IM aripiprazole effective for moderate agitation (less effective than IM olanzapine at 2h, similar at 24h; more effective than ziprasidone)",
+    "ziprasidone": "IM ziprasidone 20mg less effective than IM aripiprazole/olanzapine/midazolam",
+    "asenapine": "sublingual asenapine effective vs placebo in single-dose acute agitation RCT",
+    "loxapine": "inhaled loxapine effective for moderate agitation, but restricted in many countries due to bronchospasm risk",
+    "chlorpromazine": "adding IM chlorpromazine 100mg to haloperidol 5mg + promethazine 25mg gave no added benefit (TREC Lebanon)",
+    "diazepam": "IV diazepam effective as last-resort parenteral option",
+    "ketamine": "third-line ED option (2–5mg/kg IM; mean 315mg sedated in 7.2 min) ONLY where intubation facilities are available (>30% intubated, >1% laryngospasm)"
+  },
+  "synonyms": [
+    "rapid tranquillisation",
+    "RT",
+    "acute agitation",
+    "violent behaviour",
+    "TREC trials",
+    "dexmedetomidine",
+    "parenteral sedation"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Acutely disturbed or violent behaviour (Part 1 of 3)",
+    "book_pages": "62-65",
+    "pdf_pages": "86-89",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "IM Midazolam or IM Droperidol (consensus fastest single-drug IM options; see Part 2 for full step-by-step RT summary)",
+      "drug_id": "midazolam",
+      "start_dose": "IM Midazolam 5mg (up to 7.5–15mg in TREC) OR IM Droperidol (standard dose <=10mg)",
+      "usual_dose": "IM Midazolam 5mg rapidly effective",
+      "max_dose": "Avoid >10mg haloperidol, droperidol, or midazolam ('high-dose sedation' adds hypotension/hypoxia without extra efficacy)",
+      "route": "IM (only after de-escalation and oral options fail)",
+      "frequency": "Single dose; reassess before repeating",
+      "notes": "Broad consensus (p.65): midazolam and droperidol are the fastest-acting single-drug IM treatments; avoid haloperidol alone."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use rapid tranquillisation (RT) ONLY as a treatment of last resort after psychological/behavioural de-escalation, time out, increased nursing, or seclusion have failed. Make individual advance plans wherever possible.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": "Proceed to oral/inhaled or parenteral RT per severity (see Part 2 summary protocol)."
+    },
+    {
+      "n": 2,
+      "action": "Oral/inhaled/sublingual options for cooperative moderate agitation: oral SGAs (monotherapy), sublingual asenapine, sublingual dexmedetomidine film, or inhaled loxapine (restricted in many countries due to bronchospasm).",
+      "drug": "Oral SGA / Sublingual Asenapine / Sublingual Dexmedetomidine",
+      "drug_id": "asenapine",
+      "dose": "See Part 2 (p.68) for exact oral RT doses",
+      "duration": "",
+      "if_no_response": "Escalate to IM treatment."
+    },
+    {
+      "n": 3,
+      "action": "Parenteral first-line consensus (p.65): single-drug IM Midazolam (5mg; 7.5–15mg in TREC) or IM Droperidol; IM Olanzapine (10mg) is also effective with lower EPS than haloperidol. AVOID haloperidol monotherapy (high acute dystonia ~5–6%, pretreatment ECG requirement).",
+      "drug": "Midazolam / Droperidol / Olanzapine",
+      "drug_id": "midazolam",
+      "dose": "IM Midazolam 5mg; IM Olanzapine 10mg",
+      "duration": "",
+      "if_no_response": "Second-line: combination of benzodiazepine + antipsychotic (e.g. IM haloperidol + promethazine/lorazepam, or droperidol + midazolam — NEVER combine two antipsychotics)."
+    },
+    {
+      "n": 4,
+      "action": "Third-line / last-resort parenteral escalation (ONLY with appropriate monitoring and resuscitation/intubation capability): IV benzodiazepines, then IM Ketamine (2–5mg/kg IM) ONLY where intubation facilities are available.",
+      "drug": "Ketamine",
+      "drug_id": "ketamine",
+      "dose": "2–5mg/kg IM (mean 315mg in review; onset ~7.2 min)",
+      "duration": "",
+      "if_no_response": "Ensure immediate medical/anaesthetic airway support (>30% intubated, >1% laryngospasm with ketamine)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Acute behavioural disturbance with alcohol intoxication",
+      "action": "Observational ED data showed IV combination (most commonly haloperidol 5mg + lorazepam 2mg) was more effective with fewer repeat doses than either alone. (See Chapter 9 for illicit substance misuse agitation.)"
+    },
+    {
+      "condition": "Acute behavioural disturbance with phencyclidine (PCP)",
+      "action": "Case series (n=59) showed modest doses of oral, IM, or IV haloperidol were effective and well tolerated."
+    },
+    {
+      "condition": "Repeat dosing of IM haloperidol + promethazine",
+      "action": "Promethazine may inhibit haloperidol metabolism — unlikely to be problematic for a single dose, but repeat co-administration may increase QTc risk."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Comparative parenteral efficacy hierarchy (pp.62–65)",
+      "headers": [
+        "Line / Role",
+        "Agents & doses noted",
+        "Key clinical & safety points"
+      ],
+      "rows": [
+        ["1st-line single IM (consensus)", "IM Midazolam (5mg; 7.5–15mg TREC) or IM Droperidol (<=10mg)", "Fastest-acting single-drug IM options; avoid >10mg ('high-dose sedation' increases hypotension/hypoxia)"],
+        ["Alternative IM SGA", "IM Olanzapine 10mg > IM Aripiprazole > IM Ziprasidone 20mg", "IM olanzapine effective with lower EPS than haloperidol; shorter duration than haloperidol+promethazine (TREC 4)"],
+        ["2nd-line IM combination", "Benzodiazepine + antipsychotic (e.g. droperidol + midazolam; haloperidol 5–10mg + promethazine 25–50mg; haloperidol + lorazepam)", "Droperidol + midazolam > haloperidol + lorazepam; avoid haloperidol alone (5–6% acute dystonia)"],
+        ["3rd-line / Last resort", "IV benzodiazepines -> IM Ketamine 2–5mg/kg", "Ketamine UNSUITABLE unless intubation facilities available (>30% intubated, >1% laryngospasm); IV olanzapine causes high hypoxia (17.7%) / intubation"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Pretreatment ECG (haloperidol)",
+      "when": "Before administering haloperidol (required by formal prescribing information in most countries)",
+      "action_threshold": "Mean QTc rise after 10mg IM haloperidol is up to 15ms (wide range); avoid concomitant antipsychotics"
+    },
+    {
+      "test": "Routine physical observations post-RT",
+      "when": "Essential after every RT administration (see Part 2 p.69 for exact vital-sign schedule)",
+      "action_threshold": "Monitor for respiratory depression, hypoxia, hypotension, arrhythmia"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "NEVER combine two or more antipsychotics in RT due to additive QT prolongation risk (agitation/stress/hypokalaemia further predispose to arrhythmia). Pretreatment ECG required for haloperidol.",
+    "substance_use": "Alcohol intoxication: IV haloperidol 5mg + lorazepam 2mg effective in ED observational study. PCP intoxication: modest haloperidol doses effective. For illicit substance agitation see Chapter 9."
+  },
+  "warnings": [
+    "Avoid concomitant use of two or more antipsychotics (antipsychotic polypharmacy) during RT due to additive QT prolongation and arrhythmia risk.",
+    "Avoid 'high-dose sedation' (>10mg of haloperidol, droperidol, or midazolam): no extra efficacy, significantly more hypotension and oxygen desaturation.",
+    "Do NOT use ketamine where intubation facilities are unavailable (>30% eventually intubated, >1% laryngospasm).",
+    "Avoid haloperidol monotherapy (high acute dystonia risk, QTc prolongation, pretreatment ECG requirement).",
+    "IV olanzapine carries high risk of hypoxia (17.7%) and respiratory depression/intubation.",
+    "Inhaled loxapine is restricted in many countries due to bronchospasm risk."
+  ],
+  "notes": [
+    "Threefold aims of RT: (1) reduce patient suffering (psychological/physical), (2) reduce risk of harm to others, (3) do no harm (safe regimens + physical health monitoring).",
+    "Dexmedetomidine (alpha-2 agonist sublingual film) appears rapidly effective in acute agitation (p.62).",
+    "See Part 2 (pp.66–69) for zuclopenthixol acetate (Acuphase) rules, the full Step 1–5 Rapid Tranquillisation Summary, and Post-RT Physical Monitoring."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,164 @@
+{
+  "id": "ch01-venous-thromboembolism",
+  "title": "Antipsychotic-Associated Venous Thromboembolism (VTE): Risk Meta-Analyses (Table 1.49), Mechanisms (Box 1.3) & Practice Points",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-hyponatraemia-bp-vte",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "chlorpromazine"
+  ],
+  "drug_roles": {
+    "chlorpromazine": "Low-potency phenothiazine carrying the highest VTE odds ratio in early case–control analyses (OR 24.1 alongside thioridazine; low-potency FGAs remain highest-risk class in meta-analyses)"
+  },
+  "synonyms": [
+    "VTE",
+    "DVT",
+    "pulmonary embolism",
+    "PE",
+    "antipsychotic thromboembolism",
+    "Table 1.49",
+    "Box 1.3"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Venous thromboembolism",
+    "book_pages": "211-213",
+    "pdf_pages": "235-237",
+    "tables_figures": [
+      "Table 1.49 Findings of meta-analyses of the risk of pathological blood clotting (p.212)",
+      "Box 1.3 Proposed mechanisms for antipsychotic-associated venous thromboembolism (p.212)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Assume Small but Clinically Important VTE/PE/Stroke/MI Risk Across ALL Antipsychotics (Highest in First 3 Months, Younger Adults & Higher Doses); Use Lowest Therapeutic Dose, Encourage Hydration/Mobility & Monitor Closely",
+      "drug_id": "",
+      "dose": "All antipsychotics: VTE OR ~1.53–1.55, PE OR ~3.68–3.69, fatal thromboembolism OR 6.68 (low absolute risk: ~0.14% overall / 43 per 10,000 patient-years in older adults)",
+      "evidence": "Maudsley 15e (pp.211–213, Table 1.49 & Box 1.3): 2021 meta-analyses (22 and 28 studies) confirm elevated VTE/PE across both FGAs and SGAs, with highest relative risk in new users (first 3 months), younger patients (<60 years), low-potency FGAs, and higher doses."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EPIDEMIOLOGY, TIMING & DOSE-DEPENDENCE (pp.211–212, Table 1.49): Antipsychotic-associated VTE was first reported in 1965 (3.1% of 1,590 over 10 years; 9 [0.6%] fatal). While severe mental illness contributes to baseline risk, substantial VTE elevation with PROCHLORPERAZINE (often prescribed outside psychosis) and absence of a schizophrenia diagnosis effect in secondary analyses strongly implicate the antipsychotic drug itself. KEY RISK PATTERNS: (1) TIMING -> Highest risk occurs in the FIRST 3 MONTHS (especially the first few weeks) and in NEW USERS vs continuing users; (2) AGE -> Relative risk clearly DECREASES with age — highest relative risk is in YOUNGER PATIENTS (<60 years), although baseline absolute risk in older adults is ~43 per 10,000 patient-years; (3) DRUG CLASS -> Both FGAs and SGAs elevate VTE/PE to a broadly similar extent (2021 meta-analyses: all antipsychotics VTE OR 1.53–1.55, PE OR 3.68–3.69, combined VTE/PE OR 1.60–2.01), with LOW-POTENCY FGAs (e.g. chlorpromazine, thioridazine; OR 2.91 in 7-study meta-analysis and OR 24.1 in early case–control) carrying the highest relative risk; (4) DOSE -> Probably dose-related (one study found risk QUADRUPLED in high-dose patients; Liu 2021 noted slightly higher risk at higher vs lower doses). Absolute risk remains low (~0.14%, or 1 in 714 patients).",
+      "drug": "Recognise peak VTE/PE vulnerability during the first 3 months of initiation, in younger patients (<60 years), on low-potency FGAs, and at high antipsychotic doses",
+      "drug_id": "chlorpromazine",
+      "dose": "Use the lowest effective therapeutic antipsychotic dose and avoid unnecessary high-dose therapy",
+      "duration": "Highest vigilance during first 3 months of new treatment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PROPOSED MECHANISMS & SERIOUS THROMBOEMBOLIC OUTCOMES (p.212, Box 1.3): Proposed mechanisms include elevated antiphospholipid antibodies, altered/elevated platelet aggregation (in vitro effects vary radically between individual antipsychotics), elevated plasma homocysteine, elevated tissue plasminogen activator, and elevated platelet count; sedation, obesity, and hyperprolactinaemia have also been proposed, though some evidence suggests these three factors are NOT the primary mechanism. OUTCOMES: Antipsychotics are associated with elevated incidence of PULMONARY EMBOLISM (PE), STROKE, and MYOCARDIAL INFARCTION (MI). A 2022 meta-analysis reported a 6.68-fold increased odds of FATAL THROMBOEMBOLISM (OR 6.68), though absolute risk remains low. (For clozapine-specific 28× PE risk and post-embolism anticoagulation, see 'Clozapine: uncommon or unusual adverse effects'.)",
+      "drug": "Maintain high clinical suspicion for DVT, PE, MI, and stroke in any antipsychotic-treated patient presenting with acute vascular or cardiorespiratory symptoms",
+      "drug_id": "",
+      "dose": "Prompt urgent medical assessment for suspected DVT/PE/MI/stroke",
+      "duration": "Throughout treatment",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "PRACTICE POINTS FOR CLINICAL PREVENTION & MONITORING (p.213): (1) MONITOR CLOSELY ALL PATIENTS — ESPECIALLY YOUNGER PATIENTS — STARTING ANTIPSYCHOTIC TREATMENT for warning signs of thromboembolism: CALF PAIN OR SWELLING (DVT), SUDDEN BREATHING DIFFICULTIES (PE), signs of MYOCARDIAL INFARCTION (chest pain, nausea, etc.), and signs of STROKE (sudden unilateral weakness, etc.); (2) USE THE LOWEST THERAPEUTIC DOSE; (3) ENCOURAGE GOOD HYDRATION AND PHYSICAL MOBILITY.",
+      "drug": "Enforce Maudsley VTE practice points: lowest therapeutic dose, hydration, mobility, and active early symptom screening",
+      "drug_id": "",
+      "dose": "Screen for calf pain/swelling, dyspnoea, chest pain, or focal neurological deficits, particularly in the first 3 months",
+      "duration": "Initiation and ongoing care (especially during immobility, surgery, or acute hospitalisation)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient starting an antipsychotic (especially within the first 3 months) develops calf pain/swelling, sudden dyspnoea, chest pain, or unilateral weakness",
+      "action": "Arrange urgent emergency medical evaluation for DVT, pulmonary embolism, myocardial infarction, or stroke; hold or review the antipsychotic in collaboration with acute medicine/haematology."
+    },
+    {
+      "condition": "Patient taking an antipsychotic is immobilised (e.g. catatonia, severe sedation, acute inpatient stay, or surgery)",
+      "action": "Actively maintain hydration and physical mobility, use the lowest therapeutic antipsychotic dose, avoid unnecessary low-potency sedating phenothiazines, and assess need for VTE thromboprophylaxis."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.49 Findings of Meta-Analyses of the Risk of Pathological Blood Clotting vs No Antipsychotic Use (p.212)",
+      "headers": [
+        "Meta-Analysis",
+        "Studies (n)",
+        "FGAs (OR)",
+        "SGAs (OR)",
+        "All Antipsychotics (OR)",
+        "Key Findings"
+      ],
+      "rows": [
+        [
+          "Di et al., 2021 (Ref 9)",
+          "22",
+          "1.83 VTE/PE",
+          "1.75 VTE | 3.79 PE | 2.06 VTE/PE",
+          "1.53 VTE | 3.69 PE | 1.60 VTE/PE",
+          "Highest risk in younger patients (<60 years); low-potency FGAs highest risk."
+        ],
+        [
+          "Liu et al., 2021 (Ref 10)",
+          "28",
+          "1.47 VTE/PE",
+          "1.62 VTE/PE",
+          "1.55 VTE | 3.68 PE | 2.01 VTE/PE",
+          "New users higher risk than continuing users; slightly higher risk at higher vs lower doses; similar FGA vs SGA effect sizes."
+        ]
+      ]
+    },
+    {
+      "title": "Box 1.3 Proposed Mechanisms for Antipsychotic-Associated Venous Thromboembolism (p.212)",
+      "headers": [
+        "Proposed Mechanism",
+        "Maudsley Evidence Note"
+      ],
+      "rows": [
+        [
+          "Sedation, obesity, hyperprolactinaemia",
+          "Some evidence indicates these factors are NOT the primary mechanism for antipsychotic-induced thromboembolism."
+        ],
+        [
+          "Elevated platelet aggregation",
+          "In vitro data show radically different effects on platelet aggregation across individual antipsychotics."
+        ],
+        [
+          "Haematological / procoagulant changes",
+          "Elevated antiphospholipid antibodies, elevated plasma homocysteine, elevated tissue plasminogen activator, and elevated platelet count."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical screening for DVT, PE, MI, and stroke symptoms + hydration/mobility assessment",
+      "when": "Especially closely during the first 3 months of starting an antipsychotic (and after major dose increases or periods of immobility)",
+      "action_threshold": "Calf pain/swelling, sudden dyspnoea, chest pain/nausea, or sudden unilateral weakness -> immediate urgent medical assessment."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Relative odds of antipsychotic-associated VTE decrease with age, but absolute VTE risk in older people taking antipsychotics is ~43 per 10,000 patient-years; avoid excessive sedation and immobility.",
+    "children": "Younger patients (<60 years) starting antipsychotics carry the highest relative risk of VTE/PE and require particularly close early symptom monitoring.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Antipsychotic thromboembolism extends beyond DVT/PE to elevated incidence of myocardial infarction and stroke; fatal thromboembolism OR is 6.68 (low absolute risk).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "PEAK RISK IN FIRST 3 MONTHS & YOUNGER ADULTS: New users (first few weeks to 3 months) and patients aged <60 years carry the highest relative risk of VTE and pulmonary embolism.",
+    "FATAL PULMONARY EMBOLISM RISK (OR 6.68): Although absolute risk is low (~0.14%), PE odds are ~3.7× across antipsychotics — act immediately on sudden dyspnoea or calf swelling.",
+    "DOSE-DEPENDENT & LOW-POTENCY FGA RISK: High antipsychotic doses (up to 4× risk in one study) and low-potency phenothiazines (chlorpromazine, thioridazine) carry the highest risk; always use the lowest effective dose."
+  ],
+  "notes": [
+    "Substantially elevated VTE risk with prochlorperazine (often prescribed for non-psychotic indications) supports a direct drug effect rather than confounding by schizophrenia alone.",
+    "See 'Clozapine: uncommon or unusual adverse effects' for clozapine-specific pulmonary embolism risk (28× general population) and post-embolism haematology/anticoagulation management."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

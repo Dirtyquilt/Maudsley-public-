@@ -1,0 +1,15 @@
+{
+  "id": "thiamine",
+  "generic_name": "Thiamine (vitamin B1)",
+  "drug_class": "Alcohol / Wernicke Prophylaxis",
+  "brands": [
+    "Pabrinex"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch04-alcohol-dependence-p1",
+    "ch04-alcohol-dependence-p2"
+  ],
+  "is_example": false
+}

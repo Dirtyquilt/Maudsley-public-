@@ -1,0 +1,155 @@
+{
+  "id": "ch01-nice-guidelines-for-the-treatment-of-schizophrenia",
+  "title": "NICE Guidelines for the Treatment of Schizophrenia (CG178): Shared Choice, Titration, Physical Monitoring, LAIs & Clozapine",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia",
+    "antipsychotic-lai-depots"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "olanzapine",
+    "paliperidone"
+  ],
+  "drug_roles": {
+    "clozapine": "NICE TRS standard: offer after inadequate response to ≥2 adequate sequential antipsychotics (at least one non-clozapine SGA) + psychological therapy; if clozapine-resistant after optimised dose/levels/compliance & psychological therapy, augment with a second non-compounding antipsychotic for up to 8–10 weeks",
+    "olanzapine": "Maudsley recommends olanzapine as one of the two pre-clozapine antipsychotics; loading-dose prohibition explicitly exempts depot olanzapine (and paliperidone)",
+    "paliperidone": "NICE prohibition on antipsychotic loading doses explicitly exempts depot forms of paliperidone (and olanzapine)"
+  },
+  "synonyms": [
+    "NICE CG178",
+    "NICE schizophrenia guideline",
+    "NICE antipsychotic physical monitoring",
+    "RANZCP BAP CPA schizophrenia comparison",
+    "clozapine NICE criteria"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "NICE guidelines for the treatment of schizophrenia",
+    "book_pages": "52-54",
+    "pdf_pages": "76-78",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Offer Oral Antipsychotic + Psychological Therapy (CBT or Family Intervention) Through Shared Decision-Making; Start Low, Titrate Within BNF/SPC, Trial 4–6 Weeks",
+      "drug_id": "olanzapine",
+      "dose": "Start at lower end of licensed range, titrate slowly within BNF/SPC range (justify & record any off-label/high dose), trial at optimum dose for 4–6 weeks (half this period probably sufficient if NO response at all); NO oral loading doses; NO routine combined antipsychotics",
+      "evidence": "Maudsley 15e (pp.52–54, NICE CG178 published Feb 2014, reviewed Sep 2024): NICE makes no specific first-line drug recommendation (unlike RANZCP favouring atypicals), emphasising shared choice based on EPS, CV, metabolic, hormonal, and subjective adverse-effect profiles."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "FIRST-EPISODE PSYCHOSIS — SHARED CHOICE, BASELINE HEALTH CHECK & EXPLICIT THERAPEUTIC TRIAL (pp.52–53): Offer BOTH oral antipsychotic AND psychological interventions (CBT or family intervention). Choose medication jointly with the service user (and carer if agreed) weighing EPS/akathisia, cardiovascular, metabolic/weight, hormonal/prolactin, and subjective side-effect profiles. Complete thorough baseline physical health assessment + offer ECG if specified in SPC or clinically indicated. Treat as an EXPLICIT THERAPEUTIC TRIAL: (1) Record indication, expected benefits/risks, and expected onset; (2) Start at lower end of licensed range and titrate slowly within BNF/SPC; (3) Justify/record any dose outside BNF/SPC and any continuation/switch/stop rationale; (4) Trial at optimum dose for 4–6 WEEKS (Maudsley notes 2–3 weeks is probably sufficient if ZERO response); (5) Discuss alcohol, tobacco, OTC/prescription, and illicit drug interactions; (6) Do NOT use oral loading doses (exception: depot olanzapine and paliperidone loading regimens); (7) Do NOT routinely start combined antipsychotics except short-term cross-titration.",
+      "drug": "Conduct baseline physical check (+ ECG if indicated), initiate low-end oral antipsychotic + CBT/family intervention, and review systematically at 4–6 weeks",
+      "drug_id": "olanzapine",
+      "dose": "Lower end of BNF/SPC range, titrated slowly; avoid oral loading doses and routine polypharmacy",
+      "duration": "4–6 weeks at optimum dose (2–3 weeks if no response at all)",
+      "if_no_response": "Switch to a second antipsychotic from a different/suitable profile (at least one non-clozapine SGA; Maudsley recommends olanzapine) or consider LAI if non-adherent."
+    },
+    {
+      "n": 2,
+      "action": "MANDATORY NICE PHYSICAL MONITORING SCHEDULE & MAINTENANCE / LAI OFFER (pp.52–53): Secondary care owns physical monitoring for the FIRST 1 YEAR (or until stable), then GPs/primary care take over at transfer and AT LEAST ANNUALLY. Systematic monitoring checklist: (1) Efficacy, side effects (distinguishing akathisia from agitation/anxiety), adherence, nutritional status/diet/activity throughout; (2) WEIGHT -> WEEKLY for first 6 weeks, then at 12 weeks, 1 year, and annually; (3) WAIST CIRCUMFERENCE -> annually; (4) PULSE & BLOOD PRESSURE -> at 12 weeks, 1 year, and annually; (5) FASTING GLUCOSE, HbA1c & LIPIDS -> at 12 weeks, 1 year, and annually. SUBSEQUENT EPISODES / MAINTENANCE: Consider offering DEPOT/LAI antipsychotic to patients who prefer it after an acute episode OR who are known to be non-adherent to oral therapy. Note international guideline differences on FEP duration: NICE leaves duration undefined; CPA recommends ≥18 months, BAP ≥2 years, RANZCP 2–5 years (RANZCP & BAP also explicitly support LAIs).",
+      "drug": "Follow the NICE monitoring schedule (weekly weight × 6 wk; 12-wk & annual metabolic/BP/pulse) and offer depot/LAI for preference or non-adherence",
+      "drug_id": "paliperidone",
+      "dose": "Note depot loading doses ARE permitted for paliperidone and olanzapine LAIs",
+      "duration": "Secondary care monitoring for 1 year (or until stable), then primary care annually",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "TREATMENT-RESISTANT SCHIZOPHRENIA (TRS) & CLOZAPINE AUGMENTATION (pp.53–54): Offer CLOZAPINE after inadequate response to adequate doses of ≥2 sequential antipsychotics alongside psychological therapy (excluding illicit drug/alcohol misuse, confounding medicines, or physical illness; at least one drug must be a non-clozapine SGA — Maudsley recommends OLANZAPINE). If inadequate response to OPTIMISED CLOZAPINE: first verify compliance (including MEASURING CLOZAPINE PLASMA LEVELS) and psychological therapy engagement, THEN add a SECOND ANTIPSYCHOTIC that does NOT compound common clozapine adverse effects, and allow an adequate augmentation trial of UP TO 8–10 WEEKS. (Note negative symptoms: NICE recommends psychological approaches; RANZCP tentatively recommends rTMS).",
+      "drug": "Offer clozapine after ≥2 failed adequate trials (≥1 SGA, ideally olanzapine); if clozapine-resistant after checking plasma levels, trial a non-compounding 2nd antipsychotic for 8–10 weeks",
+      "drug_id": "clozapine",
+      "dose": "Optimise clozapine dose/plasma level before augmenting for 8–10 weeks with a non-compounding antipsychotic",
+      "duration": "8–10 week augmentation trial before judging response",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient shows NO response at all after 2–3 weeks at optimum antipsychotic dose",
+      "action": "Although NICE states a 4–6 week trial, Maudsley notes half this period (2–3 weeks) is probably sufficient if zero response is seen."
+    },
+    {
+      "condition": "Patient has inadequate response to clozapine",
+      "action": "Confirm adherence (measure clozapine plasma levels), optimise dose, confirm psychological therapy engagement, then trial a second antipsychotic that does not compound clozapine side effects for up to 8–10 weeks."
+    }
+  ],
+  "tables": [
+    {
+      "title": "NICE CG178 Physical Monitoring Schedule & International Guideline Comparison (pp.52–54)",
+      "headers": [
+        "Parameter / Guideline Domain",
+        "NICE CG178 Standard (and International Contrast)"
+      ],
+      "rows": [
+        [
+          "Weight",
+          "Baseline, WEEKLY for first 6 weeks, then 12 weeks, 1 year, and annually"
+        ],
+        [
+          "Waist circumference",
+          "Baseline and annually"
+        ],
+        [
+          "Pulse & blood pressure",
+          "Baseline, 12 weeks, 1 year, and annually"
+        ],
+        [
+          "Fasting glucose, HbA1c & blood lipids",
+          "Baseline, 12 weeks, 1 year, and annually"
+        ],
+        [
+          "ECG & physical exam",
+          "Baseline thorough physical exam; offer ECG if specified in SPC or clinically indicated"
+        ],
+        [
+          "Monitoring responsibility",
+          "Secondary care for first 1 year (or until stable); primary care/GP at transfer and at least annually thereafter"
+        ],
+        [
+          "FEP treatment duration across guidelines",
+          "NICE: not clearly defined | CPA (Canada): ≥18 months | BAP (UK): ≥2 years | RANZCP (AU/NZ): 2–5 years"
+        ],
+        [
+          "Negative symptoms across guidelines",
+          "NICE: psychological approaches | RANZCP: tentatively recommends rTMS"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Weight (weekly ×6 wk, 12 wk, 1 yr, annual), waist (annual), BP/pulse & fasting glucose/HbA1c/lipids (12 wk, 1 yr, annual), ECG (if SPC/clinically indicated), efficacy, side effects & adherence",
+      "when": "Baseline, during titration, and per NICE CG178 schedule (secondary care ×1 yr -> GP annually)",
+      "action_threshold": "Documented metabolic/CV deterioration, unrecognised akathisia mimicking agitation, or failed 4–6 week trial requires intervention/switch."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Offer baseline ECG if specified in the drug's SPC or clinically indicated; monitor pulse and BP at 12 weeks, 1 year, and annually.",
+    "substance_use": "Discuss alcohol, tobacco, OTC/prescription, and illicit drugs and their interactions; exclude substance/alcohol misuse before diagnosing treatment-resistant schizophrenia."
+  },
+  "warnings": [
+    "NO ORAL LOADING DOSES OR ROUTINE POLYPHARMACY: Do not use loading doses of oral antipsychotics (exception: olanzapine and paliperidone depot loading schedules) and avoid routine combined antipsychotics outside short-term switching.",
+    "DISTINGUISH AKATHISIA FROM AGITATION: Monitor systematically for overlap between antipsychotic adverse effects (especially akathisia) and core features of schizophrenia (agitation/anxiety).",
+    "CHECK CLOZAPINE LEVELS BEFORE AUGMENTING: Always verify adherence (via plasma clozapine levels) and optimise dose before adding a second antipsychotic."
+  ],
+  "notes": [
+    "UK NICE CG178 (published Feb 2014, last reviewed Sep 2024) has remained largely unchanged.",
+    "All major international guidelines (NICE, BAP, RANZCP, CPA) agree on clozapine for TRS and adding a second antipsychotic for clozapine-resistant illness."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "naloxone",
+  "generic_name": "Naloxone",
+  "drug_class": "Opioid Antagonist",
+  "brands": [
+    "Prenoxad",
+    "Nyxoid",
+    "Narcan"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-antipsychotic-associated-hyponatraemia",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch04-opioid-dependence-p1",
+    "ch04-opioid-dependence-p2",
+    "ch04-opioid-dependence-p4",
+    "ch04-opioid-dependence-p5"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,262 @@
+{
+  "id": "ch11-drug-interactions-with-alcohol",
+  "title": "Drug Interactions with Alcohol: Biphasic PK Effects (ADH/ALDH/CYP2E1/CYP3A4), PD Toxicity (Tables 11.8–11.10) & Safe Prescribing in Ongoing Drinkers (Table 11.11)",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "cyp-smoking-alcohol-interactions",
+    "alcohol-dependence"
+  ],
+  "drug_tags": [
+    "alprazolam",
+    "amisulpride",
+    "amitriptyline",
+    "aripiprazole",
+    "baclofen",
+    "carbamazepine",
+    "chlorpromazine",
+    "citalopram",
+    "clozapine",
+    "diazepam",
+    "disulfiram",
+    "donepezil",
+    "fluoxetine",
+    "galantamine",
+    "haloperidol",
+    "lithium",
+    "lofexidine",
+    "metformin",
+    "methadone",
+    "methylphenidate",
+    "mirtazapine",
+    "paliperidone",
+    "paroxetine",
+    "phenelzine",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "sildenafil",
+    "sulpiride",
+    "tranylcypromine",
+    "valproate",
+    "venlafaxine",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "alprazolam": "Table 11.9 & 11.10: CYP3A4 substrate (competitive inhibition -> toxicity when intoxicated; induction -> failure when sober) + severe GABA-A sedation/amnesia/respiratory depression",
+    "amisulpride": "Table 11.11 SAFEST ANTIPSYCHOTIC in ongoing drinkers (non-sedative, renally excreted)",
+    "amitriptyline": "Table 11.9, 11.10 & 11.11 AVOID (TCAs): Impaired metabolism during intoxication -> overdose (hypotension, seizures, arrhythmias, coma) + profound psychomotor impairment & ataxia",
+    "aripiprazole": "Table 11.9: CYP3A4 substrate — biphasic alcohol PK interaction (higher when intoxicated, lower when chronic sober)",
+    "baclofen": "Table 11.10: Additive CNS sedation -> accidents, respiratory depression & death with alcohol",
+    "carbamazepine": "Table 11.9 & 11.11 SAFER MOOD STABILISER in ongoing drinkers (vs lithium), but CYP3A4 substrate -> intoxication spikes may be poorly tolerated",
+    "chlorpromazine": "Table 11.11 BEST AVOIDED: Very sedative antipsychotic -> dangerous CNS/respiratory depression with alcohol",
+    "citalopram": "Table 11.11 SAFEST ANTIDEPRESSANT (SSRI) in ongoing drinkers",
+    "clozapine": "Table 11.9, 11.10 & 11.11 BEST AVOIDED: Very sedative, alpha-blocker ataxia/falls & CYP3A4 biphasic interaction",
+    "diazepam": "p.898 classic PK+PD danger: Fails when chronic drinker is sober (CYP3A4 induction -> anxiety); toxic coma & respiratory depression when intoxicated (CYP3A4 competition + GABA-A synergy) + anterograde amnesia",
+    "disulfiram": "Table 11.8: Aldehyde dehydrogenase (ALDH) inhibitor -> 'Antabuse' acetaldehyde reaction (flushing, headache, tachycardia, nausea/vomiting, arrhythmias, hypotension)",
+    "donepezil": "Table 11.9: CYP3A4 substrate — biphasic alcohol interaction",
+    "fluoxetine": "Table 11.11: SSRI; note text claims potent CYP3A4 inhibition may slow alcohol metabolism in chronic drinkers (see verify_flags!)",
+    "galantamine": "Table 11.9: CYP3A4 substrate — biphasic alcohol interaction",
+    "haloperidol": "Table 11.9: CYP3A4 substrate — biphasic alcohol interaction",
+    "lithium": "Table 11.11 BEST AVOIDED in ongoing drinkers: Narrow therapeutic index — alcohol dehydration & electrolyte shifts precipitate LITHIUM TOXICITY!",
+    "lofexidine": "Table 11.10: Exacerbates alcohol sedation -> accidents, respiratory depression & death",
+    "metformin": "p.898: Theoretical increased risk of LACTIC ACIDOSIS with heavy alcohol consumption",
+    "methadone": "Table 11.9 & 11.10: CYP3A4 substrate + additive opiate/alcohol CNS & respiratory depression/death",
+    "methylphenidate": "p.897: Alcohol decreases methylphenidate metabolism (uncertain mechanism)",
+    "mirtazapine": "Table 11.9 & 11.11 BEST AVOIDED: Often very sedative + CYP3A4 substrate",
+    "paliperidone": "Table 11.11 SAFEST DEPOT ANTIPSYCHOTIC in ongoing drinkers (non-sedative & renally excreted)",
+    "paroxetine": "Table 11.11: SSRI; note text claims potent CYP3A4 inhibition may slow alcohol metabolism in chronic drinkers (see verify_flags!)",
+    "phenelzine": "Table 11.11 BEST AVOIDED (MAOIs): Profound hypotension + tyramine-containing alcoholic drinks -> hypertensive crisis",
+    "quetiapine": "Table 11.9: CYP3A4 substrate — biphasic alcohol interaction",
+    "risperidone": "Table 11.9 & 11.10: CYP3A4 substrate + alpha-blocker ataxia/falls with alcohol",
+    "sertraline": "Table 11.11 SAFEST ANTIDEPRESSANT (SSRI) in ongoing drinkers",
+    "sildenafil": "Table 11.9: CYP3A4 substrate — biphasic alcohol interaction",
+    "sulpiride": "Table 11.11 SAFEST ANTIPSYCHOTIC in ongoing drinkers (non-sedative, renally excreted)",
+    "tranylcypromine": "Table 11.11 BEST AVOIDED (MAOIs): Profound hypotension + tyramine-containing alcoholic drinks -> hypertensive crisis",
+    "valproate": "Table 11.9 & 11.11 SAFER MOOD STABILISER (where regulations allow) vs lithium, but watch HEPATIC TOXICITY in chronic drinkers & CYP3A4 intoxication spikes",
+    "venlafaxine": "Table 11.9: CYP3A4 substrate — biphasic alcohol interaction",
+    "zolpidem": "Table 11.9 & 11.10 (Z-hypnotics): CYP3A4 substrate + additive CNS/respiratory depression & anterograde amnesia",
+    "zopiclone": "Table 11.9 & 11.10: Listed under CYP2E1 substrates (see verify_flags!) & Z-hypnotics -> sedation/amnesia/respiratory depression"
+  },
+  "synonyms": [
+    "Table 11.8",
+    "Table 11.9",
+    "Table 11.10",
+    "Table 11.11",
+    "Antabuse reaction",
+    "CYP2E1 alcohol",
+    "alcohol dose-dumping",
+    "prescribing in ongoing drinkers"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Drug interactions with alcohol",
+    "book_pages": "895-900",
+    "pdf_pages": "919-924",
+    "tables_figures": [
+      "Figure 11.1 Metabolism of alcohol (p.895)",
+      "Table 11.8 Drugs that inhibit alcohol dehydrogenase and aldehyde dehydrogenase (p.896)",
+      "Table 11.9 Co-administration of alcohol and substrates for CYP2E1 and CYP3A4 (pp.896-897)",
+      "Table 11.10 Pharmacodynamic interactions with alcohol (pp.897-898)",
+      "Table 11.11 Psychotropic drugs: choice in patients who continue to drink (p.899)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Safest Psychotropics in Patients Who Continue to Drink (Table 11.11): Sulpiride/Amisulpride/Paliperidone, Citalopram/Sertraline & Valproate/Carbamazepine",
+      "drug_id": "amisulpride",
+      "dose": "Antipsychotics: Sulpiride, Amisulpride, Paliperidone LAI (non-sedative, renally cleared) | Antidepressants: Citalopram, Sertraline | Mood stabilisers: Valproate (if regulations allow; watch hepatotoxicity!) or Carbamazepine",
+      "evidence": "Maudsley 15e (p.899, Table 11.11): Avoid very sedative antipsychotics (chlorpromazine, clozapine), TCAs, mirtazapine, MAOIs & lithium in active drinkers; always evaluate hepatic impairment (Chapter 8)."
+    },
+    {
+      "drug": "Beware the Biphasic PK+PD Trap: Toxic Levels When Intoxicated vs Treatment Failure When Sober (Plus SR Tablet Dose-Dumping!)",
+      "drug_id": "diazepam",
+      "dose": "Chronic alcohol induces CYP2E1 (up to 10-fold) & CYP3A4 (persists several weeks post-cessation) -> subtherapeutic when sober; acute alcohol competes for CYP2E1/3A4 -> toxicity/coma when intoxicated!",
+      "evidence": "Maudsley 15e (pp.896-898, Tables 11.9–11.10): Alcohol also disrupts slow-release tablet matrices causing dangerous DOSE-DUMPING (Ref 17), raises BAC with verapamil, and slows methylphenidate clearance."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ALCOHOL METABOLISM & ADH/ALDH INHIBITORS (pp.895-896, Fig 11.1 & Table 11.8): Alcohol distributes in body water -> smaller Vd & HIGHER plasma levels in WOMEN and OLDER ADULTS. Metabolism: ethanol -> acetaldehyde via gastric/hepatic ADH (sole active route at low levels), CYP2E1 (engages near ~0.08% BAC; inducible up to 10-fold in chronic heavy drinkers -> apparent alcohol tolerance), minor CYP3A4/1A2/2B6, and catalase (brain & elsewhere). Acetaldehyde (drives Antabuse flushing/nausea & liver damage) -> acetic/ethanoic acid via ALDEHYDE DEHYDROGENASE (ALDH) -> CO2 + H2O. Majority of NORTH ASIAN people are ALDH poor metabolisers! TABLE 11.8 INHIBITORS: (1) ADH inhibited by aspirin & H2 antagonists (higher/prolonged BAC). (2) ALDH inhibited by chlorpropamide, DISULFIRAM, griseofulvin, isoniazid, isosorbide dinitrate, metronidazole* (*weak evidence, Refs 12–14!), nitrofurantoin, sulphamethoxazole, tolbutamide -> 'Antabuse' reaction (flushing, headache, tachycardia, nausea/vomiting, arrhythmias, hypotension).",
+      "drug": "Avoid ALDH inhibitors (disulfiram, etc.) with alcohol; remember higher BAC in women/elderly & ALDH PM in North Asians",
+      "drug_id": "disulfiram",
+      "dose": "Chronic alcohol induces CYP2E1 (up to 10-fold) & CYP3A4 (lasts several weeks after stopping alcohol!)",
+      "duration": "Check hepatic function in all chronic drinkers (see Chapter 8)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "BIPHASIC CYP2E1/CYP3A4 INTERACTIONS & FORMULATION HAZARDS (pp.896-897, Table 11.9): Two opposing PK forces operate in binge/chronic drinkers: (1) DURING INTOXICATION (or even co-administration in non-intoxicated drinkers for CYP3A4): competitive inhibition reduces metabolism of BOTH alcohol and substrate -> TOXIC DRUG LEVELS; (2) DURING SOBRIETY IN CHRONIC DRINKERS: induced CYP2E1 (up to 10-fold) and CYP3A4 (persists weeks after stopping) accelerate clearance -> THERAPEUTIC FAILURE! Affected CYP2E1 substrates: isoniazid, paracetamol (hepatotoxicity risk), phenobarbitone, warfarin, zopiclone*. Affected CYP3A4 substrates: alprazolam, aripiprazole, benzodiazepines, carbamazepine, clozapine, donepezil, galantamine, haloperidol, methadone, mirtazapine, quetiapine, risperidone, sildenafil, TCAs, valproate, venlafaxine, Z-hypnotics. OTHER PK HAZARDS: Verapamil raises BAC; alcohol decreases METHYLPHENIDATE metabolism; alcohol impairs SLOW-RELEASE tablet mechanisms causing DOSE-DUMPING (Ref 17)!",
+      "drug": "Expect biphasic toxicity (drunk) vs failure (sober) on CYP2E1/3A4 substrates + watch SR tablet dose-dumping!",
+      "drug_id": "carbamazepine",
+      "dose": "Classic PK+PD danger: Diazepam fails when sober (3A4 induced) then causes coma/respiratory depression when intoxicated (3A4 competition + GABA-A synergy)",
+      "duration": "CYP3A4 induction persists for several weeks after alcohol cessation",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "PHARMACODYNAMIC & MEDICAL INTERACTIONS (pp.897-898, Table 11.10): Alcohol enhances GABA-A, inhibits NMDA glutamate, boosts mesolimbic dopamine (COMPETITIVELY ANTAGONISES ANTIPSYCHOTICS & worsens psychosis!), and modulates serotonin/opiate systems. TABLE 11.10: (1) SEDATION -> accidents, respiratory depression & DEATH with antihistamines, antipsychotics, baclofen, benzodiazepines, lofexidine, opiates, tizanidine, TCAs, Z-hypnotics. (2) AMNESIA -> mild to total anterograde amnesia with barbiturates, benzodiazepines, Z-hypnotics. (3) ATAXIA/FALLS -> ACE inhibitors, beta-blockers, CCBs, nitrates, alpha-blockers (clozapine, risperidone, TCAs). MEDICAL INTERACTIONS: Dehydration/electrolyte shifts worsened by diuretics; HYPOGLYCAEMIA with insulin/oral hypoglycaemics; theoretical LACTIC ACIDOSIS with metformin; raised BP; severe GI irritation/bleeding with aspirin & NSAIDs.",
+      "drug": "Avoid additive CNS depressants, alpha-blockers & NSAIDs; watch antipsychotic antagonism, hypoglycaemia & lactic acidosis",
+      "drug_id": "methadone",
+      "dose": "Alcohol + opioids/benzodiazepines/baclofen/TCAs/Z-drugs carries fatal respiratory depression risk",
+      "duration": "Counsel patients explicitly on accidents, anterograde amnesia & falls",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "PSYCHOTROPIC SELECTION IN PATIENTS WHO CONTINUE TO DRINK (p.899, Table 11.11): (1) ANTIPSYCHOTICS: SAFEST = SULPIRIDE, AMISULPRIDE, PALIPERIDONE (if depot needed — non-sedative & renally excreted). BEST AVOIDED = very sedative antipsychotics (CHLORPROMAZINE, CLOZAPINE). (2) ANTIDEPRESSANTS: SAFEST = SSRIs (CITALOPRAM, SERTRALINE). BEST AVOIDED = TCAs (impaired metabolism during intoxication -> overdose: profound hypotension, seizures, arrhythmias, coma; cardiac risk worsened by electrolyte shifts; profound psychomotor impairment), MIRTAZAPINE (very sedative), MAOIs (profound hypotension + tyramine drinks -> hypertensive crisis). (3) MOOD STABILISERS: SAFEST = VALPROATE (where regulations allow; beware HEPATIC TOXICITY!) & CARBAMAZEPINE (higher intoxication levels may be poorly tolerated). BEST AVOIDED = LITHIUM (narrow TI + alcohol dehydration/electrolyte disturbance -> LITHIUM TOXICITY!). Always assess for underlying HEPATIC IMPAIRMENT (Chapter 8).",
+      "drug": "Choose Sulpiride/Amisulpride/Paliperidone, Citalopram/Sertraline, Valproate/Carbamazepine; AVOID Clozapine, Chlorpromazine, TCAs, Mirtazapine, MAOIs & Lithium",
+      "drug_id": "lithium",
+      "dose": "Screen LFTs & hepatic synthetic function before prescribing valproate or hepatically cleared psychotropics",
+      "duration": "Reassess choices if patient achieves sustained abstinence",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with bipolar disorder continues heavy alcohol consumption",
+      "action": "Avoid LITHIUM (alcohol dehydration & electrolyte shifts precipitate severe toxicity). Prefer valproate (only if regulations allow and liver function is monitored) or carbamazepine (counsel about intoxication-phase toxicity)."
+    },
+    {
+      "condition": "Patient with depression continues drinking alcohol",
+      "action": "Prefer citalopram or sertraline. Avoid TCAs (fatal overdose/arrhythmia/seizure synergy during intoxication), mirtazapine (heavy sedation), and MAOIs (hypotension + tyramine hypertensive crisis)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 11.8 & Table 11.9: Alcohol PK Interactions — Enzyme Inhibitors & Biphasic CYP2E1/CYP3A4 Effects (pp.896-897)",
+      "headers": [
+        "Enzyme / Pathway",
+        "Key Perpetrators / Substrates",
+        "Effect During Intoxication / Co-Administration",
+        "Effect in Chronic Sober Drinker"
+      ],
+      "rows": [
+        [
+          "ADH (Inhibitors)",
+          "Aspirin, H2 antagonists",
+          "Reduced alcohol clearance -> higher/longer BAC",
+          "—"
+        ],
+        [
+          "ALDH (Inhibitors)",
+          "Disulfiram, chlorpropamide, griseofulvin, isoniazid, isosorbide dinitrate, metronidazole* (*weak evidence), nitrofurantoin, sulphamethoxazole, tolbutamide",
+          "Acetaldehyde surge -> Antabuse reaction (flushing, headache, tachycardia, vomiting, arrhythmias, hypotension)",
+          "—"
+        ],
+        [
+          "CYP2E1 (Substrates)",
+          "Isoniazid, paracetamol, phenobarbitone, warfarin, zopiclone* (see verify_flags)",
+          "Competitive inhibition -> raised levels & toxicity",
+          "CYP2E1 induced up to 10-fold -> faster clearance & treatment failure"
+        ],
+        [
+          "CYP3A4 (Substrates)",
+          "Alprazolam, aripiprazole, benzodiazepines, carbamazepine, clozapine, donepezil, galantamine, haloperidol, methadone, mirtazapine, quetiapine, risperidone, sildenafil, TCAs, valproate, venlafaxine, Z-hypnotics",
+          "Competitive inhibition -> raised levels & toxicity (even in non-intoxicated drinkers)",
+          "CYP3A4 induced (persists several weeks post-cessation) -> treatment failure"
+        ]
+      ]
+    },
+    {
+      "title": "Table 11.11: Psychotropic Choice in Patients Who Continue to Drink (p.899)",
+      "headers": [
+        "Class",
+        "Safest Choice",
+        "Best Avoided (and Why)"
+      ],
+      "rows": [
+        [
+          "Antipsychotics",
+          "Sulpiride, Amisulpride, Paliperidone (depot if needed — non-sedative & renally excreted)",
+          "Very sedative antipsychotics (Chlorpromazine, Clozapine)"
+        ],
+        [
+          "Antidepressants",
+          "SSRIs: Citalopram, Sertraline (note fluoxetine/paroxetine remark — see verify_flags)",
+          "TCAs (intoxication overdose: hypotension, seizures, arrhythmias, coma; psychomotor impairment); Mirtazapine (very sedative); MAOIs (profound hypotension + tyramine crisis)"
+        ],
+        [
+          "Mood stabilisers",
+          "Valproate (where regulations allow; watch hepatotoxicity!), Carbamazepine (intoxication spikes poorly tolerated)",
+          "Lithium (narrow TI + alcohol dehydration & electrolyte shifts -> lithium toxicity)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Liver function tests (LFTs / synthetic function), electrolytes, renal function, alcohol intake pattern & toxicity/sedation screen",
+      "when": "Before initiating psychotropics in chronic drinkers and periodically during ongoing use or abstinence transitions",
+      "action_threshold": "Watch for subtherapeutic levels after recent heavy drinking (induction persists weeks!) and acute toxicity/respiratory depression during binges; adjust for hepatic impairment (Chapter 8)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Valproate is subject to strict pregnancy-prevention regulations (Table 11.11: 'where regulations allow').",
+    "breastfeeding": "",
+    "elderly": "Smaller body-water volume of distribution produces higher blood alcohol levels for any given intake, increasing ataxia/falls and toxicity.",
+    "children": "",
+    "renal": "Sulpiride, amisulpride & paliperidone are renally excreted (check renal function even though preferred for hepatic safety).",
+    "hepatic": "Always evaluate for hepatic failure or reduced hepatic function in chronic alcohol misusers (see Chapter 8); note hepatotoxicity risk of valproate.",
+    "cardiac": "Alcohol + TCAs (worsened by electrolyte disturbances) risks arrhythmias, profound hypotension & coma; MAOIs + tyramine drinks risk hypertensive crisis; alcohol raises blood pressure.",
+    "substance_use": "Women have smaller Vd (higher BAC); majority of North Asians are ALDH poor metabolisers; alcohol disrupts slow-release tablets (dose-dumping) and antagonises antipsychotic dopamine blockade."
+  },
+  "warnings": [
+    "AVOID LITHIUM, TCAs, MAOIs, MIRTAZAPINE, CLOZAPINE & CHLORPROMAZINE in patients who continue drinking (Table 11.11): high risk of lithium toxicity, fatal TCA/sedative overdose, respiratory depression & tyramine crisis.",
+    "SLOW-RELEASE DOSE-DUMPING: Alcohol can break down modified-release tablet matrices causing sudden toxic drug release (Ref 17).",
+    "BIPHASIC DIAZEPAM / CYP3A4 TRAP: Chronic alcohol induces CYP3A4 for weeks (causing anxiety/treatment failure when sober), then acutely blocks CYP3A4 when intoxicated (precipitating coma & respiratory depression).",
+    "ALCOHOL ANTAGONISES ANTIPSYCHOTICS (mesolimbic dopamine surge) and elevates risks of hypoglycaemia (diabetes meds), lactic acidosis (metformin) & GI bleeding (aspirin/NSAIDs)."
+  ],
+  "notes": [
+    "Metronidazole's reputation for causing a disulfiram-like ALDH reaction is supported by surprisingly weak clinical evidence (Table 11.8 footnote*, Refs 12–14)."
+  ],
+  "verify_flags": [
+    "Mismatched reference citation (Book pp.895 & 899 | PDF pp.919 & 923): Text 'ethanol is metabolised to acetaldehyde by CYP2E1 in the brain.9' cites Ref 9 (Koster et al., Psychopharmacology 2013 — an AMSP pharmacovigilance study on seizures during antidepressant treatment), which is unrelated to brain ethanol metabolism.",
+    "Questionable pharmacology claims (Book pp.896 & 899 | PDF pp.920 & 923): (1) Table 11.11 describes fluoxetine and paroxetine as 'Potent inhibitors of CYP3A4' that may decrease alcohol metabolism (both are classic potent CYP2D6 inhibitors rather than potent CYP3A4 inhibitors, and CYP3A4 is a minor alcohol pathway); (2) Table 11.9 lists 'Zopiclone' under CYP2E1 substrates, whereas zopiclone is primarily metabolised by CYP3A4 and CYP2C8 (as listed in Table 11.5, pp.885 & 887)."
+  ],
+  "status": "approved"
+}

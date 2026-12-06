@@ -1,0 +1,189 @@
+{
+  "id": "ch14-working-towards-adherence-p1",
+  "title": "Working Towards Adherence (Part 1 of 2): Epidemiology, Impact, Factors, Assessment (Tables 14.1–14.2) & Rating Scales",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "adherence-restarting-off-label-mha-im",
+    "schizophrenia",
+    "bipolar-prophylaxis-monitoring",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "clozapine",
+    "olanzapine",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "p.929 Assessing adherence: Blood plasma testing confirms total non-adherence (level = zero), though partial vs full adherence is hard to distinguish",
+    "clozapine": "p.929 Assessing adherence: Blood plasma testing confirms total non-adherence (level = zero), though fixed-dose variability limits detecting partial adherence",
+    "olanzapine": "p.929 Assessing adherence: Blood plasma testing confirms total non-adherence (level = zero), though fixed-dose variability limits detecting partial adherence",
+    "risperidone": "p.929 Assessing adherence: Blood plasma testing confirms total non-adherence (level = zero), though fixed-dose variability limits detecting partial adherence"
+  },
+  "synonyms": [
+    "medication adherence",
+    "non-adherence",
+    "concordance",
+    "DAI",
+    "Drug Attitude Inventory",
+    "ROMI",
+    "MARS",
+    "MEMS",
+    "Table 14.1",
+    "Table 14.2"
+  ],
+  "source": {
+    "chapter": 14,
+    "section": "Working towards adherence",
+    "book_pages": "927-931",
+    "pdf_pages": "951-955",
+    "tables_figures": [
+      "Table 14.1 Factors affecting adherence (p.929)",
+      "Table 14.2 Assessing adherence (p.930)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Ask Non-Judgementally About Missed Doses, Assess Beliefs (DAI / ROMI / BMQ / MARS) & Use Plasma Levels Before Labelling Treatment Resistance",
+      "drug_id": "clozapine",
+      "dose": "~50% of psychiatric patients are non-adherent (up to 75% by 2 years post-discharge in schizophrenia); 35% referred for 'refractory' schizophrenia have sub-therapeutic or ZERO plasma levels",
+      "evidence": "Maudsley 15e (pp.927–931, Tables 14.1–14.2): NICE defines adherence as 'the extent to which the patient's action matches the agreed recommendations' and requires respecting capacitous refusal while recording reasons and concerns."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DEFINITIONS, PREVALENCE & CLINICAL IMPACT (pp.927–929): WHO/NICE prefer 'adherence' (matching agreed recommendations) and 'concordance' (prescribing partnership) over patronising 'compliance'. Non-adherence is pervasive across medicine and psychotherapy (34% DNA initial assessment; only 57% of attenders reached session 1). Globally ~50% of people with mental illness do not take medication as prescribed (self-report 76% vs electronic monitoring 44%); most are partially adherent. In schizophrenia post-discharge, oral non-adherence reaches up to 25% by 10 days, 50% at 1 year (25.8% complete discontinuation) and 75% at 2 years (up to 90% in some settings); Austrian data showed higher non-adherence in schizophrenia (66%) than affective (47%) or other disorders (41%). Clinicians miss half of non-adherence, and 35% referred for 'refractory' schizophrenia had sub-therapeutic or zero plasma levels! Impact: FIN20 20-year study (62,250 schizophrenia patients) showed lower suicide and overall mortality with antipsychotic use; non-adherence drives relapse in schizophrenia, bipolar and depression (depressed patients not taking antidepressants have 20% higher incident MI risk). NCISH found providers with a formal non-adherence policy had 20% FEWER SUICIDES! Abrupt covert stopping worsens prognosis; depots reduce readmission by ensuring known adherence.",
+      "drug": "Maintain a proactive service non-adherence policy (associated with 20% lower suicide rates) and screen early after hospital discharge",
+      "drug_id": "",
+      "dose": "Check adherence within 10 days of discharge (already up to 25% non-adherent) and before declaring treatment resistance",
+      "duration": "Ongoing at every clinical review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "FACTORS AFFECTING ADHERENCE & OBJECTIVE/INDIRECT ASSESSMENT (pp.929–930, Tables 14.1–14.2): Determinants span 5 overlapping domains (Table 14.1): illness-related, treatment-related (side effects, complex dosing, packaging), clinician-related (poor alliance, poor explanation, lack of follow-up), patient-related (denial, insight, comorbidities, health literacy) and environmental (family/religious/health beliefs). Assessment methods (Table 14.2): (1) Direct blood plasma levels (clozapine, olanzapine, aripiprazole, risperidone) — accurate and definitively proves TOTAL non-adherence when ZERO, but inter-individual metabolism prevents reliably separating partial from full adherence; (2) Indirect methods — pill counts (underestimate non-adherence), pharmacy dispensing records/MPR (proves collection only, not ingestion), self-report/MARS (massively overestimates adherence), electronic monitoring/MEMS (among the most accurate objective records of patterns, though bulky, costly, feels like surveillance and proves container opening only).",
+      "drug": "Use plasma drug levels (clozapine, olanzapine, aripiprazole, risperidone) alongside pharmacy records & open dialogue",
+      "drug_id": "olanzapine",
+      "dose": "Remember: ONLY a plasma level of ZERO definitively proves total non-adherence",
+      "duration": "Combine indirect & direct checks when response is unexpectedly poor",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ATTITUDE SCALES, CAPACITY & INTERVENTION MAPPING (p.931): NICE recommends asking patients non-judgementally about missed doses over a specific window (e.g. the past week). Structured tools guide dialogue on perceived benefit–harm balance: Drug Attitude Inventory (DAI-30 full / DAI-10 short — predicts adherence over time), Rating of Medication Influences (ROMI), Beliefs about Medicines Questionnaire (BMQ) and Medication Adherence Rating Scale (MARS). Respect a capacitous patient's right not to take medication (if refusal risks harm, document both the patient's reasons and clinician's concerns). No single adherence intervention works for all patients (NICE; Cochrane review found only 11/182 trials had lowest risk of bias); target malleable, patient-specific determinants using an intervention mapping framework (see Part 2, Table 14.3).",
+      "drug": "Use DAI-10/DAI-30, ROMI, BMQ or MARS to surface patient beliefs and tailor adherence support",
+      "drug_id": "",
+      "dose": "Ask specifically & non-judgementally about missed doses in the past week",
+      "duration": "See Part 2 (pp.932–936) for Table 14.3 interventions, compliance aids, LAIs, incentives & psychological therapies",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient referred for apparent treatment-resistant schizophrenia",
+      "action": "Check antipsychotic plasma concentration (clozapine, olanzapine, aripiprazole, risperidone) BEFORE diagnosing treatment resistance — 35% of referred 'refractory' patients have sub-therapeutic or zero levels."
+    },
+    {
+      "condition": "Patient with capacity chooses not to take prescribed medication",
+      "action": "Respect the patient's autonomy under NICE guidance; explore beliefs non-judgementally (DAI/BMQ), and if non-treatment may cause harm, clearly record both the patient's reasoning and your clinical concerns."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 14.1 Factors Affecting Medication Adherence (p.929)",
+      "headers": [
+        "Domain",
+        "Key Factors"
+      ],
+      "rows": [
+        [
+          "Illness-related",
+          "Lack of motivation, poor insight, grandiose delusions, cognitive deficit, thought disorder, forgetfulness, disorganisation"
+        ],
+        [
+          "Treatment-related",
+          "Adverse effects, dysfunctional beliefs, inappropriate medication preparation or packaging, complex dosing schedules"
+        ],
+        [
+          "Clinician-related",
+          "Poor therapeutic alliance, lack of follow-up, limited consultation time, poor provision of information and explanation"
+        ],
+        [
+          "Patient-related",
+          "Denial, poor insight, comorbidities, physical impairments, poor literacy, poor health literacy, poor understanding of treatment options"
+        ],
+        [
+          "Environmental",
+          "Disorganised environment, family's beliefs, religious beliefs, health beliefs"
+        ]
+      ]
+    },
+    {
+      "title": "Table 14.2 Methods of Assessing Medication Adherence (p.930)",
+      "headers": [
+        "Method",
+        "Advantages",
+        "Disadvantages"
+      ],
+      "rows": [
+        [
+          "Direct: Blood plasma levels (clozapine, olanzapine, aripiprazole, risperidone)",
+          "Accurate; definitively reveals total non-adherence (level = 0)",
+          "Invasive, costly; inter-individual metabolic variation; cannot distinguish partial vs full adherence; snapshot of short timeframe only"
+        ],
+        [
+          "Indirect: Pill count",
+          "Simple (useful in clinical trials)",
+          "Labour-intensive in practice; substantially underestimates non-adherence"
+        ],
+        [
+          "Indirect: Pharmacy / clinical records (MPR)",
+          "Readily accessible, inexpensive, non-invasive, identifies obvious non-collectors",
+          "Unreliable — proves prescription collection/possession only, not ingestion"
+        ],
+        [
+          "Indirect: Self-report (e.g. MARS)",
+          "Easy to use, inexpensive",
+          "Reporting bias, desire to please clinicians, massively overestimates adherence, subjective"
+        ],
+        [
+          "Indirect: Electronic monitoring (MEMS)",
+          "Among most accurate objective methods; captures dosing patterns",
+          "Expensive, bulky containers; proves opening only (not ingestion); patient feels under surveillance"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Non-judgemental weekly missed-dose enquiry, DAI-10/DAI-30 attitude scale & targeted plasma levels",
+      "when": "Within 10 days of discharge, at routine reviews, and before escalating doses or diagnosing treatment resistance",
+      "action_threshold": "Plasma level = zero confirms total non-adherence; negative DAI score predicts future non-adherence and triggers tailored Part 2 interventions."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Depressed patients who do not take an antidepressant have a 20% increased risk of an incident myocardial infarction compared with those who do.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "HIGH EARLY POST-DISCHARGE DROP-OFF: Up to 25% of patients with schizophrenia are non-adherent within 10 days of hospital discharge, 50% at 1 year and 75% by 2 years.",
+    "PSEUDO-RESISTANCE: 35% of patients referred for apparently refractory schizophrenia have sub-therapeutic or zero antipsychotic plasma levels.",
+    "SUICIDE & MORTALITY RISK: Non-adherence increases relapse and mortality; healthcare providers with a formal non-adherence policy had 20% fewer suicides (NCISH).",
+    "ABRUPT COVERT DISCONTINUATION: Patients frequently stop drugs abruptly without informing clinicians, worsening prognosis."
+  ],
+  "notes": [
+    "See Part 2 (pp.932–936) for Table 14.3 adherence interventions, compliance aids, LAIs, financial incentives, compliance therapy and References 1–66."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

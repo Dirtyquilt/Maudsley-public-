@@ -1,0 +1,195 @@
+{
+  "id": "ch01-extrapyramidal-symptoms",
+  "title": "Extrapyramidal symptoms (dystonia, pseudoparkinsonism, akathisia & TD overview)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "extrapyramidal-symptoms",
+    "tardive-dyskinesia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "olanzapine",
+    "quetiapine",
+    "aripiprazole",
+    "haloperidol",
+    "propranolol",
+    "clonazepam",
+    "cyproheptadine",
+    "mirtazapine",
+    "trazodone",
+    "mianserin",
+    "diphenhydramine",
+    "valbenazine",
+    "deutetrabenazine",
+    "tetrabenazine",
+    "procyclidine",
+    "benztropine",
+    "trihexyphenidyl",
+    "biperiden"
+  ],
+  "drug_roles": {
+    "clozapine": "lowest EPS/akathisia liability; most likely antipsychotic to resolve TD",
+    "olanzapine": "low EPS/akathisia liability",
+    "quetiapine": "low EPS/akathisia liability (dose-response exception alongside clozapine); may also help in TD",
+    "aripiprazole": "lower overall EPS vs FGAs (though akathisia can occur)",
+    "haloperidol": "high-potency FGA carrying high acute dystonia and EPS risk",
+    "propranolol": "akathisia treatment: low-dose 30–80mg/day (unlicensed)",
+    "clonazepam": "akathisia treatment: low-dose (unlicensed)",
+    "cyproheptadine": "5-HT2 antagonist for akathisia (unlicensed)",
+    "mirtazapine": "5-HT2 antagonist for akathisia (unlicensed)",
+    "trazodone": "5-HT2 antagonist for akathisia (unlicensed)",
+    "mianserin": "5-HT2 antagonist for akathisia (unlicensed)",
+    "diphenhydramine": "possible option for akathisia (unlicensed)",
+    "valbenazine": "add-on VMAT-2 inhibitor with positive risk–benefit for TD",
+    "deutetrabenazine": "add-on VMAT-2 inhibitor with positive risk–benefit for TD",
+    "tetrabenazine": "some evidence as add-on treatment for TD",
+    "procyclidine": "anticholinergic for acute dystonia (oral/IM/IV) & short-term pseudoparkinsonism (review q3mo, avoid night doses; stop if TD)",
+    "benztropine": "anticholinergic class option for acute dystonia & pseudoparkinsonism",
+    "trihexyphenidyl": "anticholinergic class option for pseudoparkinsonism",
+    "biperiden": "anticholinergic class option for acute dystonia & pseudoparkinsonism"
+  },
+  "synonyms": [
+    "EPS",
+    "EPSE",
+    "acute dystonia",
+    "oculogyric crisis",
+    "torticollis",
+    "pseudoparkinsonism",
+    "Simpson-Angus",
+    "Barnes Akathisia Rating Scale",
+    "BARS",
+    "AIMS",
+    "Table 1.28"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Extrapyramidal symptoms",
+    "book_pages": "126-130",
+    "pdf_pages": "150-154",
+    "tables_figures": [
+      "Table 1.28"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Anticholinergic (e.g. Procyclidine) — for Acute Dystonia",
+      "drug_id": "procyclidine",
+      "start_dose": "Oral, IM, or IV according to severity (note patient may be unable to swallow)",
+      "usual_dose": "IV response within 5 min; IM response ~20 min",
+      "max_dose": "Per chosen anticholinergic",
+      "route": "IV (fastest), IM, or oral",
+      "frequency": "Stat; review ongoing antipsychotic regimen",
+      "notes": "For severe refractory tardive dystonia: switch to low-EPS antipsychotic, consider botulinum toxin or ECT."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Identify the specific EPS syndrome using clinical signs and validated scales (Simpson–Angus for pseudoparkinsonism; Barnes Akathisia Rating Scale [BARS] for akathisia; AIMS for tardive dyskinesia) — EPS is frequently misdiagnosed as depression, negative symptoms, or psychotic agitation.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ACUTE DYSTONIA (onset minutes IM/IV to hours oral): Give anticholinergic IV (effect <=5 min), IM (effect ~20 min), or oral if able to swallow. For severe tardive dystonia failing switch to low-EPS antipsychotic, consider botulinum toxin or ECT.",
+      "drug": "Anticholinergic (e.g. Procyclidine)",
+      "drug_id": "procyclidine",
+      "dose": "Route matched to severity (see RT p.70: procyclidine 5–10mg IM/IV)",
+      "duration": "Immediate response check (5 min IV / 20 min IM)",
+      "if_no_response": "Re-dose if persistent spasm; lower antipsychotic dose or switch to low-EPS SGA."
+    },
+    {
+      "n": 3,
+      "action": "PSEUDOPARKINSONISM (onset days to weeks): Reduce antipsychotic dose, switch to an antipsychotic with lower parkinsonism liability (clozapine, olanzapine, quetiapine, aripiprazole), OR prescribe an anticholinergic (review at least every 3 months; do NOT prescribe at night because symptoms are usually absent during sleep).",
+      "drug": "Anticholinergic (short-term only)",
+      "drug_id": "procyclidine",
+      "dose": "Daytime dosing only — review >= every 3 months",
+      "duration": "Most patients do NOT require long-term anticholinergics",
+      "if_no_response": "Switch antipsychotic rather than escalating anticholinergic."
+    },
+    {
+      "n": 4,
+      "action": "AKATHISIA (onset hours to weeks; linked to suicide & aggression): Reduce antipsychotic dose or switch to low-akathisia antipsychotic (lowest: olanzapine, quetiapine, clozapine). Unlicensed symptomatic add-ons: low-dose propranolol 30–80mg/day, low-dose clonazepam, 5-HT2 antagonists (mirtazapine, trazodone, mianserin, cyproheptadine), or possibly diphenhydramine. Anticholinergics are generally UNHELPFUL unless part of general EPS.",
+      "drug": "Propranolol / Mirtazapine / Clonazepam (unlicensed)",
+      "drug_id": "propranolol",
+      "dose": "Propranolol 30–80mg/day (see dedicated Akathisia topic pp.131–134)",
+      "duration": "",
+      "if_no_response": "See dedicated Akathisia section (pp.131–134)."
+    },
+    {
+      "n": 5,
+      "action": "TARDIVE DYSKINESIA (onset months to years): (1) STOP any anticholinergic if prescribed, (2) reduce antipsychotic dose, (3) switch to lower-TD-risk antipsychotic — Clozapine is most likely to resolve TD (quetiapine may also help), (4) add VMAT-2 inhibitor (valbenazine or deutetrabenazine have positive risk–benefit; some evidence for tetrabenazine and Ginkgo biloba).",
+      "drug": "Clozapine / Valbenazine / Deutetrabenazine",
+      "drug_id": "valbenazine",
+      "dose": "See dedicated TD treatment section (pp.135–140)",
+      "duration": "",
+      "if_no_response": "See dedicated TD section (pp.135–140)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Risk profile by EPS subtype (Table 1.28)",
+      "action": "Dystonia (~10%): young males, antipsychotic-naive, high-potency FGAs (rare in elderly). Pseudoparkinsonism (~20%): elderly females, pre-existing neurological damage (head injury, stroke). Akathisia (~25% acute FGAs, lower SGAs): lowest with olanzapine, quetiapine, clozapine. TD (~5%/year exposure): higher with age, affective illness, higher doses, early acute EPS."
+    },
+    {
+      "condition": "Tardive akathisia",
+      "action": "Occurs later in treatment and may be provoked or worsened by antipsychotic dose reduction or withdrawal."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.28 Summary comparison of the four major EPS syndromes (pp.127–128)",
+      "headers": [
+        "Syndrome",
+        "Onset & Rating scale",
+        "Key clinical signs",
+        "First-line & key treatments"
+      ],
+      "rows": [
+        ["Dystonia", "Minutes (IM/IV) to hours (oral); tardive dystonia months–years | General EPS scales", "Painful/frightening muscle spasm (oculogyric crisis, torticollis, dysphagia/dysarthria, arched back, jaw dislocation)", "Anticholinergic IV (<=5 min), IM (~20 min), or oral; tardive dystonia: switch to low-EPS AP, botulinum toxin, or ECT"],
+        ["Pseudoparkinsonism", "Days to weeks after start or dose increase | Simpson–Angus EPS Rating Scale", "Tremor, rigidity, bradykinesia, monotone voice, flat face, bradyphrenia, salivation (mimics depression/negative symptoms)", "Reduce AP dose; switch to lower-EPS AP; or daytime anticholinergic (review >= every 3 months; NO bedtime dose)"],
+        ["Akathisia", "Hours to weeks (acute); >months (chronic); late/withdrawal (tardive) | Barnes Akathisia Rating Scale (BARS)", "Distressing inner restlessness + compulsion to move, foot stamping, pacing, leg crossing (linked to suicide & aggression)", "Reduce AP dose; switch to olanzapine/quetiapine/clozapine; unlicensed add-ons: propranolol 30–80mg/d, low-dose clonazepam, mirtazapine/trazodone/mianserin/cyproheptadine, diphenhydramine (anticholinergics usually unhelpful)"],
+        ["Tardive dyskinesia (TD)", "Months to years | Abnormal Involuntary Movement Scale (AIMS)", "Lip smacking/chewing, tongue protrusion ('fly catching'), choreiform hands ('piano playing'), limb dystonia/choreoathetosis; worse with stress", "STOP anticholinergics; reduce AP dose; switch (clozapine best; quetiapine may help); add valbenazine or deutetrabenazine (some evidence: tetrabenazine, Ginkgo biloba)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Anticholinergic necessity review",
+      "when": "At least every 3 months for patients taking anticholinergics for pseudoparkinsonism",
+      "action_threshold": "Most patients do not need long-term anticholinergics — attempt discontinuation; stop immediately if TD develops"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Dystonia is rare in the elderly, whereas pseudoparkinsonism (especially elderly females) and TD are more common.",
+    "children": "Acute dystonia is more common in young males and antipsychotic-naive patients.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Substance misuse increases risk of dystonia, akathisia, and TD; alcohol use is associated with increased akathisia."
+  },
+  "warnings": [
+    "Akathisia is easily mistaken for psychotic agitation and is linked with suicidal ideation and aggression — never automatically escalate antipsychotic dose for restlessness.",
+    "Do NOT prescribe anticholinergics at night for pseudoparkinsonism (symptoms are usually absent during sleep) and ALWAYS review at least every 3 months.",
+    "STOP anticholinergics if tardive dyskinesia develops — anticholinergics are generally unhelpful for akathisia and can worsen TD.",
+    "In acute dystonia, check swallowing safety before giving oral anticholinergics — use IM or IV if dysphagia/laryngeal spasm is present.",
+    "EPS incidence is steeply dose-related across most antipsychotics (except possibly clozapine and quetiapine) and continues rising beyond licensed maximum doses."
+  ],
+  "notes": [
+    "Spontaneous movement disorders also occur in antipsychotic-naive schizophrenia (FEP: 1% dystonia, 8% parkinsonism, 11% akathisia; established untreated illness: 9% dyskinesia, 17% parkinsonism).",
+    "All listed pharmacological add-ons for akathisia (propranolol, clonazepam, mirtazapine, trazodone, mianserin, cyproheptadine, diphenhydramine) are UNLICENSED for akathisia."
+  ],
+  "verify_flags": [
+    "Table 1.28 Column 1 (book p.128, PDF p.152): The abbreviation 'TD' under Dystonia refers to tardive dystonia (not tardive dyskinesia, which is Column 4); disambiguated in steps/table to prevent confusion."
+  ],
+  "status": "approved"
+}

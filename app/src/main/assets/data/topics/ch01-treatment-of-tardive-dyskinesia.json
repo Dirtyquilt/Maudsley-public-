@@ -1,0 +1,218 @@
+{
+  "id": "ch01-treatment-of-tardive-dyskinesia",
+  "title": "Treatment of tardive dyskinesia (TD)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "tardive-dyskinesia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "quetiapine",
+    "olanzapine",
+    "aripiprazole",
+    "haloperidol",
+    "valbenazine",
+    "deutetrabenazine",
+    "tetrabenazine",
+    "amantadine",
+    "clonazepam",
+    "diazepam",
+    "donepezil",
+    "fluvoxamine",
+    "gabapentin",
+    "melatonin",
+    "naltrexone",
+    "propranolol",
+    "zolpidem",
+    "rivastigmine",
+    "galantamine"
+  ],
+  "drug_roles": {
+    "clozapine": "best-supported antipsychotic switch target for established TD",
+    "quetiapine": "weak striatal dopamine antagonist; may also improve TD on switch",
+    "olanzapine": "potential switch option for TD",
+    "aripiprazole": "potential switch option; dopamine partial agonists/aripiprazole may have lowest TD liability",
+    "haloperidol": "TD can occur even with low doses of haloperidol and without prior acute EPS",
+    "valbenazine": "first-choice add-on VMAT-2 inhibitor (US FDA-licensed): 80mg once daily; benign CV profile, low depression/akathisia",
+    "deutetrabenazine": "first-choice add-on VMAT-2 inhibitor (US FDA-licensed): 12–48mg/day BD; better evidence than tetrabenazine, low psychiatric/neurological AEs",
+    "tetrabenazine": "ONLY licensed treatment for moderate-to-severe TD in UK: 25–200mg/day (watch for depression, drowsiness, parkinsonism, akathisia)",
+    "amantadine": "first-choice list add-on (Table 1.29): 100–300mg/day (rarely used, limited efficacy evidence)",
+    "clonazepam": "benzodiazepine add-on for TD (Table 1.29): 1–4mg/day (better evidence than diazepam; intermittent use to avoid tolerance)",
+    "diazepam": "benzodiazepine add-on for TD (Table 1.29): 6–25mg/day (intermittent use to avoid tolerance)",
+    "donepezil": "low-evidence putative TD option (Table 1.30): 10mg/day (negative small RCT)",
+    "fluvoxamine": "low-evidence putative TD option (Table 1.30): 100mg/day (3 case reports; beware CYP interactions)",
+    "gabapentin": "low-evidence putative TD option (Table 1.30): 900–1200mg/day",
+    "melatonin": "putative TD option (Table 1.30): 10mg/day (meta-analysis of 4 trials; well tolerated)",
+    "naltrexone": "putative TD option (Table 1.30): 200mg/day (added to benzodiazepines)",
+    "propranolol": "putative TD option (Table 1.30): 40–120mg/day (open-label only; check asthma/bradycardia/hypotension)",
+    "zolpidem": "low-evidence putative TD option (Table 1.30): 10–30mg/day (3 case reports)",
+    "rivastigmine": "no clear evidence of efficacy for TD (Table 1.30)",
+    "galantamine": "no clear evidence of efficacy for TD (Table 1.30)"
+  },
+  "synonyms": [
+    "TD",
+    "VMAT-2 inhibitors",
+    "Table 1.29",
+    "Table 1.30",
+    "pyridoxine TD",
+    "vitamin E TD",
+    "Ginkgo biloba TD",
+    "botulinum toxin TD",
+    "DBS TD"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Treatment of tardive dyskinesia",
+    "book_pages": "135-140",
+    "pdf_pages": "159-164",
+    "tables_figures": [
+      "Table 1.29 (p.136)",
+      "Table 1.30 (p.137)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Valbenazine (VMAT-2 inhibitor — US FDA-licensed)",
+      "drug_id": "valbenazine",
+      "start_dose": "See product label; effective dose 80mg once daily",
+      "usual_dose": "80mg once daily",
+      "max_dose": "80mg/day",
+      "route": "Oral",
+      "frequency": "Once daily",
+      "notes": "VMAT-2 inhibitors are first-choice add-on agents for TD. Favourable benefit–risk ratio, benign cardiovascular profile, low incidence of depression and akathisia."
+    },
+    {
+      "drug": "Deutetrabenazine (VMAT-2 inhibitor — US FDA-licensed)",
+      "drug_id": "deutetrabenazine",
+      "start_dose": "12mg/day (divided twice daily)",
+      "usual_dose": "12–48mg/day",
+      "max_dose": "48mg/day",
+      "route": "Oral",
+      "frequency": "Twice daily (once-daily slow-release tablet in development)",
+      "notes": "Better supporting evidence than tetrabenazine; low incidence of psychiatric and neurological adverse effects."
+    },
+    {
+      "drug": "Tetrabenazine (VMAT-2 inhibitor — ONLY UK-licensed drug for moderate–severe TD)",
+      "drug_id": "tetrabenazine",
+      "start_dose": "25mg/day",
+      "usual_dose": "25–200mg/day",
+      "max_dose": "200mg/day",
+      "route": "Oral",
+      "frequency": "Divided doses",
+      "notes": "Monitor closely for depression, drowsiness, parkinsonism, and akathisia."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "FIRST STEPS ON DETECTING TD (p.135): (1) Withdraw any co-prescribed anticholinergic medication. (2) Consider reducing the antipsychotic dose (warn patient that TD may initially worsen temporarily). (3) Switch to an antipsychotic with lower TD liability — Clozapine is best supported; Quetiapine may also be effective (Olanzapine and Aripiprazole are other options).",
+      "drug": "Clozapine (or Quetiapine)",
+      "drug_id": "clozapine",
+      "dose": "Switch to clozapine or quetiapine; stop anticholinergic",
+      "duration": "",
+      "if_no_response": "Proceed to Step 2 (first-choice add-on agents)."
+    },
+    {
+      "n": 2,
+      "action": "FIRST-CHOICE ADD-ON THERAPY (Table 1.29): Add a VMAT-2 inhibitor — Valbenazine 80mg OD (US) or Deutetrabenazine 12–48mg/day BD (US), or Tetrabenazine 25–200mg/day (UK-licensed; watch for depression/parkinsonism/akathisia). Other probably effective Table 1.29 options: Pyridoxine (vitamin B6) up to 400mg/day, Vitamin E 400–1600 IU/day, Ginkgo biloba 240mg/day, Amantadine 100–300mg/day, or intermittent Clonazepam 1–4mg/day (or Diazepam 6–25mg/day).",
+      "drug": "Valbenazine / Deutetrabenazine / Tetrabenazine",
+      "drug_id": "valbenazine",
+      "dose": "Valbenazine 80mg OD | Deutetrabenazine 12–48mg/day | Tetrabenazine 25–200mg/day",
+      "duration": "",
+      "if_no_response": "Proceed to Step 3 (focal / refractory options in Table 1.30)."
+    },
+    {
+      "n": 3,
+      "action": "FOCAL OR REFRACTORY TD (Table 1.30): For disabling/distressing FOCAL dyskinesias -> Botulinum toxin (probably treatment of choice for focal TD). For severe refractory TD -> consider bilateral high-frequency rTMS or Deep Brain Stimulation (globus pallidus internus). Low-evidence oral options include Melatonin 10mg/day (4-trial meta-analysis), Levetiracetam up to 3000mg/day, Gabapentin 900–1200mg/day, Propranolol 40–120mg/day.",
+      "drug": "Botulinum toxin (focal) / Melatonin / rTMS / DBS",
+      "drug_id": "melatonin",
+      "dose": "Melatonin 10mg/day; Levetiracetam <=3000mg/day; Gabapentin 900–1200mg/day",
+      "duration": "",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Disabling or distressing focal/localised tardive dyskinesia",
+      "action": "Botulinum toxin injections are probably now the treatment of choice for focal TD."
+    },
+    {
+      "condition": "Using benzodiazepines for TD",
+      "action": "Clonazepam (1–4mg/day) has better supporting evidence than diazepam (6–25mg/day); intermittent use may be needed to avoid tolerance."
+    },
+    {
+      "condition": "Severe TD unresponsive to pharmacological therapy",
+      "action": "Consider bilateral hemispheric high-frequency rTMS (RCT support) or Deep Brain Stimulation (DBS) of the globus pallidus internus."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.29 First-choice add-on agents for tardive dyskinesia (p.136)",
+      "headers": [
+        "Agent",
+        "Dose",
+        "Licensing & clinical notes"
+      ],
+      "rows": [
+        ["Valbenazine (VMAT-2)", "80mg once daily", "US FDA-licensed; favourable benefit–risk, benign CV profile, low depression & akathisia"],
+        ["Deutetrabenazine (VMAT-2)", "12–48mg/day (twice daily)", "US FDA-licensed; stronger evidence than tetrabenazine; low psychiatric & neurological AEs"],
+        ["Tetrabenazine (VMAT-2)", "25–200mg/day", "ONLY UK-licensed drug for moderate–severe TD; risk of depression, drowsiness, parkinsonism, akathisia"],
+        ["Pyridoxine (vitamin B6)", "Up to 400mg/day", "Supported by Cochrane review & 2020 meta-analysis"],
+        ["Vitamin E", "400–1600 IU/day", "Cochrane: slows deterioration; 2022 meta-analysis suggests treatment effect"],
+        ["Ginkgo biloba", "240mg/day", "Well tolerated; 3 Chinese RCTs showed benefit, though Cochrane did not justify routine use"],
+        ["Amantadine", "100–300mg/day", "Rarely used; limited efficacy evidence"],
+        ["Benzodiazepines (Clonazepam / Diazepam)", "Clonazepam 1–4mg/day; Diazepam 6–25mg/day", "Inconclusive Cochrane evidence; clonazepam better supported; use intermittently to avoid tolerance"]
+      ]
+    },
+    {
+      "title": "Table 1.30 Other putative options for tardive dyskinesia (p.137 — low evidence)",
+      "headers": [
+        "Option",
+        "Dose / target",
+        "Evidence & precautions"
+      ],
+      "rows": [
+        ["Botulinum toxin", "Localised injection", "Probably treatment of choice for disabling/distressing FOCAL dyskinesia"],
+        ["Melatonin", "10mg/day", "Meta-analysis of 4 trials; well tolerated"],
+        ["rTMS", "Bilateral high-frequency", "RCT data suggest feasible option when unresponsive to 1st-line pharmacotherapy"],
+        ["DBS (globus pallidus internus)", "Surgical stimulation", "Limited evidence; potential role in severe refractory TD"],
+        ["Levetiracetam", "Up to 3000mg/day", "3 case studies + 1 RCT"],
+        ["Gabapentin", "900–1200mg/day", "Case/GABAergic support; inconclusive for other GABA agonists"],
+        ["Propranolol", "40–120mg/day", "Open-label only; avoid in asthma, bradycardia, hypotension"],
+        ["Naltrexone", "200mg/day", "May help added to benzodiazepines; well tolerated"],
+        ["Ondansetron", "Up to 12mg/day", "Limited evidence, low toxicity"],
+        ["Fluvoxamine", "100mg/day", "3 case reports; beware CYP interactions"],
+        ["Donepezil", "10mg/day", "1 open study + 1 very small negative RCT (no clear evidence for rivastigmine/galantamine)"],
+        ["Zolpidem", "10–30mg/day", "3 case reports"],
+        ["EPA (fish oils) / Sodium oxybate / Amino acids / Quercetin", "EPA 2g/d; Sodium oxybate 8g/d", "Very limited evidence (1 small RCT for amino acids; 1 case report for sodium oxybate). Calcium antagonists: no effect."]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Valbenazine has a benign cardiovascular profile.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Prevention and early detection are vital because established TD is often difficult to reverse and is linked to cognitive impairment and higher mortality.",
+    "Tetrabenazine can cause depression, drowsiness, parkinsonism, and akathisia — monitor mood and EPS closely.",
+    "Reducing antipsychotic dose may initially cause a transient worsening of TD (withdrawal unmasking).",
+    "TD occurs even with SGAs (annualised incidence 2.6% SGAs vs 6.5% FGAs), low-dose haloperidol, and non-psychiatric dopamine antagonists like metoclopramide."
+  ],
+  "notes": [
+    "VMAT-2 inhibitors have additional mild antipsychotic action alongside anti-TD efficacy.",
+    "One report suggests LAI SGAs carry lower TD risk than equivalent oral SGAs."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

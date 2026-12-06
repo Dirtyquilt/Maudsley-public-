@@ -1,0 +1,198 @@
+{
+  "id": "ch03-psychostimulants-in-depression",
+  "title": "Psychostimulants in Depression: Methylphenidate, Amfetamines & Modafinil Across Clinical Indications (Table 3.10)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "second_line",
+  "condition_tags": [
+    "major-depressive-disorder",
+    "treatment-resistant-depression",
+    "bipolar-depression",
+    "post-stroke-depression"
+  ],
+  "drug_tags": [
+    "citalopram",
+    "dexamfetamine",
+    "ketamine",
+    "lisdexamfetamine",
+    "methylphenidate",
+    "mirtazapine",
+    "modafinil"
+  ],
+  "drug_roles": {
+    "citalopram": "Table 3.10 (Elderly depression): Methylphenidate 5–40 mg + citalopram 20–60 mg/day showed faster response in 4 studies/2 RCTs (significant ↑heart rate in 1 trial; note MHRA max 20 mg/day in >65y)",
+    "dexamfetamine": "Table 3.10: Minimal efficacy in uncomplicated monotherapy (20 mg/day); case series with MAOI in TRD (7.5–40 mg/day); terminal cancer (2.5–20 mg/day); controlled study positive for HIV depression & fatigue (2.5–40 mg/day); tolerance/dependence/psychosis risks",
+    "ketamine": "Overview (p.388): Cited alongside stimulants where rapid antidepressant effect is justified in terminal illness",
+    "lisdexamfetamine": "Table 3.10: 20–70 mg/day failed to separate from placebo as SSRI/SNRI adjunct and showed small non-significant effect in 2 TRD meta-analyses; 1 case report with MAOI (50 mg/day); greater patient-rated improvement in bipolar depression",
+    "methylphenidate": "Table 3.10: Most widely used classical stimulant (10–40 mg/day adjunctive); clear fatigue benefit in hospice/terminal cancer (20 mg + mirtazapine 30 mg RCT benefit from day 3), elderly/post-stroke/TBI studies; NMA well tolerated with some efficacy (very low certainty); tolerance/dependence/psychosis risks",
+    "mirtazapine": "Table 3.10 (Terminal cancer): Methylphenidate 20 mg/day + mirtazapine 30 mg/day demonstrated RCT benefit from day 3 (whereas methylphenidate + SSRI failed)",
+    "modafinil": "Overview & Table 3.10: Wakefulness promoter (100–400 mg/day; longer-acting isomer armodafinil 150–200 mg/day) without strong euphoria/tolerance/dependence/psychosis; useful adjunct for fatigue/hypersomnia, TRD (10-trial meta-analysis positive), and bipolar depression; may induce suicidal ideation"
+  },
+  "synonyms": [
+    "stimulants in depression",
+    "Table 3.10",
+    "methylphenidate depression",
+    "modafinil depression",
+    "armodafinil bipolar depression",
+    "lisdexamfetamine depression",
+    "dexamfetamine terminal cancer"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Psychostimulants in depression",
+    "book_pages": "388-392",
+    "pdf_pages": "412-416",
+    "tables_figures": [
+      "Table 3.10 Stimulants in depression (pp.388-390)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Avoid Monotherapy in Uncomplicated Depression; Reserve Adjunctive Modafinil or Methylphenidate for Selected Indications",
+      "drug_id": "modafinil",
+      "dose": "Modafinil 100–400 mg/day (adjunctive TRD/fatigue/bipolar depression) or methylphenidate 5–40 mg/day (terminal illness, severe refractory TRD, prominent hospice fatigue, or selected elderly/TBI cases); standard antidepressants remain first-line",
+      "evidence": "Maudsley 15e (pp.388–390, Table 3.10): Overall data poor/inconclusive; inclusion in Table 3.10 is NOT a recommendation. Network meta-analysis (Bahji 2021) found methylphenidate well tolerated with some efficacy (very low certainty); meta-analysis found adjunctive (NOT monotherapy) use effective."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PHARMACOLOGICAL PROFILE & CLINICAL JUSTIFICATION (p.388): Psychostimulants reduce fatigue, promote wakefulness, and elevate mood within hours, but mood elevation is usually short-lived. AMFETAMINES (dexamfetamine) are rarely used due to tolerance, dependence, and high-dose psychosis; METHYLPHENIDATE is more widely used but shares similar shortcomings. MODAFINIL (and its longer-acting isomer armodafinil) appears NOT to induce tolerance, dependence, or psychosis and lacks strong euphoria, making it a useful adjunct for hypersomnia/fatigue. Best clinical justification for classical stimulants: (1) where rapid response is essential and dependence is not problematic (e.g. TERMINAL ILLNESS, alongside KETAMINE), or (2) severe prolonged refractory depression (e.g. candidates for psychosurgery).",
+      "drug": "Prefer modafinil over classical stimulants for adjunctive fatigue/hypersomnia or TRD; reserve methylphenidate/dexamfetamine for terminal illness or severe refractory cases",
+      "drug_id": "modafinil",
+      "dose": "Modafinil 100–400 mg/day (armodafinil 150–200 mg/day); methylphenidate 5–40 mg/day",
+      "duration": "Short-term trial; discontinue promptly if tolerance develops or no clear benefit",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "UNCOMPLICATED DEPRESSION, ACCELERATION, FATIGUE & TRD (Table 3.10, pp.388–389): (1) MONOTHERAPY IN UNCOMPLICATED DEPRESSION -> AVOID (minimal efficacy with methylphenidate 20–40 mg or dexamfetamine 20 mg; modafinil 100–200 mg case reports only; meta-analysis supports adjunctive, not monotherapy, use). (2) ACCELERATION/AUGMENTATION -> Stimulants generally not recommended (methylphenidate 10–20 mg + SSRI no clear acceleration; lisdexamfetamine 20–70 mg + SSRI/SNRI failed vs placebo), though modafinil 400 mg + SSRI improved response vs SSRI alone and methylphenidate 5–15 mg + TCA accelerated response in 1 open trial. (3) FATIGUE/HYPERSOMNIA -> SSRI + modafinil 200 mg helps hypersomnia (CAUTION: modafinil may induce suicidal ideation); SSRI + methylphenidate 10–40 mg gives clear fatigue benefit in hospice patients. (4) TRD -> SSRI + modafinil 100–400 mg (10-trial meta-analysis positive for depression, fatigue, cognition); methylphenidate/dexamfetamine ± antidepressant (case series n=50 majority benefited; naturalistic data suggest methylphenidate may reduce self-harm/suicide attempts); MAOI + dexamfetamine 7.5–40 mg or lisdexamfetamine 50 mg (case series/report only); lisdexamfetamine 20–70 mg + antidepressant (2 meta-analyses: small non-significant effect).",
+      "drug": "Use adjunctive modafinil (100–400 mg/day) for refractory fatigue/TRD; avoid lisdexamfetamine or stimulant monotherapy",
+      "drug_id": "methylphenidate",
+      "dose": "Adjunctive modafinil 100–400 mg/day or methylphenidate 10–40 mg/day (hospice fatigue/TRD)",
+      "duration": "Monitor mood, fatigue, suicidality, and cardiovascular status closely",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "BIPOLAR DEPRESSION, TERMINAL CANCER & NEUROLOGICAL/MEDICAL POPULATIONS (Table 3.10, pp.389–390): (1) BIPOLAR DEPRESSION -> Possible option when standard treatments fail (meta-analysis well tolerated with overall benefit vs placebo and NO evidence of treatment-emergent mania): mood stabiliser ± antidepressant + modafinil 100–200 mg, armodafinil 150–200 mg, methylphenidate 10–40 mg, or lisdexamfetamine 20–70 mg. (2) TERMINAL CANCER -> Useful when life expectancy is only a few weeks: METHYLPHENIDATE 20 mg/day + MIRTAZAPINE 30 mg/day showed RCT benefit FROM DAY 3 (whereas methylphenidate 20 mg + SSRI failed RCT); methylphenidate 5–30 mg or dexamfetamine 2.5–20 mg help mood/fatigue/pain; modafinil 200 mg only if severe cancer fatigue. (3) ELDERLY -> Methylphenidate 1.25–20 mg monotherapy only if standard antidepressants not tolerated/contraindicated; methylphenidate 5–40 mg + citalopram (RCTs faster response, but significant ↑heart rate in 1 trial — respect MHRA 20 mg/day elderly citalopram ceiling!). (4) POST-STROKE -> Methylphenidate 5–40 mg (2 RCTs rapid effect; may aid cognition/motor recovery), though standard antidepressants preferred. (5) HIV -> Dexamfetamine 2.5–40 mg (1 good controlled study: mood & fatigue benefit). (6) TBI -> Methylphenidate 5–20 mg (improves mood, daytime sleepiness, cognition; outperformed antidepressants in 2 limited studies). (7) GENERAL MEDICAL ILLNESS -> Standard antidepressants preferred.",
+      "drug": "In terminal cancer with weeks to live, consider methylphenidate 20 mg/day + mirtazapine 30 mg/day (day 3 onset); in bipolar depression, consider adjunctive modafinil/armodafinil",
+      "drug_id": "mirtazapine",
+      "dose": "Terminal cancer: methylphenidate 20 mg/day + mirtazapine 30 mg/day; Bipolar depression: modafinil 100–200 mg/day or armodafinil 150–200 mg/day",
+      "duration": "Tailor to prognosis (palliative) or specialist review (bipolar/neuropsychiatry)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient has terminal cancer with life expectancy of only a few weeks and severe depression/fatigue",
+      "action": "Methylphenidate 20 mg/day + mirtazapine 30 mg/day has RCT evidence of antidepressant benefit from day 3 (avoid methylphenidate + SSRI, which failed in RCT); ketamine is another rapid-onset option."
+    },
+    {
+      "condition": "Patient with bipolar depression fails standard therapies",
+      "action": "Adjunctive modafinil (100–200 mg/day), armodafinil (150–200 mg/day), methylphenidate (10–40 mg/day), or lisdexamfetamine (20–70 mg/day) alongside a mood stabiliser shows meta-analytic benefit with no evidence of treatment-emergent mania."
+    },
+    {
+      "condition": "Patient develops new or worsening suicidal ideation on modafinil",
+      "action": "Review immediately and discontinue modafinil — Maudsley 15e specifically warns that modafinil may induce suicidal ideation."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.10 Stimulants in Depression — Summary of Indications, Regimens & Maudsley 15e Verdict (pp.388–390)",
+      "headers": [
+        "Clinical Indication",
+        "Drug(s) & Reported Daily Doses",
+        "Evidence & Maudsley 15e Verdict"
+      ],
+      "rows": [
+        [
+          "Monotherapy in uncomplicated depression",
+          "Modafinil 100–200 mg; methylphenidate 20–40 mg; dexamfetamine 20 mg",
+          "Case reports (modafinil) or minimal efficacy (methylphenidate, dexamfetamine). AVOID monotherapy; standard antidepressants preferred (meta-analysis supports adjunctive use only)."
+        ],
+        [
+          "Adjunctive to accelerate or improve response",
+          "SSRI + methylphenidate 10–20 mg; SSRI + modafinil 400 mg; TCA + methylphenidate 5–15 mg; SSRI/SNRI + lisdexamfetamine 20–70 mg",
+          "No clear acceleration with SSRI+methylphenidate; lisdexamfetamine not superior to placebo; modafinil 400 mg improved response vs SSRI alone; TCA+methylphenidate faster in 1 open trial. Stimulants generally not recommended; modafinil may help."
+        ],
+        [
+          "Adjunctive in depression with fatigue / hypersomnia",
+          "SSRI + modafinil 200 mg; SSRI + methylphenidate 10–40 mg",
+          "Modafinil helps hypersomnia only (CAUTION: may induce suicidal ideation); methylphenidate gave clear fatigue benefit in hospice patients. Option for prominent refractory fatigue."
+        ],
+        [
+          "Adjunctive in treatment-resistant depression (TRD)",
+          "SSRI + modafinil 100–400 mg; MAOI + dexamfetamine 7.5–40 mg or lisdexamfetamine 50 mg; methylphenidate/dexamfetamine ± AD; lisdexamfetamine 20–70 mg + AD",
+          "Modafinil 10-trial meta-analysis significant depression benefit (plus fatigue/cognition); methylphenidate/dexamfetamine case series n=50 mostly benefited (naturalistic data: ↓self-harm/suicide attempts with methylphenidate); MAOI combos case series/report only; lisdexamfetamine 2 meta-analyses small non-significant effect."
+        ],
+        [
+          "Adjunctive in bipolar depression",
+          "Mood stabiliser (± AD/AP) + modafinil 100–200 mg, armodafinil 150–200 mg (1 case report 1000 mg), methylphenidate 10–40 mg, or lisdexamfetamine 20–70 mg",
+          "Meta-analysis: well tolerated, overall benefit vs placebo, NO evidence of treatment-emergent mania. Possible option when standard treatments fail."
+        ],
+        [
+          "Terminal cancer",
+          "Methylphenidate 5–30 mg; dexamfetamine 2.5–20 mg; methylphenidate 20 mg + mirtazapine 30 mg; methylphenidate 20 mg + SSRI; modafinil 200 mg",
+          "Methylphenidate 20 mg + mirtazapine 30 mg RCT benefit FROM DAY 3; methylphenidate + SSRI failed RCT; dexamfetamine helps mood/fatigue/pain; modafinil only for severe cancer fatigue. Useful if life expectancy is only a few weeks."
+        ],
+        [
+          "Elderly depression",
+          "Methylphenidate 1.25–20 mg monotherapy; methylphenidate 5–40 mg + citalopram 20–60 mg* (see verify_flags)",
+          "Monotherapy: 4 placebo RCTs rapid mood/activity effect (only if standard ADs not tolerated/contraindicated). Combo with citalopram: 4 studies/2 RCTs faster response, but significant ↑heart rate in 1 trial."
+        ],
+        [
+          "Post-stroke depression",
+          "Methylphenidate 5–40 mg; modafinil 100 mg",
+          "Methylphenidate: 2 placebo RCTs rapid effect (few days), may improve cognition/motor function; modafinil 1 case report. Standard antidepressants preferred."
+        ],
+        [
+          "Depression secondary to medical illness",
+          "Methylphenidate 5–20 mg; dexamfetamine 2.5–30 mg",
+          "Limited data. Not appropriate; standard antidepressants preferred."
+        ],
+        [
+          "HIV depression & fatigue",
+          "Dexamfetamine 2.5–40 mg",
+          "1 good controlled study showed mood and fatigue benefit. Possible option if fatigue unresponsive to standard antidepressants."
+        ],
+        [
+          "Traumatic brain injury (TBI) depression",
+          "Methylphenidate 5–20 mg",
+          "Improves mood, daytime sleepiness, and cognition; appears to outperform antidepressants, though limited to 2 studies."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Heart rate, blood pressure, ECG (especially if combined with citalopram or in elderly), suicidal ideation (modafinil), psychosis, tolerance/misuse & sleep",
+      "when": "Baseline, early after initiation/titration, and regularly during ongoing treatment",
+      "action_threshold": "Emergent suicidal ideation, significant tachycardia/hypertension, psychotic symptoms, or escalating misuse/tolerance mandate prompt discontinuation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Methylphenidate 1.25–20 mg/day only if standard antidepressants are not tolerated or contraindicated; methylphenidate + citalopram accelerated response in RCTs but caused significant ↑heart rate in 1 trial (and citalopram must NOT exceed 20 mg/day in adults >65 years due to QT prolongation).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Significant heart rate elevation reported with methylphenidate + citalopram in elderly trials; monitor pulse, BP, and QTc when combining stimulants with QT-prolonging antidepressants.",
+    "substance_use": "Amfetamines and methylphenidate carry significant tolerance, dependence, and high-dose psychosis risks; modafinil/armodafinil appear free of strong euphoria, tolerance, dependence, and psychosis."
+  },
+  "warnings": [
+    "NOT A GENERAL RECOMMENDATION: Short- and long-term safety of psychostimulants in depression is unestablished; inclusion in Table 3.10 does not constitute an endorsement, and monotherapy in uncomplicated depression must be avoided.",
+    "SUICIDAL IDEATION WITH MODAFINIL: Maudsley 15e specifically warns that modafinil may induce suicidal ideation.",
+    "TOLERANCE, DEPENDENCE & PSYCHOSIS: Classical stimulants (dexamfetamine, methylphenidate) risk tolerance, dependence, and high-dose psychosis; elderly citalopram co-prescription requires strict adherence to the 20 mg/day maximum (>65y) and heart-rate monitoring."
+  ],
+  "notes": [
+    "In bipolar depression, stimulant/modafinil augmentation alongside a mood stabiliser has not shown evidence of treatment-emergent mania in meta-analysis.",
+    "Naturalistic data suggest methylphenidate may reduce self-harm and suicide attempts in some refractory patients, though randomised certainty remains very low."
+  ],
+  "verify_flags": [
+    "ELDERLY CITALOPRAM MAX DOSE OMISSION IN TABLE 3.10 (Book p.390 | PDF p.414): Under 'Elderly depression', prints 'methylphenidate 5–40mg + citalopram 20–60mg/day' from historical trials without flagging the UK MHRA/FDA maximum citalopram limit of 20 mg/day in adults >65 years (and 40 mg/day in younger adults) due to dose-dependent QT prolongation."
+  ],
+  "status": "approved"
+}

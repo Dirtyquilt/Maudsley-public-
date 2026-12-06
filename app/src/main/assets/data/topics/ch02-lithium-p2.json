@@ -1,0 +1,192 @@
+{
+  "id": "ch02-lithium-p2",
+  "title": "Lithium (Part 2 of 2): prescribing & monitoring schedule (Table 2.1) & drug interactions (Table 2.2)",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "acute-mania-hypomania",
+    "bipolar-prophylaxis-monitoring",
+    "major-depressive-disorder",
+    "treatment-resistant-depression"
+  ],
+  "drug_tags": [
+    "lithium",
+    "carbamazepine",
+    "citalopram",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "paroxetine",
+    "sertraline"
+  ],
+  "drug_roles": {
+    "lithium": "prescribing initiation/monitoring protocol (Table 2.1) and clinically critical pharmacokinetic/pharmacodynamic interaction profile (Table 2.2)",
+    "carbamazepine": "rare neurotoxicity with lithium (mostly older reports at high [Li]) AND causes hyponatraemia leading to secondary lithium retention/toxicity",
+    "citalopram": "SSRI — can cause hyponatraemia leading to secondary lithium retention and toxicity",
+    "escitalopram": "SSRI — can cause hyponatraemia leading to secondary lithium retention and toxicity",
+    "fluoxetine": "SSRI — can cause hyponatraemia leading to secondary lithium retention and toxicity",
+    "fluvoxamine": "SSRI — can cause hyponatraemia leading to secondary lithium retention and toxicity",
+    "paroxetine": "SSRI — can cause hyponatraemia leading to secondary lithium retention and toxicity",
+    "sertraline": "SSRI — can cause hyponatraemia leading to secondary lithium retention and toxicity"
+  },
+  "synonyms": [
+    "Table 2.1",
+    "Table 2.2",
+    "lithium interactions",
+    "ACE inhibitors",
+    "ARBs",
+    "thiazide diuretics",
+    "loop diuretics",
+    "NSAIDs",
+    "COX-2 inhibitors",
+    "lithium adherence"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Lithium (Table 2.1, Drug interactions & Table 2.2)",
+    "book_pages": "284-288",
+    "pdf_pages": "308-312",
+    "tables_figures": [
+      "Table 2.1 (p.284)",
+      "Table 2.2 (p.286)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lithium (initiation & titration schedule — Table 2.1)",
+      "drug_id": "lithium",
+      "start_dose": "400mg at night (200mg at night in elderly)",
+      "usual_dose": "Adjust against 12-hour post-dose level: 0.4mmol/L may suffice in unipolar depression; 0.6-1.0mmol/L in bipolar illness (slightly higher within range for difficult-to-treat mania; see p.280-281 for 0.6-0.8mmol/L routine prophylaxis target)",
+      "max_dose": "Governed by 12-hour trough plasma lithium concentration",
+      "route": "PO",
+      "frequency": "Once daily at night (specify liquid strength clearly if liquid used)",
+      "notes": "Check plasma level 7 days after initiation and 7 days after EVERY dose change until target concentration is achieved."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "INITIATE & TITRATE (Table 2.1): Complete baseline eGFR, TFTs, U&Es (including calcium), ECG (if CVD or risk factors), and desirable baseline weight. Start 400mg at night (200mg in elderly). Draw 12-hour post-dose plasma lithium after 7 days, then 7 days after every dose adjustment until target concentration is reached (0.4mmol/L may work in unipolar depression; 0.6-1.0mmol/L in bipolar illness, slightly higher within range for difficult-to-treat mania).",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Start 400mg ON (200mg ON elderly); check [Li] at day 7",
+      "duration": "Titrate every 7 days to target",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ONGOING MONITORING & ADHERENCE SUPPORT (Table 2.1 & p.284): Check plasma lithium, eGFR, U&Es, and TFTs every 6 months — and MORE FREQUENTLY if taking interacting drugs, elderly, renal impairment, or intercurrent physical illness — plus monitor weight/BMI. Support adherence actively (US audit: 50% took almost all doses, 25% took 50-80%, 25% took <50%; 1/3 stayed on <6 months; 1 in 10 on long-term lithium was sub-therapeutic; higher adherence tracks lower suicide rate).",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Maintain stable 12-hour plasma level",
+      "duration": "Every 6 months (or more frequently if high risk)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SCREEN & MANAGE CRITICAL DRUG INTERACTIONS (Table 2.2): (1) ACE inhibitors & ARBs -> unpredictable up to 4-fold [Li] rise over several weeks (7-fold increased toxicity hospitalisation in elderly; renal failure risk) -> monitor eGFR & [Li] frequently. (2) Thiazide/related diuretics -> unpredictable 25%-400% (up to 4-fold) [Li] rise usually within 10 days -> avoid if possible or reduce dose & monitor closely. (3) Loop diuretics -> safer, many tolerate without issue, but highest risk is in the FIRST MONTH -> extra [Li] monitoring in month 1 & beware salt restriction. (4) NSAIDs & COX-2 inhibitors -> unpredictable 10% to >400% [Li] rise over days to months (higher risk in CKD/RAS/HF/dehydration/low-salt diet) -> NEVER prescribe PRN/intermittently; if required, prescribe regularly with frequent [Li] monitoring & warn about OTC NSAIDs. (5) Antipsychotics -> rare neurotoxicity. (6) Carbamazepine & SSRIs -> hyponatraemia can precipitate secondary lithium retention/toxicity (plus rare carbamazepine neurotoxicity).",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Adjust lithium dose proactively & increase [Li] + eGFR monitoring",
+      "duration": "Throughout co-prescription & after stopping interacting agent",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "DISCONTINUATION (Table 2.1 & p.284): Even very slow stopping after >=2 years of remission carries >=3-fold higher recurrence risk than continuing (especially from higher maintenance levels). If stopping is clinically necessary, reduce slowly over at least 1 month and preferably 3 months, avoiding decremental plasma level drops >0.2mmol/L at a time.",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Gradual taper (>=1 month, preferably 3 months; max drop <=0.2mmol/L)",
+      "duration": "1-3 months",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on lithium needs an NSAID or COX-2 inhibitor",
+      "action": "Avoid intermittent/PRN NSAIDs (including OTC ibuprofen/naproxen). NSAIDs do NOT impair therapeutic efficacy of lithium, so if essential, prescribe on a REGULAR fixed schedule with frequent plasma lithium monitoring (and avoid in CKD, renal artery stenosis, heart failure, dehydration, or low-salt diet)."
+    },
+    {
+      "condition": "Patient on lithium needs a diuretic",
+      "action": "Prefer a loop diuretic (bumetanide, furosemide, torasemide) over thiazides (which raise [Li] 25-400% within ~10 days). Check extra plasma lithium levels during the FIRST MONTH of loop diuretic therapy and caution against salt restriction."
+    },
+    {
+      "condition": "Starting an ACE inhibitor or ARB on lithium",
+      "action": "Anticipate unpredictable up to 4-fold rise in plasma lithium over several weeks (and 7-fold toxicity hospitalisation risk in elderly plus acute renal failure risk). Monitor eGFR and plasma lithium frequently and adjust lithium dose accordingly."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.1 Lithium: prescribing and monitoring (p.284)",
+      "headers": [
+        "Domain",
+        "Guidance"
+      ],
+      "rows": [
+        ["Indications", "Mania, hypomania, prophylaxis of bipolar affective disorder and recurrent depression; reduces aggression and suicidality"],
+        ["Pre-lithium work-up", "eGFR, TFTs, U&Es (including calcium), ECG if CVD or risk factors; baseline weight desirable"],
+        ["Prescribing", "Start 400mg at night (200mg in elderly). Check plasma level after 7 days, then 7 days after every dose change until target achieved (0.4mmol/L may work in unipolar depression; 0.6-1.0mmol/L in bipolar illness, slightly higher within range for difficult-to-treat mania). Sample 12 hours post-dose. Specify liquid strength clearly."],
+        ["Monitoring", "Plasma lithium, eGFR, U&Es and TFTs every 6 months (more often if interacting drugs, elderly, renal impairment, or physical illness). Weight/BMI."],
+        ["Stopping", "Reduce slowly over at least 1 month and preferably 3 months; avoid plasma level drops >0.2mmol/L at a time."]
+      ]
+    },
+    {
+      "title": "Table 2.2 Clinically important lithium drug interactions (pp.284-286)",
+      "headers": [
+        "Interacting drug class",
+        "Examples listed",
+        "Effect on lithium & clinical management"
+      ],
+      "rows": [
+        ["ACE inhibitors", "Captopril, cilazapril, enalapril, fosinopril, imidapril, lisinopril, moexipril, perindopril, quinapril, ramipril, trandolapril", "Reduce thirst + increase renal Na+/Li+ reabsorption -> unpredictable up to 4-fold [Li] rise over several weeks (7-fold toxicity hospitalisation risk in elderly; renal failure risk). Monitor eGFR & [Li] frequently."],
+        ["Angiotensin-II receptor antagonists (ARBs)", "Candesartan, eprosartan, irbesartan, losartan, olmesartan, telmisartan, valsartan", "Same mechanism as ACE inhibitors -> unpredictable up to 4-fold [Li] rise over several weeks & renal failure risk. Monitor eGFR & [Li] frequently."],
+        ["Thiazide & related diuretics", "Bendroflumethiazide, chlortalidone, cyclopenthiazide, indapamide, metolazone, xipamide", "Unpredictable 25%-400% (up to 4-fold) [Li] increase, usually within 10 days. Avoid where possible or adjust dose with close [Li] monitoring."],
+        ["Loop diuretics", "Bumetanide, furosemide, torasemide", "Safer than thiazides; many tolerate fine, but toxicity risk is greatest in FIRST MONTH. Check extra [Li] levels during month 1; beware salt restriction."],
+        ["NSAIDs & COX-2 inhibitors", "Aceclofenac, acemetacin, celecoxib, dexibuprofen, dexketoprofen, diclofenac, diflunisal, etodolac, etoricoxib, fenbufen, fenoprofen, flurbiprofen, ibuprofen, indometacin, ketoprofen, lumiracoxib, mefenamic acid, meloxicam, nabumetone, naproxen, piroxicam, sulindac, tenoxicam, tiaprofenic acid", "Unpredictable 10% to >400% (>4-fold) [Li] rise over few days to several months (highest risk in renal impairment, RAS, heart failure, dehydration, low-salt diet). Do NOT diminish lithium efficacy; prescribe REGULARLY (never PRN) with frequent [Li] checks; warn about OTC NSAIDs."],
+        ["Antipsychotics", "General class", "Rare neurotoxicity when combined with lithium."],
+        ["Carbamazepine", "Carbamazepine", "Rare neurotoxicity (mostly older reports at high [Li]) + hyponatraemia causing secondary lithium retention/toxicity."],
+        ["SSRIs", "Citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, sertraline", "Can cause hyponatraemia -> secondary lithium retention and toxicity."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Plasma lithium (12h post-dose) during titration",
+      "when": "7 days after starting lithium and 7 days after EVERY dose change",
+      "action_threshold": "Continue weekly checks until stable within target concentration (0.4mmol/L unipolar depression; 0.6-1.0mmol/L bipolar illness)."
+    },
+    {
+      "test": "Plasma lithium, eGFR, U&Es, TFTs & weight/BMI",
+      "when": "Every 6 months routinely; increase frequency with ACEi/ARBs, diuretics (especially month 1 for loop diuretics), NSAIDs, elderly, renal impairment, or physical illness",
+      "action_threshold": "Adjust lithium dose proactively if [Li] rises or eGFR falls."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Start lithium at 200mg at night. Elderly patients have a 7-fold increased risk of hospitalisation for lithium toxicity when prescribed ACE inhibitors or ARBs; monitor eGFR and [Li] more frequently.",
+    "children": "",
+    "renal": "ACE inhibitors, ARBs, and NSAIDs carry markedly higher toxicity and acute renal failure risk in renal impairment or renal artery stenosis; monitor eGFR and [Li] closely.",
+    "hepatic": "",
+    "cardiac": "Obtain baseline ECG if CVD or cardiac risk factors present; NSAID + lithium toxicity risk is elevated in heart failure.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ACE inhibitors and ARBs can unpredictably increase plasma lithium up to 4-fold over several weeks and confer a 7-fold higher toxicity hospitalisation risk in older adults.",
+    "Thiazide and related diuretics raise plasma lithium by 25%-400% usually within 10 days.",
+    "NSAIDs and COX-2 inhibitors can raise plasma lithium by 10% to >400% over days to months — NEVER combine with PRN/intermittent NSAIDs and ALWAYS warn patients against OTC NSAIDs.",
+    "Even very slow discontinuation of lithium after >=2 years of remission carries >=3-fold higher recurrence risk than continuing.",
+    "SSRIs and carbamazepine can induce hyponatraemia, causing secondary lithium retention and toxicity."
+  ],
+  "notes": [
+    "Book pp.286-288 contain References.",
+    "US adherence audit data highlight high non-adherence rates (only 50% took almost all doses; 1 in 10 on long-term lithium was sub-therapeutic), and higher adherence correlates directly with lower suicide risk."
+  ],
+  "verify_flags": [
+    "Table 2.2 footnote (Book p.286 | PDF p.310) contains a typographical error: 'lithium concentraction' (misspelling of 'concentration').",
+    "Minor internal range wording difference: Table 2.1 (Book p.284 | PDF p.308) summarises bipolar target range as '0.6-1.0mmol/L in bipolar illness', whereas main text (Book pp.280-281 | PDF pp.304-305) specifies 0.6-0.8mmol/L for routine bipolar prophylaxis and reserves 0.8-1.0mmol/L for acute mania or insufficient response with good tolerance."
+  ],
+  "status": "approved"
+}

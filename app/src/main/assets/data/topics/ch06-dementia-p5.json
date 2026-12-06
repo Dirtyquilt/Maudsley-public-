@@ -1,0 +1,118 @@
+{
+  "id": "ch06-dementia-p5",
+  "title": "Dementia (Part 5 of 5): Evidence Base & Key Guideline Reference Index (NICE NG97, TA217, BAP, DOMINO-AD, Clarity-AD, TRAILBLAZER-ALZ 2 & Diamond Lewy — Refs 1-135)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "donanemab",
+    "donepezil",
+    "galantamine",
+    "lecanemab",
+    "memantine",
+    "rivastigmine"
+  ],
+  "drug_roles": {
+    "donanemab": "Ref 113 (Sims et al. JAMA 2023): TRAILBLAZER-ALZ 2 pivotal phase III RCT in early symptomatic AD",
+    "donepezil": "Refs 8, 75-76 (Howard et al. NEJM 2012 & Lancet Neurol 2015 DOMINO-AD; Aricept 5/10mg SmPC 2023): core evidence for continuing donepezil and adding memantine in moderate-severe AD",
+    "galantamine": "Refs 11-12, 58 (Reminyl XL 8/16/24mg & oral solution SmPCs 2022; FDA 2005 MCI safety alert)",
+    "lecanemab": "Refs 110-112 (Van Dyck et al. NEJM 2023 Clarity-AD): pivotal phase III trial in amyloid-positive early AD",
+    "memantine": "Refs 13, 17, 36, 75 (Ebixa SmPC 2021; McShane Cochrane 2019; Parsons Cochrane 2021; DOMINO-AD): moderate-severe AD monotherapy & AChE-I combination evidence",
+    "rivastigmine": "Refs 9-10, 28, 50 (Exelon 4.6/9.5/13.3mg/24h patch SmPC 2023; Sandoz 1.5-6mg capsules SmPC 2021; Cummings 2012 13.3mg/24h RCT)"
+  },
+  "synonyms": [
+    "Dementia references",
+    "DOMINO-AD",
+    "NICE NG97",
+    "NICE TA217",
+    "BAP 2017",
+    "Diamond Lewy",
+    "Clarity-AD",
+    "TRAILBLAZER-ALZ 2"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Dementia (References 1-135)",
+    "book_pages": "650-653",
+    "pdf_pages": "674-677",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "UK NICE NG97 (2018) / TA217, BAP 3rd Consensus (2017) & NHS Cardiac Monitoring Protocol",
+      "drug_id": "donepezil",
+      "dose": "See Parts 1-4 (pp.630-649) for full Table 6.1 dosing, Figure 6.1 pulse checks, Table 6.2 DDIs & Box 6.2/Table 6.3 algorithms",
+      "evidence": "Book pp.650-653 contain the complete 135-citation reference list underpinning Dementia Parts 1-4"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CORE UK & INTERNATIONAL GUIDELINES CITED (pp.650-653): NICE Guideline NG97 (Dementia: assessment, management and support, 2018, checked Sept 2023 — Refs 1 & 80); NICE TA217 (Donepezil, galantamine, rivastigmine and memantine for AD, updated June 2018 — Ref 83); NICE NG5 (Medicines optimisation — Ref 84); BAP 3rd Consensus Statement (O'Brien et al. J Psychopharmacol 2017 — Ref 23); NHS Yorkshire & Humber / Rowland et al. AChE-I cardiovascular monitoring protocol (Refs 60-61); Diamond Lewy DLB management summary sheets (Newcastle University 2019 — Ref 127).",
+      "drug": "Core Guidelines (NICE NG97 / TA217 / BAP 2017 / Diamond Lewy)",
+      "drug_id": "",
+      "dose": "Cross-reference Parts 1-4 for bedside algorithms",
+      "duration": "Reference index",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "LANDMARK CLINICAL TRIALS & COCHRANE REVIEWS CITED (pp.650-653): DOMINO-AD (Howard et al. NEJM 2012 & Lancet Neurol 2015 — Refs 75-76: continuing donepezil & adding memantine in moderate-severe AD); Cochrane Memantine (McShane et al. 2019 — Ref 17); Cochrane Withdrawal/Continuation of AChE-Is/Memantine (Parsons et al. 2021 — Ref 36); Real-world AChE-I/memantine EHR effectiveness (Vaci et al. Br J Psychiatry 2021 — Ref 18); Rivastigmine 13.3mg/24h vs 9.5mg/24h RCT (Cummings et al. 2012 — Ref 50); Clarity-AD lecanemab (Van Dyck et al. NEJM 2023 — Ref 111); TRAILBLAZER-ALZ 2 donanemab (Sims et al. JAMA 2023 — Ref 113); Cochrane AChE-Is in VaD (Battle et al. 2021 — Ref 122), DLB (Wild et al. 2003 — Ref 124), MCI (Russ & Morling 2012 — Ref 128), and rare dementias (Li et al. 2015 — Ref 135).",
+      "drug": "Landmark Dementia RCTs & Cochrane Reviews",
+      "drug_id": "",
+      "dose": "See Parts 1-4 for extracted numerical outcomes & NNTs",
+      "duration": "Reference index",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [],
+  "tables": [
+    {
+      "title": "Key Landmark Trials, SmPCs & Guidelines Indexed on pp.650-653 (Refs 1-135)",
+      "headers": [
+        "Reference #",
+        "Key Clinical Source",
+        "Primary Bedside Takeaway (see Parts 1-4)"
+      ],
+      "rows": [
+        ["Refs 1, 80, 83", "NICE NG97 (2018) & TA217", "AD, DLB, VaD, FTD, MS prescribing & GP memantine add-on (Box 6.2)."],
+        ["Refs 8-13", "UK SmPCs (Aricept, Exelon, Reminyl XL/sol, Ebixa)", "Licensed titration schedules, renal/hepatic warnings & patch dosing (Table 6.1)."],
+        ["Refs 17, 36, 75-76", "DOMINO-AD & Cochrane (McShane 2019; Parsons 2021)", "Continue AChE-Is without MMSE cut-off; add memantine in moderate-severe AD."],
+        ["Refs 23, 127", "BAP 2017 Consensus & Diamond Lewy (2019)", "Subtype treatment matrix (Table 6.3) & symptom-targeted DLB management."],
+        ["Refs 58, 60-61", "FDA Galantamine MCI Alert & Rowland/NHS Cardiac Protocol", "Pulse-check thresholds (<50 / 50-60 / >60 bpm, Figure 6.1) & selective ECG use."],
+        ["Refs 111, 113", "Clarity-AD (Lecanemab, NEJM 2023) & TRAILBLAZER-ALZ 2 (Donanemab, JAMA 2023)", "Early amyloid+ AD slowing (27-35%) balanced against ARIA (21-31.4%) & thrombolytic bleeding risk."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Primary UK Medicines Information & SmPC verification",
+      "when": "Before initiating or adjusting cognitive enhancers in complex comorbidity or renal/hepatic disease",
+      "action_threshold": "Consult current BNF / eMC SmPCs (Refs 7-13) and Stockley's Drug Interactions (Ref 73) alongside Parts 1-4."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "All 135 references underpin Chapter 6 older-adult dementia prescribing across Parts 1-4 (pp.630-649).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Pages 650-653 consist exclusively of References 1-135 for the Dementia section; consult Parts 1-4 (pp.630-649) for full prescribing algorithms, doses, monitoring and drug interactions."
+  ],
+  "notes": [
+    "This entry indexes the landmark evidence and guidelines cited on Book pp.650-653 (PDF pp.674-677) to keep all 5 Dementia tracker sections complete."
+  ],
+  "verify_flags": [
+    "Duplicate reference (Book pp.650, 652 | PDF pp.674, 676): Reference 80 is an exact duplicate of Reference 1 (NICE Guideline NG97, 2018, checked September 2023, last accessed December 2023)."
+  ],
+  "status": "approved"
+}

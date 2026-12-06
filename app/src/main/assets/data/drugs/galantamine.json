@@ -1,0 +1,27 @@
+{
+  "id": "galantamine",
+  "generic_name": "Galantamine",
+  "drug_class": "Cholinesterase Inhibitor",
+  "brands": [
+    "Reminyl"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-treatment-of-tardive-dyskinesia",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch06-dementia-p1",
+    "ch06-dementia-p2",
+    "ch06-dementia-p3",
+    "ch06-dementia-p4",
+    "ch06-dementia-p5",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p1",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch08-renal-impairment-p3",
+    "ch10-epilepsy-p2",
+    "ch11-drug-interactions-with-alcohol",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,171 @@
+{
+  "id": "ch01-high-dose-antipsychotic-medication-prescribing-and-monitoring",
+  "title": "High-dose antipsychotic medication: prescribing and monitoring",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia",
+    "qt-prolongation-ecg"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "ziprasidone",
+    "lurasidone"
+  ],
+  "drug_roles": {
+    "clozapine": "mandatory alternative to consider before high-dose antipsychotic therapy in TRS",
+    "olanzapine": "trial at standard dose before high dose; high-dose olanzapine (up to 45mg/day) only in TRS if clozapine inappropriate",
+    "quetiapine": "optimal dose ~300mg/day; 2023 consensus max effective above licensed 800mg/day",
+    "risperidone": "optimal oral dose ~4mg/day; LAI 100mg/2wk no more effective than 50mg/2wk",
+    "ziprasidone": "high dose (320mg/day) no more effective than licensed 160mg/day",
+    "lurasidone": "dose escalation evidence cited in high-dose review"
+  },
+  "synonyms": [
+    "HDAT",
+    "high-dose antipsychotic therapy",
+    "above BNF maximum",
+    "100% combined maximum",
+    "PRN high dose",
+    "RCPsych CR190"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "High-dose antipsychotic medication: prescribing and monitoring",
+    "book_pages": "17-21",
+    "pdf_pages": "41-45",
+    "tables_figures": [
+      "Protocol for prescribing high-dose antipsychotic medication (p.19)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Confirm high-dose threshold: a single antipsychotic exceeding its licensed maximum OR >=2 antipsychotics (including regular + PRN) whose combined percentages of their respective licensed maximums exceed 100%.",
+      "drug": "",
+      "drug_id": "",
+      "dose": ">100% of licensed maximum (single or combined)",
+      "duration": "",
+      "if_no_response": "Check PRN prescriptions first — PRN prescribing is a major driver of inadvertent high-dose therapy."
+    },
+    {
+      "n": 2,
+      "action": "Before starting high-dose therapy, verify all prerequisites: adequate time allowed for response, >=2 sequential adequate antipsychotic trials (including olanzapine if possible), and clozapine has failed, was not tolerated (e.g. agranulocytosis or serious AE), or was declined by the patient.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Trial clozapine first whenever clinically possible",
+      "duration": "",
+      "if_no_response": "Do not initiate high-dose therapy if clozapine has not been properly considered or attempted."
+    },
+    {
+      "n": 3,
+      "action": "Make a documented senior clinical decision involving the senior psychiatrist, multidisciplinary team (MDT), and patient (informed consent where possible; appropriate legal authorisation if lacking capacity).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "Rule out contraindications (ECG abnormalities, hepatic impairment) and minimise concomitant risks (QTc-prolonging drugs, electrolyte-disturbing drugs, CYP inhibitors). Document baseline target symptoms using a validated rating scale.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "Increase dose gradually and allow adequate time after each increment to assess clinical response and emerging adverse effects.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Incremental titration",
+      "duration": "Allow adequate response interval after each increment",
+      "if_no_response": ""
+    },
+    {
+      "n": 6,
+      "action": "Review target symptoms formally at 6 weeks and again at 3 months.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "6 weeks and 3 months",
+      "if_no_response": "If insufficient improvement is demonstrated at 6 weeks or 3 months, reduce dose back to within the normal licensed range."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Treatment-resistant schizophrenia where clozapine is inappropriate or declined",
+      "action": "High-dose olanzapine (up to 45mg/day) has limited evidence in TRS and may be considered only when clozapine cannot be used."
+    },
+    {
+      "condition": "Co-prescribed QTc-prolonging or electrolyte-disturbing drugs",
+      "action": "Avoid where possible; if unavoidable, perform additional ECG and biochemistry (U&Es/potassium) monitoring."
+    },
+    {
+      "condition": "No clear benefit at 6 weeks or 3 months",
+      "action": "Step down back into the standard licensed dose range — do not leave patients indefinitely on high-dose regimens."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Evidence summary on dose–response ceiling (from Chapter 1, pp.17–18)",
+      "headers": [
+        "Drug",
+        "Key dose–response / high-dose finding"
+      ],
+      "rows": [
+        ["Risperidone (oral)", "Optimal response around 4mg/day"],
+        ["Risperidone (LAI)", "100mg/2 weeks no more effective than 50mg/2 weeks"],
+        ["Quetiapine", "Optimal around 300mg/day; 2023 consensus max effective above licensed: 800mg/day"],
+        ["Olanzapine", "Optimal around 10mg/day; 2023 consensus max effective above licensed: 30mg/day; up to 45mg/day in TRS only if clozapine inappropriate"],
+        ["Ziprasidone", "320mg/day no more effective than licensed 160mg/day"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (QTc and rhythm)",
+      "when": "Baseline, at steady-state after each dose increment, and every 6–12 months (plus extra ECG if QTc-prolonging drugs co-prescribed)",
+      "action_threshold": "Rule out baseline ECG abnormalities before starting; discuss with/refer to cardiology or reduce dose if QTc prolonged or abnormalities emerge"
+    },
+    {
+      "test": "Standard antipsychotic physical health monitoring & biochemistry (U&Es, LFTs, metabolic)",
+      "when": "Baseline, periodically during high-dose therapy, and extra biochemistry if electrolyte-disturbing drugs co-prescribed",
+      "action_threshold": "Rule out hepatic impairment before starting; correct hypokalaemia/electrolyte abnormalities promptly"
+    },
+    {
+      "test": "Target symptom rating scale review",
+      "when": "Baseline, 6 weeks, and 3 months",
+      "action_threshold": "Reduce dose back to normal licensed range if insufficient improvement"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Rule out hepatic impairment before initiating high-dose antipsychotic medication.",
+    "cardiac": "Rule out baseline ECG abnormalities; dose-related risk of QTc prolongation, CHD mortality, and sudden cardiac death.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "No firm evidence shows high-dose antipsychotics outperform standard doses for most drugs, while adverse effects are clearly dose-related: EPS, weight gain, sedation, postural hypotension, anticholinergic effects, QTc prolongation, and sudden cardiac death.",
+    "Always audit PRN antipsychotics — combining regular + PRN doses frequently causes unplanned >100% high-dose prescribing.",
+    "High-dose therapy must be treated as a time-limited therapeutic trial (review at 6 weeks and 3 months), not permanent maintenance unless clear benefit is documented."
+  ],
+  "notes": [
+    "Based on Maudsley 15e pp.17–19 and Royal College of Psychiatrists high-dose prescribing framework (CR190).",
+    "2023 international dosing consensus (ICSAD-2) suggested upper effective limits above licensed maximums only for olanzapine (30mg/day) and quetiapine (800mg/day)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

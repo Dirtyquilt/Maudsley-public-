@@ -1,9 +1,11 @@
 package com.example.ui.screens
 
-import androidx.compose.foundation.background
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -14,159 +16,196 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.outlined.BookmarkBorder
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
-import com.example.data.MaudsleyDatabase
-import com.example.data.MedicationEntry
-import com.example.ui.components.MedicationListCard
-
-private val DRUG_CLASS_FILTERS = listOf(
-    "All",
-    "Antipsychotics (SGA)",
-    "Antipsychotics (FGA)",
-    "Mood Stabilisers",
-    "SSRIs",
-    "SNRIs & Atypical",
-    "TCAs & MAOIs",
-    "Anxiolytics & Sleep",
-    "ADHD",
-    "Dementia & EPS",
-    "Addictions",
-)
-
-private fun matchesDrugClassFilter(med: MedicationEntry, filter: String): Boolean {
-    if (filter == "All") return true
-    val c = med.drugClass.lowercase()
-    return when (filter) {
-        "Antipsychotics (SGA)" -> c.contains("second-generation") || c.contains("muscarinic") || c.contains("5-ht2a inverse") || c.contains("substituted benzamide")
-        "Antipsychotics (FGA)" -> c.contains("first-generation")
-        "Mood Stabilisers" -> c.contains("mood stabiliser")
-        "SSRIs" -> c.contains("ssri")
-        "SNRIs & Atypical" -> c.contains("snri") || c.contains("nassa") || c.contains("ndri") || c.contains("multimodal") || c.contains("melatonin mt") || c.contains("sari") || c.contains("nmda") || c.contains("selective noradrenaline") || c.contains("5-ht1a receptor")
-        "TCAs & MAOIs" -> c.contains("tricyclic") || c.contains("maoi") || c.contains("mao-a")
-        "Anxiolytics & Sleep" -> c.contains("benzodiazepine") || c.contains("z-drug") || c.contains("gabapentinoid") || c.contains("anxiolytic") || c.contains("antihistamine") || c.contains("melatonin receptor")
-        "ADHD" -> c.contains("stimulant") || c.contains("adhd") || c.contains("alpha-2a")
-        "Dementia & EPS" -> c.contains("cholinesterase") || c.contains("memantine") || c.contains("anticholinergic") || c.contains("beta-blocker") || c.contains("vmat-2") || med.id == "memantine"
-        "Addictions" -> c.contains("alcohol") || c.contains("opioid") || c.contains("nicotinic")
-        else -> true
-    }
-}
+import com.example.data.MaudsleyDataBundle
+import com.example.ui.components.StatusBadge
+import com.example.ui.theme.LocalClinicalColors
 
 @Composable
 fun MedicationsScreen(
-    db: MaudsleyDatabase,
-    selectedFilter: String,
+    bundle: MaudsleyDataBundle,
+    selectedClassFilter: String,
     bookmarkedIds: Set<String>,
-    onSelectFilter: (String) -> Unit,
-    onOpenMedication: (String) -> Unit,
+    onSelectClassFilter: (String) -> Unit,
+    onOpenDrug: (String) -> Unit,
     onToggleBookmark: (String) -> Unit,
 ) {
-    val cs = MaterialTheme.colorScheme
-    var localQuery by remember { mutableStateOf("") }
+    var query by rememberSaveable { mutableStateOf("") }
+    val clinical = LocalClinicalColors.current
 
-    val filteredMeds = remember(db, selectedFilter, localQuery) {
-        val q = localQuery.trim().lowercase()
-        db.medications
-            .filter { med ->
-                val clsOk = matchesDrugClassFilter(med, selectedFilter)
-                val qOk = q.isEmpty() ||
-                    med.genericName.lowercase().contains(q) ||
-                    med.drugClass.lowercase().contains(q) ||
-                    med.brandNames.any { it.lowercase().contains(q) } ||
-                    med.indications.lowercase().contains(q)
-                clsOk && qOk
-            }
-            .sortedBy { it.genericName }
+    val classes = remember(bundle.drugs) {
+        listOf("All") + bundle.drugs.map { it.drugClass }.filter { it.isNotBlank() }.distinct().sorted()
     }
 
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(cs.background),
+    val filtered = remember(bundle.drugs, selectedClassFilter, query) {
+        val q = query.trim().lowercase()
+        bundle.drugs.filter { drug ->
+            val classOk = selectedClassFilter == "All" || drug.drugClass.equals(selectedClassFilter, ignoreCase = true)
+            val queryOk = q.isEmpty() ||
+                drug.genericName.lowercase().contains(q) ||
+                drug.drugClass.lowercase().contains(q) ||
+                drug.brands.any { it.lowercase().contains(q) } ||
+                drug.synonyms.any { it.lowercase().contains(q) }
+            classOk && queryOk
+        }.sortedBy { it.genericName.lowercase() }
+    }
+
+    LazyColumn(
+        modifier = Modifier.fillMaxSize(),
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 16.dp, vertical = 12.dp),
-        ) {
-            Text(
-                text = "Medication Database",
-                style = MaterialTheme.typography.headlineSmall,
-                color = cs.onBackground,
-            )
-            Text(
-                text = "${filteredMeds.size} of ${db.medications.size} psychotropic monographs (Maudsley 15e)",
-                style = MaterialTheme.typography.bodySmall,
-                color = cs.onSurfaceVariant,
-            )
-            Spacer(Modifier.height(10.dp))
+        item {
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(
+                    text = "Medications",
+                    style = MaterialTheme.typography.headlineMedium,
+                )
+                Text(
+                    text = "A–Z index • Each drug page auto-assembles from linked topics",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
+
+        item {
             OutlinedTextField(
-                value = localQuery,
-                onValueChange = { localQuery = it },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("medications_filter_input"),
-                placeholder = { Text("Search generic name, brand name, or class…") },
-                leadingIcon = { Icon(Icons.Filled.Search, contentDescription = "Search medications") },
+                value = query,
+                onValueChange = { query = it },
+                placeholder = { Text("Search generic name, brand, class…") },
+                leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
                 trailingIcon = {
-                    if (localQuery.isNotEmpty()) {
-                        IconButton(onClick = { localQuery = "" }) {
-                            Icon(Icons.Filled.Clear, contentDescription = "Clear search")
+                    if (query.isNotEmpty()) {
+                        IconButton(onClick = { query = "" }) {
+                            Icon(Icons.Filled.Close, contentDescription = "Clear")
                         }
                     }
                 },
                 singleLine = true,
                 shape = RoundedCornerShape(12.dp),
-                colors = OutlinedTextFieldDefaults.colors(
-                    focusedContainerColor = cs.surface,
-                    unfocusedContainerColor = cs.surface,
-                ),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("medications_search_input"),
             )
         }
 
-        LazyRow(
-            contentPadding = PaddingValues(horizontal = 16.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-        ) {
-            items(DRUG_CLASS_FILTERS) { filter ->
-                FilterChip(
-                    selected = selectedFilter == filter,
-                    onClick = { onSelectFilter(filter) },
-                    label = { Text(filter) },
-                )
+        if (classes.size > 2) {
+            item {
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    items(classes, key = { it }) { cls ->
+                        FilterChip(
+                            selected = selectedClassFilter == cls,
+                            onClick = { onSelectClassFilter(cls) },
+                            label = { Text(cls) },
+                        )
+                    }
+                }
             }
         }
 
-        Spacer(Modifier.height(8.dp))
-
-        LazyColumn(
-            modifier = Modifier.fillMaxSize(),
-            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp),
-        ) {
-            items(filteredMeds, key = { it.id }) { med ->
-                MedicationListCard(
-                    medication = med,
-                    isBookmarked = med.id in bookmarkedIds,
-                    onClick = { onOpenMedication(med.id) },
-                    onToggleBookmark = { onToggleBookmark(med.id) },
-                )
+        if (filtered.isEmpty()) {
+            item {
+                Surface(
+                    color = MaterialTheme.colorScheme.surface,
+                    shape = RoundedCornerShape(10.dp),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text(
+                        text = "No matching medications. Full drug list is populated in Phase 1 from Maudsley drug tables and index.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(14.dp),
+                    )
+                }
+            }
+        } else {
+            items(filtered, key = { it.id }) { drug ->
+                val topicCount = bundle.topicsForDrug(drug).size
+                val isBookmarked = drug.id in bookmarkedIds
+                Surface(
+                    color = MaterialTheme.colorScheme.surface,
+                    shape = RoundedCornerShape(10.dp),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(10.dp))
+                        .clickable { onOpenDrug(drug.id) }
+                        .testTag("medication_row_${drug.id}"),
+                ) {
+                    Row(
+                        modifier = Modifier.padding(start = 14.dp, end = 6.dp, top = 10.dp, bottom = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                            Text(drug.genericName, style = MaterialTheme.typography.titleSmall)
+                            Text(
+                                text = buildString {
+                                    append(drug.drugClass.ifBlank { "Unclassified" })
+                                    if (drug.brands.isNotEmpty()) append(" • ${drug.brands.joinToString(", ")}")
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Text(
+                                    text = "$topicCount topic${if (topicCount == 1) "" else "s"} extracted",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = if (topicCount > 0) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                                if (drug.isExample) {
+                                    StatusBadge(
+                                        text = "EXAMPLE",
+                                        containerColor = clinical.cautionContainer,
+                                        contentColor = clinical.caution,
+                                    )
+                                }
+                            }
+                        }
+                        IconButton(onClick = { onToggleBookmark(drug.id) }) {
+                            Icon(
+                                imageVector = if (isBookmarked) Icons.Filled.Bookmark else Icons.Outlined.BookmarkBorder,
+                                contentDescription = if (isBookmarked) "Remove bookmark" else "Bookmark medication",
+                                tint = if (isBookmarked) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.padding(end = 6.dp),
+                        )
+                    }
+                }
             }
         }
+
+        item { Spacer(Modifier.height(12.dp)) }
     }
 }

@@ -1,0 +1,184 @@
+{
+  "id": "ch01-diabetes-and-impaired-glucose-tolerance-p1",
+  "title": "Diabetes and Impaired Glucose Tolerance (Part 1 of 2): Pathophysiology, Antipsychotic Risk Hierarchy & Risk Prediction",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-metabolic-adverse-effects",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "clozapine",
+    "fluphenazine",
+    "haloperidol",
+    "loxapine",
+    "lumateperone",
+    "lurasidone",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Minimal risk of diabetes/IGT: appears not to elevate plasma glucose; recommended option in patients with history of or predisposition to diabetes (note: 1 reported case of hyperosmolar non-ketotic coma [mislabelled ketoacidosis in text] with closely related sulpiride)",
+    "aripiprazole": "Minimal risk of diabetes/IGT: does not alter glucose homeostasis and may even reverse diabetes caused by other antipsychotics (rare DKA/HHS cases reported); recommended in diabetes predisposition and as first-choice switch option",
+    "asenapine": "Minimal risk of diabetes/IGT: data suggest no effect on glucose homeostasis",
+    "brexpiprazole": "Minimal risk of diabetes/IGT: early data suggest minimal effects on glucose tolerance; recommended lower-cardiometabolic-risk switch option",
+    "cariprazine": "Minimal risk of diabetes/IGT: early data suggest minimal effects on glucose tolerance; recommended lower-cardiometabolic-risk switch option",
+    "clozapine": "HIGH RISK: strongly linked to hyperglycaemia, IGT, and DKA (including fatal DKA); up to 1/3 develop diabetes after 5 years (many in first 6 months, some within 1 month); directly induces insulin resistance & raises insulin in a plasma-level-dependent manner even without obesity or family history",
+    "fluphenazine": "Low-risk FGA compared with aliphatic phenothiazines (lower prevalence of IGT)",
+    "haloperidol": "Low risk (high-potency FGA): lower IGT prevalence than aliphatic phenothiazines, though some data still confirm an association with diabetes/hyperglycaemia",
+    "loxapine": "FGA with reported cases of hyperglycaemia (nonketotic hyperglycaemia)",
+    "lumateperone": "Minimal risk of diabetes/IGT: appears to have no effect on glucose parameters, though clinical experience is limited",
+    "lurasidone": "Minimal risk of diabetes/IGT: data suggest no effect on glucose homeostasis; recommended lower-cardiometabolic-risk switch option",
+    "olanzapine": "HIGH RISK: strongly linked to IGT, diabetes, and DKA; directly induces insulin resistance; higher risk than FGAs (especially in younger patients) and probably more diabetogenic than risperidone; occurs even without obesity or family history",
+    "quetiapine": "MODERATE RISK: linked to new-onset diabetes and DKA; two studies found diabetes incidence equal to olanzapine; risk may be DOSE-RELATED, with ≥400 mg/day clearly linked to HbA1c elevations",
+    "risperidone": "MODERATE RISK: linked mainly in case reports to IGT, diabetes, and DKA (substantially fewer reports than clozapine/olanzapine); overall risk similar to FGAs though possible excess in patients <40 years; impairs glucose tolerance vs healthy volunteers",
+    "sulpiride": "Closely related to amisulpride; one case report of new-onset type 2 diabetes with hyperosmolar non-ketotic coma (described as ketoacidosis in Maudsley text)",
+    "ziprasidone": "Minimal risk of diabetes/IGT: does not alter glucose homeostasis; recommended for patients with history/predisposition to diabetes or as a lower-risk switch option"
+  },
+  "synonyms": [
+    "antipsychotic-induced diabetes",
+    "impaired glucose tolerance",
+    "IGT",
+    "diabetic ketoacidosis",
+    "DKA",
+    "clozapine diabetes",
+    "olanzapine diabetes"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Diabetes and impaired glucose tolerance (Part 1 of 2)",
+    "book_pages": "174-177",
+    "pdf_pages": "198-201",
+    "tables_figures": [
+      "Summary: antipsychotic medications – risk of diabetes and impaired glucose tolerance (p.177)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Assume Elevated Diabetes Risk With ALL Antipsychotics; Prefer Minimal-Risk Agents (Aripiprazole, Amisulpride, Asenapine, Brexpiprazole, Cariprazine, Lumateperone, Lurasidone, Ziprasidone) in Predisposed Patients + Universal Lifestyle Prevention",
+      "drug_id": "aripiprazole",
+      "dose": "High risk: clozapine & olanzapine | Moderate risk: phenothiazines, quetiapine (especially ≥400 mg/day), risperidone | Low risk: high-potency FGAs (haloperidol) | Minimal risk: aripiprazole, amisulpride, asenapine, brexpiprazole, cariprazine, lumateperone, lurasidone, ziprasidone",
+      "evidence": "Maudsley 15e (pp.174–177): Schizophrenia carries intrinsic insulin resistance predating antipsychotics; antipsychotic-related diabetes strongly increases diabetes-related and cardiovascular mortality, and insulin resistance can occur WITHOUT weight gain."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SCHIZOPHRENIA BASELINE RISK, PATHOPHYSIOLOGY & UNIVERSAL PREVENTION (p.174): Schizophrenia is intrinsically associated with high rates of insulin resistance and type 2 diabetes (documented before antipsychotic drugs existed). Lifestyle interventions (healthy diet, weight loss, regular physical activity) effectively prevent diabetes and should be offered to ALL patients with schizophrenia. Antipsychotic-associated diabetes is strongly linked to increased diabetes-related mortality. Postulated mechanisms include 5-HT2A/5-HT2C antagonism, elevated plasma lipids, weight gain, leptin resistance, and direct disruption of pancreatic beta-cell insulin secretion (which is regulated by dopamine D2/D3 receptors). CRITICAL: Insulin resistance can occur IN THE ABSENCE OF WEIGHT GAIN.",
+      "drug": "Implement lifestyle diabetes prevention for all patients with schizophrenia and assume elevated diabetes risk with any antipsychotic",
+      "drug_id": "",
+      "dose": "Healthy diet, weight control, and regular physical activity for all patients",
+      "duration": "Lifelong",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HIGH-RISK ANTIPSYCHOTICS — CLOZAPINE & OLANZAPINE (pp.174–175): Both directly induce insulin resistance and are strongly linked to hyperglycaemia, IGT, diabetes, and diabetic ketoacidosis (DKA), occurring even in the ABSENCE of obesity or family history (though both factors greatly amplify risk). (1) CLOZAPINE -> Up to ONE-THIRD of patients on continuing treatment may develop diabetes after 5 years; many cases emerge within the FIRST 6 MONTHS (some within 1 MONTH, others after years), and fatal DKA has been reported. Clozapine raises plasma insulin in a clozapine plasma-level-dependent manner and elevates post-OGTT glucose/insulin more than FGAs; diabetes testing is essential. (2) OLANZAPINE -> Higher diabetes risk than FGAs (especially in younger patients) and probably more diabetogenic than risperidone; elevates glucose and insulin after oral glucose load more than FGAs.",
+      "drug": "Exercise heightened vigilance and early glucose testing on clozapine and olanzapine regardless of body weight or family history",
+      "drug_id": "clozapine",
+      "dose": "Watch for acute DKA (within weeks) as well as long-term T2DM (up to 33% at 5 years on clozapine); see Part 2 (Table 1.39) for 1-month then 4–6-monthly testing",
+      "duration": "Throughout treatment (highest vigilance in first 6 months and longitudinally)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MODERATE- & LOW-RISK AGENTS — PHENOTHIAZINES, QUETIAPINE, RISPERIDONE & HIGH-POTENCY FGAs (pp.174–175): (1) FGAs -> Phenothiazines have long been linked to IGT/diabetes (higher prevalence with aliphatic phenothiazines than fluphenazine or haloperidol); hyperglycaemia also reported with loxapine and haloperidol. Overall SGA vs FGA comparisons show either similar risk or a modest statistically significant excess with SGAs. (2) QUETIAPINE -> Linked to new-onset diabetes and DKA (two studies equalled olanzapine's diabetes incidence); risk appears DOSE-RELATED, with ≥400 mg/day clearly linked to HbA1c rises. (3) RISPERIDONE -> Substantially fewer IGT/diabetes/DKA reports than clozapine or olanzapine; overall risk no higher than FGAs, though possible excess in patients <40 years; impairs fasting/post-challenge glucose vs healthy volunteers.",
+      "drug": "Recognise dose-related diabetes risk with quetiapine (≥400 mg/day) and moderate risk with risperidone and aliphatic phenothiazines",
+      "drug_id": "quetiapine",
+      "dose": "Quetiapine ≥400 mg/day is clearly linked to HbA1c increases",
+      "duration": "Ongoing metabolic surveillance",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MINIMAL-RISK SGAs & PREDICTING ANTIPSYCHOTIC-RELATED DIABETES (pp.175–176): (1) MINIMAL-RISK OPTIONS -> AMISULPRIDE, ARIPIPRAZOLE, and ZIPRASIDONE do not alter glucose homeostasis (aripiprazole may even REVERSE diabetes caused by other antipsychotics, though rare DKA/HHS cases exist) and are recommended in patients with a history of or predisposition to diabetes. LURASIDONE, ASENAPINE, and LUMATEPERONE (limited clinical experience) appear neutral on glucose parameters; BREXPIPRAZOLE and CARIPRAZINE have minimal effects. (2) PREDICTING HIGH RISK -> Relative risk of antipsychotic-induced diabetes is MUCH GREATER IN YOUNGER ADULTS than in the elderly (in whom antipsychotics may show no excess risk). FIRST-EPISODE SCHIZOPHRENIA (FEP) patients are particularly prone across multiple antipsychotics. During treatment, RAPID WEIGHT GAIN and RISING PLASMA TRIGLYCERIDES strongly predict diabetes development; monitoring is especially critical in patients with obesity or hypertriglyceridaemia.",
+      "drug": "Select minimal-risk SGAs (aripiprazole, amisulpride, lurasidone, brexpiprazole, cariprazine, asenapine, ziprasidone, lumateperone) in diabetes-prone, FEP, or younger patients",
+      "drug_id": "lurasidone",
+      "dose": "See Part 2 (ch01-diabetes-and-impaired-glucose-tolerance-p2) for Table 1.39 monitoring schedule, switching strategies, pioglitazone, and GLP-1 agonists",
+      "duration": "Baseline selection and ongoing risk stratification",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient has pre-existing diabetes, prediabetes, strong family history, obesity, or hypertriglyceridaemia",
+      "action": "Avoid clozapine and olanzapine as initial therapy where alternatives are suitable; prefer minimal-risk SGAs (aripiprazole, amisulpride, ziprasidone, lurasidone, asenapine, brexpiprazole, cariprazine, or lumateperone) alongside lifestyle intervention."
+    },
+    {
+      "condition": "Young adult or first-episode schizophrenia patient develops rapid weight gain or rising plasma triglycerides after starting an antipsychotic",
+      "action": "Treat rapid weight gain and hypertriglyceridaemia as strong early predictors of diabetes: perform prompt glucose/HbA1c/OGTT testing (Part 2, Table 1.39) and consider early switch to a lower-cardiometabolic-risk antipsychotic."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Summary: Antipsychotic Medications — Risk of Diabetes and Impaired Glucose Tolerance (p.177)",
+      "headers": [
+        "Risk Tier",
+        "Antipsychotic Medications",
+        "Key Clinical Features (pp.174–176)"
+      ],
+      "rows": [
+        [
+          "High risk",
+          "Clozapine, olanzapine",
+          "Directly induce insulin resistance; strongly linked to IGT, T2DM (up to 1/3 on clozapine at 5 years), and potentially fatal DKA; can occur within 1 month and even without obesity or family history; clozapine insulin rise is plasma-level dependent."
+        ],
+        [
+          "Moderate risk",
+          "Phenothiazines, quetiapine, risperidone",
+          "Aliphatic phenothiazines > fluphenazine/haloperidol; quetiapine risk appears dose-related (≥400 mg/day linked to HbA1c rises); risperidone fewer reports than clozapine/olanzapine and similar to FGAs overall (possible ↑risk <40 years)."
+        ],
+        [
+          "Low risk",
+          "High-potency FGAs (e.g. haloperidol)",
+          "Lower IGT prevalence than aliphatic phenothiazines, though hyperglycaemia/diabetes associations are still documented (including loxapine and haloperidol)."
+        ],
+        [
+          "Minimal risk",
+          "Aripiprazole, amisulpride, asenapine, brexpiprazole, cariprazine, lumateperone, lurasidone, ziprasidone",
+          "No or minimal effect on glucose homeostasis; aripiprazole, amisulpride & ziprasidone recommended in diabetes history/predisposition; aripiprazole (plus ziprasidone/lurasidone) can reverse prior drug-induced glucose dysregulation; lumateperone has limited clinical experience."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Glucose homeostasis screening (OGTT, FPG, HbA1c, or RPG/UG) plus weight and fasting triglycerides",
+      "when": "Baseline, early during initiation (1 month for clozapine/olanzapine or high-risk patients; 3–6 months for others), and at least annually — see Part 2 (Table 1.39) for complete schedule",
+      "action_threshold": "Any abnormal FPG warrants an OGTT; rapid weight gain, rising triglycerides, or symptoms of diabetes (fatigue, candidiasis, thirst, polyuria) require immediate testing and intervention."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Relative risk of antipsychotic-induced diabetes is much lower in older adults than in younger adults (antipsychotic medication may show no increased risk in elderly cohorts), though baseline age-related diabetes prevalence is higher.",
+    "children": "Youth and younger adults (<40 years) and first-episode schizophrenia patients carry a disproportionately elevated relative risk of antipsychotic-induced diabetes (notably with clozapine, olanzapine, and possibly risperidone).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Both diabetes and antipsychotic exposure markedly increase atherosclerotic cardiovascular mortality; aggressive control of plasma glucose, obesity, and hypercholesterolaemia is essential.",
+    "substance_use": "Smoking compounds cardiovascular risk alongside antipsychotic-associated diabetes."
+  },
+  "warnings": [
+    "FATAL DIABETIC KETOACIDOSIS (DKA) CAN PRESENT WITHIN WEEKS: Clozapine and olanzapine (and occasionally other SGAs) can precipitate acute DKA within the first month of treatment, even in non-obese patients with no family history of diabetes.",
+    "WEIGHT-INDEPENDENT INSULIN RESISTANCE: Antipsychotic-induced insulin resistance can develop without weight gain — never skip glucose monitoring in lean patients.",
+    "QUETIAPINE DOSE THRESHOLD: Quetiapine diabetes/HbA1c risk appears dose-dependent, with ≥400 mg/day clearly linked to HbA1c elevations."
+  ],
+  "notes": [
+    "See Part 2 (ch01-diabetes-and-impaired-glucose-tolerance-p2) for the full Table 1.39 monitoring schedule, antipsychotic switching evidence, pioglitazone, GLP-1 receptor agonists (liraglutide, exenatide, semaglutide), and landmark clinical trials.",
+    "Rapid weight gain and rising plasma triglycerides during antipsychotic treatment are key early clinical predictors of developing diabetes."
+  ],
+  "verify_flags": [
+    "HYPEROSMOLAR NON-KETOTIC COMA MISSTATED AS KETOACIDOSIS (Book pp.175–176, 179–180 | PDF pp.199–200, 203–204): Page 175 states there is 'one reported case of ketoacidosis occurring in a patient given the closely related medication sulpiride^66', whereas Ref 66 (Toprak et al., 2005, p.179) is explicitly 'New-onset type II diabetes mellitus, hyperosmolar non-ketotic coma, rhabdomyolysis and acute renal failure in a patient treated with sulpiride' (non-ketotic HHS, not DKA). Similarly, p.176 cites refs 74–76 for ketoacidosis with aripiprazole, where Ref 76 (Campanella et al., 2009, p.180) is hyperosmolar non-ketotic coma rather than DKA."
+  ],
+  "status": "approved"
+}

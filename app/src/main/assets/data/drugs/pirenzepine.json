@@ -1,0 +1,17 @@
+{
+  "id": "pirenzepine",
+  "generic_name": "Pirenzepine",
+  "drug_class": "Anticholinergic (Hypersalivation)",
+  "brands": [
+    "Gastrozepin"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-clozapine-induced-hypersalivation",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3",
+    "ch14-prescribing-drugs-outside-their-licensed-indications-off-label-p",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

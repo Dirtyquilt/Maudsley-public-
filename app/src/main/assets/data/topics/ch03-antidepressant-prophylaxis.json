@@ -1,0 +1,178 @@
+{
+  "id": "ch03-antidepressant-prophylaxis",
+  "title": "Antidepressant prophylaxis: continuation after first episode, recurrent MDD (Figure 3.4), ANTLER/REDUCE & dosing",
+  "is_example": false,
+  "type": "maintenance",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "major-depressive-disorder",
+    "switching-stopping-antidepressants"
+  ],
+  "drug_tags": [
+    "dosulepin",
+    "fluoxetine",
+    "lithium",
+    "nortriptyline",
+    "paroxetine",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "dosulepin": "75mg/day showed historical prophylactic efficacy in elderly patients, but is now rarely used and of dubious clinical relevance",
+    "fluoxetine": "landmark maintenance study showed highest relapse when stopped at 12 weeks, lower at 26 weeks, and similar to placebo at 50 weeks",
+    "lithium": "has prophylactic efficacy in unipolar depression (relative efficacy vs standard antidepressants unknown; may have best outcomes overall; protects against suicide); NICE recommends NOT using lithium as sole prophylactic drug in unipolar depression; some support for lithium + nortriptyline combination (e.g. post-ECT)",
+    "nortriptyline": "some evidence supporting lithium + nortriptyline combination for unipolar depression prophylaxis (especially post-ECT)",
+    "paroxetine": "dose-response prophylaxis trial (Ref 33) underpins statement that there is NO evidence supporting lower-than-standard SSRI doses for prophylaxis",
+    "venlafaxine": "PREVENT 2-year maintenance study (Ref 13) cited for early post-discontinuation relapse risk"
+  },
+  "synonyms": [
+    "Figure 3.4",
+    "maintenance antidepressants",
+    "continuation therapy",
+    "relapse prevention",
+    "ANTLER trial",
+    "REDUCE study",
+    "post-ECT prophylaxis"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressant prophylaxis",
+    "book_pages": "397-400",
+    "pdf_pages": "421-424",
+    "tables_figures": [
+      "Figure 3.4 Risk of recurrence in patients with >=3 episodes of depression over 60 months (p.397)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Effective acute-phase antidepressant (continued at full acute dose)",
+      "drug_id": "fluoxetine",
+      "start_dose": "Continue full acute therapeutic dose",
+      "usual_dose": "Same dose as used for acute treatment (no evidence for lower-than-standard SSRI doses)",
+      "max_dose": "Full acute effective dose",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "Continue for at least 6-9 months after full remission following a first episode, and longer-term (years) in recurrent depression — ONLY where there is clear evidence of substantial efficacy."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "AFTER FIRST EPISODE OF DEPRESSION: Continue the effective antidepressant at FULL acute treatment dose for at least 6-9 months after full remission. Stopping immediately on recovery leads to return of depressive symptoms in 50% within 3-6 months (even non-continuous use during the first 6 months predicts higher relapse). Fluoxetine landmark trial: stopping at 12 weeks -> highest relapse, followed by 26 weeks, then 50 weeks (where active and placebo did not differ). Aim for full remission — residual symptoms portend poor outcome and higher relapse.",
+      "drug": "Acute-phase antidepressant (full dose)",
+      "drug_id": "fluoxetine",
+      "dose": "Same dose as acute treatment",
+      "duration": "At least 6-9 months after full remission (withdraw only after >=16-20 weeks symptom-free in earlier trial)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "RECURRENT DEPRESSION (Figure 3.4 & Meta-Analyses): MDD is unremitting in 15%, recurrent in 35%, and single-episode over >20 years in ~50%. In patients with >=3 episodes (<=3 years apart; Figure 3.4), active drug keeps ~80% well at 36 months (~75% at 60 months) vs rapid relapse on placebo (40% well at 6m, ~25% at 12m, 10% at 24m; switching to placebo at 3 years drops well proportion to ~32% at 48m and ~25% at 60m). Meta-analyses show continuation cuts relapse odds by ~two-thirds (65% reduction in 54-study meta-analysis; ~halving absolute risk), persisting >=36 months across first-episode, recurrent, and chronic groups.",
+      "drug": "Maintenance antidepressant (full acute dose)",
+      "drug_id": "fluoxetine",
+      "dose": "Full acute effective dose (no evidence supporting lower-than-standard SSRI doses)",
+      "duration": "Long-term (multi-year; benefits persist at >=36 months)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "VERIFY SUBSTANTIAL EFFICACY & WEIGH DISCONTINUATION TRIALS (ANTLER & REDUCE): Continue long-term therapy ONLY where clear substantial efficacy exists (ineffective or partially effective long-term prescribing is commonplace). Note relapse risk is greatest in the first few months after stopping (partly confounded by abrupt withdrawal in older trials). In ANTLER (well >=2 years -> continue vs slow stop using alternate-day dosing): 1-year relapse was 56% in stoppers vs 39% in continuers (withdrawal still occurred). In REDUCE (1 year first-episode / 2 years multi-episode -> slow stop): ~43% stopped without relapse by 6 months.",
+      "drug": "Review ongoing benefit vs gradual discontinuation",
+      "drug_id": "paroxetine",
+      "dose": "Continue full dose if recurrent/high-risk, OR taper slowly hyperbolically (avoid alternate-day dosing)",
+      "duration": "Ongoing periodic review",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "POST-ECT PROPHYLAXIS & LITHIUM ROLE: Relapse rates after ECT match stopping antidepressants -> antidepressant prophylaxis is required, ideally with a DIFFERENT drug from the one that failed originally (though good data are lacking). Lithium has unipolar prophylactic efficacy (may yield best overall outcomes; protects against suicide), and lithium + nortriptyline has supporting evidence (post-ECT), but UK NICE recommends lithium should NOT be used as the SOLE prophylactic drug in unipolar depression.",
+      "drug": "Alternative antidepressant (or Lithium + Nortriptyline)",
+      "drug_id": "lithium",
+      "dose": "Therapeutic maintenance dose (do not use lithium as sole unipolar prophylactic per NICE)",
+      "duration": "Long-term maintenance",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "High recurrence risk factors (p.397)",
+      "action": "Strongly consider long-term maintenance in patients with: family history of depression, recurrent dysthymia, concurrent non-affective psychiatric illness, female gender, long episode duration, treatment resistance, chronic medical illness, lack of confiding relationships / psychosocial stressors, or depression-precipitating prescription drugs."
+    },
+    {
+      "condition": "Post-ECT remission",
+      "action": "Initiate antidepressant prophylaxis promptly (relapse rates post-ECT mirror stopping antidepressants) — ideally with a different antidepressant than the failed pre-ECT drug; lithium + nortriptyline also has supporting RCT evidence."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antidepressant Prophylaxis Evidence & Key Trial Outcomes (pp.397-399)",
+      "headers": [
+        "Clinical scenario / Trial",
+        "Key outcome / Recommendation",
+        "Practical clinical takeaway"
+      ],
+      "rows": [
+        [
+          "First episode of MDD",
+          "Treat >=6-9 months after full remission; immediate cessation -> 50% relapse within 3-6 months",
+          "Ensure continuous full-dose adherence during first 6+ months; aim for full remission."
+        ],
+        [
+          "Recurrent MDD (>=3 episodes, <=3y apart — Figure 3.4)",
+          "Active drug ~80% well at 36m (~75% at 60m) vs Placebo 40% at 6m -> 10% at 24m; Placebo after 3y -> ~32% at 48m, ~25% at 60m",
+          "High-recurrence patients face steep relapse even after 3 years well if stopped abruptly."
+        ],
+        [
+          "Continuation meta-analyses (incl. 54-study MA)",
+          "Reduces odds of relapse by ~two-thirds (65%), halving absolute risk; benefit persists >=36 months",
+          "Relapse risk peaks in the first few months after stopping regardless of prior duration (partly confounded by rapid withdrawal)."
+        ],
+        [
+          "ANTLER trial (well >=2 years, slow stop vs continue)",
+          "1-year relapse: 56% stoppers vs 39% continuers (withdrawal still seen, likely due to alternate-day dosing)",
+          "Avoid alternate-day dosing when stopping; substantial proportion still benefit from continuing."
+        ],
+        [
+          "REDUCE trial (1y first episode / 2y multi-episode, slow stop)",
+          "~43% successfully discontinued without relapse by 6 months",
+          "Successful discontinuation is achievable for many with slow tapering, though not all."
+        ],
+        [
+          "Dose for prophylaxis & Lithium",
+          "Adults: same dose as acute treatment (no evidence for reduced SSRI doses). Elderly: some evidence for lower doses (dosulepin 75mg/day historical, rarely used). Lithium protects against suicide; lithium + nortriptyline supported; NICE advises against lithium as SOLE unipolar prophylactic",
+          "Maintain full acute SSRI/antidepressant dose; post-ECT use a different antidepressant or lithium + nortriptyline."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Residual depressive symptoms, adherence, and long-term adverse effects (bleeding & hyponatraemia risk)",
+      "when": "Periodically during continuation/maintenance and closely during the first 6 months after any discontinuation",
+      "action_threshold": "Do not continue ineffective/partially effective long-term therapy without review; assess co-prescribed drugs that elevate GI/cerebral bleeding or hyponatraemia risk."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "RCT in elderly patients (many first-episode) showed continuation benefit over 2 years with effect size similar to younger adults. Some evidence supports lower maintenance doses in elderly patients (dosulepin 75mg/day historically, though now rarely used and of dubious relevance); NO evidence supports lower-than-standard SSRI doses.",
+    "children": "One small RCT (n = 22) demonstrated benefit from prophylactic antidepressants in adolescents (p.398).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Stopping antidepressants immediately after recovery from a first episode results in return of depressive symptoms in 50% of patients within 3-6 months.",
+    "Long-term antidepressant use carries increased risk of GI and cerebral haemorrhage (SSRIs) and drug interactions increasing bleeding or hyponatraemia — continue ONLY where substantial efficacy is clear.",
+    "In the ANTLER trial, alternate-day dosing during tapering still produced withdrawal symptoms — use gradual hyperbolic dose reductions instead.",
+    "UK NICE recommends that lithium should NOT be used as the sole prophylactic drug in unipolar depression."
+  ],
+  "notes": [
+    "Optimal management of long-term depression vastly reduces mortality associated with the condition; lithium maintenance also protects against suicide.",
+    "Older maintenance trials may overestimate prophylactic benefit because abrupt discontinuation both increases relapse and mimics relapse via withdrawal symptoms; a minority hypothesis ('oppositional model of tolerance') suggests response diminishes with successive prior antidepressant courses.",
+    "Book pp.399-400 contain References 1-38."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

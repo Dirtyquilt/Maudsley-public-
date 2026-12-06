@@ -1,0 +1,25 @@
+{
+  "id": "xanomeline-trospium",
+  "generic_name": "Xanomeline and trospium chloride",
+  "drug_class": "Antipsychotic (Muscarinic Agonist)",
+  "brands": [
+    "Cobenfy"
+  ],
+  "synonyms": [
+    "KarXT"
+  ],
+  "topic_ids": [
+    "ch01-alternatives-to-clozapine-p1",
+    "ch01-antipsychotic-response-to-increase-the-dose-to-switch-to-add-or-p1",
+    "ch01-antipsychotics-minimum-effective-doses",
+    "ch01-equivalent-doses",
+    "ch01-general-introduction",
+    "ch01-hyperprolactinaemia",
+    "ch01-monitoring",
+    "ch01-negative-symptoms",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch06-dementia-p4"
+  ],
+  "is_example": false
+}

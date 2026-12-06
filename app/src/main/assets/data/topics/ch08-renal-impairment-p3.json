@@ -1,0 +1,291 @@
+{
+  "id": "ch08-renal-impairment-p3",
+  "title": "Renal Impairment (Part 3 of 4): Anxiolytics/Hypnotics Part B (Table 8.11), Anti-Dementia (Table 8.12), Other/ADHD Drugs (Tables 8.13–8.14) & Summary Table 8.15",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "renal-impairment"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "atomoxetine",
+    "citalopram",
+    "daridorexant",
+    "deutetrabenazine",
+    "dexamfetamine",
+    "donepezil",
+    "fluoxetine",
+    "galantamine",
+    "haloperidol",
+    "lamotrigine",
+    "lemborexant",
+    "lisdexamfetamine",
+    "lithium",
+    "lorazepam",
+    "melatonin",
+    "memantine",
+    "methylphenidate",
+    "nitrazepam",
+    "olanzapine",
+    "oxazepam",
+    "pregabalin",
+    "promethazine",
+    "rivastigmine",
+    "sertraline",
+    "sulpiride",
+    "suvorexant",
+    "temazepam",
+    "valbenazine",
+    "valproate",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 8.15 Summary: AVOID in renal impairment",
+    "atomoxetine": "Table 8.14: No dose adjustment required; may exacerbate hypertension in ESRD",
+    "citalopram": "Table 8.15 Summary: Reasonable antidepressant option, NB QTc prolongation & higher sudden cardiac death vs other SSRIs in haemodialysis",
+    "daridorexant": "Table 8.11: <1% unchanged; no dose adjustment needed in renal impairment",
+    "deutetrabenazine": "Table 8.13: No clinical studies in renal impairment; data limited, no specific dosing advice",
+    "dexamfetamine": "Table 8.14: 30-40% excreted unchanged at normal urine pH (reduced in alkaline, increased in acidic urine); transdermal patch GFR 15-30 max 13.5mg/9h, <15 max 9mg/9h; oral: start low & increase cautiously",
+    "donepezil": "Table 8.12: 17% unchanged; normal dosing in mild-severe CKD (3mg/d used in elderly dialysis AD case); single case reports of rhabdomyolysis/ARF & ESRD parkinsonism",
+    "fluoxetine": "Table 8.15 Summary: Reasonable antidepressant option — consider long t1/2 & alternate-day dosing at lower GFRs",
+    "galantamine": "Table 8.12: 18-22% unchanged; GFR 9-50mL/min normal (MAX 16mg/day in moderate CKD); manufacturer CONTRAINDICATES if GFR <9mL/min (if used <9, start low/go slow)",
+    "haloperidol": "Table 8.15 Summary: Suggested FGA in renal impairment — 2-6mg/day",
+    "lamotrigine": "Table 8.15 Summary: Suggested mood stabiliser in renal impairment — start low, increase slowly & monitor AEs (avoid lithium)",
+    "lemborexant": "Table 8.11: <1% unchanged; no dose adjustment needed, though exposure may rise in severe CKD -> increased somnolence risk",
+    "lisdexamfetamine": "Table 8.14: Reduced clearance in severe CKD -> GFR 15-30mL/min MAX 50mg/day; GFR <15mL/min MAX 30mg/day",
+    "lithium": "Table 8.15 Summary: AVOID lithium if possible in renal impairment",
+    "lorazepam": "Table 8.11 & Table 8.15 PREFERRED anxiolytic: <1% unchanged; normal dose (some need lower; watch sedation); drug of choice in status epilepticus w/ CKD & used IM/IV for catatonia in renal failure; WARNING: propylene glycol in parenteral lorazepam can cause AKI & acute tubular necrosis!",
+    "melatonin": "Table 8.11: <1% unchanged; normal dose (watch oversedation in severe CKD); numerous studies suggest renoprotective effects in AKI/CKD & sleep benefit in haemodialysis",
+    "memantine": "Table 8.12: GFR >50mL/min no cut; GFR 30-49mL/min 10mg/d x7d -> 20mg/d if tolerated; GFR 5-29mL/min 10mg/d IR (or 14mg/d ER); RTA, severe UTI & urine alkalinisation (e.g. carnivore->vegetarian diet switch) raise levels; rare ARF & CKD encephalopathy",
+    "methylphenidate": "Table 8.14: <1% unchanged; PK suggests dose adjustment unlikely necessary (case reports incl. peritoneal dialysis show unchanged clearance)",
+    "nitrazepam": "Table 8.11: <5% unchanged; GFR 10-50 normal; GFR <10 start small & go slowly (SmPC advises dose cut); watch sedation/unsteadiness; long-term CKD link",
+    "olanzapine": "Table 8.15 Summary: Suggested SGA in renal impairment — 5mg/day",
+    "oxazepam": "Table 8.11: <1% unchanged; delayed steady state; GFR 10-50 normal; GFR <10 start low & titrate; monitor excessive sedation",
+    "pregabalin": "Table 8.11: UP TO 99% EXCRETED UNCHANGED -> mandatory SmPC cuts: GFR 30-60 start 75mg max 300mg/d; GFR 15-30 25-50mg max 150mg/d; GFR <15 25mg max 75mg/d; altered mental status, falls, myoclonus in HD, rare ARF & seizure on abrupt stop; used for uraemic pruritus, neuropathic pain & RLS",
+    "promethazine": "Table 8.11: Usually no cut, but long t1/2 -> monitor excessive sedation (SmPC cautions); rare AIN in poor metaboliser",
+    "rivastigmine": "Table 8.12 & Table 8.15 PREFERRED anti-dementia drug: 0% excreted unchanged & steady-state levels unaffected by renal function; GFR <50mL/min start low & titrate gradually (SmPC caution for AEs)",
+    "sertraline": "Table 8.15 Summary: Reasonable antidepressant option (note poor efficacy data in renal disease)",
+    "sulpiride": "Table 8.15 Summary: AVOID in renal impairment",
+    "suvorexant": "Table 8.11: <1% unchanged; no dose adjustment needed in renal impairment",
+    "temazepam": "Table 8.11: <2% unchanged (inactive metabolite accumulates); GFR 20-50 normal; GFR <20 start 5mg; watch excessive sedation",
+    "valbenazine": "Table 8.13: <2% unchanged; no adjustment necessary; urinary retention reported in trials",
+    "valproate": "Table 8.15 Summary: Suggested mood stabiliser in renal impairment — start low, increase slowly & monitor AEs (avoid lithium)",
+    "zolpidem": "Table 8.11: Clearance moderately reduced, no cut required; used in HD insomnia/pruritus; linked to acute pyelonephritis in women & long-term CKD (source '1mg' typo — see verify_flags!)",
+    "zopiclone": "Table 8.11 & Table 8.15 PREFERRED hypnotic: <5% unchanged; no accumulation, SmPC suggests starting 3.75mg (GFR <10 start lower); rare AIN; long-term CKD link"
+  },
+  "synonyms": [
+    "Table 8.11",
+    "Table 8.12",
+    "Table 8.13",
+    "Table 8.14",
+    "Table 8.15",
+    "recommended psychotropics renal",
+    "pregabalin GFR dosing",
+    "memantine renal dosing",
+    "propylene glycol lorazepam"
+  ],
+  "source": {
+    "chapter": 8,
+    "section": "Renal impairment",
+    "book_pages": "777-781",
+    "pdf_pages": "801-805",
+    "tables_figures": [
+      "Table 8.11 Anxiolytics and hypnotics in renal impairment — Lemborexant to Zopiclone (p.777)",
+      "Table 8.12 Anti-dementia drugs in renal impairment (p.778)",
+      "Table 8.13 Other psychotropic drugs in renal impairment (p.778)",
+      "Table 8.14 ADHD drugs in renal impairment (p.779)",
+      "Table 8.15 Recommended psychotropics in renal impairment (p.779)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Table 8.15 Bedside Summary — Preferred Psychotropics by Class in Renal Impairment",
+      "drug_id": "lorazepam",
+      "dose": "FGA: Haloperidol 2-6mg/d | SGA: Olanzapine 5mg/d | AD: Sertraline, Citalopram (NB HD SCD) or Fluoxetine | MS: Valproate or Lamotrigine | Anxiolytic/Hypnotic: Lorazepam or Zopiclone | Anti-dementia: Rivastigmine",
+      "evidence": "Official Maudsley 15e Table 8.15 summary recommendations (p.779). Always rule out existing drugs as a cause of declining GFR first, and avoid amisulpride, sulpiride, lithium & highly anticholinergic agents."
+    },
+    {
+      "drug": "Pregabalin (99% renally excreted) & Memantine — Mandatory GFR-Stratified Caps",
+      "drug_id": "pregabalin",
+      "dose": "Pregabalin: GFR 30-60 75-300mg/d; 15-30 25-50 to max 150mg/d; <15 25 to max 75mg/d. Memantine: GFR 30-49 10mg x7d -> 20mg/d; GFR 5-29 max 10mg IR (or 14mg ER)",
+      "evidence": "Pregabalin accumulates in CKD causing myoclonus, altered mental status & falls in HD (and seizures on abrupt cessation); memantine levels also spike with urine alkalinisation (Tables 8.11–8.12)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANXIOLYTICS & HYPNOTICS — PART B (p.777, Table 8.11): PREGABALIN (up to 99% unchanged -> MANDATORY SmPC cuts: GFR 30-60 start 75mg max 300mg/d; GFR 15-30 25-50mg max 150mg/d; GFR <15 25mg max 75mg/d; HD altered mental status/falls/myoclonus; seizure on abrupt stop; used for uraemic pruritus, neuropathic pain & RLS). PREFERRED: LORAZEPAM (<1% unchanged; drug of choice for status epilepticus in CKD & used for catatonia; CAUTION: parenteral propylene glycol can cause AKI/ATN!) & ZOPICLONE (<5% unchanged; start 3.75mg; rare AIN). DORAs (LEMBOREXANT, SUVOREXANT, DARIDOREXANT): <1% unchanged, no cut (lemborexant exposure/somnolence may rise in severe CKD). MELATONIN (<1% unchanged; potentially renoprotective & helps sleep in HD). OTHERS: NITRAZEPAM & OXAZEPAM (normal 10-50, start low <10), TEMAZEPAM (<20 start 5mg), PROMETHAZINE (long t1/2, watch sedation), ZOLPIDEM (no cut; acute pyelonephritis in women; long-term CKD link).",
+      "drug": "Lorazepam / Zopiclone / Melatonin / DORAs (mandatory GFR caps for Pregabalin!)",
+      "drug_id": "zopiclone",
+      "dose": "Zopiclone start 3.75mg; Pregabalin strict GFR caps (max 300/150/75mg/d); monitor ALL patients for excessive sedation",
+      "duration": "Avoid abrupt pregabalin cessation (seizure risk in CKD)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANTI-DEMENTIA, OTHER PSYCHOTROPICS & ADHD DRUGS (pp.778-779, Tables 8.12–8.14): ANTI-DEMENTIA: RIVASTIGMINE (0% unchanged, levels unaffected -> preferred; start low <50); DONEPEZIL (17% unchanged, no cut; rare rhabdomyolysis ARF & ESRD parkinsonism); GALANTAMINE (18-22% unchanged; moderate max 16mg/d; CONTRAINDICATED <9mL/min); MEMANTINE (GFR 30-49 10mg x7d -> 20mg; GFR 5-29 10mg IR / 14mg ER; RTA/severe UTI/urine alkalinisation or carnivore->vegetarian diet switch raises levels!). OTHER PSYCHOTROPICS (Table 8.13): VALBENAZINE (<2% unchanged, no cut; urinary retention in trials), DEUTETRABENAZINE (no CKD studies), BREMELANOTIDE (64.8% unchanged; caution <30 N&V; Melanotan II rhabdomyolysis case), PITOLISANT (GFR 15-59 8.9mg -> max 17.8mg after 7d; <15 NOT recommended), SOLRIAMFETOL (95% unchanged; GFR 30-59 37.5mg -> max 75mg after 5d; 15-29 37.5mg/d; <15 NOT recommended; BP/HR rises!). ADHD DRUGS (Table 8.14): ATOMOXETINE (no cut; exacerbates HTN in ESRD), METHYLPHENIDATE (<1% unchanged; no cut expected, even in PD), DEXAMFETAMINE (30-40% unchanged, urine pH-dependent; patch 15-30 max 13.5mg/9h, <15 max 9mg/9h; oral start low), LISDEXAMFETAMINE (GFR 15-30 max 50mg/d; <15 max 30mg/d).",
+      "drug": "Rivastigmine (anti-dementia) / Methylphenidate or Atomoxetine (ADHD; cap Lisdexamfetamine & Memantine)",
+      "drug_id": "rivastigmine",
+      "dose": "Galantamine CONTRAINDICATED <9mL/min; Memantine 10mg IR/14mg ER (5-29); Lisdexamfetamine max 50mg (15-30) / 30mg (<15)",
+      "duration": "Monitor BP/HR with atomoxetine & solriamfetol in ESRD",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SUMMARY OF RECOMMENDED PSYCHOTROPICS IN RENAL IMPAIRMENT (p.779, Table 8.15): First, if GFR declines on an existing psychotropic, rule out current medicines as the cause and adjust per Tables 8.8–8.14. When starting NEW treatment (no agent strictly superior, but reasonable choices): ANTIPSYCHOTICS — avoid sulpiride, amisulpride & highly anticholinergic drugs (urinary retention); FGA suggest HALOPERIDOL 2-6mg/day; SGA suggest OLANZAPINE 5mg/day. ANTIDEPRESSANTS — SERTRALINE (poor CKD efficacy data), CITALOPRAM (NB QTc & higher sudden death in HD vs other SSRIs), or FLUOXETINE (long t1/2, alt-day at low GFR). MOOD STABILISERS — AVOID LITHIUM if possible; start VALPROATE or LAMOTRIGINE low, increase slowly & monitor AEs. ANXIOLYTICS/HYPNOTICS — excessive sedation likely -> LORAZEPAM & ZOPICLONE. ANTI-DEMENTIA — RIVASTIGMINE.",
+      "drug": "Table 8.15 Recommended First-Choice Agents Across All 5 Classes",
+      "drug_id": "haloperidol",
+      "dose": "Haloperidol 2-6mg/d | Olanzapine 5mg/d | Sertraline/Citalopram/Fluoxetine | Valproate/Lamotrigine | Lorazepam/Zopiclone | Rivastigmine",
+      "duration": "Pages 780-781 list References 1–75 (see Part 4 for Refs 76–223 & trial evidence synthesis)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with CKD taking memantine changes to a vegetarian diet or develops a severe UTI / renal tubular acidosis",
+      "action": "Monitor closely for memantine toxicity (encephalopathy, confusion, dizziness) — alkalinisation of the urine markedly decreases renal clearance of memantine and elevates plasma concentrations."
+    },
+    {
+      "condition": "Patient with severe renal impairment needs parenteral lorazepam (e.g. catatonia or status epilepticus)",
+      "action": "Lorazepam remains the drug of choice for status epilepticus in CKD and has been used IM/IV for catatonia in renal failure, BUT avoid prolonged/high-dose continuous IV infusions and monitor osmolar gap, lactate and renal function because the propylene glycol solvent can cause AKI, metabolic acidosis and acute tubular necrosis."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 8.15: Maudsley 15e Recommended Psychotropics in Renal Impairment (p.779)",
+      "headers": [
+        "Drug Group",
+        "Recommended Choices",
+        "Key Avoidances & Clinical Caveats"
+      ],
+      "rows": [
+        [
+          "Antipsychotics",
+          "FGA: Haloperidol 2-6mg/day; SGA: Olanzapine 5mg/day",
+          "AVOID sulpiride, amisulpride & highly anticholinergic agents (urinary retention)"
+        ],
+        [
+          "Antidepressants",
+          "Sertraline, Citalopram or Fluoxetine",
+          "Sertraline poor CKD efficacy; Citalopram QTc/sudden cardiac death in HD; Fluoxetine long t1/2 (alt-day at low GFR)"
+        ],
+        [
+          "Mood stabilisers",
+          "Valproate or Lamotrigine (start low, titrate slowly)",
+          "AVOID lithium if possible; check free valproate if GFR <10mL/min"
+        ],
+        [
+          "Anxiolytics & hypnotics",
+          "Lorazepam and Zopiclone",
+          "Excessive sedation more likely in ALL renal patients — monitor closely"
+        ],
+        [
+          "Anti-dementia drugs",
+          "Rivastigmine",
+          "0% unchanged in urine; avoid galantamine if GFR <9mL/min; cap memantine if GFR <50"
+        ]
+      ]
+    },
+    {
+      "title": "Tables 8.11 (Part B) & 8.12–8.14: Exact GFR Dosing Rules (pp.777-779)",
+      "headers": [
+        "Drug",
+        "% Unchanged",
+        "Exact GFR Dosing & Safety Rules"
+      ],
+      "rows": [
+        [
+          "Pregabalin",
+          "Up to 99%",
+          "GFR 30-60: 75->max 300mg/d; 15-30: 25-50->max 150mg/d; <15: 25->max 75mg/d; myoclonus/falls in HD; seizure on abrupt stop"
+        ],
+        [
+          "Lorazepam / Zopiclone / Melatonin / DORAs",
+          "<1-5%",
+          "No routine cut (zopiclone start 3.75mg; lemborexant somnolence in severe CKD; lorazepam IV propylene glycol ATN risk)"
+        ],
+        [
+          "Nitrazepam / Oxazepam / Temazepam",
+          "<1-5%",
+          "Nitrazepam/Oxazepam: <10 start low; Temazepam: <20 start 5mg; watch excessive sedation"
+        ],
+        [
+          "Zolpidem / Promethazine",
+          "Low",
+          "No routine cut; zolpidem linked to acute pyelonephritis in women; promethazine long t1/2 sedation"
+        ],
+        [
+          "Donepezil / Rivastigmine",
+          "17% / 0%",
+          "Donepezil normal dosing; Rivastigmine start low <50 (levels unaffected)"
+        ],
+        [
+          "Galantamine",
+          "18-22%",
+          "GFR 9-50 normal (MAX 16mg/d moderate); CONTRAINDICATED <9mL/min"
+        ],
+        [
+          "Memantine",
+          "Renal pH-dep",
+          "GFR >50 normal; 30-49: 10mg x7d->20mg/d; 5-29: 10mg/d IR (14mg/d ER); urine alkalinisation spikes levels"
+        ],
+        [
+          "Pitolisant / Solriamfetol / Bremelanotide",
+          "<2% / 95% / 64.8%",
+          "Pitolisant 15-59: 8.9->17.8mg, <15 avoid; Solriamfetol 30-59: 37.5->75mg, 15-29: 37.5mg, <15 avoid (BP/HR); Bremelanotide caution <30"
+        ],
+        [
+          "Valbenazine / Deutetrabenazine",
+          "<2% / No data",
+          "Valbenazine no cut (urinary retention in trials); Deutetrabenazine no CKD studies"
+        ],
+        [
+          "Atomoxetine / Methylphenidate",
+          "Low / <1%",
+          "No dose adjustment (atomoxetine may worsen HTN in ESRD)"
+        ],
+        [
+          "Dexamfetamine / Lisdexamfetamine",
+          "30-40% / Active",
+          "Dexamfetamine patch: 15-30 max 13.5mg/9h, <15 max 9mg/9h (oral start low); Lisdexamfetamine: 15-30 max 50mg/d, <15 max 30mg/d"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Sedation/falls, BP/HR (atomoxetine/solriamfetol), osmolar gap/lactate (IV lorazepam) & urine pH/diet changes (memantine/dexamfetamine)",
+      "when": "Baseline and during titration or intercurrent illness (e.g. UTI, dialysis shifts)",
+      "action_threshold": "Stop galantamine if GFR <9mL/min; cap pregabalin/memantine/lisdexamfetamine/pitolisant/solriamfetol per GFR; never abruptly stop pregabalin in CKD."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "High sensitivity to benzodiazepine/z-drug/gabapentinoid sedation, myoclonus and falls in older adults with CKD.",
+    "children": "",
+    "renal": "Anxiolytics/Hypnotics Part B (Table 8.11), Anti-Dementia (Table 8.12), Other Psychotropics (Table 8.13), ADHD Drugs (Table 8.14) & Summary Table 8.15.",
+    "hepatic": "",
+    "cardiac": "Atomoxetine and solriamfetol can exacerbate hypertension/tachycardia in moderate-severe CKD and ESRD; citalopram carries QTc/sudden death risk in haemodialysis.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "PREGABALIN (up to 99% unchanged) requires strict GFR dose caps (max 300 / 150 / 75 mg/day) — causes myoclonus, altered mental status & falls in HD, and SEIZURES on abrupt cessation.",
+    "PROPYLENE GLYCOL TOXICITY: Parenteral lorazepam injection/infusion can cause AKI, hyperosmolality, lactic acidosis and acute tubular necrosis in renal impairment.",
+    "CONTRAINDICATED / NOT RECOMMENDED in severe CKD: GALANTAMINE (<9mL/min), PITOLISANT (<15mL/min), SOLRIAMFETOL (<15mL/min).",
+    "URINE ALKALINISATION (RTA, severe UTI, abrupt carnivore-to-vegetarian diet shift) impairs renal elimination of MEMANTINE & DEXAMFETAMINE and risks toxicity."
+  ],
+  "notes": [
+    "Pages 780-781 contain References 1–75 covering CKD guidelines, Tangri KFRE, antipsychotic AKI/rhabdomyolysis reports, HD pharmacokinetic studies & SSRI cardiac safety.",
+    "See Part 4 (pp.782-786) for References 76–223 and synthesis of landmark CKD/haemodialysis clinical trials."
+  ],
+  "verify_flags": [
+    "CRITICAL dose typo (Book p.777 | PDF p.801, Table 8.11 Zolpidem): Prints 'Zolpidem 1mg has been used to treat insomnia in patients on haemodialysis' — missing a zero! Standard zolpidem tablets are 5mg/10mg, and the underlying HD study (Ref 161, Dashti-Khavidaki et al. 2011) compared zolpidem 10mg vs clonazepam 1mg.",
+    "Omitted table cross-reference (Book p.779 | PDF p.803, Summary paragraph): Instructs clinicians to 'continue at a dose suggested in Tables 8.9–8.14' — omits Table 8.8 (Antipsychotics); should read 'Tables 8.8–8.14'.",
+    "Garbled range & drug-name typo (Book p.778 | PDF p.802, Table 8.12 Donepezil & Table 8.13 Bremelanotide): Donepezil prints 'GFR <=10–50mL/min' (meaning across mild-severe CKD down to <=10mL/min); Bremelanotide misspells Melanotan II as 'Melotan II' twice (Ref 210 spells 'Melanotan II' correctly)."
+  ],
+  "status": "approved"
+}

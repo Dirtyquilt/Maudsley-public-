@@ -1,0 +1,149 @@
+{
+  "id": "ch14-working-towards-adherence-p2",
+  "title": "Working Towards Adherence (Part 2 of 2): Targeted Interventions (Table 14.3), Compliance Aids, LAIs, Incentives & Psychological Approaches",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "adherence-restarting-off-label-mha-im",
+    "antipsychotic-lai-depots",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "penfluridol"
+  ],
+  "drug_roles": {
+    "aripiprazole": "p.933: Abilify MyCite (FDA-approved oral tablet with embedded transmitting ingestion sensor) — evidence for effectiveness is slim",
+    "penfluridol": "p.933: Weekly long-acting oral antipsychotic alternative to depots — avoids injections, though supervised oral dosing still offers less certainty than LAIs"
+  },
+  "synonyms": [
+    "Table 14.3",
+    "intentional non-adherence",
+    "unintentional non-adherence",
+    "compliance aids",
+    "dosette box",
+    "compliance therapy",
+    "financial incentives",
+    "Abilify MyCite"
+  ],
+  "source": {
+    "chapter": 14,
+    "section": "Working towards adherence",
+    "book_pages": "932-936",
+    "pdf_pages": "956-960",
+    "tables_figures": [
+      "Table 14.3 Interventions for non-adherence (p.932)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Match Interventions to Intentional vs Unintentional Drivers (Table 14.3) — Ask 'What Have I Done to Help This Patient Take This Medication?'",
+      "drug_id": "",
+      "dose": "Only 10% of non-adherent patients simply forget -> dosette boxes alone rarely fix intentional non-adherence; LAI maintenance reduces relative relapse risk by 30% (10% absolute) vs oral",
+      "evidence": "Maudsley 15e (pp.932–934, Table 14.3): Tailored biopsychosocial interventions (alliance, side-effect monitoring, simplified dosing, psychoeducation + behavioural change, LAIs) outperform generic one-size-fits-all measures."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TARGETING INTENTIONAL VS UNINTENTIONAL NON-ADHERENCE (p.932, Table 14.3): Separate drivers before intervening: (1) INTENTIONAL non-adherence -> psychoeducation (verbal + written foundation, but weak without behaviour-change components), motivational interviewing (goal-setting), multi-session adherence therapy (exploring dysfunctional beliefs), CBT (residual symptoms & beliefs), cognitive remediation, mindfulness, periodic adverse-effect monitoring, non-judgemental therapeutic alliance, and family psychoeducation/therapy. (2) UNINTENTIONAL non-adherence -> simplify regimen (fewer drugs/lower frequency), medication-taking aids, habit pairing (breakfast, brushing teeth, bedtime), SMS/email/phone reminders, and pharmacy support for physical impairments (e.g. opening bottles); evidence for electronic adherence monitoring (EAM) alone is weak.",
+      "drug": "Diagnose whether non-adherence is intentional (beliefs/side effects) or unintentional (forgetting/complexity) and tailor Table 14.3 tools",
+      "drug_id": "",
+      "dose": "Simplify dosing frequency and proactively manage adverse effects at every review",
+      "duration": "Re-evaluate adherence barriers and document care-plan actions at every new prescription",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MEDICATION-TAKING AIDS, DEPOTS/LAIs & DIGITAL/WEEKLY ALTERNATIVES (pp.932–933): (1) Compliance aids (multi-compartment boxes, up to 4 doses/day): useful ONLY for motivated but disorganised/cognitively impaired patients (only 10% of non-adherent patients simply forgot). Caveats: some drugs are UNSTABLE outside blister packs (notably oro-dispersible tablets!), filling is costly, error-prone and hard to adjust at short notice; structured electronic/in-person practical support programmes are more effective. (2) Depots / LAIs: meta-analyses show 30% relative and 10% absolute reduction in relapse vs oral treatment; NICE recommends them for non-adherent patients or patient preference. Crucially, LAIs do NOT fix underlying reasons for non-adherence (>50% discontinuation on SGA depots in systematic review), but they prevent abrupt plasma drops and guarantee adherence transparency (underused: <1 in 5 US patients with recent non-adherence). (3) Alternatives: weekly oral PENFLURIDOL avoids injections (though supervised oral intake still allows cheeking/disguising); US-approved ABILIFY MYCITE (aripiprazole with embedded ingestion sensor) has slim evidence of effectiveness.",
+      "drug": "Offer LAI antipsychotics for adherence certainty & gradual plasma decline; reserve compliance aids for motivated disorganised patients (never unpack unstable oro-dispersible tablets)",
+      "drug_id": "aripiprazole",
+      "dose": "LAI reduces relative relapse risk by 30% (10% absolute) vs oral; address underlying beliefs even after switching to LAI",
+      "duration": "Monitor ongoing clinic attendance (SGA LAI discontinuation can still exceed 50%)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "FINANCIAL INCENTIVES, PSYCHOLOGICAL INTERVENTIONS & CARE-PLAN COMMITMENT (pp.933–934): (1) Financial incentives: controversial; RCTs show adherence increases DURING payment (without reducing intrinsic motivation), but complete adherence reached only 28% and gains DECLINED at 6- and 24-month follow-up once payments ceased; acceptability reviews note methodological limits. (2) Psychological interventions: adherence correlates with health beliefs, self-efficacy, locus of control and family support. Maudsley 'compliance therapy' (active listening + CBT + motivational interviewing + information) improved adherence and reduced 6-month admissions in pilot work (a replication without staff training/supervision failed, though trainee education improved empathy). (3) Communication & explanatory models: patients often hold non-biological models of psychosis (only >1/3 of white English patients viewed schizophrenia as substantially biological); inviting patients with SMI to read their own clinical notes improved understanding of why medicines were prescribed. Conclusion: at the end of EVERY first prescription, ask 'What have I done to help this patient take this medication?' and record the answer in the care plan.",
+      "drug": "Combine empathic exploration of explanatory models, open notes sharing & structured care-plan adherence actions",
+      "drug_id": "",
+      "dose": "Record explicit adherence-support steps in the care plan with every initial prescription",
+      "duration": "Ongoing biopsychosocial review (financial incentives do not sustain gains after stopping)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clinician considers placing oro-dispersible tablets into a multi-compartment compliance aid (dosette box)",
+      "action": "DO NOT repackage unstable formulations — oro-dispersible tablets (often prescribed for non-adherent patients) degrade when removed from blister packs, and filling aids is error-prone."
+    },
+    {
+      "condition": "Patient switched from oral antipsychotic to an SGA LAI for non-adherence",
+      "action": "Continue exploring beliefs, side effects and therapeutic alliance — switching to an LAI ensures adherence visibility and slows plasma decline, but does NOT address root drivers (>50% discontinuation on SGA depots)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 14.3 Targeted Interventions for Intentional vs Unintentional Non-Adherence (p.932)",
+      "headers": [
+        "Intentional Non-Adherence",
+        "Unintentional Non-Adherence"
+      ],
+      "rows": [
+        [
+          "Psychoeducation (verbal + written foundation; combine with behaviour change)",
+          "Simplify dose regimen (reduce number of drugs and/or frequency)"
+        ],
+        [
+          "Motivational interviewing for goal-setting",
+          "Dispensing interventions / medication-taking aids (motivated, disorganised patients only)"
+        ],
+        [
+          "Adherence therapy (multi-session exploration of dysfunctional beliefs, info & goals)",
+          "Electronic adherence monitoring — EAM (evidence is weak)"
+        ],
+        [
+          "CBT (control residual symptoms & address dysfunctional treatment beliefs)",
+          "Pairing medication with daily habits (breakfast, brushing teeth, bedtime)"
+        ],
+        [
+          "Cognitive remediation (cognitive deficit & thought disorder in psychosis)",
+          "Technology reminders (SMS, email, telephone)"
+        ],
+        [
+          "Mindfulness; regular periodic adverse-effect monitoring; non-judgemental alliance; family psychoeducation/therapy",
+          "Pharmacy interventions for physical impairments (e.g. easy-open containers)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Care-plan adherence review ('What have I done to help this patient take this medication?') & periodic side-effect check",
+      "when": "At every first prescription and each follow-up appointment",
+      "action_threshold": "Any missed LAI, unaddressed adverse effect, or mismatch in illness explanatory model warrants immediate collaborative revision of the adherence plan."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Filling multi-compartment compliance aids in care homes is error-prone and difficult to amend quickly when prescriptions change.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "COMPLIANCE AIDS ARE NOT A FIX FOR INTENTIONAL NON-ADHERENCE: Only 10% of non-adherent patients simply forgot; removing unstable medicines (especially oro-dispersible tablets) from blister packs degrades stability.",
+    "LAIs DO NOT SOLVE ROOT CAUSES: Although depots cut relative relapse risk by 30% (10% absolute) and prevent abrupt plasma drops, SGA depot discontinuation still exceeds 50% without addressing beliefs/side effects.",
+    "FINANCIAL INCENTIVES FADE ON CESSATION: Adherence gains decline at 6- and 24-month follow-up once payments stop (complete adherence only 28% during active incentives)."
+  ],
+  "notes": [
+    "Pages 934–936 contain References 1–66 for the entire Working Towards Adherence section (Parts 1 and 2)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

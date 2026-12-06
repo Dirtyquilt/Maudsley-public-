@@ -1,0 +1,227 @@
+{
+  "id": "ch01-ecg-changes-qt-prolongation-p1",
+  "title": "ECG changes – QT prolongation (Part 1 of 2): QTc drug risk classification & physiological risk factors",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "qt-prolongation-ecg",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "brexpiprazole",
+    "cariprazine",
+    "lurasidone",
+    "lumateperone",
+    "aripiprazole",
+    "asenapine",
+    "clozapine",
+    "flupentixol",
+    "fluphenazine",
+    "perphenazine",
+    "olanzapine",
+    "paliperidone",
+    "risperidone",
+    "sulpiride",
+    "zuclopenthixol",
+    "amisulpride",
+    "chlorpromazine",
+    "haloperidol",
+    "iloperidone",
+    "levomepromazine",
+    "melperone",
+    "pimavanserin",
+    "quetiapine",
+    "ziprasidone",
+    "pimozide",
+    "sertindole",
+    "loxapine",
+    "pipotiazine",
+    "trifluoperazine"
+  ],
+  "drug_roles": {
+    "brexpiprazole": "No effect on QTc (Table 1.35; one small study n=16 noted +10.1ms Hodges QTc & dispersion rise, all other data show no effect)",
+    "cariprazine": "No effect on QTc (Table 1.35)",
+    "lurasidone": "No effect on QTc (Table 1.35; US label study showed +7.5ms at 120mg & +4.6ms at 600mg without dose-response; 1 probable QTc >500ms case reported)",
+    "lumateperone": "No effect on QTc* (Table 1.35; *limited clinical experience, association may still emerge)",
+    "aripiprazole": "Low effect on QTc** (Table 1.35; 1 TdP case, 2 QT cases, ~8ms healthy volunteer rise, yet lowest cardiac event rate 0.06% in >400,000 inpatients; low-dose add-on has no effect)",
+    "asenapine": "Low effect on QTc (Table 1.35)",
+    "clozapine": "Low effect on QTc (Table 1.35)",
+    "flupentixol": "Low effect on QTc (Table 1.35)",
+    "fluphenazine": "Low effect on QTc (Table 1.35)",
+    "perphenazine": "Low effect on QTc (Table 1.35)",
+    "olanzapine": "Low effect on QTc (Table 1.35; isolated QTc cases & IKr ion channel effects, other data suggest no effect)",
+    "paliperidone": "Low effect on QTc (Table 1.35)",
+    "risperidone": "Low effect on QTc (Table 1.35)",
+    "sulpiride": "Low effect on QTc (Table 1.35)",
+    "zuclopenthixol": "Low effect on QTc (Table 1.35)",
+    "amisulpride": "Moderate effect on QTc (Table 1.35; TdP common in overdose and strong association with TdP at clinical doses)",
+    "chlorpromazine": "Moderate effect on QTc (Table 1.35)",
+    "haloperidol": "Moderate effect on QTc (Table 1.35)",
+    "iloperidone": "Moderate effect on QTc (Table 1.35)",
+    "levomepromazine": "Moderate effect on QTc (Table 1.35)",
+    "melperone": "Moderate effect on QTc (Table 1.35)",
+    "pimavanserin": "Moderate effect on QTc (Table 1.35)",
+    "quetiapine": "Moderate effect on QTc (Table 1.35)",
+    "ziprasidone": "Moderate effect on QTc (Table 1.35; note minimal real-world evidence of cardiac toxicity despite moderate QTc effect)",
+    "pimozide": "High effect on QTc — extensive prolongation usually >20ms at clinical doses (Table 1.35)",
+    "sertindole": "High effect on QTc — extensive prolongation usually >20ms at clinical doses (Table 1.35)",
+    "loxapine": "Unknown effect on QTc (Table 1.35)",
+    "pipotiazine": "Unknown effect on QTc (Table 1.35)",
+    "trifluoperazine": "Unknown effect on QTc (Table 1.35)"
+  },
+  "synonyms": [
+    "QTc",
+    "TdP",
+    "torsades de pointes",
+    "Table 1.35",
+    "Table 1.36",
+    "RISQ-PATH",
+    "CredibleMeds",
+    "Bazett"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "ECG changes – QT prolongation",
+    "book_pages": "161-164",
+    "pdf_pages": "185-188",
+    "tables_figures": [
+      "Table 1.35 (p.163)",
+      "Table 1.36 (p.164)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "UNDERSTAND QTc THRESHOLDS & MEASUREMENT LIMITS: Normal QTc limits are <440ms (men) and <470ms (women). QTc >500ms carries a clearly increased arrhythmia risk; QT >650ms is more likely than not to induce torsades de pointes (TdP). Bazett's formula tends to overestimate QTc at higher heart rates; automated ECG models vary, and even cardiologists show up to 20ms inter-rater variability. Drug-induced QTc prolongation is greatest at peak plasma concentration and least obvious at trough.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Measure on admission & per monitoring schedule",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "STRATIFY ANTIPSYCHOTIC QTc RISK (Table 1.35): Categories (mainly Bazett): No effect = no QTc prolongation at therapeutic doses or overdose; Low effect = severe prolongation only in overdose or small clinical mean rise (<10ms); Moderate effect = mean prolongation >10ms at normal doses or ECG officially recommended in some settings; High effect = extensive average prolongation (usually >20ms at normal doses).",
+      "drug": "See Table 1.35",
+      "drug_id": "",
+      "dose": "Risk is probably dose-related (overall total dose in polypharmacy)",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SCREEN FOR PHYSIOLOGICAL & MEDICAL RISK FACTORS (Table 1.36): Additional risk factors are almost always present in antipsychotic-induced TdP. Actively check cardiac disease (long QT syndrome, bradycardia, ischaemic heart disease, myocarditis, MI, LVH), electrolytes (hypokalaemia — common in acute psychotic admissions, hypomagnesaemia, hypocalcaemia), and patient factors (extreme exertion, stress/shock, anorexia nervosa, extremes of age — children & elderly, female sex). Use RISQ-PATH (98% NPV) and CredibleMeds to refine monitoring.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "At baseline and before dose escalation",
+      "if_no_response": "See Part 2 (pp.165-168) for non-psychotropic interactions (Table 1.37), ECG timing, and QTc action thresholds (Table 1.38)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Aripiprazole, Lurasidone, and Brexpiprazole nuances (p.164)",
+      "action": "Aripiprazole remains 'Low effect' (contradictory data: most studies show QTc decrease, and >400,000-inpatient 20-year study found lowest cardiac event rate 0.06%, yet isolated TdP/QT cases & ~8ms volunteer rise exist). Lurasidone remains 'No effect' (US label noted +7.5ms at 120mg [111mg] and +4.6ms at 600mg [555mg], non-dose-dependent; 1 probable >500ms case). Brexpiprazole remains 'No effect' (one n=16 study found +10.1ms Hodges QTc & dispersion rise; all other data show no effect)."
+    },
+    {
+      "condition": "QTc prolongation vs real-world TdP risk",
+      "action": "QTc prolongation does not always equate directly to TdP/sudden death (e.g. ziprasidone has a moderate QTc effect with minimal real-world cardiac toxicity, whereas amisulpride has moderate QTc effect with common TdP in overdose and strong TdP link at clinical doses). Other antipsychotic ECG changes include atrial fibrillation, giant P waves, T-wave changes, and heart block."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.35 Antipsychotics – effect on QTc (p.163)",
+      "headers": [
+        "Drug",
+        "Effect on QTc",
+        "Footnotes / Clinical notes"
+      ],
+      "rows": [
+        ["Brexpiprazole", "No effect", "No QTc prolongation at clinical doses or overdose (1 small n=16 study noted +10.1ms Hodges; all other data no effect)"],
+        ["Cariprazine", "No effect", "No QTc prolongation at clinical doses or overdose"],
+        ["Lurasidone", "No effect", "Minimal/no effect in patient studies; 1 probable QTc >500ms case reported"],
+        ["Lumateperone*", "No effect", "*Limited clinical experience (association with QT prolongation may emerge)"],
+        ["Aripiprazole**", "Low effect", "**1 TdP case, 2 QT cases, database TdP signal; ~8ms healthy volunteer rise; may increase QT dispersion; low-dose add-on has no effect; lowest cardiac event rate (0.06%) in >400,000 inpatients"],
+        ["Asenapine", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Clozapine", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Flupentixol", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Fluphenazine", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Perphenazine", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Prochlorperazine", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms) (not indexed separately)"],
+        ["Olanzapine†", "Low effect", "†Isolated cases of QTc prolongation and IKr cardiac ion channel effects; other data suggest no effect"],
+        ["Paliperidone", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Risperidone", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Sulpiride", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Zuclopenthixol", "Low effect", "Severe QTc rise only in overdose or small mean clinical rise (<10ms)"],
+        ["Amisulpride‡", "Moderate effect", "‡TdP common in overdose; strong association with TdP in clinical doses"],
+        ["Chlorpromazine", "Moderate effect", "Mean QTc rise >10ms at normal clinical doses or ECG recommended in some settings"],
+        ["Haloperidol", "Moderate effect", "Mean QTc rise >10ms at normal clinical doses or ECG recommended in some settings"],
+        ["Iloperidone", "Moderate effect", "Mean QTc rise >10ms at normal clinical doses or ECG recommended in some settings"],
+        ["Levomepromazine", "Moderate effect", "Mean QTc rise >10ms at normal clinical doses or ECG recommended in some settings"],
+        ["Melperone", "Moderate effect", "Mean QTc rise >10ms at normal clinical doses or ECG recommended in some settings"],
+        ["Pimavanserin", "Moderate effect", "Mean QTc rise >10ms at normal clinical doses or ECG recommended in some settings"],
+        ["Quetiapine", "Moderate effect", "Mean QTc rise >10ms at normal clinical doses or ECG recommended in some settings"],
+        ["Ziprasidone", "Moderate effect", "Moderate QTc effect, but minimal real-world evidence of cardiac toxicity"],
+        ["Pimozide", "High effect", "Extensive average QTc prolongation (usually >20ms at normal clinical doses)"],
+        ["Sertindole", "High effect", "Extensive average QTc prolongation (usually >20ms at normal clinical doses)"],
+        ["Loxapine", "Unknown effect", "Insufficient data to classify QTc effect"],
+        ["Pipotiazine", "Unknown effect", "Insufficient data to classify QTc effect"],
+        ["Trifluoperazine", "Unknown effect", "Insufficient data to classify QTc effect"]
+      ]
+    },
+    {
+      "title": "Table 1.36 Physiological risk factors for QTc prolongation and arrhythmia (p.164)",
+      "headers": [
+        "Category",
+        "Risk factors"
+      ],
+      "rows": [
+        [
+          "Cardiac",
+          "Long QT syndrome; Bradycardia; Ischaemic heart disease; Myocarditis; Myocardial infarction; Left ventricular hypertrophy"
+        ],
+        [
+          "Metabolic",
+          "Hypokalaemia (more common in acute psychotic admissions); Hypomagnesaemia; Hypocalcaemia"
+        ],
+        [
+          "Others",
+          "Extreme physical exertion; Stress or shock; Anorexia nervosa; Extremes of age (children and elderly more susceptible); Female gender; occult genetic potassium-channel or CYP variants"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "12-lead ECG (QTc & T-wave morphology)",
+      "when": "On admission to inpatient units (NICE guideline) and per annual / post-titration rules in Part 2",
+      "action_threshold": "Normal limits: 440ms (men), 470ms (women); >500ms = clearly increased arrhythmia risk; >650ms = likely to induce TdP; inspect T-wave peak-to-end and U-wave interference"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Extremes of age (elderly) increase susceptibility to QT changes and TdP.",
+    "children": "Children are more susceptible to QT changes; note most paediatric studies with aripiprazole show QTc decrease.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Long QT syndrome, bradycardia, IHD, myocarditis, MI, and LVH markedly increase TdP risk.",
+    "substance_use": "Alcohol intake contributes to physiological variation in QTc interval."
+  },
+  "warnings": [
+    "Although absolute TdP risk is low (0 to 19.2 per 100,000 patient-years), antipsychotic-related cardiac death risk is substantially higher than fatal agranulocytosis with clozapine.",
+    "Pimozide and Sertindole are HIGH-effect QTc prolongers (>20ms average at clinical doses); Amisulpride has a strong TdP link in both clinical doses and overdose.",
+    "Hypokalaemia-related QTc prolongation is especially common in acute psychotic admissions — check and correct K+, Mg2+, and Ca2+.",
+    "Bazett's formula overestimates QTc during tachycardia; U waves complicate manual and automated T-wave end detection."
+  ],
+  "notes": [
+    "Prevalence of prolonged QTc in schizophrenia on antipsychotics: ~4% in systematic review (7.6% among psychiatric inpatients who had an ECG); schizophrenia itself may prolong baseline QT (e.g. 418ms vs 393ms).",
+    "Prochlorperazine appears in Table 1.35 under 'Low effect' (retained in table; not indexed as a separate formulary drug).",
+    "RISQ-PATH scoring system (using CredibleMeds drug tiers) achieves 98% negative predictive value to safely reduce unnecessary ECG monitoring in low-risk patients."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

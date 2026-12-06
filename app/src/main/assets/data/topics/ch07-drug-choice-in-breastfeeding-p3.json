@@ -1,0 +1,262 @@
+{
+  "id": "ch07-drug-choice-in-breastfeeding-p3",
+  "title": "Drug Choice in Breastfeeding (Part 3 of 4): Mood Stabilisers (Table 7.4), Hypnotics & Benzodiazepines (Table 7.5) & Stimulants/ADHD (Table 7.6)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "breastfeeding-prescribing",
+    "bipolar-prophylaxis-monitoring",
+    "anxiety-spectrum-disorders",
+    "adult-adhd"
+  ],
+  "drug_tags": [
+    "alprazolam",
+    "atomoxetine",
+    "carbamazepine",
+    "clonazepam",
+    "dexamfetamine",
+    "diazepam",
+    "lamotrigine",
+    "lisdexamfetamine",
+    "lithium",
+    "lorazepam",
+    "methylphenidate",
+    "modafinil",
+    "oxazepam",
+    "promethazine",
+    "topiramate",
+    "valproate",
+    "zaleplon",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "alprazolam": "Table 7.5 BZDs: Restlessness & mild drowsiness reported in breastfed infants",
+    "atomoxetine": "Table 7.6 Stimulants: No published breastfeeding data available at time of writing",
+    "carbamazepine": "Table 7.4: Generally low infant plasma (1 adult therapeutic level); RID 1.1-7.3%; 2 hepatic dysfunction/cholestatic hepatitis cases, 1 seizure-like/drowsiness (polypharmacy), poor suckling/hyperexcitability; prospective studies (n=199, n=181) found NO IQ/dev impairment",
+    "clonazepam": "Table 7.5 BZDs: Infant plasma undetectable to 10% maternal; RID 2.8%; 1 case of PERSISTENT APNOEA in breastfed infant (+ class sedation/lethargy/weight loss/jaundice)",
+    "dexamfetamine": "Table 7.6 Stimulants: Infant plasma undetectable to 14% maternal; RID 2.4-10.6%; no acute AEs reported (dev not assessed)",
+    "diazepam": "Table 7.5 BZDs: RID 0.88-7.1%; long half-life -> risk of sedation, lethargy, weight loss & mild jaundice (prefer short-t1/2 agent if sedative unavoidable)",
+    "lamotrigine": "Table 7.4: HIGH infant plasma UP TO 48% MATERNAL; RID 9.2-18.3%; COPE recommends CLOSE INFANT MONITORING & specialist neonatologist consultation; 7 thrombocytosis, 1 severe cyanotic episode/apnoea needing resuscitation (maternal 850mg/d), 1 normocytic anaemia + neutropenia, 3 rashes; NO IQ impairment at 3y/6y",
+    "lisdexamfetamine": "Table 7.6 Stimulants: No published breastfeeding data available at time of writing",
+    "lithium": "Table 7.4 NB AVOID BREASTFEEDING: VERY HIGH infant plasma UP TO 57% MATERNAL; RID 12-30.1%; early feeding problems, raised urea & creatinine, non-specific toxicity, elevated TSH, cyanosis/lethargy/hypothermia/hypotonia/heart murmur; continue maternal lithium & formula-feed",
+    "lorazepam": "Table 7.5 BZDs: Short half-life; RID 2.6-2.9% (Table 7.1: avoid sedatives if possible; if needed prefer short t1/2)",
+    "methylphenidate": "Table 7.6 Stimulants: Infant plasma UNDETECTABLE; VERY LOW RID 0.16-0.7%; NO acute or developmental AEs reported",
+    "modafinil": "Table 7.6 Stimulants: Modafinil RID 5.3% (infant plasma not reported); Armodafinil infant plasma 1.5%*, RID 4.85%; no acute AEs reported (dev not assessed)",
+    "oxazepam": "Table 7.5 BZDs: Short half-life; VERY LOW RID 0.28-1%",
+    "promethazine": "Table 7.5 Hypnotics: No published breastfeeding data available at time of writing",
+    "topiramate": "Table 7.4: Infant plasma undetectable to 20% maternal; HIGH RID 3-35%; diarrhoea reported (dev not assessed)",
+    "valproate": "Table 7.4: Low infant plasma <2% maternal; RID 1.4-1.7%; 1 thrombocytopenia & anaemia reversing on stopping breastfeeding (in utero exposure); NO IQ impairment from breast milk (strict UK MHRA pregnancy-prevention rules apply to all women <55y!)",
+    "zaleplon": "Table 7.5 Z-drugs: Infant plasma not reported; RID 1.5%; no acute AEs reported (dev not studied)",
+    "zolpidem": "Table 7.5 Z-drugs: Infant plasma UNDETECTABLE; VERY LOW RID 0.02-0.18%; no acute AEs reported (dev not studied)",
+    "zopiclone": "Table 7.5 Z-drugs: Infant plasma not reported; RID 1.5%; no acute AEs reported (dev not studied)"
+  },
+  "synonyms": [
+    "Table 7.4",
+    "Table 7.5",
+    "Table 7.6",
+    "lithium breastfeeding",
+    "lamotrigine breastfeeding",
+    "benzodiazepines breastfeeding",
+    "methylphenidate breastfeeding",
+    "z-drugs breastfeeding"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in breastfeeding",
+    "book_pages": "744-748",
+    "pdf_pages": "768-772",
+    "tables_figures": [
+      "Table 7.4 Mood stabilisers in breastfeeding (pp.744-745)",
+      "Table 7.5 Hypnotics in breastfeeding (p.746)",
+      "Table 7.6 Stimulants in breastfeeding (p.747)"
+    ]
+  },
+  "provenance": "verbatim",
+  "first_line": [
+    {
+      "drug": "Lithium -> NB AVOID breastfeeding (continue lithium, formula-feed); Lamotrigine -> close infant monitoring & neonatology input (COPE)",
+      "drug_id": "lithium",
+      "dose": "Lithium infant levels reach 57% maternal (RID 12-30.1%) -> formula-feed; Lamotrigine reaches 48% maternal (RID 9.2-18.3%) -> monitor for apnoea, rash, cytopenias & thrombocytosis",
+      "evidence": "Table 7.4: Lithium causes infant renal/thyroid/CNS toxicity; anticonvulsants (carbamazepine, lamotrigine, valproate) show NO IQ impairment from breast milk in prospective studies (n=199, n=181)."
+    },
+    {
+      "drug": "Avoid routine sedatives (use short-t1/2 oxazepam/lorazepam or zolpidem if essential); Methylphenidate has lowest stimulant transfer",
+      "drug_id": "methylphenidate",
+      "dose": "Zolpidem RID 0.02-0.18% (undetectable); Oxazepam RID 0.28-1%; Methylphenidate RID 0.16-0.7% (undetectable, no AEs)",
+      "evidence": "Tables 7.5 & 7.6: Z-drugs and methylphenidate show minimal milk transfer and zero reported acute infant adverse effects."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MOOD STABILISERS IN BREASTFEEDING (pp.744-745, Table 7.4): (1) LITHIUM — NB AVOID BREASTFEEDING (continue lithium, formula-feed): infant plasma UP TO 57% maternal, RID 12-30.1%; feeding problems, raised urea/creatinine, non-specific toxicity, elevated TSH, cyanosis, lethargy, hypothermia, hypotonia & heart murmur. (2) LAMOTRIGINE — infant plasma UP TO 48% maternal, RID 9.2-18.3%; COPE recommends CLOSE INFANT MONITORING & specialist neonatologist consultation where possible; reported 7 thrombocytosis cases, 1 severe cyanotic episode/apnoea needing resuscitation (maternal 850mg/d, infant upper-therapeutic level), 1 normocytic anaemia + asymptomatic neutropenia, 3 rashes (eczema/soy/spontaneous); prospective studies (n=199, n=181) found NO IQ impairment. (3) CARBAMAZEPINE — RID 1.1-7.3%, generally low infant plasma (1 adult therapeutic level); 2 hepatic dysfunction/cholestatic hepatitis cases, 1 seizure-like/drowsiness (polypharmacy), poor suckling/hyperexcitability; NO IQ impairment. (4) VALPROATE — <2% maternal plasma, RID 1.4-1.7%; 1 thrombocytopenia/anaemia reversing on stopping breastfeeding; NO IQ impairment from breast milk (note UK MHRA strict contraception/2-specialist mandate for all women <55y). (5) TOPIRAMATE — undetectable to 20% maternal, RID 3-35%; diarrhoea reported.",
+      "drug": "Mood stabilisers (NB AVOID breastfeeding on Lithium; monitor infants closely on Lamotrigine)",
+      "drug_id": "lamotrigine",
+      "dose": "Check infant breathing/colour, rash, FBC (lamotrigine/valproate) & LFTs/jaundice (carbamazepine)",
+      "duration": "Throughout lactation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HYPNOTICS, BENZODIAZEPINES, PROMETHAZINE & Z-DRUGS IN BREASTFEEDING (p.746, Table 7.5): Sedatives are best avoided during breastfeeding (and NEVER breastfeed in bed due to roll-over hypoxia risk); if essential, choose a SHORT-HALF-LIFE drug. (1) BENZODIAZEPINES — RID: oxazepam 0.28-1%, lorazepam 2.6-2.9%, clonazepam 2.8% (plasma undetectable–10% maternal), diazepam 0.88-7.1%; acute infant AEs: sedation, lethargy, weight loss, mild jaundice, 1 PERSISTENT APNOEA with clonazepam, restlessness/drowsiness with alprazolam, 2/124 CNS depression in survey. (2) Z-DRUGS — ZOLPIDEM (undetectable infant plasma, RID 0.02-0.18%), ZOPICLONE (RID 1.5%), ZALEPLON (RID 1.5%): NO acute infant AEs reported (dev not studied). (3) PROMETHAZINE — no published breastfeeding data available.",
+      "drug": "Avoid sedatives; if unavoidable prefer short-t1/2 (Zolpidem / Oxazepam / Lorazepam)",
+      "drug_id": "zolpidem",
+      "dose": "Lowest effective short-term dose; avoid clonazepam/diazepam accumulation",
+      "duration": "Short-term only; monitor infant sedation, breathing & feeding",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "STIMULANTS & ADHD MEDICATIONS IN BREASTFEEDING (p.747, Table 7.6): Usually advisable to continue the drug prescribed during pregnancy; when initiating postpartum weigh prior response. (1) METHYLPHENIDATE — infant plasma UNDETECTABLE, RID 0.16-0.7%, NO acute or developmental AEs reported (lowest-exposure option). (2) DEXAMFETAMINE — infant plasma undetectable to 14% maternal, RID 2.4-10.6%, no acute AEs reported (dev not assessed). (3) MODAFINIL — modafinil RID 5.3% (armodafinil infant plasma 1.5%, RID 4.85%), no acute AEs reported (dev not assessed; remember UK MHRA pregnancy contraindication!). (4) ATOMOXETINE & LISDEXAMFETAMINE — no published breastfeeding data available at time of writing.",
+      "drug": "Methylphenidate (lowest transfer: undetectable, RID 0.16-0.7%) / Dexamfetamine",
+      "drug_id": "methylphenidate",
+      "dose": "Continue pregnancy regimen or prefer methylphenidate when initiating postpartum",
+      "duration": "Monitor infant feeding, sleep & growth",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Breastfeeding mother on high-dose Lamotrigine (especially after postpartum clearance drop)",
+      "action": "Follow COPE guidance: arrange specialist neonatologist consultation & close monitoring for apnoea/cyanosis, sedation, rash, thrombocytosis, anaemia or neutropenia (and re-check maternal lamotrigine levels postpartum as clearance falls!)."
+    },
+    {
+      "condition": "Breastfeeding mother needs a short-term hypnotic or anxiolytic",
+      "action": "Avoid long-acting BZDs (diazepam, clonazepam — persistent apnoea reported). Prefer non-drug sleep support; if medication essential, short-half-life zolpidem (RID 0.02-0.18%, undetectable) or oxazepam (RID 0.28-1%) minimise accumulation — strictly advise NO breastfeeding in bed."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 7.4: Mood Stabilisers in Breastfeeding (pp.744-745)",
+      "headers": [
+        "Drug",
+        "Infant Plasma Concentration",
+        "RID (%)",
+        "Reported Acute & Developmental Effects"
+      ],
+      "rows": [
+        [
+          "Carbamazepine",
+          "Generally low (1 adult therapeutic range)",
+          "1.1-7.3%",
+          "2 hepatic dysfunction/cholestatic hepatitis cases, 1 seizure-like/drowsiness (polypharmacy), poor suckling/hyperexcitability; NO IQ/dev impairment (n=199, n=181)"
+        ],
+        [
+          "Lamotrigine",
+          "UP TO 48% maternal (COPE: close monitoring & neonatology consult)",
+          "9.2-18.3%",
+          "7 thrombocytosis; 1 severe cyanotic episode/apnoea needing resuscitation (maternal 850mg/d); 1 anaemia + neutropenia; 3 rashes; NO IQ/dev impairment (n=199, n=181)"
+        ],
+        [
+          "Lithium (NB AVOID)",
+          "UP TO 57% maternal",
+          "12-30.1%",
+          "Feeding problems, raised urea & creatinine, toxicity, elevated TSH, cyanosis, lethargy, hypothermia, hypotonia, heart murmur; no dev AEs reported"
+        ],
+        [
+          "Topiramate",
+          "Undetectable to 20% maternal",
+          "3-35%",
+          "Diarrhoea; dev not assessed"
+        ],
+        [
+          "Valproate",
+          "<2% maternal",
+          "1.4-1.7%",
+          "1 thrombocytopenia & anaemia reversed on stopping breastfeeding (in utero exposure); NO IQ impairment from breast milk"
+        ]
+      ]
+    },
+    {
+      "title": "Table 7.5 & Table 7.6: Hypnotics & Stimulants in Breastfeeding (pp.746-747)",
+      "headers": [
+        "Drug",
+        "Infant Plasma Concentration",
+        "RID (%)",
+        "Reported Acute & Developmental Effects"
+      ],
+      "rows": [
+        [
+          "Benzodiazepines (clonazepam, diazepam, lorazepam, oxazepam, alprazolam)",
+          "Clonazepam: undetectable–10% maternal",
+          "Oxazepam 0.28-1%; Lorazepam 2.6-2.9%; Clonazepam 2.8%; Diazepam 0.88-7.1%",
+          "Sedation, lethargy, weight loss, mild jaundice; 1 PERSISTENT APNOEA (clonazepam); restlessness/drowsiness (alprazolam); 2/124 CNS depression; dev not studied"
+        ],
+        [
+          "Promethazine",
+          "No published data",
+          "—",
+          "—"
+        ],
+        [
+          "Zolpidem / Zopiclone / Zaleplon",
+          "Zolpidem: undetectable (others not reported)",
+          "Zolpidem 0.02-0.18%; Zopiclone 1.5%; Zaleplon 1.5%",
+          "None reported (dev not studied)"
+        ],
+        [
+          "Methylphenidate",
+          "Undetectable",
+          "0.16-0.7%",
+          "None reported (acute or developmental)"
+        ],
+        [
+          "Dexamfetamine",
+          "Undetectable–14% maternal",
+          "2.4-10.6%",
+          "None acute (dev not assessed)"
+        ],
+        [
+          "Modafinil (Armodafinil)",
+          "Armodafinil 1.5% (Modafinil not reported)",
+          "Modafinil 5.3%; Armodafinil 4.85%",
+          "None acute (dev not assessed)"
+        ],
+        [
+          "Atomoxetine & Lisdexamfetamine",
+          "No published data",
+          "—",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Close neonatal monitoring + neonatology consult (Lamotrigine)",
+      "when": "Throughout breastfeeding on lamotrigine (COPE recommendation)",
+      "action_threshold": "Watch for apnoea/cyanosis, poor feeding, rash, thrombocytosis, anaemia or neutropenia; reduce maternal dose postpartum as clearance drops."
+    },
+    {
+      "test": "Infant hepatic & haematological vigilance (Carbamazepine / Valproate) & respiratory/sedation check (BZDs)",
+      "when": "Postnatal follow-up visits",
+      "action_threshold": "Investigate jaundice (carbamazepine cholestatic hepatitis), bruising/pallor (valproate cytopenia) or apnoea/CNS depression (clonazepam/BZDs)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Remember lamotrigine clearance drops sharply postpartum, raising maternal & breast-milk lamotrigine exposure if pregnancy doses are not stepped down!",
+    "breastfeeding": "Complete lactation datasets for Mood Stabilisers (Table 7.4), Hypnotics/BZDs/Z-drugs (Table 7.5) and Stimulants/ADHD (Table 7.6).",
+    "elderly": "",
+    "children": "Avoid breastfeeding on lithium (57% maternal levels, renal/thyroid/CNS toxicity); monitor lamotrigine infants closely for apnoea/cytopenias.",
+    "renal": "Lithium infant toxicity manifests with raised urea & creatinine.",
+    "hepatic": "Carbamazepine breast milk exposure has rare reports of infant cholestatic hepatitis / transient hepatic dysfunction with raised GGT & bilirubin.",
+    "cardiac": "Lithium breast milk toxicity included a case of infant heart murmur, cyanosis & hypothermia.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "LITHIUM: NB AVOID breastfeeding (infant plasma up to 57% maternal, RID 12-30.1%; renal, thyroid & CNS toxicity) — continue lithium and formula-feed.",
+    "LAMOTRIGINE: Reaches up to 48% of maternal plasma (RID 9.2-18.3%) with a case of severe infant cyanosis/apnoea requiring resuscitation — COPE advises close monitoring & neonatology consultation.",
+    "CLONAZEPAM has a reported case of persistent neonatal apnoea during breastfeeding; avoid long-half-life BZDs and NEVER breastfeed in bed on sedatives.",
+    "Topiramate RID reaches 3-35% (infant plasma up to 20% maternal; diarrhoea reported)."
+  ],
+  "notes": [
+    "Prospective studies (n=199 at 3y, n=181 at 6y) confirm breastfeeding while taking carbamazepine, lamotrigine or valproate does NOT impair child IQ.",
+    "Book pp.747-748 contain References 1-57; References 58-208 continue in Part 4 (pp.749-752)."
+  ],
+  "verify_flags": [
+    "Source misspelling & missing unit (Book p.747 | PDF p.771, Table 7.6 Modafinil row): Misspells 'Armodafinil' as 'Armodafanil' TWICE ('Armodafanil = 1.5%' and 'Armodafanil = 4.85%', whereas Ref 208 on p.752 spells 'armodafinil' correctly), and omits '% of maternal plasma level' after '1.5%'."
+  ],
+  "status": "approved"
+}

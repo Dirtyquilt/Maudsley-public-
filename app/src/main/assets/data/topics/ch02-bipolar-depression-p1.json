@@ -1,0 +1,215 @@
+{
+  "id": "ch02-bipolar-depression-p1",
+  "title": "Bipolar depression (Part 1 of 2): international guidelines, meta-analyses & established treatments (Table 2.9)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "bipolar-depression"
+  ],
+  "drug_tags": [
+    "olanzapine",
+    "fluoxetine",
+    "quetiapine",
+    "lurasidone",
+    "lamotrigine",
+    "cariprazine",
+    "lumateperone",
+    "lithium",
+    "valproate",
+    "carbamazepine",
+    "citalopram",
+    "paroxetine",
+    "sertraline",
+    "venlafaxine",
+    "bupropion",
+    "ketamine",
+    "esketamine"
+  ],
+  "drug_roles": {
+    "olanzapine": "first-line option alone or with fluoxetine (Symbyax 6/25mg or 12/50mg -> equivalent 5/20mg or 10/40mg); olanzapine + fluoxetine ranked #1 in 2023 101-RCT NMA; lowest trial withdrawals; constrained by metabolic AEs",
+    "fluoxetine": "olanzapine + fluoxetine is NICE first-line and ranked most effective in 2023 NMA; strongest evidence for an antidepressant in bipolar depression",
+    "quetiapine": "first-line treatment of choice (300mg or 600mg/day in 5 large RCTs for BP-I & BP-II; may beat lithium & paroxetine; prevents depressive & manic relapse; does not induce mania; least well tolerated in 2024 review)",
+    "lurasidone": "first-line option (BAP; RANZCP; CANMAT adjunct) — 3 positive RCTs alone or with mood stabiliser & positive in sub-syndromal hypomania; dose-related response; beats aripiprazole & ziprasidone",
+    "lamotrigine": "first-line (BAP with antimanic cover; RANZCP; CANMAT) / second-line (NICE) — effective in acute bipolar depression & relapse prevention (robust with quetiapine; useful with lithium or in pregnancy); does not induce switching; slow titration needed (50mg effective, 200mg probably better; US up to 1200mg/day, mean ~250mg/day)",
+    "cariprazine": "first-line option (RANZCP, CANMAT, Maudsley summary) — effective in bipolar depression, smallest effect size among effective antipsychotics in NMA",
+    "lumateperone": "FDA-licensed robustly effective agent (2024 review; CANMAT second-line; North American first-line option per Maudsley summary)",
+    "lithium": "probably effective acutely (weak/methodologically limited acute data) with stronger relapse-prevention and strong anti-suicide evidence (~15% bipolar suicide rate)",
+    "valproate": "meta-analyses support small antidepressant effect, but NOT recommended due to teratogenic effects in both men and women (Table 2.9)",
+    "carbamazepine": "RANZCP second-line option (poor database; see Part 2 Table 2.11)",
+    "citalopram": "lamotrigine shown as effective as citalopram in bipolar depression",
+    "paroxetine": "quetiapine 300-600mg/day may be superior to paroxetine in bipolar depression",
+    "sertraline": "does not appear to increase switch rates in bipolar II depression (similar switch rate alone vs lithium + sertraline, though may lack relapse protection)",
+    "venlafaxine": "used with mood stabilisers, but MORE likely to induce a switch to mania",
+    "bupropion": "used as an antidepressant option alongside mood stabilisers (amfebutamone)",
+    "ketamine": "recent meta-analyses suggest probably effective in bipolar depression (low certainty; standard for refractory cases — see Part 2)",
+    "esketamine": "meta-analyses suggest probably effective in bipolar depression with low certainty (IV racemic ketamine possibly more effective)"
+  },
+  "synonyms": [
+    "Table 2.9",
+    "Symbyax",
+    "bipolar I depression",
+    "bipolar II depression",
+    "NICE bipolar depression",
+    "BAP bipolar depression",
+    "CANMAT",
+    "RANZCP",
+    "mood switch"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Bipolar depression (Guidelines, Meta-analyses & Table 2.9)",
+    "book_pages": "319-322",
+    "pdf_pages": "343-346",
+    "tables_figures": [
+      "Table 2.9 (pp.320-321)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Olanzapine + Fluoxetine",
+      "drug_id": "olanzapine",
+      "start_dose": "Symbyax 6/25mg daily (or separate tablets ~5mg olanzapine + 20mg fluoxetine)",
+      "usual_dose": "6/25mg or 12/50mg daily (or 5/20mg and 10/40mg daily)",
+      "max_dose": "12/50mg daily (Symbyax)",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Probably the most effective treatment available (ranked #1 in 2023 101-RCT NMA; NICE first-line), but constrained by olanzapine's metabolic/weight adverse effects. More effective than olanzapine alone or lamotrigine."
+    },
+    {
+      "drug": "Quetiapine",
+      "drug_id": "quetiapine",
+      "start_dose": "Standard titration",
+      "usual_dose": "300mg/day or 600mg/day",
+      "max_dose": "600mg/day (RCT range)",
+      "route": "PO",
+      "frequency": "Once daily (XL) or divided (IR)",
+      "notes": "NICE first-line monotherapy; 5 large RCTs confirm efficacy in BP-I & BP-II; prevents both depressive and manic relapse without inducing manic switch."
+    },
+    {
+      "drug": "Lurasidone",
+      "drug_id": "lurasidone",
+      "start_dose": "Standard titration (response is dose-related)",
+      "usual_dose": "Monotherapy or adjunct to lithium/valproate",
+      "max_dose": "See licensed maximums",
+      "route": "PO (with food)",
+      "frequency": "Once daily",
+      "notes": "BAP & RANZCP first-line (CANMAT first-line adjunct); effective alone or with mood stabilisers including sub-syndromal hypomanic symptoms; low metabolic burden."
+    },
+    {
+      "drug": "Lamotrigine",
+      "drug_id": "lamotrigine",
+      "start_dose": "Mandatory slow titration to minimise rash risk",
+      "usual_dose": "200mg/day (50mg/day has efficacy, 200mg/day probably better; USA up to 1200mg/day, mean ~250mg/day)",
+      "max_dose": "Guided by titration / levels (up to 1200mg/day reported in USA)",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "BAP/RANZCP first-line (with antimanic cover long-term) & NICE second-line. Does NOT induce switching or rapid cycling; robust combined with quetiapine; useful with lithium or in pregnancy."
+    },
+    {
+      "drug": "Cariprazine (or Lumateperone in North America)",
+      "drug_id": "cariprazine",
+      "start_dose": "1.5mg/day",
+      "usual_dose": "1.5mg/day (or 3mg/day; see Part 2 Table 2.10)",
+      "max_dose": "3mg/day",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Effective in bipolar depression (smallest effect size among effective antipsychotics in NMA; lumateperone also robustly effective where available)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RECOGNISE CLINICAL PROFILE & SUICIDE RISK: Compared with unipolar MDD, bipolar depressive episodes have faster onset, higher frequency/severity, shorter duration, more delusions, and reverse neuro-vegetative features (hyperphagia, hypersomnia). Bipolar depression accounts for the majority of symptomatic time and drives the ~15% suicide mortality in bipolar disorder.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Assessment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SELECT FIRST-LINE EVIDENCE-BASED TREATMENT (2023 101-RCT NMA & Guidelines): 2023 NMA efficacy ranking: (1) Olanzapine + Fluoxetine (most effective; NICE first-line, but metabolic burden), (2) Quetiapine (300-600mg/day; NICE first-line; prevents both poles), (3) Olanzapine alone, (4) Lurasidone (BAP/RANZCP first-line; low metabolic burden), (5) Lumateperone (North America), (6) Cariprazine, (7) Lamotrigine (least effective acutely in NMA partly due to slow titration, but valuable in relapse prevention, pregnancy, and combined with quetiapine/lithium). Individualise choice by adverse-effect profile, tolerability, and cost.",
+      "drug": "Olanzapine + Fluoxetine / Quetiapine / Lurasidone / Lamotrigine / Cariprazine / Lumateperone",
+      "drug_id": "quetiapine",
+      "dose": "See Table 2.9",
+      "duration": "Acute depressive episode",
+      "if_no_response": "If on mood stabiliser with breakthrough depression -> optimise mood stabiliser or add quetiapine, lurasidone, lamotrigine, or cautious SSRI."
+    },
+    {
+      "n": 3,
+      "action": "USING MOOD STABILISER + ANTIDEPRESSANT: Widely used for breakthrough depression on mood stabilisers, though overall RCTs show mood stabiliser alone often matches mood stabiliser + antidepressant (higher antidepressant doses may help). If adding an antidepressant: prefer SSRIs (e.g. sertraline does not appear to increase BP-II switch rates; fluoxetine with olanzapine has strongest evidence) or bupropion; AVOID TCAs and MAOIs routinely, and beware venlafaxine (higher manic switch risk). No consensus exists on continuing antidepressants long-term.",
+      "drug": "Mood stabiliser + SSRI (e.g. Fluoxetine / Sertraline) or Bupropion",
+      "drug_id": "fluoxetine",
+      "dose": "Standard antidepressant dosing (avoid unopposed in BP-I)",
+      "duration": "Acute episode; reassess continuation",
+      "if_no_response": "See Part 2 (second-line options: IV ketamine 0.5mg/kg, modafinil, pramipexole)."
+    },
+    {
+      "n": 4,
+      "action": "OPTIMISE LITHIUM & AVOID VALPROATE WHERE TERATOGENIC: Lithium is probably effective acutely (weak trial methodology) with strong anti-suicide and relapse-prevention benefits. Valproate has limited monotherapy RCT evidence (small meta-analytic effect) and Table 2.9 explicitly recommends AGAINST it due to teratogenic concerns in both men and women.",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Therapeutic plasma level",
+      "duration": "Ongoing maintenance & suicide protection",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Guideline comparison (NICE vs BAP vs RANZCP vs CANMAT 2023)",
+      "action": "NICE: olanzapine + fluoxetine OR quetiapine (lamotrigine 2nd-line). BAP: quetiapine, lurasidone, olanzapine, or lamotrigine (with long-term antimanic cover). RANZCP 2020: lithium, lamotrigine, valproate, quetiapine, lurasidone, cariprazine (alone or combinations; olanzapine & carbamazepine 2nd-line). CANMAT 2023: similar to RANZCP except valproate, lumateperone, and olanzapine + fluoxetine are 2nd-line; lurasidone 1st-line as adjunct only; olanzapine alone 3rd-line."
+    },
+    {
+      "condition": "Bipolar depression in pregnancy",
+      "action": "Lamotrigine may be useful as an alternative to lithium in pregnancy (Table 2.9; see Chapter 7)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.9 Established treatments for bipolar depression (pp.320-321)",
+      "headers": [
+        "Drug / Regimen",
+        "Dosing & clinical guidance"
+      ],
+      "rows": [
+        ["Lamotrigine", "Effective acutely & for prophylaxis; no switching/rapid cycling; less weight gain than lithium; as effective as citalopram; robust with quetiapine & useful adjunct to lithium or in pregnancy; small antimanic effect. Slow titration required (rash risk). 50mg/day effective, 200mg/day probably better (USA up to 1200mg/day, mean ~250mg/day)."],
+        ["Lithium", "Probably effective acutely (methodologically questionable data); prevents depressive relapse (more robust against mania); fairly strong anti-suicide evidence."],
+        ["Lurasidone", "3 RCTs show good efficacy alone or as mood-stabiliser adjunct, plus RCT benefit in bipolar depression with sub-syndromal hypomania; dose-related response; more effective than aripiprazole & ziprasidone (not quetiapine/olanzapine)."],
+        ["Mood stabiliser + antidepressant", "Widely used for breakthrough depression; risk of switch/cycle acceleration. Overall RCTs show mood stabiliser alone often as effective (subanalysis: higher antidepressant doses may help). Prefer SSRIs (sertraline no extra BP-II switch) or bupropion; avoid TCAs & MAOIs; venlafaxine higher manic switch risk. No consensus on long-term continuation."],
+        ["Olanzapine +/- fluoxetine", "Combination (Symbyax: 6/25mg or 12/50mg/day -> presumably 5/20mg & 10/40mg/day effective) beats placebo & olanzapine alone (strongest antidepressant evidence in bipolar depression) and may beat lamotrigine; NICE first-line; reasonable prophylactic data. Olanzapine alone also beats placebo."],
+        ["Quetiapine", "5 large RCTs prove clear monotherapy efficacy at 300mg & 600mg/day in BP-I & BP-II; may beat lithium & paroxetine; prevents both depression & mania without manic switch — treatment of choice."],
+        ["Valproate", "Limited monotherapy data (small negative RCTs, positive meta-analyses); probably protects against depressive relapse; NOT recommended due to teratogenic effects in both men and women."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Suicide risk, manic switch / cycle acceleration & drug-specific safety (rash on lamotrigine; metabolic panel on olanzapine/quetiapine)",
+      "when": "At every review during acute bipolar depressive episode",
+      "action_threshold": "Stop lamotrigine immediately for serious rash; stop antidepressants if hypomanic/manic switch or cycle acceleration emerges."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Lamotrigine may be an alternative to lithium in pregnancy; valproate is NOT recommended due to teratogenic risks.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Around 15% of people with bipolar disorder die by suicide — bipolar depression carries the highest symptomatic and socioeconomic burden.",
+    "Avoid TCAs and MAOIs routinely, and beware higher manic-switch risk with venlafaxine; avoid SSRIs other than fluoxetine unless clear individual benefit is obvious.",
+    "Lamotrigine carries a small rash risk linked to titration speed — ALWAYS follow slow titration schedules.",
+    "Valproate is NOT recommended in Table 2.9 due to teratogenicity concerns."
+  ],
+  "notes": [
+    "See Part 2 (ch02-bipolar-depression-p2) for Tables 2.10 & 2.11 (alternative, refractory & excluded agents including ketamine, cariprazine, pramipexole, modafinil, and drugs NOT recommended)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

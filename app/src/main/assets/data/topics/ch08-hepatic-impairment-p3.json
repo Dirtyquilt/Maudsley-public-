@@ -1,0 +1,157 @@
+{
+  "id": "ch08-hepatic-impairment-p3",
+  "title": "Hepatic Impairment (Part 3 of 3): Drug-Induced Hepatic Damage, Hy's Rule, Risk Factors, LFT Interpretation & Withdrawal Thresholds (plus Refs 1-102)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "hepatic-impairment"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "carbamazepine",
+    "chlorpromazine",
+    "clozapine",
+    "duloxetine",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "valproate"
+  ],
+  "drug_roles": {
+    "agomelatine": "Refs 47-50: Contraindicated in hepatic impairment; under mandatory LFT monitoring (0, 3, 6, 12, 24w; stop >3x ULN) risk matches other antidepressants",
+    "carbamazepine": "Ref 80: Antiepileptic hepatotoxicity review — enzyme induction elevates GGT/ALP harmlessly, whereas hepatocellular hepatitis/jaundice in first 2m has poor prognosis",
+    "chlorpromazine": "Ref 32 (AMSP DILI study): Classic high-risk hepatotoxic phenothiazine (immune-mediated obstructive jaundice/cholestasis)",
+    "clozapine": "Refs 19-23, 32: Frequent transient >2x LFTs in first 6-12w (up to 1/3); along with olanzapine more frequently associated with DILI; rechallenge reported after hepatitis",
+    "duloxetine": "Refs 53-57: Fulminant hepatic failure & DILI network cases — contraindicated in hepatic impairment",
+    "olanzapine": "Refs 32-33, 102: Early transient AST/ALT rises (often tied to weight gain — Ref 102); along with clozapine more often linked to severe DILI in AMSP",
+    "paliperidone": "Refs 34-37: Nationwide cohort & systematic review confirm reduced risk of severe hepatic outcomes in schizophrenia with viral/chronic hepatitis",
+    "quetiapine": "Refs 40-44: Common data model (Ref 41) noted ~1.65% severe hepatic toxicity, yet RCTs/cohorts show safe use in alcohol dependence",
+    "valproate": "Ref 81: Fulminant hepatotoxicity review — highest risk in first 3 months, mitochondrial disease, polypharmacy & very young children"
+  },
+  "synonyms": [
+    "Hy's rule",
+    "DILI",
+    "drug-induced liver injury",
+    "LFT monitoring",
+    "transaminases 3x ULN",
+    "LiverTox"
+  ],
+  "source": {
+    "chapter": 8,
+    "section": "Hepatic impairment (Drug-induced hepatic damage & References 1-102)",
+    "book_pages": "762-765",
+    "pdf_pages": "786-789",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Apply Hy's Rule & 3x ULN LFT Withdrawal Thresholds",
+      "drug_id": "",
+      "dose": "Hy's rule = ALT >3x ULN + serum bilirubin >2x ULN (FDA severe DILI signal). WITHDRAW suspected drug if LFTs persistently >3x ULN, continuing to rise, or accompanied by clinical symptoms",
+      "evidence": "Baseline LFTs plus structured monitoring prevent severe/fatal DILI while avoiding unnecessary cessation for benign transient <2x ULN adaptations (p.762, Refs 80, 100-102)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "HY'S RULE & MECHANISMS OF DRUG-INDUCED HEPATIC DAMAGE (p.762): HY'S RULE (FDA benchmark for severe hepatotoxicity) = ALT >3x ULN COMBINED WITH serum bilirubin >2x ULN. Two DILI mechanisms: (1) Direct dose-related hepatotoxicity (Type 1 ADR — small number of drugs, e.g. paracetamol, alcohol); (2) Hypersensitivity / idiosyncratic reactions (Type 2 ADR — may present with RASH, FEVER & EOSINOPHILIA; reported with almost all psychotropics at varying frequencies). Risk factors for DILI: increasing age, female gender, alcohol consumption, co-prescription of enzyme-inducing drugs, genetic predisposition, obesity, and pre-existing liver disease (small effect — does NOT raise DILI incidence much, but makes DILI far more catastrophic if it occurs).",
+      "drug": "Screen for Hy's Rule (ALT >3x ULN + Bilirubin >2x ULN) & Type 2 hypersensitivity (rash/fever/eosinophilia)",
+      "drug_id": "",
+      "dose": "Assess DILI risk factors (age, female sex, alcohol, enzyme inducers, obesity, pre-existing liver disease)",
+      "duration": "Highest vigilance during first 1-6 months of new psychotropic therapy",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "INTERPRETING LFTs & WITHDRAWAL THRESHOLDS (p.762): Crucial interpretation caveats: (1) ~12% of healthy adults have 1 LFT outside normal range; (2) up to 10% of patients with clinically significant liver disease have NORMAL LFTs; (3) single LFTs lack liver specificity, whereas >1 abnormal test strongly increases likelihood of liver pathology; (4) absolute LFT values poorly indicate disease severity. Monitoring & action rules: (a) ALWAYS measure baseline LFTs before starting treatment; (b) Mild LFT elevations UNDER 2x ULN are rarely clinically significant (NOTE: source p.762 contains a critical typo printing 'over two times' — see verify_flags!); (c) Most drug-related LFT rises occur in the FIRST MONTH and are transient (hepatic adaptation, or linked to weight gain); (d) WITHDRAW suspected drug if LFTs are PERSISTENTLY >3x ULN, CONTINUING TO RISE, or accompanied by CLINICAL SYMPTOMS (jaundice, nausea, anorexia, RUQ pain, rash/fever); (e) When tracking trends, a >20% change in liver enzymes is required to exclude biological/analytical variation.",
+      "drug": "Baseline LFTs -> withdraw if persistently >3x ULN, rising, or symptomatic",
+      "drug_id": "clozapine",
+      "dose": "Require >20% enzyme shift to confirm true trend beyond biological/lab variation",
+      "duration": "Weekly initially in liver disease; repeat promptly if >2x ULN",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient meets Hy's Rule (ALT >3x ULN AND Bilirubin >2x ULN) or develops jaundice/rash/fever/eosinophilia",
+      "action": "IMMEDIATELY withdraw the suspected psychotropic, obtain urgent hepatology/medical review (check INR, albumin, FBC/eosinophils), and avoid structurally related drugs due to cross-hepatotoxicity."
+    },
+    {
+      "condition": "Asymptomatic mild transaminase rise (<2x ULN) during first month of antipsychotic or weight gain",
+      "action": "Often reflects transient hepatic adaptation or rapid weight gain/NAFLD rather than true liver injury — repeat LFTs closely rather than abruptly stopping effective treatment, withdrawing if persistently >3x ULN, continuing to rise, or symptomatic."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Bedside LFT Interpretation, Hy's Rule & DILI Action Thresholds (p.762)",
+      "headers": [
+        "Parameter / Finding",
+        "Clinical Meaning",
+        "Required Prescriber Action"
+      ],
+      "rows": [
+        [
+          "Baseline LFTs",
+          "~12% healthy adults have 1 abnormal LFT; <=10% true liver disease have normal LFTs",
+          "Always obtain pre-treatment baseline so changes can be tracked accurately"
+        ],
+        [
+          "Enzyme shift <=20%",
+          "Within biological/analytical variation",
+          "Require >20% change to confirm a true directional trend"
+        ],
+        [
+          "Asymptomatic mild rise (<2x ULN, 1st month)",
+          "Usually transient hepatic adaptation or linked to weight gain",
+          "Monitor repeat LFTs closely; rarely clinically significant (NOTE: source typo says 'over 2x' — see verify_flags)"
+        ],
+        [
+          "Persistently >3x ULN, rising, or symptomatic",
+          "Clinically significant drug-induced liver injury",
+          "WITHDRAW suspected drug immediately & avoid structurally related agents (cross-hepatotoxicity)"
+        ],
+        [
+          "Hy's Rule: ALT >3x ULN + Bilirubin >2x ULN",
+          "FDA benchmark predicting high risk of acute liver failure",
+          "URGENT cessation + medical/hepatology assessment (check INR, albumin, encephalopathy)"
+        ],
+        [
+          "Rash + fever + eosinophilia + raised LFTs",
+          "Type 2 hypersensitivity DILI (DRESS/allergic hepatitis)",
+          "STOP immediately & document permanent allergy/contraindication"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ALT, AST, ALP, GGT, Bilirubin, Albumin & INR",
+      "when": "Baseline before starting psychotropics, weekly initially in pre-existing liver disease, and urgently if symptoms emerge",
+      "action_threshold": "Withdraw suspected drug if persistently >3x ULN, continuing to rise, symptomatic, or fulfilling Hy's Rule (ALT >3x ULN + bilirubin >2x ULN)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Increasing age is an independent risk factor for drug-induced hepatotoxicity.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Pre-existing liver disease has only a small effect on DILI incidence, but makes liver failure far more catastrophic if DILI occurs.",
+    "cardiac": "",
+    "substance_use": "Alcohol consumption is an independent risk factor for DILI and direct Type 1 hepatotoxicity."
+  },
+  "warnings": [
+    "HY'S RULE (ALT >3x ULN + Bilirubin >2x ULN) signals high risk of severe/fatal drug-induced liver failure — stop the offending drug immediately!",
+    "WITHDRAW any suspected psychotropic if LFTs are persistently >3x ULN, continuing to rise, or accompanied by clinical symptoms (jaundice, rash, fever, eosinophilia, anorexia).",
+    "Up to 10% of patients with clinically significant liver disease have NORMAL LFTs — always assess synthetic function (albumin, INR) and clinical signs (ascites, jaundice, encephalopathy)."
+  ],
+  "notes": [
+    "Key reference anchors on pp.763-765 (Refs 1-102): LiverTox NIH database (Ref 28), AMSP severe DILI study (Druschky 2021, Ref 32), Paliperidone viral hepatitis cohort (Chang 2019, Ref 36), Agomelatine French 5M cohort (Billioti de Gage 2018, Ref 49), Antiepileptic hepatotoxicity (Bjornsson 2008, Ref 80), DILI mechanisms & LFT interpretation (Refs 100-102)."
+  ],
+  "verify_flags": [
+    "CRITICAL inverted safety typo in source text (Book p.762 | PDF p.786, 'When monitoring LFTs consider the following', bullet 2): Prints 'LFT elevations of OVER two times the upper limit of the normal reference range are rarely clinically significant.' — MUST be 'UNDER' / 'up to' two times ULN (<2x ULN), as bullet 4 directly below requires withdrawing the drug if persistently >3x ULN (elevations 'over 2x ULN' would erroneously include 10x ULN and fulminant liver failure!)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "hydroxyzine",
+  "generic_name": "Hydroxyzine",
+  "drug_class": "Anxiolytic (Antihistamine)",
+  "brands": [
+    "Atarax",
+    "Vistaril"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-ecg-changes-qt-prolongation-p2",
+    "ch03-anxiety-spectrum-disorders-p1",
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3"
+  ],
+  "is_example": false
+}

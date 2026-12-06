@@ -1,0 +1,15 @@
+{
+  "id": "glycopyrrolate",
+  "generic_name": "Glycopyrrolate",
+  "drug_class": "Anticholinergic (Hypersalivation)",
+  "brands": [
+    "Robinul"
+  ],
+  "synonyms": [
+    "glycopyrronium"
+  ],
+  "topic_ids": [
+    "ch01-clozapine-induced-hypersalivation"
+  ],
+  "is_example": false
+}

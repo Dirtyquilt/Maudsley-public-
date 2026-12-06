@@ -1,0 +1,42 @@
+{
+  "id": "lumateperone",
+  "generic_name": "Lumateperone",
+  "drug_class": "Antipsychotic (SGA)",
+  "brands": [
+    "Caplyta"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch01-antipsychotic-induced-weight-gain",
+    "ch01-antipsychotics-minimum-effective-doses",
+    "ch01-diabetes-and-impaired-glucose-tolerance-p1",
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-effects-of-antipsychotic-medications-on-plasma-lipids",
+    "ch01-equivalent-doses",
+    "ch01-hyperprolactinaemia",
+    "ch01-monitoring",
+    "ch01-neuroleptic-malignant-syndrome",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch01-sexual-dysfunction-and-antipsychotics-p1",
+    "ch01-switching-antipsychotics",
+    "ch02-antipsychotic-drugs-in-bipolar-disorder",
+    "ch02-bipolar-depression-p1",
+    "ch02-bipolar-depression-p2",
+    "ch02-prophylaxis-in-bipolar-disorder",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p1",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch07-drug-choice-in-breastfeeding-p2",
+    "ch08-hepatic-impairment-p1",
+    "ch08-renal-impairment-p1",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch10-bariatric-surgery-p1",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

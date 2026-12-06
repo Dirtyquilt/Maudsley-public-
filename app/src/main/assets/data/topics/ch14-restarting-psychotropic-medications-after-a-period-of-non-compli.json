@@ -1,0 +1,222 @@
+{
+  "id": "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+  "title": "Restarting Psychotropic Medications After a Period of Non-Compliance (Table 14.4 & Lamotrigine 5-Half-Life Rule)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "adherence-restarting-off-label-mha-im"
+  ],
+  "drug_tags": [
+    "acamprosate",
+    "amitriptyline",
+    "aripiprazole",
+    "asenapine",
+    "buprenorphine",
+    "carbamazepine",
+    "cariprazine",
+    "clozapine",
+    "disulfiram",
+    "donepezil",
+    "fluoxetine",
+    "haloperidol",
+    "isocarboxazid",
+    "lamotrigine",
+    "lithium",
+    "lofepramine",
+    "memantine",
+    "methadone",
+    "methylphenidate",
+    "naltrexone",
+    "paliperidone",
+    "penfluridol",
+    "phenelzine",
+    "pregabalin",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "sulpiride",
+    "tranylcypromine",
+    "valproate"
+  ],
+  "drug_roles": {
+    "acamprosate": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks)",
+    "amitriptyline": "Table 14.4 (Tricyclics): RE-TITRATE after ~1 week (tolerance to sedative & hypotensive effects may be lost)",
+    "aripiprazole": "p.937 & Table 14.4: Long oral half-life (gaps <2 weeks: give usual dose & resume schedule); Aripiprazole LAI RE-TITRATION/RELOAD depends on formulation (see Chapter 1)",
+    "asenapine": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks)",
+    "buprenorphine": "Table 14.4 CRITICAL: MUST RE-TITRATE after 3 DAYS missed (loss of opioid tolerance; see Chapter 4)",
+    "carbamazepine": "Table 14.4: Possibly safe at previous dose (gap <=2 weeks), BUT BEWARE LOSS OF ENZYME AUTO-INDUCTION!",
+    "cariprazine": "p.937: Very long half-life oral antipsychotic — shorter gaps (<2 weeks) may be managed with usual dose & resuming schedule; very long gaps need reloading",
+    "clozapine": "Table 14.4 CRITICAL: MUST RE-TITRATE FROM SCRATCH AFTER 48 HOURS MISSED! (Severe hypotension/collapse/seizure risk; see Chapter 1)",
+    "disulfiram": "Table 14.4: Possibly safe to restart at previous dose (gap <=2 weeks; confirm alcohol-free!)",
+    "donepezil": "Table 14.4 (Cholinesterase inhibitors): Possibly safe at previous dose (gap <=2 weeks)",
+    "fluoxetine": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks)",
+    "haloperidol": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks)",
+    "isocarboxazid": "Table 14.4: Listed as usually safe to restart at previous dose (gap <=2 weeks)",
+    "lamotrigine": "p.937 & Table 14.4 CRITICAL: MUST RE-TITRATE FROM SCRATCH after >5 HALF-LIVES (3–7 days depending on co-meds: t1/2 ~33 h alone, ~14 h w/ CBZ/phenytoin, ~70 h w/ valproate) to prevent life-threatening cutaneous reactions (SJS/TEN)!",
+    "lithium": "Table 14.4: Possibly safe at previous dose (gap <=2 weeks) — TITRATION ADVISED IF RENAL FUNCTION HAS CHANGED!",
+    "lofepramine": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks)",
+    "memantine": "Table 14.4: Possibly safe to restart at previous dose (gap <=2 weeks)",
+    "methadone": "Table 14.4 CRITICAL: MUST RE-TITRATE after 3 DAYS missed (rapid loss of opioid tolerance -> fatal overdose risk; see Chapter 4)",
+    "methylphenidate": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks; CNS stimulants listed in both Col 4/5)",
+    "naltrexone": "Table 14.4: Possibly safe to restart at previous dose (gap <=2 weeks; verify opioid-free!)",
+    "paliperidone": "Table 14.4: Paliperidone LAI re-titration/reload depends on formulation (1M/3M/6M; see Chapter 1)",
+    "penfluridol": "p.937: Very long half-life oral antipsychotic — shorter gaps (<2 weeks) may be managed with usual dose & resuming schedule; very long gaps need reloading",
+    "phenelzine": "Table 14.4: Listed as usually safe to restart at previous dose (gap <=2 weeks)",
+    "pregabalin": "Table 14.4: Possibly safe to restart at previous dose (gap <=2 weeks)",
+    "quetiapine": "Table 14.4: RE-TITRATE after ~1 week (tolerance to sedative & hypotensive effects may be lost)",
+    "risperidone": "Table 14.4: RE-TITRATE after ~1 week (tolerance to hypotensive effects may be lost)",
+    "sertraline": "Table 14.4 (SSRIs): Possibly safe to restart at previous dose (gap <=2 weeks)",
+    "sulpiride": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks)",
+    "tranylcypromine": "Table 14.4: Listed as usually safe to restart at previous dose (gap <=2 weeks)",
+    "valproate": "Table 14.4: Usually safe to restart at previous dose (gap <=2 weeks)"
+  },
+  "synonyms": [
+    "Table 14.4",
+    "missed doses",
+    "clozapine 48 hours",
+    "lamotrigine re-titration",
+    "methadone 3 days",
+    "restarting after non-adherence"
+  ],
+  "source": {
+    "chapter": 14,
+    "section": "Restarting psychotropic medications after a period of non-compliance",
+    "book_pages": "937-938",
+    "pdf_pages": "961-962",
+    "tables_figures": [
+      "Table 14.4 Restarting medication up to 2 weeks after stopping oral treatment (p.938)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Mandatory Re-Titration Red-Flag Deadlines: Clozapine (48 h), Methadone/Buprenorphine (3 days), Lamotrigine (3–7 days) & Quetiapine/Risperidone/TCAs (1 week)",
+      "drug_id": "clozapine",
+      "dose": "NEVER give a double dose to make up for a missed dose; if oral gap >2 weeks -> restart as NEW treatment (except LAIs & very long t1/2 oral drugs)",
+      "evidence": "Maudsley 15e (pp.937-938, Table 14.4): Evidence is sparse and largely SPC/experience-based — follow cautiously, balancing relapse/withdrawal against acute re-introduction toxicity."
+    },
+    {
+      "drug": "Lamotrigine 5-Half-Life Re-Titration Rule (Prevents Life-Threatening SJS/TEN Cutaneous Reactions)",
+      "drug_id": "lamotrigine",
+      "dose": "Re-titrate from Day 1 if >5 half-lives elapsed: t1/2 ~14 h w/ CBZ or phenytoin (~3 days) | ~33 h monotherapy (~7 days) | ~70 h w/ valproate",
+      "evidence": "Maudsley 15e (p.937, Ref 1): Manufacturer SPC requires full re-titration after >5 half-lives due to serious cutaneous reactions at high initial doses."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "INITIAL CLINICAL CHECKS BEFORE RESTARTING ANY MISSED MEDICATION (p.937): (1) SINGLE MISSED DOSE: Official leaflets unanimously warn NEVER TO GIVE A DOUBLE DOSE — either take late (if not too close to next dose) or skip and resume normal schedule. (2) >1 MISSED DOSE: First ask whether this is still the right drug (poor adherence often signals dissatisfaction/intolerability; drugs with short t1/2 or lengthy re-titration may suit frequent non-adherers poorly). Do NOT restart while the patient is acutely intoxicated with alcohol or illicit drugs. Explore reasons for non-adherence; if non-tolerability-related in schizophrenia/schizoaffective disorder, consider a long-acting injection (LAI). (3) DURATION OF GAP: If >1–2 weeks have elapsed since last oral dose, restart as NEW treatment (exceptions: LAIs and very long t1/2 oral drugs — aripiprazole, cariprazine, penfluridol — where gaps <2 weeks can usually resume prior dose/schedule, while very long gaps require reloading).",
+      "drug": "Never double missed doses; explore cause; defer if acutely intoxicated; >2 weeks oral gap -> restart as new treatment",
+      "drug_id": "",
+      "dose": "Long-t1/2 oral exceptions (<2 wk gap): Aripiprazole, Cariprazine, Penfluridol",
+      "duration": "Consider switching to LAI if repeated non-adherence is not due to side effects",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DRUGS THAT MUST BE RE-TITRATED AFTER SHORT GAPS (pp.937-938, Table 14.4 Col 1): (1) CLOZAPINE -> after 48 HOURS (see Ch 1 — orthostatic collapse/seizure/cardiac arrest risk!). (2) METHADONE & BUPRENORPHINE -> after 3 DAYS (see Ch 4 — rapid loss of opioid tolerance -> fatal respiratory depression!). (3) LAMOTRIGINE -> after >5 HALF-LIVES / 3–7 DAYS (t1/2 ~14 h w/ carbamazepine/phenytoin, ~33 h alone, ~70 h w/ valproate — life-threatening rash/SJS risk!). (4) PALIPERIDONE LAI & ARIPIPRAZOLE LAI -> formulation-dependent reload rules (see Ch 1). (5) QUETIAPINE -> suggest 1 WEEK (loss of sedative & hypotensive tolerance). (6) RISPERIDONE -> suggest 1 WEEK (loss of hypotensive tolerance). (7) TRICYCLICS -> suggest 1 WEEK (loss of sedative & hypotensive tolerance).",
+      "drug": "Strict re-titration thresholds: Clozapine 48 h | Methadone/Buprenorphine 3 d | Lamotrigine 3–7 d | Quetiapine/Risperidone/TCAs 1 wk",
+      "drug_id": "lamotrigine",
+      "dose": "Check exact Chapter 1 (clozapine/LAIs) & Chapter 4 (methadone/buprenorphine) re-titration schedules",
+      "duration": "Always verify exact date/time of last actually ingested dose (not last dispensed)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DRUGS USUALLY OR POSSIBLY SAFE TO RESTART AT PREVIOUS DOSE FOR GAPS <=2 WEEKS (p.938, Table 14.4 Cols 4–5): (1) USUALLY SAFE (max dose generally <= highest recommended starting dose): Acamprosate, Asenapine, Fluoxetine, Haloperidol, Isocarboxazid, Lofepramine, Methylphenidate, Phenelzine, Sulpiride, Tranylcypromine, Valproate. (2) POSSIBLY SAFE (class analogy or low acute risk): Other Antipsychotics (except Col 1), CARBAMAZEPINE (BEWARE LOSS OF ENZYME AUTO-INDUCTION -> acute toxicity if restarted at full auto-induced dose!), Cholinesterase inhibitors, CNS stimulants, Disulfiram (ensure alcohol-free!), LITHIUM (TITRATION ADVISED IF RENAL FUNCTION HAS CHANGED!), MAOIs, Memantine, Naltrexone (ensure opioid-free!), Pregabalin, SSRIs. If oral gap exceeds 2 weeks -> treat as NEW initiation!",
+      "drug": "For gaps <=2 weeks: Col 4/5 drugs may restart at prior dose — EXCEPT check Carbamazepine auto-induction loss & Lithium renal function!",
+      "drug_id": "lithium",
+      "dose": "Oral gap >2 weeks -> restart as new treatment (check SPCs & start cautiously)",
+      "duration": "Monitor closely for orthostasis, sedation & adverse effects on re-introduction",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on clozapine has missed >48 hours of doses",
+      "action": "STOP — do NOT restart at previous dose! Full re-titration from 12.5 mg (per Chapter 1 protocol) is mandatory due to rapid loss of alpha-adrenergic tolerance and risk of syncope, collapse or seizures."
+    },
+    {
+      "condition": "Patient on lithium stops for <=2 weeks and presents dehydrated or with altered renal function",
+      "action": "Do NOT blindly restart at the previous dose — check U&Es/eGFR and re-titrate cautiously with serum lithium monitoring."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 14.4: Restarting Medication Up to 2 Weeks After Stopping Oral Treatment (p.938)",
+      "headers": [
+        "Category",
+        "Drug / Class",
+        "Threshold / Key Guidance"
+      ],
+      "rows": [
+        [
+          "MUST RE-TITRATE",
+          "Clozapine",
+          "48 hours (see Chapter 1)"
+        ],
+        [
+          "MUST RE-TITRATE",
+          "Methadone, Buprenorphine",
+          "3 days (see Chapter 4 — fatal overdose risk if opioid tolerance lost)"
+        ],
+        [
+          "MUST RE-TITRATE",
+          "Lamotrigine",
+          "3–7 days (>5 half-lives: t1/2 14 h w/ inducers, 33 h alone, 70 h w/ valproate)"
+        ],
+        [
+          "MUST RE-TITRATE",
+          "Paliperidone LAI & Aripiprazole LAI",
+          "Depends on formulation (see Chapter 1)"
+        ],
+        [
+          "MUST RE-TITRATE",
+          "Quetiapine / Risperidone / Tricyclics",
+          "Suggest 1 week (tolerance to hypotensive & [quetiapine/TCAs] sedative effects lost)"
+        ],
+        [
+          "Usually safe at previous dose (<=2 wks)",
+          "Acamprosate, Asenapine, Fluoxetine, Haloperidol, Isocarboxazid, Lofepramine, Methylphenidate, Phenelzine, Sulpiride, Tranylcypromine, Valproate",
+          "Exercise caution if prior dose exceeded usual starting dose"
+        ],
+        [
+          "Possibly safe at previous dose (<=2 wks)",
+          "Other Antipsychotics, Carbamazepine, Cholinesterase inhibitors, CNS stimulants, Disulfiram, Lithium, MAOIs, Memantine, Naltrexone, Pregabalin, SSRIs",
+          "Carbamazepine: beware loss of enzyme auto-induction! Lithium: titrate if renal function changed! >2 weeks -> restart as new treatment"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Verify exact last ingested dose, acute intoxication screen, BP/postural BP, renal function (lithium) & rash check (lamotrigine)",
+      "when": "Before restarting any interrupted psychotropic regimen and across the first 1–2 weeks of re-introduction",
+      "action_threshold": "Immediately revert to full slow titration if any uncertainty exists regarding the duration of missed clozapine, lamotrigine, methadone or buprenorphine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Heightened vulnerability to orthostatic hypotension and falls when restarting quetiapine, risperidone, TCAs or clozapine.",
+    "children": "",
+    "renal": "Table 14.4 specifically advises re-titrating LITHIUM if renal function has changed during the treatment interruption.",
+    "hepatic": "",
+    "cardiac": "Orthostatic collapse/bradycardia/arrhythmia hazard if clozapine is restarted without re-titration after >48 hours.",
+    "substance_use": "Do NOT restart regular psychotropics while a patient is acutely intoxicated with alcohol or illicit drugs; methadone/buprenorphine MUST be re-titrated after 3 missed days."
+  },
+  "warnings": [
+    "NEVER DOUBLE UP MISSED DOSES — unanimous rule across all patient information leaflets.",
+    "CLOZAPINE >48 HOURS, METHADONE/BUPRENORPHINE >3 DAYS, LAMOTRIGINE >5 HALF-LIVES (3–7 DAYS): Full re-titration is MANDATORY to prevent collapse, fatal respiratory arrest or life-threatening SJS/TEN.",
+    "CARBAMAZEPINE & LITHIUM TRAPS: Beware loss of carbamazepine auto-induction (acute toxicity on full-dose restart) and altered renal function before restarting lithium.",
+    "DO NOT RESTART DURING ACUTE INTOXICATION; for oral treatment gaps >2 weeks, restart as new treatment (except LAIs & long-t1/2 aripiprazole, cariprazine, penfluridol)."
+  ],
+  "notes": [
+    "Where adherence fails for reasons other than tolerability in schizophrenia or schizoaffective disorder, consider transitioning to a long-acting injectable (LAI) antipsychotic."
+  ],
+  "verify_flags": [
+    "Typo & arithmetic/table nuances (Book pp.937-938 | PDF pp.961-962, Table 14.4): (1) Prints 'Carbamazepine (beware loss on enzyme induction)' instead of 'loss of enzyme induction'; (2) Text states lamotrigine t1/2 is ~70 h with valproate (5 half-lives = ~14.5 days) yet summarises the re-titration window as '3–7 days' (covering inducers ~3 d and monotherapy ~7 d); (3) Table 14.4 lists individual MAOIs (isocarboxazid, phenelzine, tranylcypromine) in Col 4 and 'MAOIs' again in Col 5."
+  ],
+  "status": "approved"
+}

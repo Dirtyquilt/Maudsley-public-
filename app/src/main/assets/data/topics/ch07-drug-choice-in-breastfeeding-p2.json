@@ -1,0 +1,346 @@
+{
+  "id": "ch07-drug-choice-in-breastfeeding-p2",
+  "title": "Drug Choice in Breastfeeding (Part 2 of 4): Antidepressants Mianserin–Vortioxetine (Table 7.2) & Antipsychotics Amisulpride–Ziprasidone (Table 7.3)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "second_line",
+  "condition_tags": [
+    "breastfeeding-prescribing",
+    "major-depressive-disorder",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "amitriptyline",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "chlorpromazine",
+    "clomipramine",
+    "clozapine",
+    "dosulepin",
+    "doxepin",
+    "flupentixol",
+    "haloperidol",
+    "iloperidone",
+    "imipramine",
+    "lumateperone",
+    "lurasidone",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "olanzapine",
+    "paliperidone",
+    "paroxetine",
+    "pimavanserin",
+    "quetiapine",
+    "reboxetine",
+    "risperidone",
+    "sertindole",
+    "sertraline",
+    "sulpiride",
+    "trazodone",
+    "venlafaxine",
+    "vortioxetine",
+    "ziprasidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 7.3: Infant plasma 10.5% maternal*; RID 4.7-10.7%; no acute or developmental AEs reported",
+    "amitriptyline": "Table 7.2 TCAs: Undetectable/low infant plasma; RID 1-3%; severe sedation & poor feeding reported with amitriptyline (normal cognitive dev at 3-5y in TCA study)",
+    "aripiprazole": "Table 7.3: Infant plasma 4% maternal*; RID 0.9-8.3%; no acute/dev AEs reported — MAY LEAD TO REDUCED MILK SUPPLY (D2 partial agonist prolactin lowering!)",
+    "asenapine": "Table 7.3: No published breastfeeding data available at time of writing",
+    "brexpiprazole": "Table 7.3: No published breastfeeding data available — MAY LEAD TO REDUCED MILK SUPPLY",
+    "cariprazine": "Table 7.3: No published breastfeeding data available (note Ref 112 also warns cariprazine may reduce milk supply)",
+    "chlorpromazine": "Table 7.3 Phenothiazines: Variable infant plasma; RID 0.3%; lethargy; delayed development in 3 infants exposed to COMBINED chlorpromazine + haloperidol",
+    "clomipramine": "Table 7.2 TCAs: Undetectable/low infant plasma; RID 1-3%; no acute AEs reported through breast milk",
+    "clozapine": "Table 7.3 NB AVOID BREASTFEEDING: Infant plasma 6.5% maternal*; RID 1.4%; sedation, AGRANULOCYTOSIS, decreased suckling, irritability, seizures, cardiovascular instability; 1 delayed speech acquisition (also exposed in utero)",
+    "dosulepin": "Table 7.2 TCAs: Undetectable/low infant plasma; no acute AEs reported through breast milk",
+    "doxepin": "Table 7.2 TCAs: Poor suckling, muscle hypotonia, drowsiness & RESPIRATORY DEPRESSION reported with doxepin (avoid in breastfeeding!)",
+    "flupentixol": "Table 7.3 Thioxanthenes: Infant plasma not reported; RID 0.7-1.75%; no acute or developmental AEs reported",
+    "haloperidol": "Table 7.3 Butyrophenones: Infant plasma not reported; RID 0.2-12%; 1 case hypersomnia/poor feeding/slowed motor (w/ risperidone on haloperidol dose rise); delayed dev in 3 infants w/ haloperidol + chlorpromazine (normal dev also reported)",
+    "iloperidone": "Table 7.3: No published breastfeeding data available",
+    "imipramine": "Table 7.2 TCAs: Undetectable/low infant plasma; no acute AEs reported through breast milk",
+    "lumateperone": "Table 7.3: Published breastfeeding data not available",
+    "lurasidone": "Table 7.3: No published breastfeeding data available",
+    "mianserin": "Table 7.2: Infant plasma & RID not assessed; no AEs reported (not studied)",
+    "mirtazapine": "Table 7.2: Undetectable/low infant plasma (1 higher case — variable infant clearance); RID 0.5-4.4%; breastfeeding SIGNIFICANTLY DIMINISHED PNAS in 54 in utero exposed infants; normal dev",
+    "moclobemide": "Table 7.2: Low infant plasma; RID 3.4%; no acute AEs reported (dev not studied)",
+    "nortriptyline": "Table 7.2 TCAs: Undetectable/low infant plasma; RID 1-3%; no acute AEs reported through breast milk",
+    "olanzapine": "Table 7.3 (PREFERRED postpartum choice): Undetectable/low infant plasma (metabolising capacity rose rapidly ~4m); RID 1.0-1.6%; case reports of somnolence/drowsiness/irritability/tremor/lethargy/poor suckling, 1 jaundice (in utero cardiomegaly), isolated dev/weight reports (normal dev also reported)",
+    "paliperidone": "Table 7.3: No specific breastfeeding data available (see risperidone / 9-hydroxyrisperidone)",
+    "paroxetine": "Table 7.2: Undetectable/low infant plasma; RID 0.5-2.8%; 1 severe hyponatraemia (vomiting/irritability); 9/72 infants had insomnia/restlessness/crying; normal weight (6m) & milestones (3, 6 & 12m)",
+    "pimavanserin": "Table 7.3: No published breastfeeding data available",
+    "quetiapine": "Table 7.3 (PREFERRED postpartum choice): Infant plasma UNDETECTABLE; VERY LOW RID 0.09-0.1%; 1 excessive sleep (co-exposed to mirtazapine + BZD); 2 mild dev delays in augmentation study thought unrelated",
+    "reboxetine": "Table 7.2: Undetectable/low infant plasma; RID 1-3%; no acute AEs; 3/4 normal milestones (4th unrelated)",
+    "risperidone": "Table 7.3: Risperidone undetectable, 9-hydroxyrisperidone low; RID risperidone 2.8-9.1%, 9-OH-risperidone 3.46-4.7%; 1 hypersomnia/poor feeding/slowed motor (w/ haloperidol increase); no dev AEs reported",
+    "sertindole": "Table 7.3: No published breastfeeding data available",
+    "sertraline": "Table 7.2 (PREFERRED postpartum SSRI): Undetectable/low infant plasma (1 high-level thriving infant); RID 0.5-3%; 1 serotonergic overstimulation in preterm in utero infant; 1 neonatal withdrawal after ABRUPT maternal stopping; normal 6m weight",
+    "sulpiride": "Table 7.3: Infant plasma not reported; HIGH RID 2.7-20.7% (used historically as galactagogue); no acute AEs reported (dev not assessed)",
+    "trazodone": "Table 7.2: Infant plasma not assessed; RID 2.8%; no acute or developmental AEs reported",
+    "venlafaxine": "Table 7.2: Undetectable to up to 37% maternal plasma; RID 6-9% (>10% in 1 case); 1 neonatal lethargy/jitteriness/tachypnoea/poor suckling/dehydration resolved over 1w on breastfeeding (breastfeeding may attenuate withdrawal); normal 6m weight",
+    "vortioxetine": "Table 7.2: RID 1.1-1.8% (source also lists 1.1-1.7% in plasma column — see verify_flags); no acute AEs reported (dev not studied)",
+    "ziprasidone": "Table 7.3: Infant plasma not reported; RID 0.07-1.2%; no acute or developmental AEs reported",
+    "zuclopenthixol": "Table 7.3 Thioxanthenes: Infant plasma not reported; RID 0.4-0.9%; no acute AEs reported (dev not assessed)"
+  },
+  "synonyms": [
+    "Table 7.2",
+    "Table 7.3",
+    "breastfeeding antipsychotics",
+    "sertraline breastfeeding",
+    "quetiapine breastfeeding",
+    "olanzapine breastfeeding",
+    "clozapine breastfeeding",
+    "aripiprazole milk supply"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in breastfeeding",
+    "book_pages": "739-743",
+    "pdf_pages": "763-767",
+    "tables_figures": [
+      "Table 7.2 Antidepressants in breastfeeding — Mianserin to Vortioxetine (pp.739-740)",
+      "Table 7.3 Antipsychotics in breastfeeding — Amisulpride to Ziprasidone (pp.741-743)"
+    ]
+  },
+  "provenance": "verbatim",
+  "first_line": [
+    {
+      "drug": "Sertraline (preferred postpartum SSRI) or Paroxetine / Nortriptyline (low RID alternatives)",
+      "drug_id": "sertraline",
+      "dose": "Sertraline RID 0.5-3%, undetectable/low infant plasma (Paroxetine RID 0.5-2.8%; Nortriptyline/Clomipramine RID 1-3%); AVOID DOXEPIN (respiratory depression)",
+      "evidence": "Table 7.2: Sertraline and paroxetine have minimal breast milk transfer and normal infant weight/milestones; breastfeeding also diminished PNAS in mirtazapine- and venlafaxine-exposed neonates."
+    },
+    {
+      "drug": "Quetiapine or Olanzapine (preferred postpartum antipsychotics) — AVOID breastfeeding on Clozapine",
+      "drug_id": "quetiapine",
+      "dose": "Quetiapine RID 0.09-0.1% (undetectable infant plasma); Olanzapine RID 1.0-1.6% (undetectable/low). Clozapine -> AVOID breastfeeding (agranulocytosis/seizures/CV instability)",
+      "evidence": "Table 7.3: Quetiapine and olanzapine combine the strongest published lactation datasets with very low RIDs; D2 partial agonists (aripiprazole, brexpiprazole, cariprazine) can suppress milk supply."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIDEPRESSANTS IN BREASTFEEDING — MIANSERIN TO VORTIOXETINE (pp.739-740, Table 7.2): SERTRALINE (RID 0.5-3%, undetectable/low infant plasma) and PAROXETINE (RID 0.5-2.8%, undetectable/low; normal milestones at 3, 6 & 12m; isolated severe hyponatraemia & 9/72 insomnia/crying) are the best-evidenced low-transfer SSRIs (avoid abrupt maternal sertraline cessation -> infant withdrawal!). MIRTAZAPINE (RID 0.5-4.4%; breastfeeding significantly reduced PNAS in 54 in utero exposed infants). TRAZODONE (RID 2.8%), MOCLOBEMIDE (RID 3.4%), REBOXETINE (RID 1-3%) & VORTIOXETINE (RID 1.1-1.8%) have low RIDs with no acute AEs reported. TCAs (nortriptyline, amitriptyline, clomipramine RID 1-3%; normal 3-5y cognitive dev; no AEs with nortriptyline/clomipramine/imipramine/dosulepin/desipramine) — BUT AVOID DOXEPIN (poor suckling, hypotonia, drowsiness & RESPIRATORY DEPRESSION) and watch amitriptyline (severe sedation/poor feeding). VENLAFAXINE has higher infant transfer (up to 37% maternal plasma; RID 6-9%, >10% in 1 case), though breastfeeding may actually attenuate neonatal withdrawal symptoms and 6m weight is normal.",
+      "drug": "Sertraline / Paroxetine / Nortriptyline (AVOID Doxepin)",
+      "drug_id": "sertraline",
+      "dose": "Continue effective pregnancy antidepressant (do not abruptly stop); prefer sertraline when initiating postpartum",
+      "duration": "Monitor infant alertness, suckling & weight gain",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANTIPSYCHOTICS IN BREASTFEEDING — AMISULPRIDE TO ZIPRASIDONE (pp.741-743, Table 7.3): (1) CLOZAPINE — NB AVOID BREASTFEEDING (continue clozapine, formula-feed): infant plasma 6.5% maternal*, RID 1.4%, risks of sedation, AGRANULOCYTOSIS, decreased suckling, irritability, seizures, cardiovascular instability & 1 delayed speech case. (2) PREFERRED POSTPARTUM OPTIONS: QUETIAPINE (undetectable infant plasma, RID 0.09-0.1%) and OLANZAPINE (undetectable/low plasma, RID 1.0-1.6%; monitor for somnolence/poor suckling; infant clearance matures rapidly ~4 months). (3) MILK SUPPLY WARNING: ARIPIPRAZOLE (RID 0.9-8.3%, 4% maternal*), BREXPIPRAZOLE (no data) — and cariprazine (Ref 112) — MAY REDUCE MILK SUPPLY via prolactin suppression. (4) HIGHER-RID / COMBINATION CAUTIONS: SULPIRIDE (RID 2.7-20.7%), AMISULPRIDE (10.5% maternal*, RID 4.7-10.7%), HALOPERIDOL (RID 0.2-12%; delayed dev in 3 infants on haloperidol + chlorpromazine; hypersomnia w/ risperidone), RISPERIDONE (RID 2.8-9.1%, 9-OH-risperidone 3.46-4.7%). (5) LOW-RID FGAs/SGAs: CHLORPROMAZINE (RID 0.3%; lethargy), FLUPENTIXOL (RID 0.7-1.75%), ZUCLOPENTHIXOL (RID 0.4-0.9%), ZIPRASIDONE (RID 0.07-1.2%). (6) NO PUBLISHED DATA: asenapine, brexpiprazole, cariprazine, iloperidone, lumateperone, lurasidone, paliperidone (see risperidone), pimavanserin, sertindole.",
+      "drug": "Quetiapine / Olanzapine (NB AVOID breastfeeding on Clozapine; watch milk supply on Aripiprazole/Brexpiprazole)",
+      "drug_id": "quetiapine",
+      "dose": "Verify infant hydration/feeding & maternal milk supply (if on D2 partial agonist)",
+      "duration": "Ongoing infant clinical monitoring",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Breastfeeding mother takes Aripiprazole, Brexpiprazole (or Cariprazine)",
+      "action": "Warn that D2 partial agonists lower prolactin and MAY REDUCE MILK SUPPLY — monitor infant weight gain and lactation closely."
+    },
+    {
+      "condition": "Breastfeeding mother is on Doxepin or Clozapine",
+      "action": "Clozapine: continue clozapine and advise formula feeding (agranulocytosis/seizure/CV risk). Doxepin: avoid in breastfeeding due to reported infant respiratory depression, hypotonia and drowsiness."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 7.2 (Part B): Antidepressants in Breastfeeding — Mianserin to Vortioxetine (pp.739-740)",
+      "headers": [
+        "Drug",
+        "Infant Plasma Concentration",
+        "RID (%)",
+        "Reported Acute & Developmental Effects"
+      ],
+      "rows": [
+        [
+          "Mianserin",
+          "Not assessed",
+          "Not assessed",
+          "None reported (not studied)"
+        ],
+        [
+          "Mirtazapine",
+          "Undetectable/low (1 higher case)",
+          "0.5-4.4%",
+          "Breastfeeding significantly reduced PNAS in 54 in utero exposed infants; normal dev (3/8 low-birth-weight infants stayed 10th-25th percentile)"
+        ],
+        [
+          "Moclobemide",
+          "Low",
+          "3.4%",
+          "None reported (dev not studied)"
+        ],
+        [
+          "Paroxetine",
+          "Undetectable or low",
+          "0.5-2.8%",
+          "1 severe hyponatraemia (vomiting/irritability); 9/72 insomnia/restlessness/crying; normal 6m weight & 3/6/12m milestones"
+        ],
+        [
+          "Reboxetine",
+          "Undetectable or low",
+          "1-3%",
+          "None acute; 3/4 normal milestones (4th unrelated)"
+        ],
+        [
+          "Sertraline",
+          "Undetectable/low (1 high-level thriving infant)",
+          "0.5-3%",
+          "1 serotonergic overstimulation (preterm in utero); 1 neonatal withdrawal on ABRUPT maternal stop; normal 6m weight"
+        ],
+        [
+          "Trazodone",
+          "Not assessed",
+          "2.8%",
+          "None reported"
+        ],
+        [
+          "TCAs (nortriptyline, amitriptyline, clomipramine, imipramine, dosulepin, doxepin)",
+          "Undetectable or low",
+          "Nortriptyline / Amitriptyline / Clomipramine: 1-3%",
+          "No AEs w/ nortriptyline, clomipramine, imipramine, dosulepin, desipramine; normal 3-5y cognition. Severe sedation/poor feeding w/ amitriptyline; RESPIRATORY DEPRESSION/hypotonia/drowsiness w/ DOXEPIN"
+        ],
+        [
+          "Venlafaxine",
+          "Undetectable to up to 37% maternal",
+          "6-9% (>10% in 1 case)",
+          "1 case lethargy/jitteriness/tachypnoea/dehydration subsided over 1w on breastfeeding (may attenuate withdrawal); normal 6m weight"
+        ],
+        [
+          "Vortioxetine",
+          "1.1-1.7% (see verify_flags)",
+          "1.1-1.8%",
+          "None reported (dev not studied)"
+        ]
+      ]
+    },
+    {
+      "title": "Table 7.3: Antipsychotics in Breastfeeding — Amisulpride to Ziprasidone (pp.741-743)",
+      "headers": [
+        "Drug",
+        "Infant Plasma Concentration",
+        "RID (%)",
+        "Reported Acute & Developmental Effects"
+      ],
+      "rows": [
+        [
+          "Amisulpride",
+          "10.5% maternal*",
+          "4.7-10.7%",
+          "None reported"
+        ],
+        [
+          "Aripiprazole",
+          "4% maternal*",
+          "0.9-8.3%",
+          "None reported — MAY REDUCE MILK SUPPLY"
+        ],
+        [
+          "Brexpiprazole / Cariprazine",
+          "No published data",
+          "—",
+          "MAY REDUCE MILK SUPPLY (brexpiprazole noted in table; cariprazine in Ref 112)"
+        ],
+        [
+          "Haloperidol (Butyrophenones)",
+          "Not reported",
+          "0.2-12%",
+          "1 hypersomnia/poor feeding/slowed motor (w/ risperidone on haloperidol rise); delayed dev in 3 infants w/ haloperidol + chlorpromazine (normal dev also reported)"
+        ],
+        [
+          "Clozapine (NB AVOID)",
+          "6.5% maternal*",
+          "1.4%",
+          "Sedation, AGRANULOCYTOSIS, decreased suckling, irritability, seizures, CV instability; 1 delayed speech (in utero)"
+        ],
+        [
+          "Olanzapine (PREFERRED)",
+          "Undetectable or low (metabolism matures ~4m)",
+          "1.0-1.6%",
+          "Case reports: somnolence/tremor/lethargy/poor suckling, 1 jaundice (in utero cardiomegaly), isolated dev/weight delays (normal dev also reported)"
+        ],
+        [
+          "Chlorpromazine (Phenothiazines)",
+          "Variable",
+          "0.3%",
+          "Lethargy; delayed dev in 3 infants w/ chlorpromazine + haloperidol"
+        ],
+        [
+          "Quetiapine (PREFERRED)",
+          "Undetectable",
+          "0.09-0.1%",
+          "1 excessive sleep (w/ mirtazapine + BZD); 2 mild dev delays thought unrelated"
+        ],
+        [
+          "Risperidone (Paliperidone: see risperidone)",
+          "Risperidone undetectable; 9-OH-risperidone low",
+          "Risp 2.8-9.1%; 9-OH-risp 3.46-4.7%",
+          "1 hypersomnia/poor feeding/slowed motor (w/ haloperidol rise); no dev AEs reported"
+        ],
+        [
+          "Sulpiride",
+          "Not reported",
+          "2.7-20.7%",
+          "None reported (dev not assessed)"
+        ],
+        [
+          "Flupentixol & Zuclopenthixol",
+          "Not reported",
+          "Flupentixol 0.7-1.75%; Zuclopenthixol 0.4-0.9%",
+          "None acute; no dev AEs for flupentixol (zuclopenthixol dev not assessed)"
+        ],
+        [
+          "Ziprasidone",
+          "Not reported",
+          "0.07-1.2%",
+          "None reported"
+        ],
+        [
+          "Asenapine, Iloperidone, Lumateperone, Lurasidone, Pimavanserin, Sertindole",
+          "No published data available",
+          "—",
+          "—"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Infant alertness, suckling, weight gain & maternal milk supply",
+      "when": "At each postnatal check during antidepressant or antipsychotic exposure",
+      "action_threshold": "Monitor milk supply specifically with aripiprazole/brexpiprazole; check infant sedation/feeding with olanzapine, amitriptyline or combined antipsychotics."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Footnote (*): A proportion of drug detected in infant plasma may reflect placental transfer from in utero exposure.",
+    "breastfeeding": "Complete RID, infant plasma & clinical AE data for Antidepressants (Mianserin–Vortioxetine) and all Antipsychotics (Tables 7.2 & 7.3).",
+    "elderly": "",
+    "children": "Avoid maternal doxepin (respiratory depression) and clozapine (agranulocytosis/seizures/CV instability) during breastfeeding.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Clozapine in breast milk linked to infant cardiovascular instability.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CLOZAPINE: NB AVOID breastfeeding (sedation, agranulocytosis, seizures, cardiovascular instability) — continue maternal clozapine and formula-feed.",
+    "DOXEPIN: Avoid in breastfeeding due to reported infant respiratory depression, muscle hypotonia, poor suckling and drowsiness.",
+    "ARIPIPRAZOLE & BREXPIPRAZOLE (and cariprazine) may REDUCE breast milk supply by suppressing prolactin.",
+    "Avoid abrupt maternal cessation of sertraline during breastfeeding (can trigger withdrawal in a neonate exposed in utero)."
+  ],
+  "notes": [
+    "Footnote (*, p.743): A proportion of infant plasma drug detected (amisulpride, aripiprazole, clozapine) may be due to prior placental transfer in utero.",
+    "No published breastfeeding data exist at time of writing for asenapine, brexpiprazole, cariprazine, iloperidone, lumateperone, lurasidone, paliperidone, pimavanserin or sertindole."
+  ],
+  "verify_flags": [
+    "Ambiguous/misplaced cell value (Book p.740 | PDF p.764, Table 7.2 Vortioxetine row): 'Infant plasma concentrations' prints '1.1-1.7%¹⁰²' without specifying '% of maternal plasma' — Ref 102 (Marshall 2021) actually reported vortioxetine RID of 1.1-1.7%, nearly identical to the adjacent RID column ('1.1-1.8%')."
+  ],
+  "status": "approved"
+}

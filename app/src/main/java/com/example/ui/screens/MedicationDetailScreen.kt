@@ -1,8 +1,5 @@
 package com.example.ui.screens
 
-import android.content.Intent
-import android.widget.Toast
-import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -16,19 +13,16 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Bookmark
-import androidx.compose.material.icons.filled.ExpandLess
-import androidx.compose.material.icons.filled.ExpandMore
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.outlined.BookmarkBorder
-import androidx.compose.material.icons.outlined.ContentCopy
-import androidx.compose.material.icons.outlined.Share
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -41,71 +35,49 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalClipboardManager
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.example.data.MaudsleyDatabase
-import com.example.data.MedicationEntry
-import com.example.ui.theme.JetBrainsMonoFontFamily
+import com.example.data.AssembledDrugProfile
+import com.example.data.DrugTextBlock
+import com.example.data.DrugTopicBlock
+import com.example.ui.components.ClinicalDataTable
+import com.example.ui.components.ExampleWarningBanner
+import com.example.ui.components.SectionHeaderLabel
+import com.example.ui.components.SourcePdfButtonsRow
+import com.example.ui.components.StatusBadge
 import com.example.ui.theme.LocalClinicalColors
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun MedicationDetailScreen(
-    medication: MedicationEntry,
-    db: MaudsleyDatabase,
+    profile: AssembledDrugProfile,
     isBookmarked: Boolean,
+    isPdfLinked: Boolean,
     onBack: () -> Unit,
     onToggleBookmark: () -> Unit,
+    onOpenTopic: (String) -> Unit,
     onOpenCondition: (String) -> Unit,
+    onOpenPdfPage: (Int) -> Unit,
+    onRequestLinkPdf: () -> Unit,
     onRecordViewed: () -> Unit,
 ) {
-    val cs = MaterialTheme.colorScheme
+    val drug = profile.drug
+    LaunchedEffect(drug.id) { onRecordViewed() }
+
     val clinical = LocalClinicalColors.current
-    val context = LocalContext.current
-    val clipboard = LocalClipboardManager.current
-
-    LaunchedEffect(medication.id) {
-        onRecordViewed()
-    }
-
-    val linkedConditions = remember(medication.id, db) {
-        medication.relatedConditionIds.mapNotNull { id -> db.conditions.find { it.id == id } }
-    }
-
-    fun buildDrugSummaryText(): String = buildString {
-        appendLine("${medication.genericName.uppercase()} (${medication.drugClass})")
-        if (medication.brandNames.isNotEmpty()) appendLine("Brands: ${medication.brandNames.joinToString(", ")}")
-        appendLine("Starting dose: ${medication.startingDose}")
-        appendLine("Minimum effective dose: ${medication.minEffectiveDose}")
-        appendLine("Usual dose: ${medication.usualDose}")
-        appendLine("Maximum licensed dose: ${medication.maxDose}")
-        appendLine("Titration: ${medication.titration}")
-        appendLine("Monitoring: ${medication.monitoring}")
-        appendLine("Contraindications: ${medication.contraindications}")
-        appendLine("Interactions: ${medication.interactions}")
-        appendLine("Source: Maudsley 15e — ${medication.sourcePages}")
-    }
 
     Scaffold(
         topBar = {
             TopAppBar(
                 title = {
                     Text(
-                        text = medication.genericName,
+                        text = drug.genericName,
                         style = MaterialTheme.typography.titleMedium,
                         maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
                     )
                 },
                 navigationIcon = {
@@ -118,377 +90,498 @@ fun MedicationDetailScreen(
                 },
                 actions = {
                     IconButton(
-                        onClick = {
-                            clipboard.setText(AnnotatedString(buildDrugSummaryText()))
-                            Toast.makeText(context, "Medication summary copied", Toast.LENGTH_SHORT).show()
-                        },
-                        modifier = Modifier.testTag("copy_medication_button"),
-                    ) {
-                        Icon(Icons.Outlined.ContentCopy, contentDescription = "Copy monograph")
-                    }
-                    IconButton(
-                        onClick = {
-                            val sendIntent = Intent(Intent.ACTION_SEND).apply {
-                                type = "text/plain"
-                                putExtra(Intent.EXTRA_SUBJECT, "Maudsley 15e: ${medication.genericName}")
-                                putExtra(Intent.EXTRA_TEXT, buildDrugSummaryText())
-                            }
-                            context.startActivity(Intent.createChooser(sendIntent, "Share medication guide"))
-                        },
-                        modifier = Modifier.testTag("share_medication_button"),
-                    ) {
-                        Icon(Icons.Outlined.Share, contentDescription = "Share monograph")
-                    }
-                    IconButton(
                         onClick = onToggleBookmark,
-                        modifier = Modifier.testTag("bookmark_medication_detail_button"),
+                        modifier = Modifier.testTag("medication_bookmark_button"),
                     ) {
                         Icon(
                             imageVector = if (isBookmarked) Icons.Filled.Bookmark else Icons.Outlined.BookmarkBorder,
                             contentDescription = if (isBookmarked) "Remove bookmark" else "Bookmark medication",
-                            tint = if (isBookmarked) cs.primary else cs.onSurface,
+                            tint = if (isBookmarked) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
                         )
                     }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = cs.surface,
-                    titleContentColor = cs.onSurface,
+                    containerColor = MaterialTheme.colorScheme.surface,
                 ),
             )
         },
-        containerColor = cs.background,
     ) { innerPadding ->
-        LazyColumn(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(innerPadding),
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            // Monograph Title & Brand Chips
-            item {
-                Column {
-                    Text(
-                        text = medication.drugClass.uppercase(),
-                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                        color = cs.primary,
-                    )
-                    Spacer(Modifier.height(4.dp))
-                    Text(
-                        text = medication.genericName,
-                        style = MaterialTheme.typography.headlineMedium,
-                        color = cs.onBackground,
-                    )
-                    if (medication.brandNames.isNotEmpty()) {
-                        Spacer(Modifier.height(8.dp))
-                        FlowRow(
-                            horizontalArrangement = Arrangement.spacedBy(6.dp),
-                            verticalArrangement = Arrangement.spacedBy(6.dp),
-                        ) {
-                            medication.brandNames.forEach { brand ->
-                                Surface(
-                                    color = cs.secondaryContainer,
-                                    shape = RoundedCornerShape(6.dp),
-                                ) {
-                                    Text(
-                                        text = brand,
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = cs.onSecondaryContainer,
-                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-                                    )
-                                }
-                            }
-                        }
-                    }
+        SelectionContainer {
+            LazyColumn(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(innerPadding),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                if (drug.isExample) {
+                    item { ExampleWarningBanner() }
                 }
-            }
 
-            // Tabular Quick Dosing Summary Card (Monospace numbers for bedside safety)
-            item {
-                Card(
-                    modifier = Modifier.fillMaxWidth(),
-                    shape = MaterialTheme.shapes.medium,
-                    colors = CardDefaults.cardColors(containerColor = cs.surface),
-                    border = BorderStroke(1.dp, cs.primary.copy(alpha = 0.45f)),
-                ) {
-                    SelectionContainer {
-                        Column(
-                            modifier = Modifier.padding(14.dp),
-                            verticalArrangement = Arrangement.spacedBy(10.dp),
-                        ) {
-                            Text(
-                                text = "Dosing At A Glance (Maudsley 15e)",
-                                style = MaterialTheme.typography.titleSmall,
-                                color = cs.primary,
-                            )
-                            DoseRow("Starting Dose", medication.startingDose)
-                            HorizontalDivider(color = cs.outlineVariant)
-                            DoseRow("Minimum Effective", medication.minEffectiveDose)
-                            HorizontalDivider(color = cs.outlineVariant)
-                            DoseRow("Usual Therapeutic", medication.usualDose)
-                            HorizontalDivider(color = cs.outlineVariant)
-                            DoseRow("Licensed Maximum", medication.maxDose, highlight = true)
-                            if (medication.equivalentDose != "N/A." && medication.equivalentDose != "N/A") {
-                                HorizontalDivider(color = cs.outlineVariant)
-                                DoseRow("Approximate Equivalence", medication.equivalentDose)
-                            }
-                        }
-                    }
-                }
-            }
-
-            // Contraindications & Major Warnings Card
-            item {
-                Card(
-                    modifier = Modifier.fillMaxWidth(),
-                    shape = MaterialTheme.shapes.medium,
-                    colors = CardDefaults.cardColors(containerColor = clinical.alertContainer),
-                    border = BorderStroke(1.dp, clinical.alert.copy(alpha = 0.35f)),
-                ) {
-                    SelectionContainer {
-                        Column(
-                            modifier = Modifier.padding(14.dp),
-                            verticalArrangement = Arrangement.spacedBy(6.dp),
-                        ) {
-                            Text(
-                                text = "Contraindications & Critical Precautions",
-                                style = MaterialTheme.typography.titleSmall,
-                                color = clinical.alert,
-                            )
-                            Text(
-                                text = medication.contraindications,
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = cs.onSurface,
-                            )
-                        }
-                    }
-                }
-            }
-
-            // Structured Expandable Clinical Sections
-            item {
-                DrugExpandableSection(
-                    title = "Indications in Maudsley",
-                    body = medication.indications,
-                    initiallyExpanded = true,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Titration Schedule",
-                    body = medication.titration,
-                    initiallyExpanded = true,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Monitoring Requirements",
-                    body = medication.monitoring,
-                    initiallyExpanded = true,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Major Drug Interactions",
-                    body = medication.interactions,
-                    initiallyExpanded = false,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Adverse Effects Profile",
-                    body = medication.adverseEffects,
-                    initiallyExpanded = false,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Pharmacokinetics, Metabolism & TDM",
-                    body = "${medication.pharmacokinetics}\n\nMetabolism: ${medication.metabolism}",
-                    initiallyExpanded = false,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Switching & Discontinuation",
-                    body = medication.switching,
-                    initiallyExpanded = false,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Pregnancy & Breastfeeding (Ch 7)",
-                    body = "Pregnancy:\n${medication.pregnancyGuidance}\n\nBreastfeeding:\n${medication.breastfeedingGuidance}",
-                    initiallyExpanded = false,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Hepatic & Renal Impairment (Ch 8)",
-                    body = "Hepatic Impairment:\n${medication.hepaticGuidance}\n\nRenal Impairment:\n${medication.renalGuidance}",
-                    initiallyExpanded = false,
-                )
-            }
-            item {
-                DrugExpandableSection(
-                    title = "Older Adults & Children/Adolescents (Ch 5 & Ch 6)",
-                    body = "Older Adults:\n${medication.olderAdultsGuidance}\n\nChildren & Adolescents:\n${medication.paediatricGuidance}",
-                    initiallyExpanded = false,
-                )
-            }
-
-            // Linked Conditions / Protocols
-            if (linkedConditions.isNotEmpty()) {
+                // 1. Class and brands (always shown from /data/drugs/<generic>.json)
                 item {
-                    Card(
+                    Surface(
+                        color = MaterialTheme.colorScheme.surface,
+                        shape = RoundedCornerShape(12.dp),
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                         modifier = Modifier.fillMaxWidth(),
-                        shape = MaterialTheme.shapes.medium,
-                        colors = CardDefaults.cardColors(containerColor = cs.surface),
-                        border = BorderStroke(1.dp, cs.outlineVariant),
                     ) {
                         Column(
                             modifier = Modifier.padding(14.dp),
-                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalArrangement = Arrangement.spacedBy(6.dp),
                         ) {
                             Text(
-                                text = "Referenced in Maudsley Protocols (${linkedConditions.size})",
-                                style = MaterialTheme.typography.titleSmall,
-                                color = cs.onSurface,
+                                text = drug.genericName,
+                                style = MaterialTheme.typography.headlineMedium,
+                                color = MaterialTheme.colorScheme.onSurface,
                             )
-                            linkedConditions.forEach { cond ->
-                                Surface(
-                                    color = cs.surfaceVariant.copy(alpha = 0.5f),
-                                    shape = RoundedCornerShape(8.dp),
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .clickable { onOpenCondition(cond.id) },
-                                ) {
-                                    Row(
-                                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),
-                                        horizontalArrangement = Arrangement.SpaceBetween,
-                                        verticalAlignment = Alignment.CenterVertically,
-                                    ) {
-                                        Text(
-                                            text = cond.title,
-                                            style = MaterialTheme.typography.bodyMedium,
-                                            color = cs.primary,
-                                            modifier = Modifier.weight(1f),
-                                        )
-                                        Text(
-                                            text = "Ch ${cond.chapterNumber} • p. ${cond.bookPageStart}",
-                                            style = MaterialTheme.typography.labelSmall,
-                                            color = cs.onSurfaceVariant,
-                                        )
+                            Text(
+                                text = "Class: ${drug.drugClass.ifBlank { "—" }}",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.primary,
+                                fontWeight = FontWeight.SemiBold,
+                            )
+                            if (drug.brands.isNotEmpty()) {
+                                Text(
+                                    text = "Brand names: ${drug.brands.joinToString(", ")}",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                            if (drug.synonyms.isNotEmpty()) {
+                                Text(
+                                    text = "Synonyms: ${drug.synonyms.joinToString(", ")}",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                            Text(
+                                text = "Auto-assembled from ${profile.linkedTopicCount} linked topic${if (profile.linkedTopicCount == 1) "" else "s"}",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                    }
+                }
+
+                // Critical completeness banner: "Not yet extracted" chapters
+                item {
+                    Surface(
+                        color = clinical.cautionContainer,
+                        border = BorderStroke(1.dp, clinical.caution.copy(alpha = 0.45f)),
+                        shape = RoundedCornerShape(10.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("drug_not_yet_extracted_banner"),
+                    ) {
+                        Row(
+                            modifier = Modifier.padding(12.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.Top,
+                        ) {
+                            Icon(
+                                imageVector = Icons.Filled.Info,
+                                contentDescription = "Extraction completeness notice",
+                                tint = clinical.caution,
+                                modifier = Modifier.size(18.dp),
+                            )
+                            Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                                Text(
+                                    text = "Not yet extracted",
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = clinical.caution,
+                                    fontWeight = FontWeight.Bold,
+                                )
+                                Text(
+                                    text = if (profile.notYetExtractedChapters.isEmpty()) {
+                                        "Phase 0 shell: Table of Contents and chapters are not extracted yet. Do not treat this page as a complete monograph."
+                                    } else {
+                                        "Chapters still marked todo: ${profile.notYetExtractedChapters.joinToString(" • ")}"
+                                    },
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                )
+                            }
+                        }
+                    }
+                }
+
+                // 2. Indications and where it sits in each condition's pathway
+                if (profile.pathwayEntries.isNotEmpty()) {
+                    item { SectionHeaderLabel("Indications & Pathway Position") }
+                    item {
+                        Surface(
+                            color = MaterialTheme.colorScheme.surface,
+                            shape = RoundedCornerShape(10.dp),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Column(
+                                modifier = Modifier.padding(12.dp),
+                                verticalArrangement = Arrangement.spacedBy(10.dp),
+                            ) {
+                                profile.pathwayEntries.forEachIndexed { idx, entry ->
+                                    if (idx > 0) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                        Row(
+                                            verticalAlignment = Alignment.CenterVertically,
+                                            horizontalArrangement = Arrangement.SpaceBetween,
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .clip(RoundedCornerShape(6.dp))
+                                                .clickable {
+                                                    if (entry.conditionId != null) onOpenCondition(entry.conditionId)
+                                                    else onOpenTopic(entry.topicId)
+                                                }
+                                                .padding(vertical = 2.dp),
+                                        ) {
+                                            Column(modifier = Modifier.weight(1f)) {
+                                                Text(
+                                                    text = entry.conditionName,
+                                                    style = MaterialTheme.typography.titleSmall,
+                                                    color = MaterialTheme.colorScheme.primary,
+                                                )
+                                                Text(
+                                                    text = "From: ${entry.topicTitle}",
+                                                    style = MaterialTheme.typography.bodySmall,
+                                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                                )
+                                            }
+                                            StatusBadge(
+                                                text = entry.role,
+                                                containerColor = MaterialTheme.colorScheme.primaryContainer,
+                                                contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                                            )
+                                        }
+                                        Row(
+                                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                            verticalAlignment = Alignment.CenterVertically,
+                                        ) {
+                                            OriginTopicLinkPill(
+                                                title = "Open topic",
+                                                onClick = { onOpenTopic(entry.topicId) },
+                                            )
+                                            SourcePdfButtonsRow(
+                                                pageRefs = entry.pageRefs,
+                                                isPdfLinked = isPdfLinked,
+                                                onOpenPdfPage = onOpenPdfPage,
+                                                onRequestLinkPdf = onRequestLinkPdf,
+                                            )
+                                        }
                                     }
                                 }
                             }
                         }
                     }
                 }
-            }
 
-            // Source Attribution Footer
-            item {
-                Surface(
-                    color = cs.surfaceVariant.copy(alpha = 0.6f),
-                    shape = MaterialTheme.shapes.medium,
-                    border = BorderStroke(1.dp, cs.outline),
-                    modifier = Modifier.fillMaxWidth(),
-                ) {
-                    Column(modifier = Modifier.padding(14.dp)) {
-                        Text(
-                            text = "Source Attribution (Maudsley 15th Edition, 2025)",
-                            style = MaterialTheme.typography.titleSmall,
-                            color = cs.primary,
-                        )
-                        Spacer(Modifier.height(4.dp))
-                        Text(
-                            text = medication.sourcePages,
-                            style = MaterialTheme.typography.bodySmall,
-                            color = cs.onSurface,
-                        )
-                        Spacer(Modifier.height(4.dp))
-                        Text(
-                            text = "Dosing figures verified against Maudsley 15e tables (EMA/FDA labelling as of Dec 2024–Jan 2025); special population guidance directly extracted from Chapters 5–8 & 11.",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = cs.onSurfaceVariant,
-                        )
+                // 3. Doses (start / usual / max, by indication)
+                if (profile.doseEntries.isNotEmpty() || profile.doseTableBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Doses (Start / Usual / Max, by Indication)") }
+                    profile.doseEntries.forEach { dose ->
+                        item {
+                            Surface(
+                                color = MaterialTheme.colorScheme.surface,
+                                shape = RoundedCornerShape(10.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Column(
+                                    modifier = Modifier.padding(12.dp),
+                                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                                ) {
+                                    Text(
+                                        text = dose.indicationTitle,
+                                        style = MaterialTheme.typography.titleSmall,
+                                        color = MaterialTheme.colorScheme.onSurface,
+                                    )
+                                    FlowRow(
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                                    ) {
+                                        if (dose.option.startDose.isNotBlank()) DoseMiniPill("Start", dose.option.startDose)
+                                        if (dose.option.usualDose.isNotBlank()) DoseMiniPill("Usual", dose.option.usualDose)
+                                        if (dose.option.maxDose.isNotBlank()) DoseMiniPill("Max", dose.option.maxDose)
+                                        if (dose.option.route.isNotBlank()) DoseMiniPill("Route", dose.option.route)
+                                        if (dose.option.frequency.isNotBlank()) DoseMiniPill("Freq", dose.option.frequency)
+                                    }
+                                    if (dose.option.notes.isNotBlank()) {
+                                        Text(
+                                            text = dose.option.notes,
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        )
+                                    }
+                                    FlowRow(
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                                    ) {
+                                        OriginTopicLinkPill("Open topic") { onOpenTopic(dose.topicId) }
+                                        SourcePdfButtonsRow(
+                                            pageRefs = dose.pageRefs,
+                                            isPdfLinked = isPdfLinked,
+                                            onOpenPdfPage = onOpenPdfPage,
+                                            onRequestLinkPdf = onRequestLinkPdf,
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    profile.doseTableBlocks.forEach { block ->
+                        item {
+                            DrugTopicBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf)
+                        }
                     }
                 }
-                Spacer(Modifier.height(16.dp))
+
+                // 4. Titration
+                if (profile.titrationBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Titration") }
+                    profile.titrationBlocks.forEach { block ->
+                        item { DrugTopicBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 5. Switching and cross-taper
+                if (profile.switchingBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Switching & Cross-Taper") }
+                    profile.switchingBlocks.forEach { block ->
+                        item { DrugTopicBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 6. Discontinuation
+                if (profile.discontinuationBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Discontinuation") }
+                    profile.discontinuationBlocks.forEach { block ->
+                        item { DrugTopicBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 7. Monitoring
+                if (profile.monitoringBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Monitoring") }
+                    profile.monitoringBlocks.forEach { mb ->
+                        item {
+                            Surface(
+                                color = MaterialTheme.colorScheme.surface,
+                                shape = RoundedCornerShape(10.dp),
+                                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Column(
+                                    modifier = Modifier.padding(12.dp),
+                                    verticalArrangement = Arrangement.spacedBy(8.dp),
+                                ) {
+                                    mb.items.forEachIndexed { idx, m ->
+                                        if (idx > 0) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                                        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                            Text(m.test, style = MaterialTheme.typography.titleSmall)
+                                            if (m.scheduleText.isNotBlank()) {
+                                                Text("When: ${m.scheduleText}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                            }
+                                            if (m.actionThreshold.isNotBlank()) {
+                                                Text("Threshold: ${m.actionThreshold}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
+                                            }
+                                        }
+                                    }
+                                    FlowRow(
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                                    ) {
+                                        OriginTopicLinkPill(mb.topicTitle) { onOpenTopic(mb.topicId) }
+                                        SourcePdfButtonsRow(mb.pageRefs, isPdfLinked, onOpenPdfPage, onRequestLinkPdf)
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // 8. Adverse effects and their management
+                if (profile.adverseEffectBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Adverse Effects & Management") }
+                    profile.adverseEffectBlocks.forEach { block ->
+                        item { DrugTopicBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 9. Interactions
+                if (profile.interactionBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Interactions") }
+                    profile.interactionBlocks.forEach { block ->
+                        item { DrugTopicBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 10. Contraindications and precautions
+                if (profile.contraindicationBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Contraindications & Precautions") }
+                    profile.contraindicationBlocks.forEach { block ->
+                        item { DrugTextBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 11. Pregnancy and breastfeeding
+                if (profile.pregnancyBreastfeedingBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Pregnancy & Breastfeeding") }
+                    profile.pregnancyBreastfeedingBlocks.forEach { block ->
+                        item { DrugTextBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 12. Elderly, children, renal, hepatic
+                if (profile.specialPopBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Elderly, Children, Renal & Hepatic") }
+                    profile.specialPopBlocks.forEach { block ->
+                        item { DrugTextBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 13. Overdose / toxicity
+                if (profile.overdoseToxicityBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Overdose / Toxicity") }
+                    profile.overdoseToxicityBlocks.forEach { block ->
+                        item { DrugTopicBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                // 14. Plasma levels
+                if (profile.plasmaLevelBlocks.isNotEmpty()) {
+                    item { SectionHeaderLabel("Plasma Levels") }
+                    profile.plasmaLevelBlocks.forEach { block ->
+                        item { DrugTextBlockCard(block, isPdfLinked, onOpenTopic, onOpenPdfPage, onRequestLinkPdf) }
+                    }
+                }
+
+                if (profile.linkedTopicCount == 0) {
+                    item {
+                        Surface(
+                            color = MaterialTheme.colorScheme.surface,
+                            shape = RoundedCornerShape(10.dp),
+                            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Text(
+                                text = "0 topics extracted for this medication so far. Headings populate automatically as topics tagging this drug are extracted and approved.",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(14.dp),
+                            )
+                        }
+                    }
+                }
+
+                item { Spacer(Modifier.height(16.dp)) }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun DrugTopicBlockCard(
+    block: DrugTopicBlock,
+    isPdfLinked: Boolean,
+    onOpenTopic: (String) -> Unit,
+    onOpenPdfPage: (Int) -> Unit,
+    onRequestLinkPdf: () -> Unit,
+) {
+    Surface(
+        color = MaterialTheme.colorScheme.surface,
+        shape = RoundedCornerShape(10.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Column(
+            modifier = Modifier.padding(12.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            Text(block.topicTitle, style = MaterialTheme.typography.titleSmall)
+            block.summaryLines.forEach { line ->
+                Text(line, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurface)
+            }
+            block.tables.forEach { table ->
+                ClinicalDataTable(table = table)
+            }
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                OriginTopicLinkPill("Open topic") { onOpenTopic(block.topicId) }
+                SourcePdfButtonsRow(block.pageRefs, isPdfLinked, onOpenPdfPage, onRequestLinkPdf)
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun DrugTextBlockCard(
+    block: DrugTextBlock,
+    isPdfLinked: Boolean,
+    onOpenTopic: (String) -> Unit,
+    onOpenPdfPage: (Int) -> Unit,
+    onRequestLinkPdf: () -> Unit,
+) {
+    Surface(
+        color = MaterialTheme.colorScheme.surface,
+        shape = RoundedCornerShape(10.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Column(
+            modifier = Modifier.padding(12.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            block.lines.forEach { line ->
+                Text(
+                    text = "• $line",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+            }
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
+                OriginTopicLinkPill(block.topicTitle) { onOpenTopic(block.topicId) }
+                SourcePdfButtonsRow(block.pageRefs, isPdfLinked, onOpenPdfPage, onRequestLinkPdf)
             }
         }
     }
 }
 
 @Composable
-private fun DoseRow(label: String, value: String, highlight: Boolean = false) {
-    val cs = MaterialTheme.colorScheme
-    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-        Text(
-            text = label.uppercase(),
-            style = MaterialTheme.typography.labelSmall,
-            color = if (highlight) cs.primary else cs.onSurfaceVariant,
-        )
-        Text(
-            text = value,
-            style = MaterialTheme.typography.bodyMedium.copy(
-                fontFamily = JetBrainsMonoFontFamily,
-                fontWeight = if (highlight) FontWeight.SemiBold else FontWeight.Normal,
-            ),
-            color = cs.onSurface,
-        )
-    }
-}
-
-@Composable
-private fun DrugExpandableSection(
+private fun OriginTopicLinkPill(
     title: String,
-    body: String,
-    initiallyExpanded: Boolean,
+    onClick: () -> Unit,
 ) {
-    val cs = MaterialTheme.colorScheme
-    var expanded by remember { mutableStateOf(initiallyExpanded) }
-    Card(
-        modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(containerColor = cs.surface),
-        border = BorderStroke(1.dp, cs.outlineVariant),
+    Surface(
+        color = MaterialTheme.colorScheme.surfaceVariant,
+        contentColor = MaterialTheme.colorScheme.primary,
+        shape = RoundedCornerShape(8.dp),
+        modifier = Modifier
+            .clip(RoundedCornerShape(8.dp))
+            .clickable(onClick = onClick),
     ) {
-        Column {
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable { expanded = !expanded }
-                    .padding(horizontal = 14.dp, vertical = 12.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween,
-            ) {
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.titleSmall,
-                    color = cs.onSurface,
-                    modifier = Modifier.weight(1f),
-                )
-                Icon(
-                    imageVector = if (expanded) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
-                    contentDescription = if (expanded) "Collapse $title" else "Expand $title",
-                    tint = cs.onSurfaceVariant,
-                )
-            }
-            AnimatedVisibility(visible = expanded) {
-                Column(modifier = Modifier.padding(start = 14.dp, end = 14.dp, bottom = 14.dp)) {
-                    HorizontalDivider(color = cs.outlineVariant)
-                    Spacer(Modifier.height(10.dp))
-                    SelectionContainer {
-                        Text(
-                            text = body,
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = cs.onSurface,
-                        )
-                    }
-                }
-            }
+        Row(
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 7.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(3.dp),
+        ) {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.labelMedium,
+                fontWeight = FontWeight.SemiBold,
+                maxLines = 1,
+            )
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                contentDescription = null,
+                modifier = Modifier.size(15.dp),
+            )
         }
     }
 }

@@ -1,0 +1,427 @@
+{
+  "id": "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p2",
+  "title": "Psychotropic Drugs and Cytochrome (CYP) Function (Part 2 of 2): Pharmacogenetics & Ancestry-Stratified CYP Phenotype Frequencies (Table 11.6)",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "cyp-smoking-alcohol-interactions",
+    "plasma-level-monitoring-tdm"
+  ],
+  "drug_tags": [
+    "amitriptyline",
+    "aripiprazole",
+    "atomoxetine",
+    "carbamazepine",
+    "citalopram",
+    "clomipramine",
+    "clozapine",
+    "diazepam",
+    "escitalopram",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "valproate",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "amitriptyline": "Dual CYP2C19 & CYP2D6 substrate — wide inter-ethnic dose/toxicity variability",
+    "aripiprazole": "Predominant CYP2D6 & CYP3A4 substrate — dose adjustment advised in CYP2D6 poor metabolisers (7% European/North American)",
+    "atomoxetine": "Predominant CYP2D6 substrate — marked exposure rise in CYP2D6 poor metabolisers",
+    "carbamazepine": "Predominant CYP3A4 substrate (plus CYP3A4/1A2/2C auto-inducer)",
+    "citalopram": "CYP2C19 substrate — elevated exposure/QTc risk in CYP2C19 poor metabolisers (57% Oceanian, 13% East Asian, 8% South/Central Asian)",
+    "clomipramine": "Predominant CYP2D6 (plus CYP2C19) substrate — sensitive to 2D6/2C19 polymorphisms",
+    "clozapine": "Key Maudsley example (p.888): CYP1A2 ultrarapid metabolisers are highest in African Americans (15–30%) & Africans (10–20%) -> higher rate of clozapine failure/low levels; CYP1A2 poor metabolisers highest in East & South/Central Asians (10–15%) -> lower doses needed",
+    "diazepam": "CYP2C19 & CYP3A4 substrate — prolonged clearance in CYP2C19 poor metabolisers",
+    "escitalopram": "Predominant CYP2C19 substrate — lower doses/QTc caution in CYP2C19 poor metabolisers (57% Oceanian, 13% East Asian, 8% South/Central Asian)",
+    "olanzapine": "Predominant CYP1A2 & CYP2D6 substrate — affected by CYP1A2/2D6 ancestry phenotypes",
+    "quetiapine": "Predominant CYP3A4 substrate — CYP3A4 phenotype distribution fairly consistent across ancestries (5–10% PM)",
+    "risperidone": "Predominant CYP2D6 substrate — CYP2D6 UM highest in Oceanians (20%) & Near Eastern (10%); PM highest in Europeans (7%)",
+    "valproate": "Predominant CYP2C9 substrate (plus UGT) — CYP2C9 IM high in Near Eastern/South-Central Asian/European (35–36%)",
+    "venlafaxine": "Predominant CYP2D6 substrate — altered venlafaxine:ODV ratio in CYP2D6 PM/UM"
+  },
+  "synonyms": [
+    "Table 11.6",
+    "CYP pharmacogenetics",
+    "poor metaboliser",
+    "ultrarapid metaboliser",
+    "CYP1A2 ethnicity",
+    "CYP2D6 phenotype frequency",
+    "CYP2C19 phenotype frequency"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Genetics of cytochrome function",
+    "book_pages": "888-891",
+    "pdf_pages": "912-915",
+    "tables_figures": [
+      "Table 11.6 Estimated phenotype frequency by ancestry for CYP1A2, CYP2D6, CYP2C19, CYP2C9 and CYP3A4 (pp.889-890)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Use Ancestry-Linked CYP Phenotype Frequencies (Table 11.6) to Explain Unexpected Non-Response or Toxicity — Confirm with TDM/Genotyping",
+      "drug_id": "clozapine",
+      "dose": "CYP1A2 UM: African American 15–30%, African 10–20% (clozapine low levels/failure!) | CYP1A2 PM: East & South/Central Asian 10–15% (lower clozapine dose!)",
+      "evidence": "Maudsley 15e (pp.888-890, Table 11.6): CYP function is genetically controlled and often, though not always, linked to ethnicity; phenotypes span poor, intermediate, normal, rapid and ultrarapid metabolisers."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CYP1A2 & CYP2D6 CLINICAL HIGHLIGHTS BY ANCESTRY (pp.888-889, Table 11.6): (1) CYP1A2 (clozapine, olanzapine, duloxetine, agomelatine): ULTRARAPID metabolisers are most frequent in AFRICAN AMERICANS (15–30%) and AFRICANS (10–20%) vs Europeans (1–4%) & East Asians (1–5%) -> expect higher rates of CLOZAPINE FAILURE or low plasma levels in African/African American patients! Conversely, POOR metabolisers are highest in EAST ASIANS (10–15%) and SOUTH/CENTRAL ASIANS (10–15%) vs 5–10% in other groups -> require lower clozapine doses. (2) CYP2D6 (risperidone, aripiprazole, atomoxetine, venlafaxine, TCAs, vortioxetine): ULTRARAPID metabolisers peak in OCEANIANS (20%) & NEAR EASTERN (10%) (risk of subtherapeutic levels/poor response); POOR metabolisers peak in EUROPEAN + NORTH AMERICAN (7%) vs 0–3% elsewhere (higher risk of adverse effects/toxicity); INTERMEDIATE metabolisers are 24–44% across most populations (44% African, 39% European & East Asian).",
+      "drug": "Anticipate CYP1A2 UM in African/African American (clozapine) & CYP2D6 UM in Oceanian/Near Eastern, PM in European",
+      "drug_id": "clozapine",
+      "dose": "Combine clinical response, adverse effects & TDM rather than stereotyping by ancestry alone",
+      "duration": "Consider pharmacogenetic testing or TDM when response/tolerability deviates sharply from dose",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CYP2C19, CYP2C9 & CYP3A4 CLINICAL HIGHLIGHTS BY ANCESTRY (pp.889-890, Table 11.6): (1) CYP2C19 (escitalopram, citalopram, amitriptyline, clomipramine, diazepam): Dramatic ancestry divergence — POOR metabolisers account for 57% of OCEANIANS, 13% of EAST ASIANS & 8% of SOUTH/CENTRAL ASIANS (vs 1–6% elsewhere), and INTERMEDIATE metabolisers add another 46% East Asian, 41% South/Central Asian & 37% Oceanian! Rapid/ultrarapid CYP2C19 metabolisers are common in European (32% combined), Near Eastern (30%), African American (28%) & Latino (27%), but rare in East Asian (3%) & Oceanian (2%). (2) CYP2C9 (valproate, phenytoin): Poor metabolisers are 0–4% (highest South/Central Asian 4%, European & Near Eastern 3%); intermediate metabolisers are 35–36% in European, Near Eastern & South/Central Asian vs 9–16% in Oceanian/East Asian/Americas. (3) CYP3A4 (quetiapine, lurasidone, cariprazine, alprazolam, methadone): Broadly similar across ancestries — 5–10% PM everywhere, 15–25% IM (10–20% African American), with UM highest in African American (10–15%) & African (7–15%) vs 1–5% European/East Asian.",
+      "drug": "Anticipate high CYP2C19 PM/IM rates in Oceanian (94% combined), East Asian (59%) & South/Central Asian (49%) patients",
+      "drug_id": "escitalopram",
+      "dose": "Start cautiously / watch QTc & adverse effects with escitalopram, citalopram & TCAs in CYP2C19 PM-prevalent ancestries",
+      "duration": "Use Table 11.5 (Part 1) to match affected substrates",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "African or African American patient fails to achieve therapeutic clozapine levels despite standard/high doses",
+      "action": "Consider CYP1A2 ultrarapid metaboliser phenotype (10–30% prevalence, plus smoking co-induction), verify adherence, and use clozapine TDM (Table 11.4) to guide cautious dose optimisation."
+    },
+    {
+      "condition": "Oceanian, East Asian or South/Central Asian patient experiences excessive adverse effects on standard escitalopram/citalopram or clozapine doses",
+      "action": "Consider high prevalence of CYP2C19 poor/intermediate metabolisers (escitalopram/citalopram) or CYP1A2 poor metabolisers (clozapine) — start low, titrate slowly, and monitor ECG/TDM."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 11.6 (Part A): CYP1A2, CYP2D6 & CYP2C19 Phenotype Frequencies by Ancestry (p.889)",
+      "headers": [
+        "Enzyme & Phenotype",
+        "African",
+        "African American",
+        "European + N. American",
+        "Near Eastern",
+        "East Asian",
+        "South/Central Asian",
+        "Americas",
+        "Latino",
+        "Oceanian"
+      ],
+      "rows": [
+        [
+          "CYP1A2 Ultrarapid",
+          "10–20%",
+          "15–30%",
+          "1–4%",
+          "5–10%",
+          "1–5%",
+          "3–8%",
+          "5–10%",
+          "7–12%",
+          "5–10%"
+        ],
+        [
+          "CYP1A2 Normal",
+          "55–70%",
+          "50–60%",
+          "70–80%",
+          "65–75%",
+          "65–75%",
+          "60–70%",
+          "60–70%",
+          "65–75%",
+          "65–75%"
+        ],
+        [
+          "CYP1A2 Intermediate",
+          "10–20%",
+          "10–15%",
+          "10–15%",
+          "10–15%",
+          "10–20%",
+          "10–15%",
+          "10–15%",
+          "10–15%",
+          "10–15%"
+        ],
+        [
+          "CYP1A2 Poor",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "10–15%",
+          "10–15%",
+          "5–10%",
+          "5–10%",
+          "5–10%"
+        ],
+        [
+          "CYP2D6 Ultrarapid",
+          "4%",
+          "5%",
+          "3%",
+          "10%",
+          "1%",
+          "2%",
+          "6%",
+          "4%",
+          "20%"
+        ],
+        [
+          "CYP2D6 Normal",
+          "43%",
+          "56%",
+          "51%",
+          "55%",
+          "52%",
+          "62%",
+          "64%",
+          "59%",
+          "67%"
+        ],
+        [
+          "CYP2D6 Intermediate",
+          "44%",
+          "36%",
+          "39%",
+          "30%",
+          "39%",
+          "30%",
+          "24%",
+          "29%",
+          "10%"
+        ],
+        [
+          "CYP2D6 Poor",
+          "2%",
+          "2%",
+          "7%",
+          "2%",
+          "1%",
+          "2%",
+          "2%",
+          "3%",
+          "0%"
+        ],
+        [
+          "CYP2C19 Ultrarapid",
+          "3%",
+          "4%",
+          "5%",
+          "4%",
+          "0%",
+          "3%",
+          "1%",
+          "3%",
+          "0%"
+        ],
+        [
+          "CYP2C19 Rapid",
+          "19%",
+          "24%",
+          "27%",
+          "26%",
+          "3%",
+          "19%",
+          "14%",
+          "24%",
+          "2%"
+        ],
+        [
+          "CYP2C19 Normal",
+          "30%",
+          "33%",
+          "40%",
+          "45%",
+          "38%",
+          "30%",
+          "63%",
+          "53%",
+          "4%"
+        ],
+        [
+          "CYP2C19 Intermediate",
+          "36%",
+          "31%",
+          "26%",
+          "24%",
+          "46%",
+          "41%",
+          "21%",
+          "19%",
+          "37%"
+        ],
+        [
+          "CYP2C19 Likely IM",
+          "4%",
+          "3%",
+          "0%",
+          "0%",
+          "0%",
+          "0%",
+          "0%",
+          "0%",
+          "0%"
+        ],
+        [
+          "CYP2C19 Poor",
+          "6%",
+          "4%",
+          "2%",
+          "2%",
+          "13%",
+          "8%",
+          "2%",
+          "1%",
+          "57%"
+        ],
+        [
+          "CYP2C19 Likely PM",
+          "1%",
+          "1%",
+          "0%",
+          "0%",
+          "0%",
+          "0%",
+          "0%",
+          "0%",
+          "0%"
+        ]
+      ]
+    },
+    {
+      "title": "Table 11.6 (Part B): CYP2C9 & CYP3A4 Phenotype Frequencies by Ancestry (pp.889-890)",
+      "headers": [
+        "Enzyme & Phenotype",
+        "African",
+        "African American",
+        "European + N. American",
+        "Near Eastern",
+        "East Asian",
+        "South/Central Asian",
+        "Americas",
+        "Latino",
+        "Oceanian"
+      ],
+      "rows": [
+        [
+          "CYP2C9 Normal",
+          "73%",
+          "76%",
+          "63%",
+          "61%",
+          "84%",
+          "60%",
+          "83%",
+          "75%",
+          "91%"
+        ],
+        [
+          "CYP2C9 Intermediate",
+          "26%",
+          "24%",
+          "35%",
+          "36%",
+          "15%",
+          "36%",
+          "16%",
+          "25%",
+          "9%"
+        ],
+        [
+          "CYP2C9 Poor",
+          "1%",
+          "1%",
+          "3%",
+          "3%",
+          "1%",
+          "4%",
+          "0%",
+          "1%",
+          "0%"
+        ],
+        [
+          "CYP3A4 Ultrarapid",
+          "7–15%",
+          "10–15%",
+          "1–5%",
+          "5–10%",
+          "1–4%",
+          "2–6%",
+          "4–9%",
+          "3–8%",
+          "4–10%"
+        ],
+        [
+          "CYP3A4 Normal",
+          "50–65%",
+          "55–70%",
+          "65–75%",
+          "60–70%",
+          "60–75%",
+          "60–70%",
+          "55–65%",
+          "60–70%",
+          "60–70%"
+        ],
+        [
+          "CYP3A4 Intermediate",
+          "15–25%",
+          "10–20%",
+          "15–20%",
+          "15–20%",
+          "15–25%",
+          "15–20%",
+          "15–20%",
+          "15–20%",
+          "15–20%"
+        ],
+        [
+          "CYP3A4 Poor",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "5–10%",
+          "5–10%"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "TDM and/or targeted CYP pharmacogenetic testing (e.g. CYP2D6, CYP2C19, CYP1A2) when unexpected non-response or severe toxicity occurs",
+      "when": "Before abandoning a drug for non-response or after severe dose-related toxicity at low doses",
+      "action_threshold": "Adjust doses according to confirmed plasma concentration/phenotype while remembering environmental factors (smoking, infection, co-medications) cause phenoconversion!"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "CYP2D6 polymorphism affects atypical antipsychotic response in adolescents with psychosis (Ref 2, p.891).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "CYP2C19 poor metabolisers face elevated citalopram/escitalopram exposure and QTc prolongation risk.",
+    "substance_use": "Smoking induces CYP1A2 and can override genotype-predicted CYP1A2 activity (phenoconversion)."
+  },
+  "warnings": [
+    "ANCESTRY IS A POPULATION ESTIMATE, NOT AN INDIVIDUAL DIAGNOSIS: Phenotype frequencies guide clinical suspicion, not blanket assumptions — confirm with clinical response, TDM or genotyping.",
+    "CLOZAPINE IN AFRICAN / AFRICAN AMERICAN PATIENTS: High CYP1A2 ultrarapid metaboliser frequency (10–30%) increases risk of low plasma concentrations and apparent clozapine failure.",
+    "CYP2C19 POOR METABOLISERS: Extremely common in Oceanians (57%) and frequent in East Asians (13%) and South/Central Asians (8%) — start escitalopram, citalopram & TCAs cautiously."
+  ],
+  "notes": [
+    "Table 11.6 synthesises PharmGKB (2024), GeneSight (2024), Genetic Lifehacks (2024) and peer-reviewed pharmacogenetic meta-analyses (Refs 10–22, p.891). Note CYP2D6 column sums may be slightly <100% due to indeterminate genotypes in source datasets."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

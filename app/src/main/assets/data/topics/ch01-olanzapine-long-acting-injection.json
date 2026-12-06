@@ -1,0 +1,152 @@
+{
+  "id": "ch01-olanzapine-long-acting-injection",
+  "title": "Olanzapine long-acting injection (pamoate / ZypAdhera) & PDSS protocol",
+  "is_example": false,
+  "type": "titration",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "olanzapine",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "olanzapine": "olanzapine pamoate (embonate / ZypAdhera) deep gluteal LAI dosing, switching, stopping, and mandatory post-injection delirium sedation syndrome (PDSS) observation",
+    "risperidone": "switching from Risperidone Consta to olanzapine LAI: start olanzapine 2 weeks after last Consta was due (= 4 weeks after last Consta injection)"
+  },
+  "synonyms": [
+    "ZypAdhera",
+    "Zyprexa Relprevv",
+    "olanzapine pamoate",
+    "olanzapine embonate",
+    "PDSS",
+    "post-injection delirium sedation syndrome",
+    "Table 1.16"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Olanzapine long-acting injection",
+    "book_pages": "90-92",
+    "pdf_pages": "114-116",
+    "tables_figures": [
+      "Table 1.16"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Olanzapine pamoate LAI (ZypAdhera)",
+      "drug_id": "olanzapine",
+      "start_dose": "Oral 10mg/d -> 210mg q2wk or 405mg q4wk | Oral 15mg/d -> 300mg q2wk | Oral 20mg/d -> 300mg q2wk",
+      "usual_dose": "Maintenance (from week 8): 300mg/4wk (or 150mg q2wk) for 10mg oral; 405mg/4wk (or 210mg q2wk) for 15mg oral; 300mg q2wk for 20mg oral",
+      "max_dose": "300mg every 2 weeks",
+      "route": "Deep IM — GLUTEAL muscle ONLY (deltoid injection is unlicensed and less effective)",
+      "frequency": "Every 4 weeks (or every 2 weeks for highest dose / loading); NO oral supplementation needed after 1st injection",
+      "notes": "Assess response/tolerability with oral olanzapine first. Mandatory 3-hour healthcare facility observation after EVERY injection (EU/UK SPC) for PDSS."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Establish response and tolerability using oral olanzapine first. Select starting LAI regimen from Table 1.16 according to target oral daily dose (10, 15, or 20mg/day). Oral supplementation after the first LAI injection is NOT necessary.",
+      "drug": "Olanzapine pamoate",
+      "drug_id": "olanzapine",
+      "dose": "See Table 1.16 (starting dose for first 8 weeks)",
+      "duration": "First 8 weeks",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "Administer by DEEP GLUTEAL IM injection ONLY (deltoid is unlicensed and less effective) inside a supervised healthcare facility. Peak plasma levels occur within 1 week (usually 2–4 days); efficacy demonstrable by day 3; half-life 30 days.",
+      "drug": "Olanzapine pamoate",
+      "drug_id": "olanzapine",
+      "dose": "Deep gluteal IM only",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "Transition to Maintenance dose 8 weeks after the first dose (Table 1.16). Prefer 1-monthly schedules where dose permits (fewer injections may reduce cumulative PDSS exposure).",
+      "drug": "Olanzapine pamoate",
+      "drug_id": "olanzapine",
+      "dose": "300mg/4wk, 405mg/4wk, or 300mg/2wk",
+      "duration": "Ongoing",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MANDATORY POST-INJECTION OBSERVATION (EU/UK SPC): Observe patient in a healthcare facility with qualified personnel for at least 3 hours after EVERY injection for signs of olanzapine overdose / PDSS (confusion, delirium, somnolence). Confirm patient is alert, oriented, and symptom-free before discharge; advise NO driving or operating machinery for the rest of the day.",
+      "drug": "Olanzapine pamoate",
+      "drug_id": "olanzapine",
+      "dose": "",
+      "duration": "At least 3 hours post-injection (2 hours in Australia/New Zealand)",
+      "if_no_response": "If PDSS suspected: extend close medical supervision and supportive care until full resolution (typically within 72 hours; outcomes invariably good)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching from oral antipsychotic to olanzapine LAI",
+      "action": "Direct switch is possible (ideally after oral olanzapine trial), though tapering the prior oral antipsychotic gradually after starting olanzapine LAI is probably preferable."
+    },
+    {
+      "condition": "Switching from another LAI (not Risperidone Consta) to olanzapine LAI",
+      "action": "Start oral or LAI olanzapine on the day the previous LAI injection was due."
+    },
+    {
+      "condition": "Switching from Risperidone Consta to olanzapine LAI",
+      "action": "Start olanzapine 2 weeks after the last Consta injection was due (i.e. 4 weeks after the last Consta injection, matching Consta peak at 4–5 weeks)."
+    },
+    {
+      "condition": "Discontinuing olanzapine LAI",
+      "action": "Account for gradual release from the pamoate salt — olanzapine remains detectable in blood for up to 8 months after the final injection (hyperbolic interval prolongation can smooth withdrawal)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.16 Dosing regimen for olanzapine LAI (pamoate)",
+      "headers": [
+        "Target oral olanzapine (mg/day)",
+        "Starting dose (first 8 weeks)",
+        "Maintenance dose (from 8 weeks after 1st dose)"
+      ],
+      "rows": [
+        ["10", "210mg every 2 weeks OR 405mg every 4 weeks", "300mg/4 weeks (or 150mg every 2 weeks)"],
+        ["15", "300mg every 2 weeks", "405mg/4 weeks (or 210mg every 2 weeks)"],
+        ["20", "300mg every 2 weeks", "300mg every 2 weeks"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Post-injection clinical observation for PDSS (alertness, orientation, sedation/delirium)",
+      "when": "For at least 3 hours after EVERY injection in a healthcare facility (EU/UK SPC; 2 hours in Australia/NZ) + remainder-of-day patient vigilance",
+      "action_threshold": "Any signs of olanzapine overdose (confusion, delirium, somnolence; plasma >800mcg/L) -> continue close medical monitoring and supportive care until resolved (usually within 72h)"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Post-Injection Delirium Sedation Syndrome (PDSS): occurs in <0.1% of injections (~0.044%, <1 in 2,000), likely from inadvertent intravascular/vessel-injury exposure causing rapid salt dissolution (>800mcg/L olanzapine).",
+    "86–91% of PDSS reactions present within 1 hour (mean 30 min), almost all within 2 hours, but very rare cases occur >3 hours (up to 12 hours) post-injection.",
+    "PRIOR SAFE INJECTIONS DO NOT PREDICT FUTURE SAFETY — PDSS can happen on any injection (even the 31st dose); observe after EVERY dose.",
+    "Patients MUST NOT drive or operate machinery for the remainder of the day after injection.",
+    "Deep GLUTEAL injection ONLY — deltoid injection is unlicensed and less effective."
+  ],
+  "notes": [
+    "No definitive predictive risk factor for PDSS exists, though prior injection-site adverse effects, male sex, and higher doses have been suggested.",
+    "Naturalistic data suggest similar effectiveness to paliperidone LAI; no direct head-to-head RCTs exist."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

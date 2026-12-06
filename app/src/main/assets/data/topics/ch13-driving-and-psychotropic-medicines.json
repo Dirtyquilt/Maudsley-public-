@@ -1,0 +1,262 @@
+{
+  "id": "ch13-driving-and-psychotropic-medicines",
+  "title": "Driving and Psychotropic Medicines: Risk by Drug Class, UK Legal Limits, DVLA & GMC Duties",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "driving-and-psychotropics",
+    "dementia-cognitive-decline",
+    "benzodiazepines-z-drugs-gabapentinoids"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "buprenorphine",
+    "carbamazepine",
+    "clonazepam",
+    "clozapine",
+    "daridorexant",
+    "diazepam",
+    "diphenhydramine",
+    "esketamine",
+    "lamotrigine",
+    "lemborexant",
+    "lithium",
+    "lorazepam",
+    "melatonin",
+    "methadone",
+    "methylphenidate",
+    "mirtazapine",
+    "oxazepam",
+    "promethazine",
+    "suvorexant",
+    "temazepam",
+    "trazodone",
+    "valproate",
+    "venlafaxine",
+    "vortioxetine",
+    "zaleplon",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 13.2: May actually improve driving performance",
+    "buprenorphine": "Table 13.2: Reduces driving ability at low doses in non-addicts",
+    "carbamazepine": "Table 13.2: Minor adverse effects on driving (initial dose-related diplopia/ataxia/sedation; epilepsy rules override)",
+    "clonazepam": "Table 13.3: Normal 0.5–6.0 mg/day yields 5–80 mcg/L vs UK legal limit 50 mcg/L (may exceed limit!)",
+    "clozapine": "Table 13.2: Schizophrenia patients on atypicals or clozapine performed better than FGAs, though 25% of all patients severely impaired",
+    "daridorexant": "Table 13.2: Some evidence impairs driving ability during the first few days of use",
+    "diazepam": "Table 13.3: Normal 5–30 mg/day yields 50–1000 mcg/L vs UK legal limit 550 mcg/L (may exceed limit!)",
+    "diphenhydramine": "p.923 Other medicines: Sedative antihistamine (H1/cholinergic blockade) very probably impairs driving ability",
+    "esketamine": "Table 13.2: Intranasal esketamine appears to have no effect on driving 8 hours post-dose or the day after",
+    "lamotrigine": "Table 13.2: Limited effects on driving ability; causes less impairment than lithium",
+    "lemborexant": "Table 13.2: Dual orexin receptor antagonist; appears not to impair driving the day after bedtime dosing",
+    "lithium": "Table 13.2: May impair dark adaptation; many unfit to drive; elderly have higher injurious RTA risk; more impairing than lamotrigine",
+    "lorazepam": "Table 13.3: Normal 1–4 mg/day yields 10–70 mcg/L vs UK legal limit 100 mcg/L",
+    "melatonin": "Table 13.2: Hypnotics acting on melatonin/serotonin receptors have no known negative residual effects on driving",
+    "methadone": "Table 13.2: Reduces driving at low doses in non-addicts; p.923 <=80 mg/day generally gives levels below UK legal limit",
+    "methylphenidate": "Table 13.2: Improved driving performance in ADHD (untreated ADHD prolongs reaction time)",
+    "mirtazapine": "Table 13.2: Night dosing reduces initiation effects somewhat, but many suffer substantial hangover impairing driving (may resolve chronically)",
+    "oxazepam": "Table 13.3: Normal 15–30 mg/day yields 250–600 mcg/L vs UK legal limit 300 mcg/L (may exceed limit!)",
+    "promethazine": "p.923 Other medicines: Sedative antihistamine (H1/cholinergic blockade) very probably impairs driving ability",
+    "suvorexant": "Table 13.2: Dual orexin receptor antagonist; appears not to impair driving the day after bedtime dosing",
+    "temazepam": "Table 13.3: Normal 10–20 mg/day yields 200–900 mcg/L vs UK legal limit 1000 mcg/L",
+    "trazodone": "Table 13.2: Impairs driving ability; 27-study review found only trazodone among antidepressants increased RTA risk",
+    "valproate": "Table 13.2: May not increase risk of road traffic accidents",
+    "venlafaxine": "Table 13.2: May actually improve driving performance",
+    "vortioxetine": "Table 13.2: No effect on driving performance",
+    "zaleplon": "Table 13.2: No negative residual effects on driving ability found",
+    "zolpidem": "Table 13.2: Increased RTA risk; higher concentrations & impairment in females; associated with automatisms & 'sleep driving'",
+    "zopiclone": "Table 13.2: Associated with increased risk of road traffic accidents"
+  },
+  "synonyms": [
+    "driving",
+    "DVLA",
+    "fitness to drive",
+    "drug driving limits",
+    "RTA",
+    "GMC driving guidelines",
+    "Table 13.2",
+    "Table 13.3"
+  ],
+  "source": {
+    "chapter": 13,
+    "section": "Driving and psychotropic medicines",
+    "book_pages": "921-926",
+    "pdf_pages": "945-950",
+    "tables_figures": [
+      "Table 13.2 Psychotropics and driving (p.922)",
+      "Table 13.3 Benzodiazepines concentration in normal dosing and the UK legal limit (p.923)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Assess Both Psychiatric Illness & Sedating/Impairing Drugs — Counsel on Start/Dose Changes, Insurer Duty & DVLA Notification",
+      "drug_id": "diazepam",
+      "dose": "Up to 10% of RTA casualties take psychotropics; benzodiazepines, zopiclone, zolpidem, opioids & alcohol carry highest RTA risk. Warn at treatment start & dose increases — NEVER drive if sedated",
+      "evidence": "Maudsley 15e (pp.921–924, Tables 13.2–13.3): Prescribers must ensure patients understand impairment and their legal duty to inform the DVLA (and motor insurer), escalating under GMC rules if an unfit patient continues driving."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ILLNESS EFFECTS, INSURER DUTY & DEMENTIA (p.921): Drivers are legally responsible for safe driving regardless of drugs/alcohol. Up to 10% of people killed or injured in RTAs are taking psychotropics; personality disorders and alcoholism carry the highest motoring-offence and accident rates. Patients whose driving may be impaired by illness or prescribed medication must notify their motor insurer (failure = 'withholding a material fact', risking voided insurance). UK Road Traffic Act classifies severe mental disorder as a 'prescribed disability' (consult DVLA 'Assessing fitness to drive' guide; diabetes on insulin or with complications also adds restrictions). Early dementia: many can drive safely, but in the UK ALL newly diagnosed Alzheimer's/dementia drivers must notify DVLA (doctor may need an immediate safety decision and ensure notification; ongoing driving assessments lack evidence for improving safety; US reporting mandates vary by state).",
+      "drug": "Document illness fitness-to-drive advice, DVLA notification requirement & motor insurer warning",
+      "drug_id": "",
+      "dose": "Check DVLA 'Assessing fitness to drive' guide for diagnosis-specific abstinence/stability windows",
+      "duration": "Reassess at every relapse, admission, Section 17 leave, or new dementia diagnosis",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DRUG-CLASS DRIVING RISK & RECEPTOR PROFILE (pp.922–923, Table 13.2): Highest risk = BENZODIAZEPINES, Z-DRUGS (zopiclone, zolpidem — females achieve higher zolpidem levels; zolpidem linked to automatisms/'sleep driving'), OPIOIDS (buprenorphine/methadone impair non-addicts even at low doses) & ALCOHOL (1/3 of fatal RTAs involve alcohol-dependent drivers). Lower-risk hypnotics: zaleplon, melatonin/serotonin-acting hypnotics, suvorexant & lemborexant (no next-day impairment; daridorexant may impair first few days). Antidepressants: SSRIs > TCAs (no impairment in healthy volunteers or remitted patients); agomelatine & venlafaxine may improve driving; vortioxetine neutral; intranasal esketamine no effect at 8 h or next day; MIRTAZAPINE causes substantial morning hangover (lessened somewhat by night dosing & chronic use); TRAZODONE impairs driving & uniquely raised RTA risk in a 27-study review. Antipsychotics: SGAs & clozapine cause less impairment than FGAs (preferred), though 25% of all patients remain severely impaired; avoid H1/alpha-1/anticholinergic sedatives (e.g. promethazine, diphenhydramine) and mind seizure-threshold lowering. Polypharmacy is high risk (89% taking other psychotropics + antidepressants failed fitness-to-drive battery). Mood stabilisers/AEDs: lamotrigine/valproate/carbamazepine minimal effect; LITHIUM impairs more than lamotrigine (elderly injurious RTA risk; impairs dark adaptation). ADHD: methylphenidate improves driving performance.",
+      "drug": "Prefer non-sedating SGAs, SSRIs/venlafaxine/agomelatine/vortioxetine, lamotrigine or zaleplon/orexin antagonists in active drivers",
+      "drug_id": "zolpidem",
+      "dose": "Warn explicitly at drug initiation & every dose increase; alcohol compounds all psychotropic impairment",
+      "duration": "Advise patients to evaluate performance at start/titration and stop driving immediately if sedated",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "UK DRUG-DRIVING LIMITS, SECTION 17 LEAVE & GMC ESCALATION PROTOCOL (pp.921, 923–924, Table 13.3): UK drug-driving law sets zero-tolerance blood thresholds for 8 illicit drugs and specified limits for 8 medicinal drugs (Table 13.3 covers 6 benzodiazepines; normal therapeutic doses of clonazepam, diazepam and oxazepam frequently exceed specified thresholds; methadone <=80 mg/day is generally below limit — see verify_flags regarding the UK statutory medical defence). UK DVLA & GMC duties: (1) Driver has legal duty to notify DVLA; (2) Prescriber must ensure patient understands impairment and legal duty — if incapable of understanding, notify DVLA IMMEDIATELY; (3) Patients on Section 17 leave (MHA 1983) must meet fitness standards for their condition AND be free of impairing drug effects before driving (very few qualify); (4) Under GMC guidance: if patient disagrees, advise second opinion and NO driving meanwhile; if unfit patient keeps driving, make every reasonable effort to persuade them (including telling next of kin with consent); if they still drive, inform DVLA, tell patient beforehand, confirm in writing and document clearly in notes.",
+      "drug": "Follow GMC escalation steps when an unfit patient refuses to stop driving (persuade -> inform DVLA -> write to patient -> document)",
+      "drug_id": "clonazepam",
+      "dose": "Advise patients on prescribed benzos/methadone to carry prescription proof & NEVER drive if impaired",
+      "duration": "Notify DVLA immediately if patient lacks capacity to understand driving restriction",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient lacks capacity/insight to understand that their illness or medication makes them unfit to drive",
+      "action": "Notify the DVLA immediately (do not rely on the patient to self-report)."
+    },
+    {
+      "condition": "Patient with capacity continues to drive despite being advised they are medically unfit",
+      "action": "Follow GMC protocol: make every reasonable effort to persuade them (including involving next of kin if patient consents); if driving continues, notify DVLA directly, inform the patient you are doing so, confirm in writing and document thoroughly."
+    },
+    {
+      "condition": "Patient on Section 17 leave (MHA 1983) asks to drive",
+      "action": "Must satisfy full DVLA fitness standards for their underlying condition AND be free of any impairing medication effects — Maudsley notes very few Section 17 patients fulfil these criteria."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 13.2 Psychotropic Drug Groups and Driving Performance (p.922)",
+      "headers": [
+        "Drug Group",
+        "Effect on Driving & Clinical Notes"
+      ],
+      "rows": [
+        [
+          "Alcohol",
+          "Sedation, impaired coordination, vision, attention & processing; alcohol-dependent drivers 2× RTA risk & involved in 1/3 of fatal RTAs; young drivers mixing alcohol + illicit drugs at very high risk"
+        ],
+        [
+          "Antiseizure medications",
+          "Initial dose-related diplopia, ataxia & sedation; national epilepsy driving rules override drug effects. Carbamazepine: minor effects; Lamotrigine: limited effects; Valproate: may not increase RTA risk"
+        ],
+        [
+          "Antidepressants",
+          "Overall increased RTA risk (depression itself contributes). SSRIs > TCAs (no impairment in healthy/remitted subjects). Agomelatine & venlafaxine may IMPROVE driving; vortioxetine neutral; intranasal esketamine no effect at 8 h or next day. Mirtazapine: substantial morning hangover (less chronically). Trazodone: impairs driving & uniquely raised RTA risk in 27-study review"
+        ],
+        [
+          "Antipsychotics",
+          "Sedation & EPSEs impair coordination & response time; SGAs & clozapine impair less than FGAs (SGAs preferred), though 25% of all patients remain severely impaired"
+        ],
+        [
+          "Hypnotics & anxiolytics",
+          "Benzodiazepines & opioids are MOST frequently implicated in RTAs. Benzos, zopiclone & zolpidem raise RTA risk (zolpidem: higher levels/impairment in women + automatisms/'sleep driving'). Zaleplon, melatonin/serotonin hypnotics, suvorexant & lemborexant show NO next-day impairment; daridorexant may impair first few days"
+        ],
+        [
+          "Lithium",
+          "May impair dark adaptation; many unfit to drive; elderly have increased injurious RTA risk; causes greater driving impairment than lamotrigine"
+        ],
+        [
+          "Methylphenidate",
+          "Untreated ADHD prolongs reaction time; methylphenidate improves driving performance in ADHD (illness impacts driving more than treatment pharmacology)"
+        ],
+        [
+          "Opioids",
+          "Major adverse effect on RTA risk; buprenorphine & methadone reduce driving ability even at low doses in non-addicts"
+        ]
+      ]
+    },
+    {
+      "title": "Table 13.3 Benzodiazepine Plasma Concentrations in Normal Dosing vs UK Legal Limit (p.923)",
+      "headers": [
+        "Drug / Daily Dose",
+        "Range of Concentrations Reported",
+        "UK Legal Limit"
+      ],
+      "rows": [
+        [
+          "Clonazepam 0.5–6.0 mg",
+          "5–80 mcg/L",
+          "50 mcg/L (normal dosing may exceed)"
+        ],
+        [
+          "Diazepam 5–30 mg",
+          "50–1000 mcg/L",
+          "550 mcg/L (normal dosing may exceed)"
+        ],
+        [
+          "Flunitrazepam 0.5–2.0 mg",
+          "10–20 mcg/L",
+          "300 mcg/L"
+        ],
+        [
+          "Lorazepam 1–4 mg",
+          "10–70 mcg/L",
+          "100 mcg/L"
+        ],
+        [
+          "Oxazepam 15–30 mg",
+          "250–600 mcg/L",
+          "300 mcg/L (normal dosing may exceed)"
+        ],
+        [
+          "Temazepam 10–20 mg",
+          "200–900 mcg/L",
+          "1000 mcg/L"
+        ],
+        [
+          "Methadone (text p.923)",
+          "<=80 mg/day generally below UK legal limit",
+          "500 mcg/L (statutory UK limit; not printed in table)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical assessment of sedation, cognition, seizure-threshold risk, alcohol use & fitness-to-drive documentation",
+      "when": "At treatment initiation, every dose escalation, polypharmacy addition, new dementia diagnosis or acute psychiatric episode",
+      "action_threshold": "Any subjective sedation, cognitive impairment, automatisms ('sleep driving'), or refusal to stop driving while unfit triggers immediate driving cessation advice / GMC DVLA escalation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Elderly patients taking lithium have an increased risk of injurious RTAs; in the UK all drivers with newly diagnosed Alzheimer's or other dementias must notify the DVLA.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Alcohol-dependent drivers have 2× RTA risk and account for 1/3 of fatal RTAs; young drivers combining alcohol with illicit drugs are exceptionally high risk; UK law applies zero-tolerance thresholds to 8 illicit drugs."
+  },
+  "warnings": [
+    "POLYPHARMACY & SEDATIVE ANTIHISTAMINES: 89% of patients taking additional psychotropics alongside antidepressants failed a fitness-to-drive test battery; H1/alpha-1/anticholinergic drugs (e.g. promethazine, diphenhydramine) very probably impair driving.",
+    "ZOLPIDEM SEX DIFFERENCE & SLEEP DRIVING: Females attain higher zolpidem plasma concentrations for any given dose (greater driving impairment), and zolpidem is linked with automatisms and 'sleep driving'.",
+    "SEIZURE THRESHOLD: DVLA advises prescribers to consider seizure-threshold-lowering effects of antipsychotics and antidepressants when prescribing for drivers.",
+    "INSURANCE & GMC BREACH OF CONFIDENTIALITY: Patients must notify motor insurers to avoid voiding cover; prescribers may breach confidentiality to inform DVLA if an unfit patient persists in driving after reasonable persuasion."
+  ],
+  "notes": [
+    "Normal therapeutic dosing of clonazepam (up to 80 mcg/L vs 50 mcg/L limit), diazepam (up to 1000 mcg/L vs 550 mcg/L limit) and oxazepam (up to 600 mcg/L vs 300 mcg/L limit) frequently exceeds UK specified limits — patients must follow prescriber advice strictly and never drive if impaired."
+  ],
+  "verify_flags": [
+    "Legal interpretation, table count & citation mismatches (Book pp.921–923 | PDF pp.945–947): (1) Text below Table 13.3 (p.923) states 'The legal limits listed here apply only to those who are lawfully prescribed the drug in question – the driver may be subject to prosecution if it can be proved the drugs were taken illicitly', which inverts the UK Road Traffic Act 1988 s.5A drug-driving framework: specified limits apply to all drivers, while lawful prescription taken in accordance with medical advice (without impairment) provides a statutory medical defence even when blood concentrations exceed the specified limit; (2) p.921 states Table 13.3 gives limits for 'eight medicinal drugs', yet Table 13.3 lists only 6 benzodiazepines (plus methadone in text below, omitting morphine and amphetamine); (3) p.921 cites 'Road Traffic Act 1988^6' while Ref 6 (p.924) is the Road Traffic Act 1991; (4) Table 13.2 (p.922) cites Ref 49 for methylphenidate improving driving in 'adults' with ADHD, whereas Ref 49 (Classen et al. 2013, p.925) studied teens with ADHD/ASD."
+  ],
+  "status": "approved"
+}

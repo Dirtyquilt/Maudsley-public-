@@ -1,0 +1,179 @@
+{
+  "id": "ch05-adhd-in-children-and-adolescents-p2",
+  "title": "ADHD in children and adolescents (Part 2 of 2): Table 5.10 continued — Ritalin XL, Dexamfetamine, Lisdexamfetamine, Atomoxetine (overlap switch & sexual AEs) & weight-banded Guanfacine MR",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "child-adolescent-adhd"
+  ],
+  "drug_tags": [
+    "atomoxetine",
+    "dexamfetamine",
+    "guanfacine",
+    "lisdexamfetamine",
+    "methylphenidate"
+  ],
+  "drug_roles": {
+    "atomoxetine": "Table 5.10 non-stimulant (NRI; onset 4-6w; NOT a Controlled Drug): overlap prior stimulant for first 4 weeks when switching; <70kg start 0.5mg/kg/d x7d -> maint 1.2mg/kg/d (max 1.8mg/kg/d or 120mg/d); >70kg start 40mg/d x7d -> maint 80mg/d; monitor BP, pulse, height, weight, mood, tics & sexual dysfunction (erectile/ejaculatory)",
+    "dexamfetamine": "Table 5.10 IR stimulant (onset 20-60min, duration 3-6h): start 2.5-10mg/d, +2.5-5mg weekly to max 20mg/d divided (occasionally up to 40mg/d); less well tolerated than methylphenidate; Controlled Drug",
+    "guanfacine": "Table 5.10 MR central alpha-2A agonist (onset 1-5w): start 1mg OD, +1mg weekly to maint 0.05-0.12mg/kg OD — weight-banded max: 6-12y (>=25kg) max 4mg; 13-17y 34-41.4kg max 4mg, 41.5-49.4kg max 5mg, 49.5-58.4kg max 6mg, >=58.5kg max 7mg",
+    "lisdexamfetamine": "Table 5.10 pro-drug stimulant (Elvanse; onset 20-60min, duration 13+h): start 20 or 30mg AM -> licensed max 70mg/d; capsules can be opened & sprinkled; licensed in adults; Controlled Drug",
+    "methylphenidate": "Table 5.10 continued — Ritalin XL (50% IR / 50% MR; onset 60min, duration 8-12h): start 10mg AM -> licensed max 60mg/d (same dosing as Equasym XL)"
+  },
+  "synonyms": [
+    "Table 5.10",
+    "Ritalin XL",
+    "Elvanse",
+    "Vyvanse",
+    "Intuniv",
+    "Strattera",
+    "guanfacine weight bands",
+    "atomoxetine switch overlap"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Attention deficit hyperactivity disorder (ADHD) in children and adolescents",
+    "book_pages": "601-604",
+    "pdf_pages": "625-628",
+    "tables_figures": [
+      "Table 5.10 Prescribing in attention deficit hyperactivity disorder (ADHD) (Continued, pp.601-602)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lisdexamfetamine (2nd-line stimulant) / Atomoxetine or Guanfacine MR (3rd-line non-stimulants)",
+      "drug_id": "lisdexamfetamine",
+      "dose": "Lisdexamfetamine 20-30mg -> max 70mg AM; Atomoxetine 0.5->1.2mg/kg/d (<70kg) or 40->80mg/d (>70kg); Guanfacine MR 1mg -> 4-7mg OD by weight",
+      "evidence": "Table 5.10 (pp.601-602) practical dosing, onset/duration, switching overlap and monitoring"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RITALIN XL, DEXAMFETAMINE IR & LISDEXAMFETAMINE (p.601, Table 5.10): RITALIN XL (50% IR / 50% MR; onset 60min, duration 8-12h): dose as Equasym XL (start 10mg AM, max 60mg/d). DEXAMFETAMINE IR (onset 20-60min, duration 3-6h): start 2.5-10mg/d, titrate +2.5-5mg weekly to max 20mg/d in divided doses (occasionally up to 40mg/d); less well tolerated than methylphenidate. LISDEXAMFETAMINE (Elvanse; onset 20-60min, duration 13+h; pro-drug gradually hydrolysed to dexamfetamine): start 20 or 30mg AM, titrate to licensed max 70mg/d; capsules may be opened and sprinkled; licensed in adults.",
+      "drug": "Lisdexamfetamine / Dexamfetamine / Ritalin XL",
+      "drug_id": "lisdexamfetamine",
+      "dose": "Lisdexamfetamine 20-30mg -> max 70mg/d; Dexamfetamine 2.5-10mg -> max 20mg/d (occ. 40mg); Ritalin XL 10-60mg/d",
+      "duration": "Titrate weekly; assess over 6-week trial",
+      "if_no_response": "Switch to non-stimulant atomoxetine or guanfacine MR (Steps 2-3)."
+    },
+    {
+      "n": 2,
+      "action": "ATOMOXETINE — 4-WEEK STIMULANT OVERLAP & WEIGHT-BASED DOSING (p.601, Table 5.10): Selective NRI with slow onset (~4-6 weeks); NOT a Controlled Drug; useful when stimulant diversion is a problem (less effective than stimulants; licensed in adults). CRITICAL SWITCH RULE: when switching from a stimulant, CONTINUE the stimulant for the first 4 weeks of atomoxetine therapy. <70kg: start 0.5mg/kg/day for 7 days, then increase to recommended maintenance 1.2mg/kg/day (single or divided doses), up to 1.8mg/kg/day (max 120mg/day if necessary). >70kg: start 40mg/day for 7 days, then increase to recommended maintenance 80mg/day. Monitor BP, pulse, height, weight, insomnia, mood, appetite, tics AND sexual dysfunction (erectile and ejaculatory dysfunction) in young people and adults.",
+      "drug": "Atomoxetine",
+      "drug_id": "atomoxetine",
+      "dose": "<70kg: 0.5mg/kg/d x7d -> 1.2mg/kg/d (max 1.8mg/kg/d or 120mg/d); >70kg: 40mg/d x7d -> 80mg/d",
+      "duration": "Onset 4-6 weeks (overlap prior stimulant for first 4 weeks)",
+      "if_no_response": "Consider guanfacine MR (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "GUANFACINE MODIFIED RELEASE — AGE & WEIGHT-BANDED DOSING (p.602, Table 5.10): Central alpha-2A agonist (onset ~1-5 weeks; interpret efficacy/tolerability data with caution; similar monitoring to other ADHD drugs). Start 1mg once daily, adjust in 1mg weekly increments if necessary and tolerated to maintenance 0.05-0.12mg/kg once daily, strictly respecting age/weight maximums: 6-12y (>=25kg) max 4mg; 13-17y 34-41.4kg max 4mg; 13-17y 41.5-49.4kg max 5mg; 13-17y 49.5-58.4kg max 6mg; 13-17y >=58.5kg max 7mg.",
+      "drug": "Guanfacine modified release",
+      "drug_id": "guanfacine",
+      "dose": "Start 1mg OD, +1mg weekly -> 0.05-0.12mg/kg OD (max 4mg, 5mg, 6mg or 7mg by age/weight band)",
+      "duration": "Onset 1-5 weeks",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching a child or adolescent from a stimulant to atomoxetine",
+      "action": "Continue the existing stimulant for the first 4 weeks of atomoxetine therapy while atomoxetine reaches therapeutic effect (4-6 week onset)."
+    },
+    {
+      "condition": "Child unable to swallow whole ADHD capsules",
+      "action": "Lisdexamfetamine (Elvanse), Equasym XL and Medikinet XL capsules can be opened and sprinkled."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.10 (Part 2): Ritalin XL, Amfetamines & Atomoxetine Dosing (p.601)",
+      "headers": [
+        "Medication",
+        "Onset & Duration",
+        "Starting & Max Dose",
+        "Key Notes & Monitoring"
+      ],
+      "rows": [
+        [
+          "Ritalin XL",
+          "Onset 60 min; duration 8-12 h (50% IR / 50% MR)",
+          "Start 10mg AM; licensed max 60mg/d (as Equasym XL)",
+          "Controlled Drug; BP, pulse, height, weight, insomnia, mood, appetite, tics."
+        ],
+        [
+          "Dexamfetamine IR",
+          "Onset 20-60 min; duration 3-6 h",
+          "Start 2.5-10mg/d; +2.5-5mg weekly to max 20mg/d divided (occ. up to 40mg/d)",
+          "Less well tolerated than methylphenidate; Controlled Drug."
+        ],
+        [
+          "Lisdexamfetamine (Elvanse)",
+          "Onset 20-60 min; duration 13+ h",
+          "Start 20 or 30mg AM; licensed max 70mg/d",
+          "Pro-drug; capsules can be opened & sprinkled; licensed in adults; Controlled Drug."
+        ],
+        [
+          "Atomoxetine",
+          "Onset ~4-6 weeks (NRI)",
+          "<70kg: 0.5mg/kg/d x7d -> 1.2mg/kg/d (max 1.8mg/kg/d or 120mg/d). >70kg: 40mg/d x7d -> 80mg/d",
+          "Overlap prior stimulant for first 4w. NOT Controlled Drug. Monitor BP, pulse, height, weight, mood, tics & sexual dysfunction (erectile/ejaculatory)."
+        ]
+      ]
+    },
+    {
+      "title": "Table 5.10 (Part 3): Guanfacine Modified Release Age & Weight-Banded Dosing (p.602)",
+      "headers": [
+        "Age & Body Weight Band",
+        "Starting & Titration",
+        "Maintenance Target",
+        "Maximum Once-Daily Dose"
+      ],
+      "rows": [
+        ["6-12 years (>=25kg)", "1mg OD; +1mg weekly if needed & tolerated", "0.05-0.12mg/kg OD", "4mg"],
+        ["13-17 years (34-41.4kg)", "1mg OD; +1mg weekly if needed & tolerated", "0.05-0.12mg/kg OD", "4mg"],
+        ["13-17 years (41.5-49.4kg)", "1mg OD; +1mg weekly if needed & tolerated", "0.05-0.12mg/kg OD", "5mg"],
+        ["13-17 years (49.5-58.4kg)", "1mg OD; +1mg weekly if needed & tolerated", "0.05-0.12mg/kg OD", "6mg"],
+        ["13-17 years (>=58.5kg)", "1mg OD; +1mg weekly if needed & tolerated", "0.05-0.12mg/kg OD", "7mg"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "BP, pulse, height, weight, insomnia, mood, appetite & tics",
+      "when": "Baseline, each dose adjustment, and regular maintenance reviews for all stimulants, atomoxetine and guanfacine",
+      "action_threshold": "Watch for hypertension/tachycardia (stimulants/atomoxetine) or hypotension/bradycardia/sedation (guanfacine)."
+    },
+    {
+      "test": "Sexual dysfunction (erectile & ejaculatory dysfunction) on atomoxetine",
+      "when": "Routinely ask young people and adults during atomoxetine follow-up",
+      "action_threshold": "Review dose or consider alternative ADHD therapy if distressing sexual AEs occur."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Guanfacine MR maximum daily dose strictly depends on age and body weight (4mg to 7mg). Atomoxetine dosing switches from mg/kg (<70kg) to fixed dosing (>70kg).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Monitor BP and pulse across all agents; apply Box 5.1 ECG red flags from Part 1.",
+    "substance_use": "Atomoxetine is NOT a Controlled Drug and is useful where stimulant diversion is a concern."
+  },
+  "warnings": [
+    "When switching from a stimulant to atomoxetine, continue the stimulant for the first 4 weeks to avoid an abrupt efficacy gap during atomoxetine's 4-6 week onset.",
+    "Monitor young people and adults on atomoxetine for erectile and ejaculatory dysfunction (in addition to suicidal thinking & hepatotoxicity from Part 1).",
+    "Strictly adhere to weight-banded maximum doses for guanfacine MR (4mg-7mg OD)."
+  ],
+  "notes": [
+    "References 1-59 for paediatric ADHD appear on Book pp.603-604 (PDF pp.627-628).",
+    "Footnote p.602: For details of other methylphenidate preparations available outside the UK, see Cortese et al., 2017."
+  ],
+  "verify_flags": [
+    "Incomplete dosing cap (Book p.601 | PDF p.625, Table 5.10 Atomoxetine >70kg): Gives recommended maintenance dose of 80mg/day for children >70kg but omits the maximum licensed dose (100mg/day in BNFc/SmPC; 120mg/day specialist max in NICE NG87)."
+  ],
+  "status": "approved"
+}

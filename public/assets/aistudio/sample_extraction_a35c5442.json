@@ -1,0 +1,637 @@
+{
+ "_note": "PROOF OF FORMAT. Hand-extracted from the PDF text (book pp.45-47, 214-218). Not a complete database.",
+ "protocols": [
+  {
+   "id": "clozapine-initiation",
+   "title": "Clozapine: initiation / titration",
+   "type": "titration",
+   "source": {
+    "chapter": 1,
+    "section": "Clozapine initiation schedules",
+    "book_pages": "214-218",
+    "pdf_pages": "238-242",
+    "tables": [
+     "1.50"
+    ]
+   },
+   "steps": [
+    {
+     "n": 1,
+     "action": "Start at 6.25 mg (effectively a test dose for everyone)"
+    },
+    {
+     "n": 2,
+     "action": "Choose schedule by sex and smoking status; each reaches its target over 20 days; divide dose (usually bd), larger portion at night if sedated"
+    },
+    {
+     "n": 3,
+     "action": "Aim for plasma level ~350 mcg/L over ~3 weeks; use levels (point-of-care if available) alongside adverse-effect monitoring"
+    },
+    {
+     "n": 4,
+     "action": "Be flexible: pause, step back to last tolerated dose, or slow increases if adverse effects"
+    }
+   ],
+   "adjustments": [
+    "Asian ancestry: target ~65-75% of table dose",
+    "Age >70: target ~50% of table dose",
+    "Slower titration for severe sedation/dose-related effects, elderly, very young, physically compromised, poor antipsychotic tolerability (Laitman protocol: +25 mg/week)",
+    "Faster titration: main risk is myocarditis"
+   ],
+   "schedules": {
+    "female_nonsmoker_target_mg": 225,
+    "female_nonsmoker": [
+     {
+      "day": 1,
+      "am_mg": null,
+      "pm_mg": 6.25,
+      "total_mg": 6.25
+     },
+     {
+      "day": 2,
+      "am_mg": null,
+      "pm_mg": 6.25,
+      "total_mg": 6.25
+     },
+     {
+      "day": 3,
+      "am_mg": 6.25,
+      "pm_mg": 6.25,
+      "total_mg": 12.5
+     },
+     {
+      "day": 4,
+      "am_mg": 6.25,
+      "pm_mg": 12.5,
+      "total_mg": 18.75
+     },
+     {
+      "day": 5,
+      "am_mg": 12.5,
+      "pm_mg": 12.5,
+      "total_mg": 25
+     },
+     {
+      "day": 6,
+      "am_mg": 12.5,
+      "pm_mg": 12.5,
+      "total_mg": 25
+     },
+     {
+      "day": 7,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 8,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 9,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 10,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 11,
+      "am_mg": 50,
+      "pm_mg": 50,
+      "total_mg": 100
+     },
+     {
+      "day": 12,
+      "am_mg": 50,
+      "pm_mg": 50,
+      "total_mg": 100
+     },
+     {
+      "day": 13,
+      "am_mg": 50,
+      "pm_mg": 75,
+      "total_mg": 125
+     },
+     {
+      "day": 14,
+      "am_mg": 50,
+      "pm_mg": 75,
+      "total_mg": 125
+     },
+     {
+      "day": 15,
+      "am_mg": 75,
+      "pm_mg": 75,
+      "total_mg": 150
+     },
+     {
+      "day": 16,
+      "am_mg": 75,
+      "pm_mg": 75,
+      "total_mg": 150
+     },
+     {
+      "day": 17,
+      "am_mg": 75,
+      "pm_mg": 100,
+      "total_mg": 175
+     },
+     {
+      "day": 18,
+      "am_mg": 75,
+      "pm_mg": 100,
+      "total_mg": 175
+     },
+     {
+      "day": 19,
+      "am_mg": 100,
+      "pm_mg": 100,
+      "total_mg": 200
+     },
+     {
+      "day": 20,
+      "am_mg": 100,
+      "pm_mg": 100,
+      "total_mg": 225
+     }
+    ],
+    "female_smoker_target_mg": 300,
+    "female_smoker": [
+     {
+      "day": 1,
+      "am_mg": null,
+      "pm_mg": 6.25,
+      "total_mg": 6.25
+     },
+     {
+      "day": 2,
+      "am_mg": 6.25,
+      "pm_mg": 6.25,
+      "total_mg": 12.5
+     },
+     {
+      "day": 3,
+      "am_mg": 12.5,
+      "pm_mg": 12.5,
+      "total_mg": 25
+     },
+     {
+      "day": 4,
+      "am_mg": 12.5,
+      "pm_mg": 12.5,
+      "total_mg": 25
+     },
+     {
+      "day": 5,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 6,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 7,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 8,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 9,
+      "am_mg": 50,
+      "pm_mg": 50,
+      "total_mg": 100
+     },
+     {
+      "day": 10,
+      "am_mg": 50,
+      "pm_mg": 50,
+      "total_mg": 100
+     },
+     {
+      "day": 11,
+      "am_mg": 50,
+      "pm_mg": 75,
+      "total_mg": 125
+     },
+     {
+      "day": 12,
+      "am_mg": 50,
+      "pm_mg": 75,
+      "total_mg": 125
+     },
+     {
+      "day": 13,
+      "am_mg": 75,
+      "pm_mg": 75,
+      "total_mg": 150
+     },
+     {
+      "day": 14,
+      "am_mg": 75,
+      "pm_mg": 75,
+      "total_mg": 150
+     },
+     {
+      "day": 15,
+      "am_mg": 75,
+      "pm_mg": 100,
+      "total_mg": 175
+     },
+     {
+      "day": 16,
+      "am_mg": 100,
+      "pm_mg": 100,
+      "total_mg": 200
+     },
+     {
+      "day": 17,
+      "am_mg": 100,
+      "pm_mg": 125,
+      "total_mg": 225
+     },
+     {
+      "day": 18,
+      "am_mg": 125,
+      "pm_mg": 125,
+      "total_mg": 250
+     },
+     {
+      "day": 19,
+      "am_mg": 125,
+      "pm_mg": 150,
+      "total_mg": 275
+     },
+     {
+      "day": 20,
+      "am_mg": 150,
+      "pm_mg": 150,
+      "total_mg": 300
+     }
+    ],
+    "male_nonsmoker_target_mg": 250,
+    "male_nonsmoker": [
+     {
+      "day": 1,
+      "am_mg": null,
+      "pm_mg": 6.25,
+      "total_mg": 6.25
+     },
+     {
+      "day": 2,
+      "am_mg": null,
+      "pm_mg": 6.25,
+      "total_mg": 6.25
+     },
+     {
+      "day": 3,
+      "am_mg": 6.25,
+      "pm_mg": 6.25,
+      "total_mg": 12.5
+     },
+     {
+      "day": 4,
+      "am_mg": 6.25,
+      "pm_mg": 12.5,
+      "total_mg": 18.75
+     },
+     {
+      "day": 5,
+      "am_mg": 12.5,
+      "pm_mg": 12.5,
+      "total_mg": 25
+     },
+     {
+      "day": 6,
+      "am_mg": 12.5,
+      "pm_mg": 12.5,
+      "total_mg": 25
+     },
+     {
+      "day": 7,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 8,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 9,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 10,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 11,
+      "am_mg": 50,
+      "pm_mg": 50,
+      "total_mg": 100
+     },
+     {
+      "day": 12,
+      "am_mg": 50,
+      "pm_mg": 50,
+      "total_mg": 100
+     },
+     {
+      "day": 13,
+      "am_mg": 50,
+      "pm_mg": 75,
+      "total_mg": 125
+     },
+     {
+      "day": 14,
+      "am_mg": 50,
+      "pm_mg": 75,
+      "total_mg": 125
+     },
+     {
+      "day": 15,
+      "am_mg": 75,
+      "pm_mg": 75,
+      "total_mg": 150
+     },
+     {
+      "day": 16,
+      "am_mg": 75,
+      "pm_mg": 75,
+      "total_mg": 150
+     },
+     {
+      "day": 17,
+      "am_mg": 75,
+      "pm_mg": 100,
+      "total_mg": 175
+     },
+     {
+      "day": 18,
+      "am_mg": 100,
+      "pm_mg": 100,
+      "total_mg": 200
+     },
+     {
+      "day": 19,
+      "am_mg": 100,
+      "pm_mg": 125,
+      "total_mg": 225
+     },
+     {
+      "day": 20,
+      "am_mg": 125,
+      "pm_mg": 125,
+      "total_mg": 250
+     }
+    ],
+    "male_smoker_target_mg": 375,
+    "male_smoker": [
+     {
+      "day": 1,
+      "am_mg": null,
+      "pm_mg": 6.25,
+      "total_mg": 6.25
+     },
+     {
+      "day": 2,
+      "am_mg": 6.25,
+      "pm_mg": 6.25,
+      "total_mg": 12.5
+     },
+     {
+      "day": 3,
+      "am_mg": 12.5,
+      "pm_mg": 12.5,
+      "total_mg": 25
+     },
+     {
+      "day": 4,
+      "am_mg": 12.5,
+      "pm_mg": 25,
+      "total_mg": 37.5
+     },
+     {
+      "day": 5,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 6,
+      "am_mg": 25,
+      "pm_mg": 25,
+      "total_mg": 50
+     },
+     {
+      "day": 7,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 8,
+      "am_mg": 25,
+      "pm_mg": 50,
+      "total_mg": 75
+     },
+     {
+      "day": 9,
+      "am_mg": 50,
+      "pm_mg": 50,
+      "total_mg": 100
+     },
+     {
+      "day": 10,
+      "am_mg": 50,
+      "pm_mg": 75,
+      "total_mg": 125
+     },
+     {
+      "day": 11,
+      "am_mg": 75,
+      "pm_mg": 75,
+      "total_mg": 150
+     },
+     {
+      "day": 12,
+      "am_mg": 75,
+      "pm_mg": 100,
+      "total_mg": 175
+     },
+     {
+      "day": 13,
+      "am_mg": 100,
+      "pm_mg": 100,
+      "total_mg": 200
+     },
+     {
+      "day": 14,
+      "am_mg": 100,
+      "pm_mg": 125,
+      "total_mg": 225
+     },
+     {
+      "day": 15,
+      "am_mg": 125,
+      "pm_mg": 125,
+      "total_mg": 250
+     },
+     {
+      "day": 16,
+      "am_mg": 125,
+      "pm_mg": 150,
+      "total_mg": 275
+     },
+     {
+      "day": 17,
+      "am_mg": 150,
+      "pm_mg": 150,
+      "total_mg": 300
+     },
+     {
+      "day": 18,
+      "am_mg": 150,
+      "pm_mg": 175,
+      "total_mg": 325
+     },
+     {
+      "day": 19,
+      "am_mg": 175,
+      "pm_mg": 175,
+      "total_mg": 350
+     },
+     {
+      "day": 20,
+      "am_mg": 175,
+      "pm_mg": 200,
+      "total_mg": 375
+     }
+    ]
+   },
+   "verify_flags": [
+    "Table 1.50 (book p.214): Female smoker / Schoretsanitis column prints '25' - likely typo or extraction error; check PDF image",
+    "Female non-smoker day 20 prints 100+100 but total 225 (arithmetic mismatch in source); check PDF image",
+    "female_nonsmoker day 20: 100+100 != printed total 225"
+   ]
+  },
+  {
+   "id": "schiz-first-episode",
+   "title": "Schizophrenia: first episode",
+   "type": "algorithm",
+   "source": {
+    "chapter": 1,
+    "section": "Treatment algorithms for schizophrenia",
+    "book_pages": "45",
+    "pdf_pages": "69"
+   },
+   "steps": [
+    {
+     "n": 1,
+     "action": "Agree antipsychotic with patient/carer; if not possible start an SGA (choose one available as LAI)"
+    },
+    {
+     "n": 2,
+     "action": "Titrate to minimum effective dose; adjust to response and tolerability"
+    },
+    {
+     "n": 3,
+     "action": "Assess over 2-3 weeks",
+     "branches": {
+      "effective": "Continue at established dose; switch to depot/LAI before discharge",
+      "no_effect": "Change drug and repeat process (if some response, continue total 10 weeks before abandoning); if not effective again -> clozapine",
+      "not_tolerated_or_poor_adherence": "Discuss; change to drug with better adverse-effect profile; when efficacy and tolerability established, switch to LAI"
+     }
+    }
+   ],
+   "notes": [
+    "Early clozapine use much more likely than anything else to succeed; delay diminishes response"
+   ]
+  },
+  {
+   "id": "schiz-relapse-adherent",
+   "title": "Schizophrenia: relapse/exacerbation (adherence confirmed)",
+   "type": "algorithm",
+   "source": {
+    "chapter": 1,
+    "book_pages": "46",
+    "pdf_pages": "70"
+   },
+   "steps": [
+    {
+     "n": 1,
+     "action": "Investigate social/psychological precipitants; support/therapy"
+    },
+    {
+     "n": 2,
+     "action": "Continue usual drug; if acute treatment needed add short-term sedative OR switch to a more acceptable antipsychotic (discuss with patient/carer)"
+    },
+    {
+     "n": 3,
+     "action": "Assess over 6-8 weeks; if ineffective -> clozapine"
+    }
+   ],
+   "notes": [
+    "Before clozapine confirm adherence (LAI or plasma levels); confirmed resistance = failure of adequate trials of at least 2 antipsychotics",
+    "Olanzapine probably tried before clozapine unless contraindicated"
+   ]
+  },
+  {
+   "id": "schiz-relapse-poor-adherence",
+   "title": "Schizophrenia: relapse (adherence doubtful/poor)",
+   "type": "algorithm",
+   "source": {
+    "chapter": 1,
+    "book_pages": "47",
+    "pdf_pages": "71"
+   },
+   "steps": [
+    {
+     "n": 1,
+     "action": "Simplify regimen; find reason for poor adherence"
+    },
+    {
+     "n": 2,
+     "action": "Forgetful/disorganised: reduce anticholinergic load, consider compliance aids, consider depot/LAI"
+    },
+    {
+     "n": 3,
+     "action": "Lack of insight/support: discuss; consider LAI, use if patient agrees"
+    },
+    {
+     "n": 4,
+     "action": "Poorly tolerated: discuss; switch to drug with more favourable adverse-effect profile"
+    }
+   ]
+  }
+ ],
+ "medication_corrections_found_in_current_app": {
+  "clozapine": {
+   "app_says": "12.5 mg Day 1, 25 mg Day 2, 300 mg by day 14-21, one fixed schedule",
+   "book_15e_says": "Start 6.25 mg; four schedules by sex/smoking over 20 days (pp.214-218)"
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "ch04-ghb-and-gbl-dependence",
+  "title": "GHB and GBL dependence: acute life-threatening withdrawal (Box 4.6) & planned elective detoxification (Box 4.7)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "ghb-gbl-dependence"
+  ],
+  "drug_tags": [
+    "baclofen",
+    "diazepam"
+  ],
+  "drug_roles": {
+    "baclofen": "Key GABA-B agonist adjunct: unplanned acute withdrawal 10mg PO TDS -> titrate to 20mg PO TDS if BZDs inadequate (Box 4.6); planned elective withdrawal start 10mg PO TDS 3-7d pre-detox -> 20mg PO TDS on Day 1 -> taper over 4-6 weeks post-BZD (45-60mg/day x 3m used for relapse prevention, Box 4.7); unequivocally discourage online unsupervised self-detox",
+    "diazepam": "First-line withdrawal pharmacotherapy: unplanned acute withdrawal 20mg PO immediately, repeat q30min-4h (typically 60-80mg/24h, up to 300mg PO/day may be needed; taper from Day 2 based on 24h total, Box 4.6); elective ambulatory 20mg PO -> review 2h -> up to 20mg repeat -> up to +40mg once >=6h post-GBL (typical 40-60mg/day, seldom >7d, Box 4.7)"
+  },
+  "synonyms": [
+    "GHB",
+    "GBL",
+    "gamma-hydroxybutyrate",
+    "gamma-butyrolactone",
+    "chemsex",
+    "Box 4.6",
+    "Box 4.7",
+    "NPIS",
+    "TOXBASE"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "GHB and GBL dependence",
+    "book_pages": "537-539",
+    "pdf_pages": "561-563",
+    "tables_figures": [
+      "Box 4.6 Management of unplanned acute withdrawal (p.538)",
+      "Box 4.7 Management of planned elective withdrawal (pp.538-539)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Diazepam (early high-dose PO titration)",
+      "drug_id": "diazepam",
+      "dose": "Unplanned acute (Box 4.6): 20mg PO stat -> repeat q30min-4h (typically 60-80mg/24h; up to 300mg PO/day). Elective (Box 4.7): 20mg PO -> review 2h -> repeat <=20mg -> +<=40mg after 6h (typically 40-60mg/day, <=7d).",
+      "evidence": "Core principle: treat EARLY to prevent severe refractory agitated delirium, seizures, rhabdomyolysis & cardiac arrest"
+    },
+    {
+      "drug": "Baclofen (GABA-B agonist adjunct)",
+      "drug_id": "baclofen",
+      "dose": "Unplanned: 10mg PO TDS -> up to 20mg PO TDS if BZD inadequate. Elective: start 10mg PO TDS 3-7 days BEFORE quit date -> increase to 20mg PO TDS Day 1 -> taper over 4-6 weeks post-BZD.",
+      "evidence": "Targets GABA-B receptor directly; relapse trial used 45-60mg/day x 3 months"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RECOGNISE RAPID-ONSET, LIFE-THREATENING GHB/GBL WITHDRAWAL (p.537): GHB and its pro-drug GBL ('G', GABA-B agonists, narrow therapeutic index; often used in chemsex with mephedrone/crystal meth) cause dependence with round-the-clock dosing (every 1-3 hours). Withdrawal begins within HOURS of the last dose: tachycardia, insomnia, anxiety, sweating, fine tremor -> rapidly escalating if untreated to AGITATED DELIRIUM with paranoid delusions/hallucinations, severe tremor, severe muscle rigidity causing fever/rhabdomyolysis/acute renal failure, seizures, bradycardia & cardiac arrest. Medication needs usually ease over 4-6 days (can be prolonged). Consult UK NPIS 24h phone service / TOXBASE. CIWA-Ar has been used in case reports; pharmaceutical GHB (q3h <=2w) is used in some centres.",
+      "drug": "Early acute-hospital recognition + NPIS/TOXBASE consultation",
+      "drug_id": "",
+      "dose": "Treat EARLY — once established, GHB/GBL delirium is very difficult to control",
+      "duration": "Medication needs typically ease over 4-6 days",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MANAGE UNPLANNED ACUTE WITHDRAWAL AS A MEDICAL EMERGENCY (Box 4.6, p.538): Manage in an ACUTE HOSPITAL IN-PATIENT setting (ICU if severe); 1:1 nursing helps in severe cases. Give DIAZEPAM 20mg PO immediately on symptoms -> repeat q30min-4h until controlled (most GBL cases need 60-80mg in first 24h; up to 300mg PO/day may be needed). Withhold diazepam if drowsy, monitor respiration, and discuss early with anaesthetics/ICU for airway support. From Day 2, taper diazepam based on first-24h total. If BZDs prove inadequate, add BACLOFEN 10mg PO TDS -> titrate to 20mg PO TDS. Severe ICU-refractory withdrawal (mechanical ventilation MUST be available — respiratory depression is IRREVERSIBLE): phenobarbital 150-450mg/day PO/IV, IV propofol, or thiopental coma.",
+      "drug": "Diazepam + Baclofen (escalate to ICU phenobarbital / propofol / thiopental if refractory)",
+      "drug_id": "diazepam",
+      "dose": "Diazepam 20mg PO q30min-4h (up to 300mg/day) + Baclofen 10-20mg PO TDS",
+      "duration": "Taper diazepam from Day 2 based on first-24h requirement",
+      "if_no_response": "ICU transfer for phenobarbital 150-450mg/day PO/IV, IV propofol, or thiopental coma with mechanical ventilation."
+    },
+    {
+      "n": 3,
+      "action": "DELIVER PLANNED ELECTIVE DETOXIFICATION SAFELY (Box 4.7, pp.538-539): Always medically supervised; ambulatory community detox ONLY if NO history of delirium or psychosis, a responsible third party at home, and rapid inpatient transfer available. Pre-withdrawal: 1-week GBL diary; stop 'on-top' stimulants (mephedrone/crystal meth); start BACLOFEN 10mg PO TDS 3-7 days pre-target date; reduce GBL by 0.1mL q1-2d or widen intervals. Day 1: attend >=2h GBL-free, dispose remaining GBL, stay in clinic <=4h (daily review next 2 days; NO driving, alcohol or other sedatives); increase BACLOFEN to 20mg PO TDS; start DIAZEPAM 20mg PO once withdrawal starts -> review 2h -> repeat <=20mg PO -> once >=6h post-GBL give up to further 40mg (typical 40-60mg/day; seldom needed >7 days). Post-withdrawal: continue baclofen 20mg TDS then taper over 4-6 weeks (45-60mg/day x 3m used for relapse prevention); ensure >=4 weeks structured post-detox support for persistent anxiety/insomnia & high relapse risk.",
+      "drug": "Baclofen pre-load + Diazepam elective taper",
+      "drug_id": "baclofen",
+      "dose": "Baclofen 10mg TDS (3-7d pre) -> 20mg TDS (Day 1 -> taper 4-6w) + Diazepam 40-60mg/day (<=7d)",
+      "duration": "Pre-load 3-7d + ~7d diazepam + 4-6w baclofen taper + >=4w relapse support",
+      "if_no_response": "Transfer immediately to acute hospital in-patient setting if ambulatory symptoms are not well controlled."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "History of delirium or psychosis in patient requesting elective GHB/GBL detox",
+      "action": "Ambulatory community detoxification is CONTRAINDICATED — admit for medically supervised in-patient detoxification."
+    },
+    {
+      "condition": "Severe withdrawal uncontrolled despite high-dose diazepam + baclofen 20mg PO TDS",
+      "action": "Admit to ICU with mechanical ventilation available: consider phenobarbital 150-450mg/day PO/IV, IV propofol, or thiopental coma (respiratory depression cannot be reversed)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Boxes 4.6 & 4.7: Unplanned Acute vs Planned Elective GHB/GBL Withdrawal Protocols (pp.538-539)",
+      "headers": [
+        "Scenario",
+        "Setting",
+        "Diazepam",
+        "Baclofen & escalation"
+      ],
+      "rows": [
+        [
+          "Unplanned acute (Box 4.6)",
+          "Acute hospital in-patient (ICU if severe); 1:1 nursing",
+          "20mg PO stat, repeat q30min-4h (typically 60-80mg/24h; up to 300mg/day); Day 2 taper from 24h total; hold if drowsy",
+          "Add baclofen 10mg PO TDS -> 20mg PO TDS; ICU only (irreversible resp. depression): phenobarbital 150-450mg/d PO/IV, IV propofol, or thiopental coma"
+        ],
+        [
+          "Planned elective (Box 4.7)",
+          "Medically supervised (ambulatory ONLY if no prior delirium/psychosis + carer at home + inpatient backup)",
+          "Day 1 (>=2h GBL-free): 20mg PO on symptoms -> review 2h -> <=20mg -> +<=40mg after 6h (typically 40-60mg/d; seldom >7d)",
+          "Start baclofen 10mg PO TDS 3-7d pre-quit -> 20mg PO TDS Day 1 -> taper over 4-6w post-BZD (45-60mg/d x 3m relapse trial); >=4w follow-up"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Drowsiness, respiratory signs, airway & withdrawal delirium",
+      "when": "Continuously in acute withdrawal; 2-hourly on Day 1 (4h clinic stay) then daily x2 days in elective detox",
+      "action_threshold": "Hold diazepam if drowsy and discuss early with anaesthetics/ICU; monitor for muscle rigidity, fever, rhabdomyolysis, bradycardia & acute renal failure."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Severe withdrawal muscle rigidity can cause rhabdomyolysis and acute renal failure.",
+    "hepatic": "",
+    "cardiac": "Complications of acute withdrawal include tachycardia, bradycardia, and cardiac arrest.",
+    "substance_use": "Unequivocally discourage unsupervised self-detox using online baclofen; cease 'on-top' chemsex stimulants (mephedrone, crystal meth) prior to elective withdrawal; no driving/alcohol/sedatives during withdrawal."
+  },
+  "warnings": [
+    "Unplanned acute GHB/GBL withdrawal is a MEDICAL EMERGENCY capable of progressing within hours to agitated delirium, seizures, rhabdomyolysis, acute renal failure, bradycardia and cardiac arrest.",
+    "Respiratory depression from ICU salvage agents (phenobarbital, propofol, thiopental) CANNOT be reversed — mechanical ventilation MUST be immediately available.",
+    "Unequivocally discourage unsupervised self-detoxification with online baclofen.",
+    "Patients undergoing elective withdrawal MUST NOT drive, drink alcohol, or take other sedatives."
+  ],
+  "notes": [
+    "Pharmaceutical GHB (reducing doses q3h over up to 2 weeks) has been used successfully in some centres and may outperform BZDs.",
+    "Antipsychotic drugs are used in some countries, though evidence is limited."
+  ],
+  "verify_flags": [
+    "Typo (Book p.538 | PDF p.562, Box 4.6 row 3): prints 'Ajunctive pharmacotherapy' instead of 'Adjunctive pharmacotherapy'.",
+    "Wrong citation number (Book p.539 | PDF p.563, Box 4.7 Post-withdrawal): cites Ref 11 (National Poisons Information Service website) for the baclofen 45-60mg/day 3-month relapse prevention trial."
+  ],
+  "status": "approved"
+}

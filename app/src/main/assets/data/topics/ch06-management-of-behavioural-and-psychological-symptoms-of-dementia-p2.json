@@ -1,0 +1,276 @@
+{
+  "id": "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+  "title": "Management of BPSD (Part 2 of 3): Antidepressants (CitAD/SYMBAD), mood stabilisers/gabapentinoids, sleep medications, avoiding promethazine, pimavanserin, methylphenidate, prazosin & ECT",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "bpsd-inappropriate-sexual-behaviour",
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "bupropion",
+    "carbamazepine",
+    "citalopram",
+    "dextromethorphan-bupropion",
+    "escitalopram",
+    "gabapentin",
+    "lamotrigine",
+    "lemborexant",
+    "lithium",
+    "lumateperone",
+    "melatonin",
+    "methylphenidate",
+    "mirtazapine",
+    "oxcarbazepine",
+    "pimavanserin",
+    "prazosin",
+    "pregabalin",
+    "promethazine",
+    "sertraline",
+    "suvorexant",
+    "topiramate",
+    "trazodone",
+    "valproate",
+    "vortioxetine",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "bupropion": "No controlled clinical trials in dementia/BPSD",
+    "carbamazepine": "Most robust evidence among mood stabilisers for non-cognitive BPSD, but severely limited by SJS, ataxia, hyponatraemia & CYP interactions",
+    "citalopram": "Strongest antidepressant evidence for agitation in AD (CitAD RCT at 30mg/day reduced agitation) — BUT confirmed QT prolongation restricts MAXIMUM dose in older people to 20mg/day",
+    "dextromethorphan-bupropion": "Emerging miscellaneous agent investigated for agitation in Alzheimer's disease (alongside dextromethorphan/quinidine which has 1 positive RCT)",
+    "escitalopram": "Less BPSD evidence than citalopram, though may help BPSD (note older-adult QTc dose ceiling)",
+    "gabapentin": "Low-grade evidence for AD/VaD/mixed-dementia aggression (200-600mg/day allowed stopping antipsychotics in 3/7 patients — option if antipsychotics contraindicated by cardiac risk); CAUTION in DLB (dramatic worsening of neuropsychiatric symptoms reported)",
+    "lamotrigine": "Insufficient evidence to recommend for BPSD",
+    "lemborexant": "Dual orexin receptor antagonist (DORA): 2020 Cochrane found some RCT evidence of sleep benefit in dementia (2 DORA studies, n=323) with no excess harm",
+    "lithium": "Low/no evidence of efficacy for BPSD",
+    "lumateperone": "Phase III RCT in dementia-related agitation FAILED (no benefit)",
+    "melatonin": "2020 Cochrane found no RCT evidence for melatonin <=10mg in dementia insomnia, BUT open-label/clinical experience supports melatonin 2mg (occasionally up to 10mg/day MR; 9mg reduced sundowning in 1 study) as safe and justifiable if clinical benefit observed",
+    "methylphenidate": "ADMET 2 RCT confirmed efficacy for APATHY in Alzheimer's disease (use in non-anxious, non-agitated patients)",
+    "mirtazapine": "AVOID for BPSD/agitation: pilot RCT (15mg) worsened daytime sleep in AD, and SYMBAD RCT (titrated to 45mg) showed NO benefit for agitation in dementia AND potentially higher mortality",
+    "oxcarbazepine": "Low/no evidence of efficacy for BPSD",
+    "pimavanserin": "5-HT2A inverse agonist/antagonist (FDA-approved for PD psychosis): 1 AD psychosis RCT reduced psychosis & relapse (AEs: headache, constipation, UTI, asymptomatic QT prolongation); also improved PD depression",
+    "prazosin": "Central alpha-1 antagonist: 1 good-quality RCT for agitation/aggression in AD — not routine, consider only if AChE-Is, memantine, antidepressants & SGAs fail or are not tolerated",
+    "pregabalin": "Low-grade case series/reviews suggest possible benefit in AD BPSD (insufficient RCT evidence)",
+    "promethazine": "AVOID in dementia: strong anticholinergic crossing the blood-brain barrier -> causes significant cognitive impairment",
+    "sertraline": "Mixed efficacy in BPSD, but compelling cardiac safety profile when an SSRI is indicated for comorbid depression in dementia",
+    "suvorexant": "Dual orexin receptor antagonist (DORA): 2020 Cochrane found some RCT evidence of sleep benefit in dementia (2 DORA studies, n=323) with no excess harm",
+    "topiramate": "Insufficient evidence to recommend for BPSD",
+    "trazodone": "Insufficient RCT evidence for general agitation in dementia (Cochrane), BUT 50mg at bedtime improved sleep in dementia insomnia (well tolerated), and 150-300mg/day is effective for BPSD in frontotemporal dementia (FTD)",
+    "valproate": "AVOID in BPSD: ineffective in RCT & 2018 Cochrane review (does not prevent or delay agitation) with higher/serious adverse effects",
+    "vortioxetine": "12w RCT (n=100 AD+depression) showed NO difference vs placebo on depression, cognition or ADL (despite positive 12m open-label AD study); open-label PD+depression study showed good tolerability & 3m improvement",
+    "zolpidem": "No RCTs in dementia sleep disturbance (2020 Cochrane); occasionally used adjunctively in expert consensus reviews with caution",
+    "zopiclone": "No RCTs in dementia sleep disturbance (2020 Cochrane); occasionally used adjunctively in expert consensus reviews with caution"
+  },
+  "synonyms": [
+    "CitAD",
+    "SYMBAD",
+    "ADMET 2",
+    "trazodone FTD",
+    "dementia insomnia",
+    "non-antipsychotic BPSD",
+    "apathy in Alzheimer's"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Management of behavioural and psychological symptoms of dementia",
+    "book_pages": "672-675",
+    "pdf_pages": "696-699",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Non-drug approaches first-line for mild-moderate depression & sleep disturbance in dementia",
+      "drug_id": "",
+      "dose": "Reminiscence therapy, cognitive stimulation, music therapy, and structured sleep hygiene",
+      "evidence": "Depression affects 30-50% of AD patients; non-drug interventions are 1st-line for mild-moderate mood and sleep symptoms."
+    },
+    {
+      "drug": "Citalopram (agitation in AD) or Sertraline (cardiac-safe SSRI for moderate-severe depression in dementia)",
+      "drug_id": "citalopram",
+      "dose": "Citalopram MAX 20mg/day in older adults (QT risk at 30mg/d in CitAD); Sertraline standard older-adult titration",
+      "evidence": "Antidepressants help agitation more than depression/apathy/psychosis in dementia; CitAD confirmed citalopram efficacy for agitation (at 30mg/d, but QT prolongation limits older adults to 20mg/d). Justified for clear moderate/severe depression."
+    },
+    {
+      "drug": "Trazodone (for dementia insomnia OR frontotemporal dementia BPSD)",
+      "drug_id": "trazodone",
+      "dose": "50mg ON for sleep disturbance in dementia; 150-300mg/day for BPSD in frontotemporal dementia (FTD)",
+      "evidence": "Cochrane supports 50mg ON for sleep (well tolerated) and 150-300mg/day for FTD BPSD, though insufficient RCT evidence for general AD agitation."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIDEPRESSANTS IN BPSD & COMORBID DEPRESSION (pp.672-673): Depression co-occurs in 30-50% of AD patients; use non-drug therapies (reminiscence, cognitive stimulation, music) first-line in mild-moderate depression, reserving antidepressants for clear moderate-to-severe depression or refractory agitation. Antidepressants generally help agitation more than depression, apathy, anxiety or psychosis in dementia: (1) CITALOPRAM has strongest agitation evidence (CitAD RCT 30mg/day), BUT confirmed QT prolongation restricts older adults to MAX 20mg/day; (2) SERTRALINE has mixed BPSD data but compelling cardiac safety; (3) ESCITALOPRAM has less data but may help; (4) TRAZODONE 150-300mg/day is effective for FTD BPSD & 50mg ON helps dementia sleep (insufficient RCT evidence for AD agitation); (5) AVOID MIRTAZAPINE for BPSD — pilot RCT (15mg) worsened daytime sleep and SYMBAD RCT (up to 45mg) found NO agitation benefit AND potentially higher mortality; (6) AVOID TCAs (orthostatic hypotension/falls + anticholinergic cognitive worsening); (7) VORTIOXETINE failed vs placebo in a 12w AD+depression RCT (n=100; open-label PD+depression positive); (8) BUPROPION has no controlled dementia trials.",
+      "drug": "Citalopram / Sertraline / Trazodone (avoid Mirtazapine & TCAs)",
+      "drug_id": "citalopram",
+      "dose": "Citalopram max 20mg/d in older people; Trazodone 50mg ON (sleep) or 150-300mg/d (FTD)",
+      "duration": "Set clear documented clinical aim & review timeframe; STOP if aim not met",
+      "if_no_response": "Review diagnosis/triggers; consider targeted non-antipsychotic alternatives below (Steps 2-4)."
+    },
+    {
+      "n": 2,
+      "action": "MOOD STABILISERS & ANTISEIZURE MEDICATIONS (p.673): Generally poor benefit-to-risk ratio in BPSD. (1) AVOID VALPROATE — ineffective in RCT & 2018 Cochrane review (does not prevent/delay agitation) with higher/serious AEs; (2) CARBAMAZEPINE has the most robust mood-stabiliser evidence for non-cognitive BPSD, but use is heavily restricted by SJS, ataxia, hyponatraemia & major CYP interactions; (3) GABAPENTIN (200-600mg/day in VaD/mixed dementia allowed stopping antipsychotics in 3/7 -> low-grade option when antipsychotics are contraindicated by cardiac risk) and PREGABALIN have only low-grade case series/reviews — CAUTION with gabapentin in DLB (dramatic worsening of neuropsychiatric symptoms reported); (4) OXCARBAZEPINE, LITHIUM, TOPIRAMATE, LAMOTRIGINE & LEVETIRACETAM lack sufficient efficacy evidence (plus levetiracetam tolerability concerns).",
+      "drug": "Carbamazepine or Gabapentin (highly selective off-label only; AVOID Valproate)",
+      "drug_id": "carbamazepine",
+      "dose": "Gabapentin 200-600mg/day (avoid in DLB); Carbamazepine low start with strict AE/interaction checks",
+      "duration": "Time-limited trial with clear stop criteria",
+      "if_no_response": "Discontinue promptly if no measurable benefit."
+    },
+    {
+      "n": 3,
+      "action": "SLEEP DISTURBANCES IN DEMENTIA & AVOIDING SEDATING ANTIHISTAMINES (p.674): Non-drug sleep hygiene is strictly 1st-line. 2020 Cochrane found no RCTs for benzodiazepines or Z-drugs, and no RCT efficacy for melatonin (<=10mg) or melatonin agonists — BUT found some RCT sleep benefit with TRAZODONE and dual orexin receptor antagonists (DORAs: SUVOREXANT, LEMBOREXANT; 2 studies, n=323) with no excess harm. In clinical/open-label practice, MELATONIN 2mg (occasionally up to 10mg/day MR; 9mg reduced sundowning in 1 study) is safe and justifiable if clinical benefit is observed. Expert reviews note trazodone, melatonin, Z-drugs (zopiclone, zolpidem) and DORAs are used adjunctively. STRICTLY AVOID PROMETHAZINE (strong anticholinergic crossing the BBB -> significant cognitive impairment).",
+      "drug": "Trazodone / Melatonin / DORA (Suvorexant, Lemborexant) — AVOID Promethazine",
+      "drug_id": "trazodone",
+      "dose": "Trazodone 50mg ON; or Melatonin 2mg (up to 10mg/d MR); or DORA (where available)",
+      "duration": "Short-term review; stop if sleep does not objectively improve",
+      "if_no_response": "Re-evaluate sleep hygiene, daytime bright light exposure, pain & nocturnal nocturia."
+    },
+    {
+      "n": 4,
+      "action": "MISCELLANEOUS TARGETED AGENTS & ECT FOR REFRACTORY BPSD (pp.674-675): Consider only in specific phenotypes or refractory cases with explicit documented goals: (1) METHYLPHENIDATE (ADMET 2 RCT) — effective for APATHY in AD in non-anxious, non-agitated patients; (2) PIMAVANSERIN (5-HT2A inverse agonist/antagonist; FDA-approved for PD psychosis) — 1 positive AD psychosis RCT (AEs: headache, constipation, UTI, asymptomatic QT prolongation) & improved PD depression; (3) PRAZOSIN (central alpha-1 antagonist) — 1 good-quality agitation/aggression RCT; consider only if AChE-Is, memantine, antidepressants & SGAs fail/not tolerated; (4) GINKGO BILOBA 240mg/day (22-24w MA) improved non-psychotic BPSD & carer distress; (5) DEXTROMETHORPHAN/QUINIDINE (1 positive agitation RCT) & DEXTROMETHORPHAN/BUPROPION; (6) LUMATEPERONE Phase III agitation RCT FAILED; (7) CANNABINOIDS (2021 Cochrane, 4 studies, n=110) -> little or no clinically important effect; (8) ECT (20 reports, n=172 -> >90% response in severe refractory BPSD, ~15% postictal confusion/memory impairment) -> insufficient evidence for routine use given cognitive AEs & consent/transport barriers.",
+      "drug": "Targeted off-label options (Methylphenidate for apathy; Pimavanserin; Prazosin)",
+      "drug_id": "methylphenidate",
+      "dose": "Agent-specific (e.g. Ginkgo biloba 240mg/d; specialist-led methylphenidate/pimavanserin/prazosin)",
+      "duration": "Document explicit treatment aim and STOP drug if aim is not met within agreed timeframe",
+      "if_no_response": "STOP ineffective medication — never accumulate futile polypharmacy in dementia."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Frontotemporal dementia (FTD) with BPSD",
+      "action": "Consider trazodone 150-300mg/day (evidence of BPSD efficacy in FTD)."
+    },
+    {
+      "condition": "Clinically significant apathy in Alzheimer's disease (without anxiety or agitation)",
+      "action": "Consider specialist trial of methylphenidate (ADMET 2 RCT confirmed benefit for AD apathy)."
+    },
+    {
+      "condition": "Dementia with Lewy bodies (DLB) — considering gabapentin",
+      "action": "EXERCISE CAUTION / AVOID gabapentin in DLB — dramatic worsening of neuropsychiatric symptoms has been reported."
+    },
+    {
+      "condition": "Agitation/aggression in AD/VaD where antipsychotics are contraindicated by cardiac risk",
+      "action": "Consider citalopram (max 20mg/d in older adults + ECG/QT check), sertraline (cardiac safe), or low-grade gabapentin (200-600mg/d in VaD/mixed dementia, NOT DLB)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Non-Antipsychotic Pharmacological Options in BPSD: Evidence & Red Flags (pp.672-675)",
+      "headers": [
+        "Agent / Class",
+        "Target Symptom & Dose",
+        "Evidence & Key Safety Verdict"
+      ],
+      "rows": [
+        [
+          "Citalopram",
+          "AD agitation (CitAD 30mg/d -> MAX 20mg/d in older adults)",
+          "Strongest antidepressant agitation evidence; QT prolongation caps older adults at 20mg/day"
+        ],
+        [
+          "Sertraline",
+          "Moderate-severe depression in dementia",
+          "Mixed BPSD efficacy, compelling cardiac safety profile"
+        ],
+        [
+          "Trazodone",
+          "50mg ON (dementia sleep); 150-300mg/d (FTD BPSD)",
+          "Helps dementia insomnia & FTD BPSD; insufficient RCT evidence for AD agitation"
+        ],
+        [
+          "Mirtazapine",
+          "DO NOT USE for BPSD (SYMBAD up to 45mg)",
+          "AVOID — no benefit for dementia agitation + potentially higher mortality + worsened daytime sleep"
+        ],
+        [
+          "TCAs & Promethazine",
+          "DO NOT USE in dementia",
+          "AVOID — strong anticholinergic cognitive worsening + orthostatic hypotension/falls"
+        ],
+        [
+          "Valproate",
+          "DO NOT USE for BPSD",
+          "AVOID — ineffective in RCT & 2018 Cochrane with serious/higher adverse effects"
+        ],
+        [
+          "Carbamazepine",
+          "Refractory non-cognitive BPSD (specialist)",
+          "Most robust mood-stabiliser evidence, limited by SJS, ataxia, hyponatraemia & CYP DDIs"
+        ],
+        [
+          "Gabapentin",
+          "200-600mg/d (VaD/mixed dementia aggression)",
+          "Low-grade option when antipsychotics cardiac-contraindicated; CAUTION in DLB (neuropsychiatric worsening)"
+        ],
+        [
+          "Melatonin & DORAs (Suvorexant, Lemborexant)",
+          "Melatonin 2mg (up to 10mg MR); DORAs per label",
+          "DORAs have positive dementia sleep RCTs (n=323); melatonin lacks RCT efficacy <=10mg but safe clinically (9mg helped sundowning)"
+        ],
+        [
+          "Methylphenidate",
+          "Apathy in AD (non-anxious/non-agitated)",
+          "Positive ADMET 2 RCT for apathy in Alzheimer's disease"
+        ],
+        [
+          "Pimavanserin",
+          "PD psychosis (FDA-approved) / AD psychosis",
+          "1 positive AD psychosis RCT; watch asymptomatic QT prolongation, UTI, constipation"
+        ],
+        [
+          "Prazosin / Ginkgo biloba",
+          "Prazosin (last-line agitation); Ginkgo 240mg/d",
+          "Prazosin 1 good RCT (reserve after standard agents fail); Ginkgo 240mg/d improved non-psychotic BPSD"
+        ],
+        [
+          "Lumateperone / Cannabinoids / ECT",
+          "Not recommended routinely",
+          "Lumateperone Phase III failed; cannabinoids (Cochrane n=110) no clinical effect; ECT lacks routine evidence (~15% postictal confusion)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (QTc) before & during citalopram or pimavanserin",
+      "when": "Baseline and following dose changes",
+      "action_threshold": "Never exceed citalopram 20mg/day in older adults; monitor for asymptomatic QT prolongation on pimavanserin."
+    },
+    {
+      "test": "Documented target symptom review",
+      "when": "Within pre-agreed trial timeframe (typically 4-6 weeks)",
+      "action_threshold": "STOP medication if clearly defined behavioural/mood/sleep aims are not met."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Cap citalopram at 20mg/day (QT risk); avoid TCAs, promethazine, valproate & mirtazapine for BPSD; avoid gabapentin in DLB; monitor hyponatraemia/ataxia/DDIs if carbamazepine ever used.",
+    "children": "",
+    "renal": "Adjust gabapentin/pregabalin in renal impairment; monitor U&E/sodium on SSRIs & carbamazepine.",
+    "hepatic": "Carbamazepine induces CYP enzymes causing extensive drug interactions.",
+    "cardiac": "Sertraline has compelling cardiac safety; citalopram (CitAD) & pimavanserin prolong QT; prazosin causes orthostatic hypotension.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID mirtazapine for agitation in dementia — SYMBAD RCT showed NO efficacy and potentially HIGHER mortality.",
+    "AVOID valproate for BPSD — 2018 Cochrane review confirmed no benefit with serious adverse effects.",
+    "AVOID promethazine and TCAs in dementia — potent central anticholinergic toxicity worsens cognition and falls.",
+    "CAP citalopram at 20mg/day in older adults due to confirmed QT prolongation (CitAD used 30mg/day).",
+    "CAUTION with gabapentin in dementia with Lewy bodies (DLB) — dramatic worsening of neuropsychiatric symptoms reported."
+  ],
+  "notes": [
+    "Always exclude physical illness and exhaust non-drug measures first; define clear treatment aims in the record and stop any BPSD medication that fails to achieve its stated aim.",
+    "Vortioxetine showed no difference vs placebo in a 12-week RCT of AD with depression (n=100), despite earlier open-label enthusiasm."
+  ],
+  "verify_flags": [
+    "Source misspelling (Book p.674 | PDF p.698, Miscellaneous): Prints 'Gingko biloba' instead of 'Ginkgo biloba'.",
+    "Wrong citation in source (Book p.675 & p.677 | PDF pp.699 & 701): The ECT review sentence ('20 reports, n=172') cites Ref 47, which on p.677 is a 2022 PRAZOSIN review (Koola MM et al.), not an ECT review; also lists 'bupropion/dextromethorphan' with Ref 103 (a 2019 general review).",
+    "Duplicate Cochrane review editions cited (Book pp.672, 674, 678-679): Ref 71 (McCleery 2016) and Ref 93 (McCleery 2020) are two versions of the same Cochrane review (CD009178), with p.672 citing the superseded 2016 edition for trazodone 50mg sleep."
+  ],
+  "status": "approved"
+}

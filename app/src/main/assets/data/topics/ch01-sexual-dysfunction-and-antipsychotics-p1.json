@@ -1,0 +1,275 @@
+{
+  "id": "ch01-sexual-dysfunction-and-antipsychotics-p1",
+  "title": "Sexual Dysfunction and Antipsychotics (Part 1 of 2): Prevalence, Assessment, Mechanisms (Table 1.44) & Drug Comparison (Table 1.45)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "hyperprolactinaemia-sexual-dysfunction",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "chlorpromazine",
+    "clozapine",
+    "flupentixol",
+    "haloperidol",
+    "iloperidone",
+    "lumateperone",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "quetiapine",
+    "risperidone",
+    "sulpiride"
+  ],
+  "drug_roles": {
+    "amisulpride": "Potent elevator of serum prolactin (paired with sulpiride in Table 1.45; note sulpiride showed no greater sexual dysfunction than SGAs in CUtLASS-1)",
+    "aripiprazole": "LOWEST RISK / PREFERRED OPTION: No effect on prolactin or α1 receptors; no reported adverse effects on sexual function; improves sexual function when switched to or added as an adjunct (5–10 mg/day); rare case reports of aripiprazole-induced hypersexuality",
+    "asenapine": "LOW RISK: Does not appear to significantly affect prolactin levels; no reported cases of sexual dysfunction",
+    "brexpiprazole": "LOW RISK: Partial D2 agonist / 5-HT1A agonist / 5-HT2A antagonist (like aripiprazole); negligible prolactin rises; no sexual dysfunction problems reported in clinical trials",
+    "cariprazine": "LOW RISK: Partial D2 agonist / 5-HT1A agonist / 5-HT2A antagonist; not associated with hyperprolactinaemia; very low rates of sexual dysfunction in clinical trials; theoretically appropriate alternative",
+    "chlorpromazine": "Phenothiazine: hyperprolactinaemia and anticholinergic effects; delayed orgasm at lower doses -> normal orgasm without ejaculation at higher doses; priapism reported (α1 blockade)",
+    "clozapine": "Significant α1-adrenergic blockade and anticholinergic effects, but NO effect on prolactin; probably fewer sexual problems than FGAs",
+    "flupentixol": "Thioxanthene: causes arousal problems and anorgasmia",
+    "haloperidol": "HIGH RISK (2nd highest in prolactin hierarchy after risperidone): prevalence of sexual dysfunction up to 70%; similar problems to phenothiazines with reduced anticholinergic effects",
+    "iloperidone": "Does not usually affect prolactin, but pharmacovigilance reports of sexual dysfunction and case reports of retrograde ejaculation (α1 blockade)",
+    "lumateperone": "LOW RISK: Does not appear to affect prolactin; no sexual adverse effects reported in clinical trials",
+    "lurasidone": "LOW RISK: Does not appear to affect prolactin levels; no reported cases of sexual dysfunction",
+    "olanzapine": "MODERATE-HIGH RISK: prevalence of sexual dysfunction >50% (possibly less than haloperidol due to lower prolactin elevation); priapism reported rarely",
+    "paliperidone": "HIGH PROLACTIN RISK (similar prolactin elevations to risperidone), though one small study showed reduced sexual dysfunction after switching from risperidone oral/depot to paliperidone depot",
+    "pimavanserin": "NO D2 binding -> no effect on prolactin; may improve sexual function in patients with depression",
+    "quetiapine": "LOW-MODERATE RISK: No effect on prolactin; possibly associated with low risk of sexual dysfunction, though studies conflict",
+    "risperidone": "HIGHEST RISK in prolactin hierarchy: potent prolactin elevator + peripheral α1 blockade -> moderately high incidence of ejaculatory dysfunction (e.g. retrograde ejaculation); sexual dysfunction prevalence 60–70%; rare priapism",
+    "sulpiride": "Potent elevator of serum prolactin, though not associated with greater sexual dysfunction than SGAs in CUtLASS-1"
+  },
+  "synonyms": [
+    "antipsychotic sexual dysfunction",
+    "Table 1.44",
+    "Table 1.45",
+    "ASEX",
+    "Arizona Sexual Experience Scale",
+    "retrograde ejaculation",
+    "priapism",
+    "aripiprazole hypersexuality"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Sexual dysfunction and antipsychotics (Part 1 of 2)",
+    "book_pages": "195-199",
+    "pdf_pages": "219-223",
+    "tables_figures": [
+      "Table 1.44 The human sexual response (p.195)",
+      "Table 1.45 Sexual adverse effects of antipsychotics (pp.196-197)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Assess Sexual Functioning Directly at Baseline (e.g. Arizona Sexual Experience Scale [ASEX]) and Select Prolactin- & α1-Sparing Antipsychotics (Aripiprazole, Brexpiprazole, Cariprazine, Lurasidone, Asenapine, Lumateperone) to Prevent Treatment Dropout",
+      "drug_id": "aripiprazole",
+      "dose": "Overall prolactin-linked propensity hierarchy: risperidone > haloperidol > olanzapine > quetiapine > aripiprazole",
+      "evidence": "Maudsley 15e (pp.195–197, Tables 1.44–1.45): 2023 meta-analysis found 56% prevalence in men and 60% in women with schizophrenia; sexual dysfunction is a leading driver of non-adherence and early discontinuation, and patients under-report unless asked directly."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EPIDEMIOLOGY, BASELINE ASSESSMENT & EFFECTS OF PSYCHOSIS (pp.195–196, Table 1.44): Global prevalence of sexual dysfunction in schizophrenia is 56% in men and 60% in women (2023 meta-analysis), and up to 82% of men / 96% of women in first-episode schizophrenia. Patients rarely volunteer symptoms: in one psychosis study, 37% reported problems spontaneously vs 46% on direct questioning. Because sexual dysfunction severely impairs quality of life and is a MAJOR CAUSE OF NON-ADHERENCE AND EARLY DISCONTINUATION, assess baseline sexual functioning routinely — the ARIZONA SEXUAL EXPERIENCE SCALE (ASEX) is useful. Psychosis itself causes high rates (17–70% in unmedicated patients: men report ↓desire, erectile dysfunction, premature ejaculation; women report ↓libido, orgasmic dysfunction, ↓fertility), and effective antipsychotic treatment can occasionally IMPROVE sexual function as psychosis resolves.",
+      "drug": "Ask directly about sexual function at baseline and follow-up (using ASEX where helpful) and differentiate illness/medical causes from drug effects",
+      "drug_id": "",
+      "dose": "Evaluate all 4 phases (Desire, Arousal, Orgasm, Resolution — Table 1.44) plus comorbid depression, diabetes, hypertension, and CVD",
+      "duration": "Baseline and routine ongoing reviews",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "RECEPTOR MECHANISMS OF ANTIPSYCHOTIC-INDUCED SEXUAL DYSFUNCTION (p.196): Effects are usually reversible and involve multiple pathways: (1) DOPAMINE BLOCKADE & HYPERPROLACTINAEMIA -> Directly lowers libido and elevates prolactin (causing amenorrhoea, infertility, breast enlargement, galactorrhoea), BUT hyperprolactinaemia explains ONLY ~40% of antipsychotic-associated sexual dysfunction; (2) PERIPHERAL α1-ADRENERGIC BLOCKADE -> Causes erectile dysfunction, ejaculatory disorders (e.g. retrograde ejaculation), and rarely PRIAPISM; (3) ANTICHOLINERGIC EFFECTS (including concomitant antimuscarinics) -> Impair arousal; (4) SEDATION & WEIGHT GAIN -> Reduce sexual desire. Overall propensity tracks prolactin elevation: RISPERIDONE > HALOPERIDOL > OLANZAPINE > QUETIAPINE > ARIPIPRAZOLE.",
+      "drug": "Recognise that hyperprolactinaemia explains only ~40% of cases — check α1 blockade, anticholinergic burden (including procyclidine/benztropine), sedation, and weight gain",
+      "drug_id": "risperidone",
+      "dose": "Review and minimise unnecessary concomitant anticholinergics",
+      "duration": "During drug selection and side-effect review",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIPSYCHOTIC RISK COMPARISON — HIGHEST VS LOWEST PROPENSITY AGENTS (pp.196–197, Table 1.45): (1) HIGHEST RISK -> RISPERIDONE (60–70% prevalence; potent prolactin rise + α1 blockade -> retrograde ejaculation, rare priapism), HALOPERIDOL (up to 70%), PHENOTHIAZINES (e.g. chlorpromazine: delayed orgasm -> anejaculation at higher doses; priapism with thioridazine/chlorpromazine), THIOXANTHENES (flupentixol: arousal/anorgasmia), PALIPERIDONE (similar prolactin rise to risperidone), SULPIRIDE/AMISULPRIDE (potent prolactin elevation, though sulpiride matched SGAs in CUtLASS-1), OLANZAPINE (>50% prevalence; rare priapism). (2) INTERMEDIATE / MIXED -> QUETIAPINE (no prolactin rise; possibly low risk but conflicting studies), CLOZAPINE (strong α1 & anticholinergic effects, no prolactin rise; probably fewer problems than FGAs), ILOPERIDONE (no prolactin rise, but retrograde ejaculation case reports). (3) MINIMAL / ZERO REPORTED RISK -> ARIPIPRAZOLE (no prolactin/α1 effect; improves sexual function on switch or as adjunct; rare HYPERSEXUALITY reports), BREXPIPRAZOLE, CARIPRAZINE, LURASIDONE, ASENAPINE, LUMATEPERONE, and PIMAVANSERIN (no D2 binding).",
+      "drug": "Prefer prolactin- and α1-sparing agents (aripiprazole, brexpiprazole, cariprazine, lurasidone, asenapine, lumateperone) when sexual function is a priority",
+      "drug_id": "brexpiprazole",
+      "dose": "See Part 2 (ch01-sexual-dysfunction-and-antipsychotics-p2) for stepwise management, adjunctive aripiprazole (5–10 mg), and Table 1.46 remedial antidotes",
+      "duration": "Initial selection or switch",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Male patient on risperidone, iloperidone, or chlorpromazine develops retrograde ejaculation or anejaculation",
+      "action": "Recognise peripheral α1-adrenergic blockade as the primary mechanism (independent of prolactin); consider switching to a non-α1-blocking, prolactin-sparing agent (e.g. aripiprazole, brexpiprazole, cariprazine, lurasidone, or asenapine) — see Part 2."
+    },
+    {
+      "condition": "Patient develops painful prolonged erection (priapism) on chlorpromazine, thioridazine, olanzapine, or risperidone",
+      "action": "Treat as an acute urological emergency (α1-blockade-mediated priapism) and discontinue/switch the offending antipsychotic."
+    },
+    {
+      "condition": "Patient switched to or started on aripiprazole develops compulsive/excessive sexual urges",
+      "action": "Screen for rare aripiprazole-induced hypersexuality (D2/D3 partial agonist impulse-control effect) and reduce dose or switch antipsychotic if clinically problematic."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.44 The Human Sexual Response (p.195)",
+      "headers": [
+        "Phase",
+        "Key Neurochemical, Hormonal & Contextual Determinants"
+      ],
+      "rows": [
+        [
+          "Desire",
+          "Related to testosterone in men; possibly increased by dopamine and decreased by prolactin; strongly influenced by psychosocial context and conditioning."
+        ],
+        [
+          "Arousal",
+          "Influenced by testosterone (men) and oestrogen (women); central dopamine stimulation, cholinergic/adrenergic balance, peripheral α1 agonism, and nitric oxide pathways; impaired by hypertension or diabetes."
+        ],
+        [
+          "Orgasm",
+          "May be related to oxytocin; inhibited by increased serotonin activity, raised prolactin, and α1 blockade."
+        ],
+        [
+          "Resolution",
+          "Occurs passively after orgasm."
+        ]
+      ]
+    },
+    {
+      "title": "Table 1.45 Sexual Adverse Effects of Antipsychotics (pp.196–197)",
+      "headers": [
+        "Antipsychotic / Class",
+        "Prolactin / Receptor Profile",
+        "Reported Sexual Adverse Effects"
+      ],
+      "rows": [
+        [
+          "Aripiprazole",
+          "No effect on prolactin or α1 receptors",
+          "No reported adverse sexual effects; improves sexual function on switch or as adjunct; rare case reports of hypersexuality."
+        ],
+        [
+          "Asenapine",
+          "No significant effect on prolactin",
+          "No reported cases of sexual dysfunction."
+        ],
+        [
+          "Brexpiprazole",
+          "5-HT1A agonist, 5-HT2A antagonist, partial D2 agonist; negligible prolactin rise",
+          "No sexual dysfunction problems reported in clinical trials."
+        ],
+        [
+          "Cariprazine",
+          "5-HT1A agonist, 5-HT2A antagonist, partial D2 agonist; no hyperprolactinaemia",
+          "Very low rates of sexual dysfunction in clinical trials."
+        ],
+        [
+          "Lurasidone",
+          "No effect on prolactin",
+          "No reported cases of sexual dysfunction."
+        ],
+        [
+          "Lumateperone",
+          "No effect on prolactin",
+          "No sexual adverse effects reported in clinical trials."
+        ],
+        [
+          "Pimavanserin",
+          "No dopamine receptor binding -> no prolactin effect",
+          "May improve sexual function in patients with depression."
+        ],
+        [
+          "Quetiapine",
+          "No effect on prolactin",
+          "Possibly low risk of sexual dysfunction, though studies conflict."
+        ],
+        [
+          "Clozapine",
+          "No prolactin effect; significant α1 blockade & anticholinergic effects",
+          "Probably fewer problems than typical (FGA) antipsychotics."
+        ],
+        [
+          "Iloperidone",
+          "Usually no prolactin effect; α1 blockade",
+          "Adverse event database reports of sexual dysfunction; case reports of retrograde ejaculation."
+        ],
+        [
+          "Olanzapine",
+          "Relative lack of prolactin effects vs haloperidol",
+          "Prevalence >50% (possibly less than haloperidol); rare priapism."
+        ],
+        [
+          "Paliperidone",
+          "Similar prolactin elevation to risperidone",
+          "One small study showed reduced sexual dysfunction after switching from oral/depot risperidone to paliperidone depot."
+        ],
+        [
+          "Risperidone",
+          "Potent prolactin elevator + peripheral α1 blockade; less anticholinergic",
+          "Prevalence 60–70%; moderately high incidence of ejaculatory dysfunction (e.g. retrograde ejaculation); rare priapism."
+        ],
+        [
+          "Sulpiride / Amisulpride",
+          "Potent prolactin elevators",
+          "High prolactin elevation, though sulpiride showed no greater sexual dysfunction than SGAs in CUtLASS-1."
+        ],
+        [
+          "Haloperidol",
+          "High D2/prolactin; less anticholinergic than phenothiazines",
+          "Prevalence up to 70%; similar problems to phenothiazines."
+        ],
+        [
+          "Phenothiazines (e.g. chlorpromazine)",
+          "Hyperprolactinaemia, anticholinergic & α1 blockade",
+          "Delayed orgasm at lower doses -> normal orgasm without ejaculation at higher doses; priapism reported with thioridazine and chlorpromazine."
+        ],
+        [
+          "Thioxanthenes (e.g. flupentixol)",
+          "High D2/prolactin",
+          "Arousal problems and anorgasmia."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Direct clinical enquiry / Arizona Sexual Experience Scale (ASEX) + serum prolactin (when symptomatic or on prolactin-raising agents)",
+      "when": "Baseline before starting antipsychotics, early during treatment, and periodically during maintenance",
+      "action_threshold": "Emergent desire, arousal, erectile, ejaculatory, or orgasmic dysfunction -> exclude medical/psychiatric causes and follow stepwise management (Part 2)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Hyperprolactinaemia causes amenorrhoea and reduced fertility in women; switching to a prolactin-sparing agent (e.g. aripiprazole) rapidly restores fertility — counsel women of childbearing potential on contraception!",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Hypertension, diabetes, and cardiovascular disease independently impair sexual arousal/erectile function and must be assessed and treated alongside antipsychotic changes.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "MAJOR DRIVER OF NON-ADHERENCE: Sexual dysfunction affects ~56–60% of people with schizophrenia and is under-reported unless directly asked; unaddressed dysfunction leads to early antipsychotic discontinuation.",
+    "PRIAPISM IS AN EMERGENCY: Peripheral α1 blockade (chlorpromazine, thioridazine, olanzapine, risperidone) can rarely cause priapism requiring urgent urological treatment.",
+    "HYPERSEXUALITY WITH ARIPIPRAZOLE: Although aripiprazole is the leading prolactin-sparing option, monitor for rare impulse-control / hypersexuality case reports."
+  ],
+  "notes": [
+    "See Part 2 (ch01-sexual-dysfunction-and-antipsychotics-p2) for the complete stepwise treatment algorithm (dose reduction, switching, adjunctive aripiprazole 5–10 mg), Table 1.46 remedial antidotes, and evidence limitations.",
+    "Concomitant anticholinergic agents (used for EPS) compound arousal problems and should be reviewed."
+  ],
+  "verify_flags": [
+    "SWAPPED REFERENCES IN TABLE 1.45 & TABLE 1.46 + MISCITED PALIPERIDONE/PHENOTHIAZINE/ARIPIPRAZOLE REFS (Book pp.196–197, 199, 201–202 | PDF pp.220–221, 223, 225–226): Two Clayton AH (2018) references are swapped — Table 1.45 (p.197, Lurasidone) cites Ref 52 (Clayton 2018 on FLIBANSERIN safety in women taking antidepressants), while Table 1.46 (p.199, Flibanserin) cites Ref 94 (Clayton 2018 on LURASIDONE and sexual function). Additionally, in Table 1.45: Paliperidone switch case report cites Ref 56 (Shiloh 2001 on risperidone retrograde ejaculation, pre-paliperidone); Phenothiazine priapism cites Ref 58 (Loh 2004 on risperidone retrograde ejaculation); and Aripiprazole hypersexuality cites Ref 38 (Chen 2011 on switching to aripiprazole for prolactin/SD improvement; only Ref 39 Vrignaud 2014 is hypersexuality)."
+  ],
+  "status": "approved"
+}

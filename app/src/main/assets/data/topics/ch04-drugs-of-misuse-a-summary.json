@@ -1,0 +1,258 @@
+{
+  "id": "ch04-drugs-of-misuse-a-summary",
+  "title": "Drugs of Misuse – A Summary: Intoxication, Withdrawal, Urine Detection Windows & Immunoassay False Positives (Table 4.26)",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "stimulant-use-disorder",
+    "benzodiazepine-misuse",
+    "ghb-gbl-dependence",
+    "opioid-dependence",
+    "drug-induced-excited-state"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "amitriptyline",
+    "buprenorphine",
+    "bupropion",
+    "buspirone",
+    "chlorpromazine",
+    "desvenlafaxine",
+    "diamorphine",
+    "diphenhydramine",
+    "doxepin",
+    "fluoxetine",
+    "haloperidol",
+    "imipramine",
+    "ketamine",
+    "methadone",
+    "methylphenidate",
+    "naloxone",
+    "naltrexone",
+    "promethazine",
+    "quetiapine",
+    "risperidone",
+    "selegiline",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 4.26 & p.549: Can cause unpredictable immunoassay false positives for buprenorphine and heroin/opiates",
+    "amitriptyline": "Table 4.26: Listed cross-reactant causing false-positive urine LSD immunoassay",
+    "buprenorphine": "p.549: Point-of-care immunoassay can yield unpredictable false positives from amisulpride (and sulpiride per Ref 1)",
+    "bupropion": "Table 4.26: Listed cross-reactant causing false-positive urine screens for amfetamine-type stimulants and LSD",
+    "buspirone": "Table 4.26: Listed cross-reactant causing false-positive urine LSD screen",
+    "chlorpromazine": "Table 4.26: Listed cross-reactant causing false-positive urine screens for amfetamine-type stimulants and LSD",
+    "desvenlafaxine": "Table 4.26: May give a false-positive urine immunoassay result for phencyclidine (PCP)",
+    "diamorphine": "Table 4.26 Heroin (diamorphine) row: pinpoint pupils/respiratory depression; withdrawal peaks 36–72 h; urine detection up to 72 h",
+    "diphenhydramine": "Table 4.26: Listed cross-reactant causing false-positive urine heroin/opiate screen",
+    "doxepin": "Table 4.26: Listed cross-reactant causing false-positive urine LSD screen",
+    "fluoxetine": "Table 4.26: Listed cross-reactant causing false-positive urine LSD screen",
+    "haloperidol": "Table 4.26: Listed cross-reactant causing false-positive urine LSD screen",
+    "imipramine": "Table 4.26: Listed cross-reactant causing false-positive urine LSD screen",
+    "ketamine": "Table 4.26 Ketamine row: dissociation/LUTS/ataxia; withdrawal 48 h; urine detection ketamine ≤2 days, norketamine ≤14 days (quetiapine false positive)",
+    "methadone": "Table 4.26 Methadone row: withdrawal peaks 4–6 days (up to 6 weeks); chronic urine detection ≤7 days (quetiapine false positive)",
+    "methylphenidate": "Table 4.26: Listed cross-reactant causing false-positive urine LSD screen",
+    "naloxone": "Table 4.26: Listed cross-reactant causing false-positive urine heroin/opiate screen",
+    "naltrexone": "Table 4.26: Listed cross-reactant causing false-positive urine heroin/opiate screen",
+    "promethazine": "Table 4.26: Listed cross-reactant causing false-positive urine amfetamine-type stimulant screen",
+    "quetiapine": "Table 4.26: Causes false-positive urine immunoassay screens for BOTH ketamine and methadone",
+    "risperidone": "Table 4.26: Listed cross-reactant causing false-positive urine LSD screen",
+    "selegiline": "Table 4.26: Listed cross-reactant causing false-positive urine amfetamine-type stimulant screen",
+    "sertraline": "Table 4.26: Listed cross-reactant causing false-positive urine screens for benzodiazepines and LSD",
+    "tranylcypromine": "Table 4.26: Listed cross-reactant causing false-positive urine amfetamine-type stimulant screen",
+    "trazodone": "Table 4.26: Listed cross-reactant causing false-positive urine screens for amfetamine-type stimulants and LSD",
+    "zopiclone": "Table 4.26: Listed cross-reactant causing false-positive urine benzodiazepine screen"
+  },
+  "synonyms": [
+    "drugs of misuse",
+    "urine drug screen",
+    "UDS",
+    "false positive",
+    "immunoassay",
+    "LC-MS",
+    "Table 4.26",
+    "detection window",
+    "SCRAs",
+    "xylazine",
+    "nitazenes"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Drugs of misuse – a summary",
+    "book_pages": "549-553",
+    "pdf_pages": "573-577",
+    "tables_figures": [
+      "Table 4.26 Summary of drugs of misuse (pp.550-552)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Confirm Disputed Point-of-Care Urine Immunoassay Positives via Laboratory LC-MS",
+      "drug_id": "",
+      "dose": "Point-of-care immunoassay kits carry frequent and sometimes unpredictable false positives (e.g. amisulpride -> buprenorphine; quetiapine -> methadone/ketamine; sertraline/zopiclone -> benzodiazepines; bupropion/trazodone/chlorpromazine -> amfetamines). Send a second sample for definitive LC-MS whenever a disputed result affects a patient's liberty",
+      "evidence": "Maudsley 15e (pp.549–552, Table 4.26): Routine inpatient/outpatient UDS interpretation reference across 12 drug classes."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "URINE DRUG SCREENING PRINCIPLES & CONFIRMATORY LC-MS (p.549): Urine testing for illicit drugs is routine in psychiatric wards and outpatient clinics. Clinicians must know both urine detection windows and cross-reacting prescription/OTC drugs. False positives are most common with point-of-care immunoassay kits and can be chemically unpredictable — for example, AMISULPRIDE can give a false positive for BUPRENORPHINE (and opiates). Whenever a positive result has implications for a patient's liberty (e.g. leave, detention, forensic restrictions) and the patient denies substance use, send a second urine sample to the laboratory for definitive LIQUID CHROMATOGRAPHY AND MASS SPECTROMETRY (LC-MS).",
+      "drug": "Send a second sample for confirmatory laboratory LC-MS whenever a disputed immunoassay affects liberty",
+      "drug_id": "",
+      "dose": "Review all prescribed psychotropics and OTC medicines against Table 4.26 cross-reactants before acting on a screening positive",
+      "duration": "Before imposing clinical or legal restrictions based on a point-of-care screen",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "KEY PSYCHOTROPIC FALSE-POSITIVE PATTERNS (Table 4.26, pp.550–552): (1) AMFETAMINES: bupropion, chlorpromazine, promethazine, selegiline, tranylcypromine, trazodone (plus decongestants, chloroquine, labetalol, ranitidine, high tyramine); desvenlafaxine may trigger PCP positive. (2) BENZODIAZEPINES: sertraline, zopiclone, nefopam, efavirenz. (3) CANNABIS: passive 'smoking', efavirenz, ibuprofen, naproxen. (4) HEROIN/OPIATES: amisulpride, diphenhydramine, naltrexone, naloxone, poppy seeds, opiate analgesics, tramadol, diphenoxylate, 4-quinolones. (5) KETAMINE & METHADONE: QUETIAPINE causes false positives for BOTH. (6) LSD: extensive psychotropic cross-reactivity (amitriptyline, bupropion, buspirone, chlorpromazine, desipramine, doxepin, fluoxetine, haloperidol, imipramine, methylphenidate, risperidone, sertraline, thioridazine, trazodone, etc.). (7) GHB/GBL, SCRAs & XYLAZINE: conventional urine immunoassays are unreliable/unavailable — require LC-MS.",
+      "drug": "Cross-check psychotropic cross-reactants (especially quetiapine, amisulpride, sertraline, zopiclone, bupropion, trazodone, chlorpromazine)",
+      "drug_id": "quetiapine",
+      "dose": "Order LC-MS specifically when GHB/GBL, synthetic cannabinoid receptor agonists (SCRAs), nitazenes, or xylazine are suspected",
+      "duration": "Account for narrow detection windows (GHB/GBL 8–10 h; xylazine a few hours) vs prolonged windows (benzodiazepines ≤28 d; heavy cannabis ≤30 d; norketamine ≤14 d)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient denies substance use after a positive point-of-care immunoassay that could restrict leave or liberty",
+      "action": "Do not treat the immunoassay as definitive — collect and send a second sample to the laboratory for confirmatory LC-MS."
+    },
+    {
+      "condition": "Suspected GHB/GBL, synthetic cannabinoid (SCRA), or xylazine exposure with negative standard urine screen",
+      "action": "Recognise that standard immunoassays miss SCRAs (chemical heterogeneity) and rarely detect GHB/GBL (8–10 h window) or xylazine (few hours) — request targeted laboratory LC-MS."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.26 Summary of Drugs of Misuse — Intoxication, Withdrawal, Urine Detection & Cross-Reactants (pp.550–552)",
+      "headers": [
+        "Drug",
+        "Intoxication & Mental State",
+        "Withdrawal & Duration",
+        "Urine Detection Window",
+        "Cross-Reactants / Testing Notes"
+      ],
+      "rows": [
+        [
+          "Amfetamine-type stimulants",
+          "Tachycardia, ↑BP, anorexia, tremor, restlessness; visual/tactile/olfactory/auditory hallucinations, paranoia, elation",
+          "Fatigue, hunger, depression, irritability, craving, social withdrawal; peaks 7–34 h, max 5 days",
+          "Depends on half-life, mostly 48–72 hours",
+          "Cough/decongestant preps, bupropion, chloroquine, chlorpromazine, labetalol, promethazine, ranitidine, selegiline, large tyramine, tranylcypromine, trazodone, etc. (Desvenlafaxine may test positive for PCP)"
+        ],
+        [
+          "Benzodiazepines",
+          "Sedation, disinhibition; relaxation, visual hallucinations, disorientation, sleep disturbance",
+          "Anxiety, insomnia, delirium, seizures, hallucinations (V/T/O/A), psychosis; usually short-lived but may last weeks to months",
+          "Up to 28 days depending on half-life",
+          "Nefopam, sertraline, zopiclone, efavirenz"
+        ],
+        [
+          "Cannabis",
+          "Tachycardia, incoordination, red eyes, postural hypotension; elation, psychosis, perceptual distortions, impaired memory/judgement, 2x schizophrenia risk",
+          "Restlessness, irritability, insomnia, anxiety; uncertain, probably <1 month (longer in heavy users)",
+          "Single use: 3 days; chronic heavy use: up to 30 days",
+          "Passive 'smoking' of cannabis; efavirenz, ibuprofen, naproxen"
+        ],
+        [
+          "Cocaine",
+          "Tachycardia/tachypnoea, ↑BP/headache, respiratory depression, chest pain; euphoria, paranoid psychosis, panic, anxiety, insomnia, excitement",
+          "Fatigue, hunger, depression, irritability, craving, social withdrawal; 12–18 hours",
+          "Up to 96 hours",
+          "Food/tea containing coca leaves (printed 'coco leaves'), codeine, ephedrine/pseudoephedrine"
+        ],
+        [
+          "GHB/GBL",
+          "Drowsiness, coma, disinhibition; sociability, confidence",
+          "Tremor, tachycardia, paranoia, delirium, psychosis, hallucinations (V/T/O/A); 3–4 days",
+          "8–10 hours",
+          "Cross-reactants not known; usually and reliably measured by LC-MS"
+        ],
+        [
+          "Heroin (diamorphine)",
+          "Pinpoint pupils, clammy skin, respiratory depression; drowsiness, euphoria, hallucinations",
+          "Dilated pupils, nausea, diarrhoea, generalised pains, gooseflesh, runny nose/eyes; peaks 36–72 hours",
+          "Up to 72 hours",
+          "Diphenoxylate, naltrexone, naloxone, opiate analgesics, poppy seed food/tea, amisulpride, diphenhydramine, 4-quinolones, tramadol"
+        ],
+        [
+          "Ketamine",
+          "↑HR, ↑BP, palpitations, dizziness, abdominal discomfort, lower urinary tract symptoms, ataxia; impaired consciousness, dissociation, hallucinations, ego diffusion",
+          "Fatigue, poor appetite, drowsiness, craving, anxiety, dysphoria, restlessness, palpitations, tremor, sweating; 48 hours",
+          "Ketamine: up to 2 days; Norketamine: up to 14 days",
+          "Quetiapine"
+        ],
+        [
+          "LSD",
+          "Variable: dilated pupils, moderate ↑HR/↑BP, flushing, sweating, hypersalivation, ↑tendon reflexes; euphoria, introspection, illusions, pseudo-hallucinations, altered time/body perception, vivid memories",
+          "None (N/A)",
+          "Up to 4 days",
+          "Ambroxol, amitriptyline, brompheniramine, bupropion, buspirone, cephradine, chlorpromazine, desipramine, diltiazem, doxepin, ergonovine, fentanyl, fluoxetine, haloperidol, imipramine, labetalol, lysergol, methylphenidate, metoclopramide, prochlorperazine, risperidone, sertraline, thioridazine, trazodone, verapamil"
+        ],
+        [
+          "Methadone",
+          "Pinpoint pupils, respiratory depression, pulmonary oedema; mental state as for heroin",
+          "As for heroin but milder and longer lasting; peaks 4–6 days, can last 6 weeks",
+          "Up to 7 days with chronic use",
+          "Quetiapine"
+        ],
+        [
+          "Other opioids (nitazenes, fentanyls, oxycodone)",
+          "As for heroin; higher potency, faster onset, overdose common, seen as street heroin adulterants",
+          "As for heroin, faster peak",
+          "Fentanyl: up to 72 h; Oxycodone: 2–4 days; Nitazenes: variable",
+          "Fentanyls: ascorbic acid"
+        ],
+        [
+          "Synthetic cannabinoid receptor agonists (SCRAs)",
+          "Tachycardia, hypertension, red eyes, agitation; anxiety, agitation, aggression, psychotic symptoms, clouded consciousness",
+          "Anxiety, sleep disturbance, headache; duration uncertain",
+          "Difficult to detect via conventional screens (chemical heterogeneity)",
+          "Too chemically diverse for routine urine screens (e.g. AB-fubinaca, ADB-fubinaca, AB-chminaca 3-methyl-butanoic acid, ADB-chminaca, 5-fluoro-PB-22); best detected by LC-MS"
+        ],
+        [
+          "Xylazine",
+          "Bradycardia, hypotension, sedation, respiratory depression (rarely taken alone — usually opioid adulterant); sedation, muscle relaxation",
+          "Hypertension, anxiety, irritability; duration unclear",
+          "Unclear (probably a few hours); urine testing not common",
+          "Cross-reactants unclear; LC-MS testing available"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Point-of-care urine drug immunoassay with confirmatory laboratory LC-MS where disputed or for GHB/GBL, SCRAs, nitazenes, and xylazine",
+      "when": "Routine ward/outpatient monitoring and acute toxicity assessment",
+      "action_threshold": "Any disputed positive immunoassay with implications for patient liberty MUST be verified via a second specimen sent for LC-MS."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Street heroin is increasingly adulterated with high-potency opioids (nitazenes, fentanyls) and xylazine (causing bradycardia, hypotension, and respiratory depression)."
+  },
+  "warnings": [
+    "IMMUNOASSAY FALSE POSITIVES ARE COMMON & UNPREDICTABLE: Always check prescribed psychotropics (e.g. amisulpride -> buprenorphine/opiates; quetiapine -> methadone/ketamine; sertraline/zopiclone -> benzodiazepines; bupropion/trazodone/chlorpromazine -> amfetamines) and confirm disputed liberty-affecting positives with LC-MS.",
+    "STANDARD SCREENS MISS EMERGING DRUGS: GHB/GBL (8–10 h window), SCRAs, nitazenes, and xylazine are commonly missed by standard point-of-care kits and require LC-MS.",
+    "HIGH-POTENCY ADULTERANTS: Fentanyls, nitazenes, and xylazine frequently adulterate street heroin, causing rapid severe respiratory depression, bradycardia, and hypotension."
+  ],
+  "notes": [
+    "Reference 1 also notes sulpiride alongside amisulpride as interfering with the CEDIA DAU buprenorphine immunoassay."
+  ],
+  "verify_flags": [
+    "SPELLING TYPOS IN TABLE 4.26 (Book pp.550–552 | PDF pp.574–576): Prints 'coco leaves' instead of 'coca leaves' (Cocaine row, p.550); 'cephadrine' and 'prochlorperaxine' instead of 'cephradine' and 'prochlorperazine' (LSD row, p.551); and '5-flouro-PB-22' instead of '5-fluoro-PB-22' (SCRAs row, p.552)."
+  ],
+  "status": "approved"
+}

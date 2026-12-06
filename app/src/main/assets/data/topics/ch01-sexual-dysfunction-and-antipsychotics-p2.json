@@ -1,0 +1,230 @@
+{
+  "id": "ch01-sexual-dysfunction-and-antipsychotics-p2",
+  "title": "Sexual Dysfunction and Antipsychotics (Part 2 of 2): Stepwise Treatment, Adjunctive Aripiprazole, Remedial Antidotes (Table 1.46) & Evidence Limits",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "hyperprolactinaemia-sexual-dysfunction",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "aripiprazole",
+    "bromocriptine",
+    "bupropion",
+    "buspirone",
+    "cyproheptadine",
+    "mirtazapine",
+    "pimavanserin",
+    "selegiline",
+    "sildenafil",
+    "tadalafil"
+  ],
+  "drug_roles": {
+    "amantadine": "Antidote (Table 1.46 — dopamine agonist): used for prolactin-induced ↓desire/arousal (dopamine ↑libido & facilitates ejaculation), BUT carries risk of RETURN OF PSYCHOTIC SYMPTOMS, GI effects, nervousness, insomnia, rash",
+    "aripiprazole": "PREFERRED PHARMACOLOGICAL STRATEGY: Switch to aripiprazole OR add adjunctive aripiprazole 5–10 mg/day to normalise serum prolactin and improve sexual function (DAAMSEL trial & reviews)",
+    "bromocriptine": "Antidote (Table 1.46 — dopamine agonist): used for prolactin-induced ↓desire/arousal, BUT carries risk of RETURN OF PSYCHOTIC SYMPTOMS and GI effects",
+    "bupropion": "Antidote (Table 1.46 — NDRI): used for SSRI-induced sexual dysfunction (also studied in schizophrenia RCT); adverse effects include concentration problems, reduced sleep, tremor",
+    "buspirone": "Antidote (Table 1.46 — 5-HT1A partial agonist): used for SSRI-induced sexual dysfunction (especially ↓libido and anorgasmia); adverse effects: nausea, dizziness, headache",
+    "cyproheptadine": "Antidote (Table 1.46 — 5-HT2 antagonist, 4–16 mg/day): used for SSRI/serotonin-induced sexual dysfunction (especially anorgasmia); adverse effects: common sedation/fatigue AND REVERSAL OF ANTIDEPRESSANT THERAPEUTIC EFFECT",
+    "mirtazapine": "Antidote (5-HT2 & α2 antagonist): some evidence for relieving orgasmic dysfunction in patients treated with first-generation antipsychotics (FGAs)",
+    "pimavanserin": "Antidote (Table 1.46 — 5-HT2A/5-HT2C inverse agonist): improved sexual dysfunction in depression with inadequate antidepressant response (independent effect vs depression improvement unconfirmed); adverse effects: peripheral oedema, nausea, confusion",
+    "selegiline": "INEFFECTIVE: Investigated to enhance dopamine activity in hyperprolactinaemia-related sexual dysfunction on neuroleptics, but WAS NOT EFFECTIVE",
+    "sildenafil": "PDE5 inhibitor (Table 1.46 — Viagra): effective for ERECTILE DYSFUNCTION of any aetiology (EVEN WHEN PROLACTIN IS RAISED) and anorgasmia in women; NO effect on libido or central arousal; mild headaches, dizziness, nasal congestion",
+    "tadalafil": "PDE5 inhibitor (Table 1.46 — Cialis): effective for antipsychotic-induced erectile dysfunction of any aetiology (even with raised prolactin; double-blind crossover pilot evidence); NO effect on libido or central arousal"
+  },
+  "synonyms": [
+    "Table 1.46 sexual dysfunction antidotes",
+    "adjunctive aripiprazole sexual dysfunction",
+    "sildenafil antipsychotic erectile dysfunction",
+    "cyproheptadine sexual dysfunction",
+    "amantadine bromocriptine prolactin sexual dysfunction"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Sexual dysfunction and antipsychotics (Part 2 of 2: Treatment, Table 1.46 & References)",
+    "book_pages": "200-203",
+    "pdf_pages": "224-227",
+    "tables_figures": [
+      "Table 1.46 Remedial treatments for psychotropic-induced sexual dysfunction (p.199, discussed on pp.198-200)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Treat Comorbid Psychiatric/Physical Causes First; Then Reduce Dose, Switch to a Prolactin-Sparing Antipsychotic, or Add Adjunctive Aripiprazole 5–10 mg/day Before Considering Specialist-Supervised Antidotes (e.g. PDE5 Inhibitors for Erectile Dysfunction)",
+      "drug_id": "aripiprazole",
+      "dose": "Adjunctive aripiprazole 5–10 mg/day normalises prolactin and improves sexual function; PDE5 inhibitors (sildenafil, tadalafil) treat erectile dysfunction even when prolactin is elevated (no effect on libido)",
+      "evidence": "Maudsley 15e (pp.198–200, Table 1.46 & Refs 1–107): Large 72-study meta-analysis showed concurrent antidepressant/mood stabiliser treatment was associated with LOWER erectile/ejaculatory dysfunction rates (highlighting the importance of treating comorbid mood illness); overall antidote trial evidence is poor."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEP 1 — EXCLUDE & TREAT COMORBID PSYCHIATRIC AND PHYSICAL CAUSES (p.198): Before modifying antipsychotics or adding antidotes, perform a thorough assessment of cause. A 72-study meta-analysis (33 countries) found that in schizophrenia spectrum disorders, concurrent antidepressant and mood stabiliser prescriptions were associated with LOWER rates of erection and ejaculation disorders — indicating that treating comorbid depression/mood illness improves sexual health. Exclude or treat physical pathology (diabetes, hypertension, cardiovascular disease, obesity) first.",
+      "drug": "Screen for and treat comorbid depression/mood disorder, diabetes, hypertension, cardiovascular disease, and obesity before prescribing antidotes",
+      "drug_id": "",
+      "dose": "Comprehensive medical, psychiatric, and medication review",
+      "duration": "Prior to pharmacological switching or antidote initiation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "STEP 2 — WAIT FOR SPONTANEOUS REMISSION (LIMITED), REDUCE DOSE, SWITCH, OR ADD ARIPIPRAZOLE (p.198): (1) Spontaneous remission occurs occasionally but may take 6 MONTHS (if at all) and likely reflects illness improvement rather than tolerance. (2) If persistent, FIRST STEP is to DECREASE DOSE (though a strict dose–response link across all sexual dysfunction types is not conclusively proven) or discontinue the offending drug where appropriate. (3) NEXT STEP -> SWITCH to an antipsychotic less likely to cause the specific sexual problem (see Part 1, Table 1.45: e.g. aripiprazole, brexpiprazole, cariprazine, lurasidone, asenapine, lumateperone). (4) ADJUNCTIVE ARIPIPRAZOLE -> Add 5–10 mg/day aripiprazole to normalise serum prolactin and improve sexual function (supported by DAAMSEL RCT and narrative reviews).",
+      "drug": "Reduce dose if feasible, switch to a lower-risk antipsychotic (Table 1.45), or add adjunctive aripiprazole 5–10 mg/day",
+      "drug_id": "aripiprazole",
+      "dose": "Adjunctive aripiprazole 5–10 mg/day (monitor for relapse/akathisia; warn women of childbearing potential about restored fertility)",
+      "duration": "Reassess sexual function and prolactin after switch/adjunct",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "STEP 3 — REMEDIAL 'ANTIDOTE' DRUGS (pp.198–200, Table 1.46 — IDEALLY UNDER SEXUAL DYSFUNCTION SPECIALIST SUPERVISION): If dose reduction, switching, or adjunctive aripiprazole fails or is impracticable, targeted antidotes may be tried: (1) ERECTILE DYSFUNCTION -> PDE5 INHIBITORS (SILDENAFIL [Viagra], TADALAFIL, LODENAFIL, VARDENAFIL) are effective for erectile dysfunction of ANY aetiology (EVEN WHEN PROLACTIN IS RAISED) and anorgasmia in women; ALPROSTADIL (Caverject) also treats erectile dysfunction. CRITICAL LIMITATION (p.200): Sildenafil and alprostadil are effective ONLY for erectile dysfunction — they have NO EFFECT ON LIBIDO OR CENTRAL AROUSAL! (2) ORGASMIC DYSFUNCTION ON FGAs -> Some evidence for MIRTAZAPINE (5-HT2 & α2 antagonist). (3) SSRI-INDUCED SEXUAL DYSFUNCTION -> CYPROHEPTADINE (4–16 mg/day; sedation common AND can REVERSE antidepressant efficacy!), BUPROPION, BUSPIRONE, YOHIMBINE (anxiety/↑BP), PIMAVANSERIN (in depression; independent effect unconfirmed). (4) ANTICHOLINERGIC AROUSAL/ANORGASMIA -> BETHANECHOL (cholinergic GI/bradycardia effects). (5) PROLACTIN-INDUCED ↓DESIRE/AROUSAL -> AMANTADINE or BROMOCRIPTINE (CAUTION: both dopamine agonists risk RETURN OF PSYCHOTIC SYMPTOMS!). (6) FEMALE HYPOACTIVE SEXUAL DESIRE -> FLIBANSERIN (USA-licensed; appears safe with antidepressants), BREMELANOTIDE (no published psychiatric data), or TESTOSTERONE PATCHES (increase libido in women, BUT MAY SIGNIFICANTLY INCREASE BREAST CANCER RISK). (7) DO NOT USE SELEGILINE -> Investigated and FOUND NOT EFFECTIVE.",
+      "drug": "Use PDE5 inhibitors (sildenafil, tadalafil) for erectile dysfunction (even with raised prolactin) or mirtazapine for FGA orgasmic dysfunction; avoid selegiline and exercise extreme caution with dopamine agonists (psychosis relapse)",
+      "drug_id": "sildenafil",
+      "dose": "Cyproheptadine 4–16 mg/day (SSRI SD — watch antidepressant reversal); PDE5 inhibitors PRN for erectile dysfunction; specialist supervision advised for Table 1.46 antidotes",
+      "duration": "Targeted trial with clear outcome monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "EVIDENCE LIMITATIONS & PSYCHOLOGICAL INTERVENTIONS (p.200): The evidence base for 'antidotes' is generally POOR and specific to particular drug-induced problems — positive trials suffer from small sample sizes, short durations, inconsistent outcome scales, and lack of control for confounders (age, concurrent drugs, switches made for non-sexual reasons). Psychological interventions offered in sexual dysfunction clinics may be difficult for patients with severe mental health problems to engage in.",
+      "drug": "Set realistic expectations regarding limited antidote evidence and adapt psychological support to the patient's psychiatric needs",
+      "drug_id": "tadalafil",
+      "dose": "Prioritise antipsychotic optimisation (dose reduction, switch, or adjunctive aripiprazole) over weakly evidenced antidotes whenever psychiatrically safe",
+      "duration": "Ongoing collaborative care",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Male patient on a stable antipsychotic has erectile dysfunction with normal libido (even if prolactin is elevated)",
+      "action": "Consider a PDE5 inhibitor (sildenafil or tadalafil; effective even with raised prolactin). Remember PDE5 inhibitors and alprostadil have NO effect on low libido or central arousal."
+    },
+    {
+      "condition": "Patient on a prolactin-raising antipsychotic (e.g. risperidone, paliperidone, amisulpride) cannot safely switch drugs",
+      "action": "Add adjunctive aripiprazole 5–10 mg/day to normalise prolactin and improve sexual function (preferred over dopamine agonists amantadine/bromocriptine, which risk psychotic relapse)."
+    },
+    {
+      "condition": "Patient on a first-generation antipsychotic experiences orgasmic dysfunction despite dose review",
+      "action": "Consider adjunctive mirtazapine (some evidence for relieving orgasmic dysfunction on FGAs) or switching to a prolactin-sparing SGA; do NOT use selegiline (proven ineffective)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.46 Remedial Treatments for Psychotropic-Induced Sexual Dysfunction (p.199 — Specialist Supervision Advised)",
+      "headers": [
+        "Drug",
+        "Pharmacology",
+        "Potential Treatment For",
+        "Key Adverse Effects / Cautions"
+      ],
+      "rows": [
+        [
+          "Alprostadil (Caverject)",
+          "Prostaglandin",
+          "Erectile dysfunction (no effect on libido or central arousal)",
+          "Pain, fibrosis, hypotension, priapism"
+        ],
+        [
+          "Amantadine",
+          "Dopamine agonist",
+          "Prolactin-induced ↓desire and arousal (dopamine ↑libido & facilitates ejaculation)",
+          "RETURN OF PSYCHOTIC SYMPTOMS, GI effects, nervousness, insomnia, rash"
+        ],
+        [
+          "Bethanechol",
+          "Cholinergic / cholinergic potentiation of adrenergic transmission",
+          "Anticholinergic-induced arousal problems and anorgasmia (TCAs, antipsychotics)",
+          "Nausea/vomiting, colic, bradycardia, blurred vision, sweating"
+        ],
+        [
+          "Bromocriptine",
+          "Dopamine agonist",
+          "Prolactin-induced ↓desire and arousal",
+          "RETURN OF PSYCHOTIC SYMPTOMS, GI effects"
+        ],
+        [
+          "Bupropion",
+          "Noradrenaline & dopamine reuptake inhibitor (NDRI)",
+          "SSRI-induced sexual dysfunction (also studied in schizophrenia)",
+          "Concentration problems, reduced sleep, tremor"
+        ],
+        [
+          "Buspirone",
+          "5-HT1A partial agonist",
+          "SSRI-induced sexual dysfunction (especially ↓libido & anorgasmia)",
+          "Nausea, dizziness, headache"
+        ],
+        [
+          "Cyproheptadine (4–16 mg/day)",
+          "5-HT2 antagonist",
+          "Serotonin-mediated sexual dysfunction (e.g. SSRIs), especially anorgasmia",
+          "Sedation & fatigue; REVERSAL OF ANTIDEPRESSANT THERAPEUTIC EFFECT"
+        ],
+        [
+          "Flibanserin (licensed in USA)",
+          "5-HT1A agonist, 5-HT2A antagonist, dopamine antagonist",
+          "Lack/loss of sexual desire in premenopausal women (appears safe with antidepressants)",
+          "Hypotension, syncope, sedation, dizziness, nausea, dry mouth"
+        ],
+        [
+          "Sildenafil, tadalafil, lodenafil, vardenafil",
+          "Phosphodiesterase (PDE5) inhibitors",
+          "Erectile dysfunction of any aetiology (effective EVEN WHEN PROLACTIN RAISED); anorgasmia in women (NO effect on libido/central arousal)",
+          "Mild headaches, dizziness, nasal congestion"
+        ],
+        [
+          "Yohimbine",
+          "Central & peripheral α2-adrenoceptor antagonist",
+          "SSRI-induced sexual dysfunction (erectile dysfunction, ↓libido, anorgasmia)",
+          "Anxiety, nausea, fine tremor, increased BP, sweating, fatigue"
+        ],
+        [
+          "Pimavanserin",
+          "5-HT2A and 5-HT2C inverse agonist",
+          "Sexual dysfunction in depression with inadequate antidepressant response (independent effect unconfirmed)",
+          "Peripheral oedema, nausea, confusion"
+        ],
+        [
+          "Bremelanotide",
+          "Melanocortin receptor agonist",
+          "Hypoactive sexual desire in premenopausal women (NO published data in psychiatric diagnoses)",
+          "Flushing, nausea, headache"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Sexual function reassessment (e.g. ASEX), mental state / psychotic relapse surveillance, serum prolactin, and drug-specific safety checks",
+      "when": "Before and 4–12 weeks after dose reduction, switch, adjunctive aripiprazole, or antidote initiation",
+      "action_threshold": "Psychotic relapse on amantadine/bromocriptine or depression relapse on cyproheptadine -> stop antidote immediately; lack of benefit -> discontinue weakly evidenced antidote."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Normalising prolactin via switch or adjunctive aripiprazole 5–10 mg/day can rapidly restore ovulation and fertility in women — provide proactive contraception advice.",
+    "breastfeeding": "",
+    "elderly": "Check cardiovascular contraindications (e.g. concomitant nitrates) before prescribing PDE5 inhibitors (sildenafil, tadalafil).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Assess cardiovascular fitness and exclude nitrate co-prescription before PDE5 inhibitors; yohimbine increases blood pressure and flibanserin causes hypotension/syncope.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "DOPAMINE AGONISTS RISK PSYCHOTIC RELAPSE: Amantadine and bromocriptine can precipitate a return of psychotic symptoms — prefer switching or adjunctive aripiprazole (5–10 mg/day).",
+    "CYPROHEPTADINE CAN REVERSE ANTIDEPRESSANT EFFICACY: Cyproheptadine (4–16 mg/day) commonly causes sedation and can reverse therapeutic antidepressant response.",
+    "TESTOSTERONE PATCHES & BREAST CANCER RISK: Testosterone patches increase libido in women, but breast cancer risk may be significantly increased.",
+    "PDE5 INHIBITORS DO NOT TREAT LOW LIBIDO: Sildenafil (Viagra) and alprostadil (Caverject) act solely on erectile dysfunction with no effect on desire or central arousal."
+  ],
+  "notes": [
+    "Book pages 200–203 contain the concluding clinical guidance on antidote limitations, PDE5/alprostadil scope, psychological clinics, and References 1–107; this Part 2 protocol pairs pp.198–200 (stepwise treatment & Table 1.46) with the Part 1 assessment/Table 1.45 drug comparison.",
+    "Selegiline was investigated for neuroleptic-related sexual dysfunction and found NOT effective."
+  ],
+  "verify_flags": [
+    "WRONG TABLE CROSS-REFERENCE ON p.198 & SWAPPED CLAYTON (2018) CITATION IN TABLE 1.46 (Book pp.198–199, 201–202 | PDF pp.222–223, 225–226): Page 198 bullet 3 instructs clinicians to switch to a different antipsychotic less likely to cause the specific sexual problem '(Table 1.46)' — this should reference Table 1.45 (antipsychotic sexual adverse effects), as Table 1.46 lists remedial antidotes. Also, Table 1.46 (p.199, Flibanserin) cites Ref 94 (Clayton 2018 on LURASIDONE) instead of Ref 52 (Clayton 2018 on FLIBANSERIN safety in women taking antidepressants), which was mistakenly cited under Lurasidone in Table 1.45."
+  ],
+  "status": "approved"
+}

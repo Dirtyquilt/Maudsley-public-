@@ -1,0 +1,209 @@
+{
+  "id": "ch09-eating-disorders",
+  "title": "Eating Disorders (Anorexia Nervosa, Bulimia Nervosa, Binge Eating Disorder & ARFID): Pharmacotherapy, Cardiac/Electrolyte Safety & NICE NG69",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "eating-disorders"
+  ],
+  "drug_tags": [
+    "acamprosate",
+    "amisulpride",
+    "amitriptyline",
+    "aripiprazole",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "cyproheptadine",
+    "duloxetine",
+    "esketamine",
+    "fluoxetine",
+    "ketamine",
+    "lamotrigine",
+    "liraglutide",
+    "lisdexamfetamine",
+    "lithium",
+    "methylphenidate",
+    "mirtazapine",
+    "naltrexone",
+    "olanzapine",
+    "promethazine",
+    "quetiapine",
+    "reboxetine",
+    "risperidone",
+    "semaglutide",
+    "sertraline",
+    "sulpiride",
+    "topiramate",
+    "valproate"
+  ],
+  "drug_roles": {
+    "acamprosate": "BED (p.795, Ref 37): Limited placebo-controlled trial evidence in binge eating disorder",
+    "amisulpride": "AN WARNING (p.793): AVOID prolactin-raising antipsychotics in AN due to severe osteoporosis/bone loss risk",
+    "amitriptyline": "AN (p.792): 2023 WFSBP guideline concluded it does NOT restore weight and is NOT recommended",
+    "aripiprazole": "AN & BN/BED (pp.792-794): Non-RCT evidence for weight & limited evidence for eating-specific anxiety in AN (prolactin-sparing); limited evidence in BN/BED",
+    "bupropion": "CONTRAINDICATED / NOT RECOMMENDED (pp.794-795): CONTRAINDICATED for comorbid depression in AN (weight loss) and NOT RECOMMENDED in BN due to HIGH SEIZURE RISK",
+    "citalopram": "AN vs BN/BED (pp.792, 794-795): Does NOT restore weight in AN; improves BED (not BN); MORE effective than fluoxetine for comorbid depression in BN (Ref 42); watch QTc",
+    "clomipramine": "AN (p.792): Does NOT restore weight and is NOT recommended in AN",
+    "cyproheptadine": "AN & ARFID (pp.793, 795): Small mixed AN trials (not widely used); case-series benefit reported in ARFID",
+    "duloxetine": "BN/BED (p.794): Limited evidence in BN/BED",
+    "esketamine": "AN (p.793, Ref 26): Case reports of intranasal esketamine (and IM ketamine) reducing depression/suicidality & improving psychological features in AN + MDD",
+    "fluoxetine": "FIRST-LINE DRUG FOR BN & BED (pp.794-795): ONLY SSRI licensed for BN — effective dose 60mg/day (early response at 3 weeks predicts overall response; combine w/ psychotherapy, NOT sole treatment, NOT first-line in adolescents). In AN: does NOT restore weight, nutritional/tryptophan add-on fails, relapse-prevention RCT NEGATIVE (Ref 32); also used in olanzapine+fluoxetine for bipolar depression in AN & ARFID case series",
+    "ketamine": "AN (p.793, Refs 25-26): Case studies since 2021 report reduced depression/suicidality & improved ED psychological features in adult AN",
+    "lamotrigine": "BN/BED (p.795): Limited evidence in BN/BED",
+    "liraglutide": "BN/BED (p.795): Limited evidence in BN/BED",
+    "lisdexamfetamine": "BED (p.795, Refs 39-40): High-quality RCT confirms efficacy in moderate-severe BED; FDA-approved for BED in USA (off-label in UK; see verify_flags re Box 9.1)",
+    "lithium": "AN (p.793): Investigated in small trials of varying quality; not widely used in practice",
+    "methylphenidate": "BN/BED (p.795): Limited evidence in BN/BED (and watch stimulant misuse for weight loss, p.792)",
+    "mirtazapine": "AN, ARFID & BED (pp.792, 794-795): Two positive AN weight case reports (case-control negative); case-series benefit in ARFID; AVOID or use with caution for comorbid depression in BED (weight gain)",
+    "naltrexone": "AN (p.793): Small mixed trials; not widely used in practice",
+    "olanzapine": "BEST-SUPPORTED ADJUNCT IN AN (pp.792-795): Positive effect on weight in 7 RCTs (one showed 87.5% vs 55.6% weight restoration, though poor tolerance/low acceptability) & reduces agitation, pre-meal anxiety & obsessional/abnormal beliefs; prolactin-sparing; best choice for comorbid mania/psychosis in AN (or olanzapine+fluoxetine for bipolar depression); also ARFID case series",
+    "promethazine": "AN (pp.792-793): Not recommended for promoting weight gain; sometimes used short-term for high anxiety in AN",
+    "quetiapine": "AN (pp.792-793): Early weight/psychological pilot data NOT replicated in a later placebo-controlled RCT (Ref 17)",
+    "reboxetine": "BN/BED (p.795): Limited evidence in BN/BED",
+    "risperidone": "AN WARNING (pp.792-793): RCT showed NO benefit on weight, body image or psychological symptoms — AND AVOID in AN because prolactin elevation worsens osteoporosis",
+    "semaglutide": "Medication misuse warning (p.792): Patients with eating disorders may misuse semaglutide (alongside laxatives, diuretics, ADHD stimulants, slimming pills & caffeine) for weight control",
+    "sertraline": "BN/BED, AN & ARFID (pp.792, 794-795): Reduces binge eating & purging in BOTH BN and BED; does NOT restore weight in AN; ARFID case-series benefit",
+    "sulpiride": "AN WARNING (p.793): AVOID prolactin-raising antipsychotics in AN due to severe osteoporosis/bone loss risk",
+    "topiramate": "BN/BED (p.794): Reasonable evidence for reducing binge frequency — CONTRAINDICATED in pregnancy and women of childbearing potential not using highly effective contraception (phentermine/topiramate refused EU/UK authorisation due to serious AEs)",
+    "valproate": "AN (p.793): Case reports suggest potential role (avoid in childbearing potential!)"
+  },
+  "synonyms": [
+    "anorexia nervosa",
+    "bulimia nervosa",
+    "binge eating disorder",
+    "ARFID",
+    "NICE NG69",
+    "MEED",
+    "refeeding hypophosphataemia",
+    "fluoxetine 60mg"
+  ],
+  "source": {
+    "chapter": 9,
+    "section": "Eating disorders",
+    "book_pages": "792-797",
+    "pdf_pages": "816-821",
+    "tables_figures": [
+      "Box 9.1 Summary of UK NICE guidance on eating disorders (p.795; Refs 1–43, pp.796-797)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Anorexia Nervosa (AN): Weight Restoration, Refeeding & Psychotherapy FIRST (Adjunctive Olanzapine only; NO drug licensed or sole treatment)",
+      "drug_id": "olanzapine",
+      "dose": "Multivitamin + multimineral (± vitamin D) during weight restoration; Olanzapine (7 RCTs) may modestly aid weight restoration & pre-meal anxiety/obsessional beliefs (poor acceptability)",
+      "evidence": "NICE NG69 & 2023 WFSBP guideline (pp.792-795): Do NOT offer medication as sole treatment for AN. Antidepressants (amitriptyline, clomipramine, fluoxetine, citalopram, sertraline) do NOT restore weight or improve AN psychopathology."
+    },
+    {
+      "drug": "Bulimia Nervosa (BN) & Binge Eating Disorder (BED): Evidence-Based Self-Help / CBT FIRST + Adjunctive Fluoxetine 60 mg/day (or Lisdexamfetamine in BED)",
+      "drug_id": "fluoxetine",
+      "dose": "Fluoxetine 60 mg daily (ONLY SSRI licensed for BN; check early response at 3 weeks); Sertraline (BN & BED) or Citalopram (BED); Lisdexamfetamine (USA FDA-approved for BED)",
+      "evidence": "Never offer medication as sole treatment for BN or BED (Box 9.1, pp.794-795). Early response at 3 weeks strongly predicts overall fluoxetine response. Do NOT use antidepressants first-line in adolescent BN."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANOREXIA NERVOSA — PSYCHOLOGICAL, WEIGHT & PHYSICAL CARE (pp.792-794, Box 9.1): Lifetime risk of any ED is 8.4% women / 2.2% men; screen for weight-loss misuse (laxatives, diuretics, ADHD stimulants, slimming pills, semaglutide, caffeine) & time oral drug doses around PURGING! (1) CORE AN TREATMENT: Prompt weight restoration/refeeding, family therapy & structured psychotherapy — NO drug is licensed, and NEVER offer medication as sole treatment. (2) WEIGHT & ANXIETY ADJUNCTS: OLANZAPINE has positive weight data across 7 RCTs (one: 87.5% vs 55.6% restoration, limited by poor tolerance/acceptability) and reduces agitation, pre-meal anxiety & obsessional beliefs; aripiprazole has non-RCT weight/limited anxiety data; risperidone & quetiapine RCTs were NEGATIVE; metreleptin (5 cases) & dronabinol (weight gain without psychological benefit, dysphoria) are experimental. (3) ANTIDEPRESSANTS: Do NOT restore weight or improve AN psychopathology (starvation neurochemistry; tryptophan add-on ineffective; relapse-prevention fluoxetine RCT NEGATIVE; manic switch risk). Ketamine/esketamine case studies show depression/suicidality benefit; psilocybin & short-chain fatty acid trials underway. (4) PHYSICAL SAFETY: Oral multivitamin/multimineral (± vitamin D) during weight restoration; correct electrolytes CAUTIOUSLY to prevent refeeding-precipitated HYPOPHOSPHATAEMIA (monitor U&Es, HCO3, Ca, PO4, Mg & ECG — RCPsych MEED CR233); place a MANDATORY QTc/ARRHYTHMIA ALERT on ALL AN prescribing records + ECG if cardiac-risk drug needed; protect bone density (17beta-estradiol w/ cyclic progesterone age 13-17y or bisphosphonates >18y in chronic low BMD; AVOID prolactin-raising risperidone, amisulpride & sulpiride; monitor prolactin on SSRIs).",
+      "drug": "Refeeding + psychotherapy + multivitamin/mineral (± adjunctive Olanzapine; AVOID Bupropion & prolactin-raising antipsychotics)",
+      "drug_id": "olanzapine",
+      "dose": "Comorbid AN disorders: Mania/psychosis -> olanzapine; Bipolar depression -> olanzapine + fluoxetine; Depression -> wait for weight restoration; CONTRAINDICATE bupropion",
+      "duration": "Monitor U&Es, HCO3, Ca, PO4, Mg, ECG & BMD closely",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "BULIMIA NERVOSA (BN) & BINGE EATING DISORDER (BED) (pp.794-795, Box 9.1): First-line is evidence-based self-help or disorder-specific CBT — NEVER offer medication as sole treatment. (1) SSRIs: FLUOXETINE 60 mg/day is the ONLY SSRI licensed for BN and reduces bingeing & purging in BN and BED (assess early response at 3 WEEKS — strong predictor of overall response; long-term effects unknown; NOT licensed/NOT first-line in adolescent BN). SERTRALINE reduces bingeing/purging in both BN & BED; CITALOPRAM improves BED (not BN) and beat fluoxetine for comorbid depression in BN (Ref 42). (2) BED-SPECIFIC & SECOND-LINE: LISDEXAMFETAMINE has high-quality RCT support and US FDA approval for moderate-severe BED (off-label in UK). TOPIRAMATE reduces binge frequency (CONTRAINDICATED in pregnancy & childbearing potential without highly effective contraception; phentermine/topiramate refused marketing authorisation due to serious AEs). Limited evidence for aripiprazole, duloxetine, reboxetine, lamotrigine, liraglutide, methylphenidate, zonisamide, sodium oxybate & acamprosate (BED); dasotraline discontinued 2020. (3) SAFETY CONTRAINDICATIONS: BUPROPION is NOT RECOMMENDED in BN (high seizure risk) & CONTRAINDICATED in AN; AVOID/caution MIRTAZAPINE for comorbid depression in BED (weight gain).",
+      "drug": "CBT/self-help + Fluoxetine 60 mg/day (BN/BED) or Lisdexamfetamine (BED)",
+      "drug_id": "fluoxetine",
+      "dose": "Fluoxetine 60 mg daily (check response at 3 weeks); Sertraline (BN/BED); Lisdexamfetamine (BED); AVOID Bupropion in BN/AN",
+      "duration": "Combine with psychological therapy; reassess at 3 weeks",
+      "if_no_response": "Consider sertraline, topiramate (strict pregnancy prevention) or lisdexamfetamine (for BED)"
+    },
+    {
+      "n": 3,
+      "action": "ATYPICAL EATING DISORDERS & ARFID (p.795): Very few formal drug trials exist outside AN, BN and BED. For Avoidant/Restrictive Food Intake Disorder (ARFID), case reports/series and chart reviews suggest some benefit for MIRTAZAPINE, SSRIs (FLUOXETINE, SERTRALINE), OLANZAPINE and CYPROHEPTADINE. For other atypical eating disorders (EDNOS / OSFED), follow the guidance for whichever eating disorder (AN, BN or BED) most closely resembles the patient's presentation (NICE NG69).",
+      "drug": "ARFID: Mirtazapine / SSRIs (Fluoxetine, Sertraline) / Olanzapine / Cyproheptadine (case-series level)",
+      "drug_id": "mirtazapine",
+      "dose": "Follow closest-resemblance ED protocol for other atypical EDs",
+      "duration": "Always pair with nutritional & psychological care",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with Anorexia Nervosa develops comorbid depression, mania, psychosis or bipolar depression",
+      "action": "Remember depressive symptoms driven by starvation only resolve with weight restoration; CONTRAINDICATE bupropion (weight loss/seizures). For comorbid mania or psychosis in AN, olanzapine is probably best; for comorbid bipolar depression in AN, olanzapine plus fluoxetine is suggested (Ref 33)."
+    },
+    {
+      "condition": "Patient with Bulimia Nervosa or BED has comorbid major depression",
+      "action": "Citalopram was more effective than fluoxetine for depressive symptoms in BN (Ref 42; check QTc/electrolytes). In BED, avoid or use extreme caution with mirtazapine due to weight gain; strictly avoid bupropion in BN due to high seizure risk."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Eating Disorders Pharmacotherapy & Safety Matrix (pp.792-795, Box 9.1)",
+      "headers": [
+        "Disorder",
+        "First-Line & Adjunctive Options",
+        "Contraindicated / Avoid / Not Recommended"
+      ],
+      "rows": [
+        [
+          "Anorexia Nervosa (AN)",
+          "Weight restoration, family therapy/psychotherapy + multivitamin/mineral (± vit D); adjunctive Olanzapine (7 RCTs weight + pre-meal anxiety); 17beta-estradiol (13-17y) or bisphosphonates (>18y) for severe low BMD",
+          "NO sole drug therapy; CONTRAINDICATE Bupropion; AVOID prolactin-raising antipsychotics (risperidone, amisulpride, sulpiride) -> osteoporosis; antidepressants (TCAs/SSRIs) do NOT restore weight"
+        ],
+        [
+          "Bulimia Nervosa (BN)",
+          "Self-help / CBT first + Fluoxetine 60mg/day (ONLY licensed SSRI; check 3-week response) or Sertraline; Citalopram for comorbid depression in BN",
+          "NO sole drug therapy; NOT first-line antidepressants in adolescents; AVOID Bupropion (HIGH SEIZURE RISK); Topiramate contraindicated in pregnancy/unprotected childbearing potential"
+        ],
+        [
+          "Binge Eating Disorder (BED)",
+          "Self-help / CBT first + SSRI (Fluoxetine 60mg, Sertraline, Citalopram) OR Lisdexamfetamine (high-quality RCT; US FDA-approved); Topiramate (strict contraception)",
+          "NO sole drug therapy; AVOID/caution Mirtazapine (weight gain); Phentermine/topiramate refused EU/UK authorisation (serious AEs)"
+        ],
+        [
+          "ARFID & OSFED",
+          "ARFID case series: Mirtazapine, Fluoxetine, Sertraline, Olanzapine, Cyproheptadine; OSFED: match closest ED guideline",
+          "Time all oral medications around purging episodes; screen for laxative/diuretic/stimulant/semaglutide misuse"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Prescribing-record QTc/arrhythmia alert (ALL AN patients), ECG, U&Es, HCO3, Ca, PO4, Mg (refeeding), prolactin (SSRIs/antipsychotics) & BMD",
+      "when": "Baseline and closely during weight restoration/refeeding or whenever prescribing cardiac-risk drugs",
+      "action_threshold": "Correct electrolytes cautiously to avoid refeeding hypophosphataemia (RCPsych MEED CR233); avoid QTc-prolonging drugs & prolactin-elevating antipsychotics in AN."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Topiramate is CONTRAINDICATED in pregnancy and in women of childbearing potential not using highly effective contraception.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Adolescent BN: antidepressants are NOT licensed and should NOT be offered as first-line treatment. In young women aged 13-17y with chronic low weight/low BMD in AN, transdermal 17beta-estradiol (with cyclic progesterone) can be considered (bisphosphonates for >18y).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "MANDATORY prescribing-record arrhythmia/QTc alert for ALL patients with Anorexia Nervosa (electrolyte shifts + malnutrition); perform ECG if any drug affecting cardiac function is essential.",
+    "substance_use": "Screen actively for misuse of laxatives, diuretics, ADHD stimulants, slimming pills, semaglutide and caffeine."
+  },
+  "warnings": [
+    "MANDATORY CARDIAC ALERT IN AN: Every patient with Anorexia Nervosa should carry a prescribing-record alert for arrhythmia/QTc-prolonging drug risk; perform ECG monitoring if any cardiac-risk medicine is essential.",
+    "BUPROPION is CONTRAINDICATED in Anorexia Nervosa (weight loss) and NOT RECOMMENDED in Bulimia Nervosa (high seizure risk).",
+    "AVOID PROLACTIN-RAISING ANTIPSYCHOTICS (risperidone, amisulpride, sulpiride) in AN due to osteoporosis/bone loss; monitor prolactin on SSRIs.",
+    "REFEDING HYPOPHOSPHATAEMIA: Correct electrolyte abnormalities cautiously in AN (monitor U&Es, bicarbonate, Ca, PO4, Mg & ECG per RCPsych MEED CR233) — oral supplementation aims to prevent serious sequelae rather than force rapid normalisation.",
+    "TIME ORAL MEDICATIONS AROUND PURGING so doses are absorbed reliably."
+  ],
+  "notes": [
+    "Fluoxetine 60 mg/day is the ONLY SSRI holding a product licence for Bulimia Nervosa; early symptom reduction by week 3 strongly predicts overall response.",
+    "Dasotraline development ceased in 2020; phentermine/topiramate was refused EU/UK marketing authorisation due to serious adverse effects."
+  ],
+  "verify_flags": [
+    "NICE NG69 attribution discrepancy (Book p.795 | PDF p.819, Box 9.1 'Summary of UK NICE guidance on eating disorders'): Lists 'Lisdexamfetamine is also an option' under Binge eating disorder inside the UK NICE NG69 summary box — however, NICE NG69 (Ref 6) does NOT recommend lisdexamfetamine (lisdexamfetamine is FDA-approved for BED in the USA, not licensed for BED in the UK or endorsed by NICE NG69)."
+  ],
+  "status": "approved"
+}

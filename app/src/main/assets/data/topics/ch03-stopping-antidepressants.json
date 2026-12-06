@@ -1,0 +1,202 @@
+{
+  "id": "ch03-stopping-antidepressants",
+  "title": "Stopping antidepressants: hyperbolic tapering (Figure 3.3), risk stratification, Box 3.2 sertraline schedule & troubleshooting",
+  "is_example": false,
+  "type": "discontinuation",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "switching-stopping-antidepressants",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "desvenlafaxine",
+    "duloxetine",
+    "fluoxetine",
+    "paroxetine",
+    "sertraline",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "desvenlafaxine": "among the antidepressants most frequently implicated in severe withdrawal symptoms",
+    "duloxetine": "among the antidepressants most frequently implicated in severe withdrawal symptoms",
+    "fluoxetine": "withdrawal can be delayed by weeks due to long half-life; larger reductions may be relatively tolerable, but NOT 'self-tapering' for long-term users and must NOT be stopped abruptly",
+    "paroxetine": "among the antidepressants most frequently implicated in severe withdrawal symptoms (short half-life + anticholinergic effects)",
+    "sertraline": "worked example for Figure 3.3 (linear vs hyperbolic SERT occupancy) and Box 3.2 exponential tapering schedule down to <1mg (0.25-0.5mg steps) before stopping",
+    "venlafaxine": "among the antidepressants most frequently implicated in severe withdrawal symptoms (short half-life + noradrenergic effects)"
+  },
+  "synonyms": [
+    "hyperbolic tapering",
+    "exponential tapering",
+    "PAWS",
+    "protracted withdrawal",
+    "Box 3.2",
+    "Figure 3.3",
+    "tapering strips",
+    "liquid formulations",
+    "deprescribing"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Stopping antidepressants",
+    "book_pages": "378-383",
+    "pdf_pages": "402-407",
+    "tables_figures": [
+      "Figure 3.3 Linear vs hyperbolic sertraline SERT occupancy tapering (p.379)",
+      "Box 3.2 Simplified guide to tapering sertraline exponentially (p.381)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PREPARATION & SHARED EXPECTATIONS BEFORE TAPERING: Inform all patients of withdrawal risk (highest with venlafaxine, desvenlafaxine, duloxetine, paroxetine) and warn NOT to stop abruptly. Set realistic timelines: most long-term users take 3 months to 3 years (some longer; in REDUCE, 40% of >1-2 year users tapered in ~4 months, meaning 60% need longer). Explore past stopping attempts (look for misdiagnosed withdrawal). Prepare practical life adjustments and non-pharmacological coping skills (acceptance, breathing exercises, exercise, hobbies, diary keeping, de-catastrophising) — note psychological support is helpful but NOT a substitute for gradual pharmacologically informed tapering.",
+      "drug": "Pre-taper counselling & risk stratification",
+      "drug_id": "sertraline",
+      "dose": "Stratify initial test reduction by risk tier (Low 25-50%, Intermediate 10-20%, High 5-10%)",
+      "duration": "Typical total taper for long-term users: 3 months to 3 years",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HYPERBOLIC / EXPONENTIAL TAPERING PATTERN (Figure 3.3): Linear reductions (e.g. 50 -> 37.5 -> 25 -> 12.5 -> 0mg sertraline) cause increasingly large drops in SERT occupancy and worsening withdrawal at low doses. Instead, approximate hyperbolic receptor-effect reductions using EXPONENTIAL (proportional) reductions: reduce by 10-25% of the MOST RECENT dose every 2-4 weeks (recommended by NICE NG222/NG215 and Royal College of Psychiatrists). Slow tapering lowers both withdrawal AND relapse (meta-regression: no relapse difference between maintenance treatment and tapering over 6 months).",
+      "drug": "Hyperbolic / exponential tapering (example: Sertraline, Box 3.2)",
+      "drug_id": "sertraline",
+      "dose": "Reduce by 10-25% of MOST RECENT dose every 2-4 weeks (down to final dose <1mg before stopping)",
+      "duration": "Every 2-4 weeks per step",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MONITOR FIRST REDUCTION & TITRATE BY TOLERABILITY: The first reduction is perhaps the most important (start cautiously; can speed up if tolerable). Monitor withdrawal symptoms for 2-4 weeks (or until resolved) using a simple daily score (e.g. out of 10; often more practical than full DESS). If tolerable and resolved -> continue reducing by the SAME PROPORTION of the last dose used.",
+      "drug": "Symptom-guided step titration",
+      "drug_id": "sertraline",
+      "dose": "Hold 2-4 weeks between steps; maintain proportional reduction based on last dose",
+      "duration": "Monitor 2-4 weeks after every step (longer delay possible with fluoxetine)",
+      "if_no_response": "If intolerable -> hold dose longer or reinstate last tolerable dose until stabilised, then resume with smaller reductions (some patients tolerate max 5% of last dose per month)."
+    },
+    {
+      "n": 4,
+      "action": "USE SMALL-DOSE FORMULATIONS FOR LOW-DOSE ENDGAME: Standard tablets do not permit hyperbolic tapering down to final doses well below 1mg. Use liquid formulations (recommended by NICE) or compounded smaller doses (e.g. tapering strips). Permissible off-label options include crushing and suspending tablets, opening capsules to count/weigh beads, or diluting manufacturers' liquid preparations (see Maudsley Deprescribing Guidelines for drug-specific schedules).",
+      "drug": "Liquid formulations / tapering strips / bead counting",
+      "drug_id": "sertraline",
+      "dose": "Final dose before stopping often needs to be <1mg (much less than 1mg for many drugs)",
+      "duration": "Continue proportional steps until complete cessation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Intolerable withdrawal symptoms at any step (Troubleshooting)",
+      "action": "Either hold the current dose longer until symptoms resolve OR, if very unpleasant, increase back to the last tolerable dose and remain there until fully stabilised. Then resume with smaller reductions (some patients cannot reduce >5% of last dose per month). Distressing withdrawal means a slower taper is required — NOT that the patient cannot stop."
+    },
+    {
+      "condition": "Stopping Fluoxetine",
+      "action": "Because of its long half-life, withdrawal can be delayed by WEEKS (delayed withdrawal can also occur with shorter-acting drugs due to brain elimination half-lives). Larger reductions may be relatively tolerable, but fluoxetine is NOT 'self-tapering' for long-term users and must NOT be stopped abruptly."
+    },
+    {
+      "condition": "Post-acute / protracted withdrawal syndrome (PAWS)",
+      "action": "Recognise that a small proportion of patients develop severe symptoms lasting months or years (myriad, sometimes debilitating physical & psychological symptoms; serotonin and hormonal system alterations may persist months to years after long-term exposure). Avoid misdiagnosing as relapse or neurological/psychosomatic/psychotic disorders."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Risk Stratification for Initial Test Reduction When Stopping Antidepressants (p.380)",
+      "headers": [
+        "Risk tier",
+        "Patient profile",
+        "Suggested initial test reduction"
+      ],
+      "rows": [
+        [
+          "Low-risk",
+          "<6 months of use, low-risk antidepressant, no prior significant withdrawal symptoms",
+          "25-50% of original dose"
+        ],
+        [
+          "Intermediate-risk",
+          "Intermediate duration, drug risk, or withdrawal history",
+          "10-20% of original dose"
+        ],
+        [
+          "High-risk",
+          ">24 months of use, high-risk antidepressant (e.g. venlafaxine, desvenlafaxine, duloxetine, paroxetine), or past history of severe withdrawal",
+          "5-10% of original dose"
+        ]
+      ]
+    },
+    {
+      "title": "Box 3.2: Simplified Guide to Exponential Tapering of Sertraline (~10-25% per step, p.381)",
+      "headers": [
+        "Current dose band",
+        "Reduction size",
+        "Interval",
+        "Target threshold before next band"
+      ],
+      "rows": [
+        [
+          "Above 50mg/day",
+          "Reduce by 25-50mg",
+          "Every 2-4 weeks",
+          "Until reaching 50mg/day"
+        ],
+        [
+          "50mg down to 15mg/day",
+          "Reduce by 5-10mg",
+          "Every 2-4 weeks",
+          "Until reaching 15mg/day"
+        ],
+        [
+          "15mg down to 6mg/day",
+          "Reduce by 1.5-3mg",
+          "Every 2-4 weeks",
+          "Until reaching 6mg/day"
+        ],
+        [
+          "6mg down to 2mg/day",
+          "Reduce by 0.5-1mg",
+          "Every 2-4 weeks",
+          "Until reaching 2mg/day"
+        ],
+        [
+          "2mg down to 0mg/day",
+          "Reduce by 0.25-0.5mg",
+          "Every 2-4 weeks",
+          "Until completely stopped (total duration normally 3 months to 3 years, sometimes longer)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Daily withdrawal symptom tracking (e.g. simple 0-10 rating or DESS)",
+      "when": "For 2-4 weeks after EVERY dose reduction (or until symptoms fully resolve; watch for multi-week delay with fluoxetine)",
+      "action_threshold": "Do not make the next reduction until symptoms are absent or resolved; hold or step back to last tolerable dose if severe."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Up to 50% of patients experience withdrawal symptoms on reducing or stopping; never stop antidepressants abruptly (increases severe/protracted withdrawal and relapse risk).",
+    "Venlafaxine, desvenlafaxine, duloxetine, and paroxetine are most often implicated in severe withdrawal.",
+    "Fluoxetine is NOT 'self-tapering' for long-term users — do not stop abruptly, and watch for withdrawal delayed by weeks.",
+    "Linear tablet-splitting down to minimum therapeutic doses causes steep drops in SERT occupancy at low doses — final doses before stopping often need to be <1mg (using liquids, tapering strips, or off-label dilution/bead counting)."
+  ],
+  "notes": [
+    "Physical withdrawal symptoms include headache, dizziness, nausea, depersonalisation/derealisation, muscle cramps, brain 'zaps', and akathisia; psychological symptoms include low mood, anxiety, panic attacks, tearfulness, obsessive thinking, impaired concentration, and suicidality.",
+    "For specific hyperbolic reduction schedules for all licensed antidepressants, Maudsley cross-references The Maudsley Deprescribing Guidelines: Antidepressants, Benzodiazepines, Gabapentinoids and Z-drugs (Horowitz & Taylor, 2024).",
+    "Book pp.382-383 contain References 1-27."
+  ],
+  "verify_flags": [
+    "Wrong figure cross-reference (Book p.380 | PDF p.404): last paragraph under 'Before tapering' states 'Familiarity of the patient and the doctor with the wide variety of withdrawal symptoms (Figure 3.3)' — Figure 3.3 (p.379) is the sertraline SERT occupancy tapering graph, whereas the wide variety of withdrawal symptoms is actually Figure 3.2 (p.373)."
+  ],
+  "status": "approved"
+}

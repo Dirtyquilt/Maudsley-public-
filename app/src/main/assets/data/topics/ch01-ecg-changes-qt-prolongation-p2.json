@@ -1,0 +1,184 @@
+{
+  "id": "ch01-ecg-changes-qt-prolongation-p2",
+  "title": "ECG changes – QT prolongation (Part 2 of 2): interacting drugs, ECG timing & QTc management thresholds",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "qt-prolongation-ecg",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "diphenhydramine",
+    "hydroxyzine",
+    "methadone",
+    "fluvoxamine",
+    "fluoxetine",
+    "paroxetine",
+    "valproate"
+  ],
+  "drug_roles": {
+    "amantadine": "non-psychotropic / adjunct listed in Table 1.37 as associated with QT prolongation",
+    "diphenhydramine": "antihistamine listed in Table 1.37 as associated with QT prolongation",
+    "hydroxyzine": "anxiolytic/antihistamine listed in Table 1.37 as associated with QT prolongation",
+    "methadone": "opioid substitution treatment listed in Table 1.37 as associated with QT prolongation",
+    "fluvoxamine": "common metabolic inhibitor that increases plasma levels of QTc-prolonging antipsychotics",
+    "fluoxetine": "common metabolic inhibitor that increases plasma levels of QTc-prolonging antipsychotics",
+    "paroxetine": "common metabolic inhibitor that increases plasma levels of QTc-prolonging antipsychotics",
+    "valproate": "common metabolic inhibitor that increases plasma levels of QTc-prolonging drugs"
+  },
+  "synonyms": [
+    "Table 1.37",
+    "Table 1.38",
+    "QTc >500ms",
+    "cardiology referral",
+    "ECG monitoring schedule",
+    "abnormal T-wave",
+    "metabolic inhibitors"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "ECG changes – QT prolongation",
+    "book_pages": "165-168",
+    "pdf_pages": "189-192",
+    "tables_figures": [
+      "Table 1.37 (p.165)",
+      "Table 1.38 (p.166)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "WHEN TO MEASURE QTc IN PATIENTS ON ANTIPSYCHOTICS: (1) On admission; (2) At annual physical health check if previous ECG abnormality or known additional risk factor exists; (3) Consider measuring QTc within 1 week of achieving a therapeutic dose of a newly prescribed moderate- or high-risk antipsychotic (Table 1.35) OR newly prescribed combined antipsychotics.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Admission, within 1 week of moderate/high-risk or combined therapeutic dose, and annually if risk/abnormality",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "REVIEW CO-PRESCRIBED QT-PROLONGING NON-PSYCHOTROPICS & METABOLIC INHIBITORS (Table 1.37): Check for interacting antibiotics (erythromycin, clarithromycin, ampicillin, co-trimoxazole, pentamidine, some 4-quinolones), antimalarials (chloroquine, mefloquine, quinine), antiarrhythmics (quinidine, disopyramide, procainamide, sotalol, amiodarone, bretylium), and others (amantadine, cyclosporin, diphenhydramine, hydroxyzine, methadone, nicardipine, tamoxifen). Avoid metabolic inhibitors (fluvoxamine, fluoxetine, paroxetine, valproate) that elevate levels of QTc-prolonging drugs. Note beta-2 agonists and sympathomimetics can provoke TdP in patients with prolonged QTc.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Every medication review",
+      "if_no_response": "Consult CredibleMeds.org for the latest comprehensive drug list."
+    },
+    {
+      "n": 3,
+      "action": "ACT ON QTc RESULT & T-WAVE MORPHOLOGY (Table 1.38): <440ms (men) or <470ms (women) -> no action unless abnormal T-wave morphology (consider cardiology if in doubt). >440ms (men) or >470ms (women) but <500ms -> consider reducing dose or switching to a lower-effect drug; repeat ECG; consider cardiologist referral. >500ms -> repeat ECG, STOP suspected causative drug(s), switch to a lower-effect drug, and refer to cardiologist IMMEDIATELY. Abnormal T-wave morphology (at ANY QTc) -> review treatment, consider dose reduction/switch, and refer to cardiologist IMMEDIATELY.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Immediate action if QTc >500ms or abnormal T-wave morphology",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "QTc >500ms",
+      "action": "Repeat ECG, STOP suspected causative drug(s), switch to a lower-effect antipsychotic (e.g. No-effect tier in Table 1.35), and refer IMMEDIATELY to a cardiologist."
+    },
+    {
+      "condition": "Abnormal T-wave morphology (even if QTc is within normal limits)",
+      "action": "Review antipsychotic treatment, consider reducing dose or switching to a lower-effect drug, and refer IMMEDIATELY to a cardiologist."
+    },
+    {
+      "condition": "Broader cardiovascular risk context (p.166)",
+      "action": "Smoking, obesity, and impaired glucose tolerance present a much greater overall risk to patient morbidity and mortality than the uncertain outcome of QT changes — manage all modifiable cardiovascular risk factors actively."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.38 Management of QT prolongation in patients receiving antipsychotic drugs (p.166)",
+      "headers": [
+        "QTc / ECG finding",
+        "Action",
+        "Refer to cardiologist"
+      ],
+      "rows": [
+        [
+          "<440ms (men) or <470ms (women)",
+          "None unless abnormal T-wave morphology",
+          "Consider if in doubt"
+        ],
+        [
+          ">440ms (men) or >470ms (women) but <500ms",
+          "Consider reducing dose or switching to drug of lower effect; repeat ECG",
+          "Consider"
+        ],
+        [
+          ">500ms",
+          "Repeat ECG. Stop suspected causative drug(s) and switch to drug of lower effect.",
+          "Immediately"
+        ],
+        [
+          "Abnormal T-wave morphology",
+          "Review treatment. Consider reducing dose or switching to drug of lower effect.",
+          "Immediately"
+        ]
+      ]
+    },
+    {
+      "title": "Table 1.37 Non-psychotropics associated with QT prolongation (non-exhaustive, p.165)",
+      "headers": [
+        "Drug class",
+        "Examples (see CredibleMeds.org for latest complete list)"
+      ],
+      "rows": [
+        [
+          "Antibiotics",
+          "Erythromycin, Clarithromycin, Ampicillin, Co-trimoxazole, Pentamidine (some 4-quinolones also affect QTc — check manufacturer literature)"
+        ],
+        [
+          "Antimalarials",
+          "Chloroquine, Mefloquine, Quinine"
+        ],
+        [
+          "Antiarrhythmics",
+          "Quinidine, Disopyramide, Procainamide, Sotalol, Amiodarone, Bretylium"
+        ],
+        [
+          "Others",
+          "Amantadine, Cyclosporin, Diphenhydramine, Hydroxyzine, Methadone, Nicardipine, Tamoxifen"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "12-lead ECG (QTc & T-wave morphology)",
+      "when": "On admission; within 1 week of therapeutic dose for newly started moderate/high-risk or combined antipsychotics; annually if prior abnormality or additional risk factor",
+      "action_threshold": ">440ms (M) / >470ms (F) -> consider dose reduction/switch & repeat ECG; >500ms -> STOP causative drug & IMMEDIATE cardiology referral; abnormal T-wave -> IMMEDIATE cardiology referral"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Reduced drug clearance or CYP inhibition elevates plasma levels and amplifies QTc prolongation.",
+    "cardiac": "Immediate cardiology referral mandated for QTc >500ms or abnormal T-wave morphology.",
+    "substance_use": "Methadone (Table 1.37) is associated with QT prolongation — use heightened caution when co-prescribed with antipsychotics."
+  },
+  "warnings": [
+    "In the absence of conclusive data, assume ALL antipsychotics are linked to sudden cardiac death — prescribe the lowest effective dose and avoid polypharmacy and metabolic interactions.",
+    "QTc >500ms: STOP suspected causative drug(s), repeat ECG, switch to lower-effect agent, and refer to cardiology IMMEDIATELY.",
+    "Abnormal T-wave morphology requires IMMEDIATE cardiology referral regardless of numerical QTc.",
+    "Beta-2 agonists and sympathomimetics may provoke torsades de pointes in patients with prolonged QTc.",
+    "QTc effects are usually plasma-level dependent — avoid unmonitored co-prescription with metabolic inhibitors (fluvoxamine, fluoxetine, paroxetine, valproate)."
+  ],
+  "notes": [
+    "Book pp.167-168 contain References for the ECG/QT prolongation section.",
+    "Note minor wording refinement across the section: p.161 states 'on admission to in-patient units and yearly thereafter', whereas p.165 and the p.166 Summary box specify 'on admission' and 'if previous abnormality or known additional risk factor, at annual physical health check'."
+  ],
+  "verify_flags": [
+    "Table 1.38 (Book p.166 | PDF p.190) uses strict inequalities (<440ms / >440ms for men, <470ms / >470ms for women, and <500ms / >500ms), leaving exact boundary values (440ms, 470ms, 500ms) unspecified — treat exact boundary values conservatively per the higher risk tier."
+  ],
+  "status": "approved"
+}

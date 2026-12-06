@@ -1,0 +1,190 @@
+{
+  "id": "ch01-catatonia-p1",
+  "title": "Catatonia (Part 1 of 2): subtypes, medical exclusion & stupor treatment algorithm",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "catatonia",
+    "neuroleptic-malignant-syndrome",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "lorazepam",
+    "diazepam",
+    "zolpidem",
+    "clozapine",
+    "olanzapine"
+  ],
+  "drug_roles": {
+    "lorazepam": "first-line treatment for catatonic stupor (start 2mg, repeat 2mg after 3h if no effect; up to 4mg/day initially, escalating to 8-24mg/day if needed; sublingual or IM/IV)",
+    "diazepam": "alternative high-dose parenteral benzodiazepine option (IV diazepam or lorazepam; IM lorazepam-diazepam protocol reported)",
+    "zolpidem": "10mg test dose may predict benzodiazepine responsiveness; abrupt zolpidem withdrawal can precipitate catatonia",
+    "clozapine": "SGA option in psychotic stupor ONLY after NMS is ruled out (and early re-establishment if stupor followed clozapine withdrawal)",
+    "olanzapine": "SGA option in psychotic stupor ONLY after NMS is ruled out"
+  },
+  "synonyms": [
+    "catatonic stupor",
+    "malignant catatonia",
+    "Figure 1.4",
+    "lorazepam challenge",
+    "lorazepam test",
+    "waxy flexibility",
+    "benzodiazepine protocol"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Catatonia",
+    "book_pages": "154-157",
+    "pdf_pages": "178-181",
+    "tables_figures": [
+      "Figure 1.4 (p.157)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lorazepam",
+      "drug_id": "lorazepam",
+      "start_dose": "2mg (give a further 2mg if no effect after 3 hours)",
+      "usual_dose": "Up to 4mg/day initially; escalate to high-dose 8-24mg/day if no response after 1-2 days",
+      "max_dose": "24mg/day (high-dose catatonia protocol)",
+      "route": "Sublingual (preferred if uncooperative/unable to swallow — tasteless & well absorbed), oral, IM, or IV (IV considered in high-dose stage)",
+      "frequency": "Initial 2mg + 2mg after 3h; then divided daily doses",
+      "notes": "First exclude/treat physical illness and rule out NMS. Do NOT delay ECT if significant danger to life exists (e.g. malignant catatonia)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RECOGNISE SUBTYPE & EXCLUDE PHYSICAL/TOXIC CAUSES IMMEDIATELY: Identify retarded/stuporous, excited, or malignant catatonia (autonomic instability: raised BP, pyrexia, HR/RR changes — life-threatening & often indistinguishable from NMS). Exclude/treat underlying physical or toxic precipitants (SAH, basal ganglia disease, non-convulsive status epilepticus, locked-in/akinetic mutism, metabolic/endocrine e.g. Wilson's, Prader-Willi, antiphospholipid syndrome, autoimmune encephalitis e.g. anti-NMDAR, SLE, CNS infections, dementia, abrupt withdrawal of clozapine, zolpidem, or benzodiazepines, or non-psychotropic/oncology medicines).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Urgent assessment",
+      "if_no_response": "Prompt treatment is essential to prevent dehydration, venous thrombosis, pulmonary embolism, pneumonia, and death."
+    },
+    {
+      "n": 2,
+      "action": "RULE OUT NMS IN PSYCHOTIC STUPOR: If patient has a psychotic illness, check carefully for NMS (recent/prior dopamine antagonist exposure; autonomic/rigidity overlap with malignant catatonia). If NMS is possible, AVOID antipsychotics and follow the benzodiazepine/ECT pathway immediately.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Before choosing antipsychotic vs benzodiazepine pathway",
+      "if_no_response": "NMS can probably be ruled out if there has been no recent or prior dopamine antagonist exposure."
+    },
+    {
+      "n": 3,
+      "action": "FIRST-LINE LORAZEPAM PROTOCOL (affective/conversion stupor, or psychotic stupor when NMS is possible): Start lorazepam 2mg; give a further 2mg if no response after 3 hours (up to 4mg/day initially). Prefer sublingual route if non-cooperative or unable to swallow (tasteless, sublingually absorbed); use IM route subsequently. (Note: a 10mg zolpidem test dose or IV lorazepam challenge may predict benzodiazepine responsiveness.)",
+      "drug": "Lorazepam",
+      "drug_id": "lorazepam",
+      "dose": "2mg initial; +2mg after 3h if no effect (up to 4mg/day)",
+      "duration": "Assess over 1-2 days",
+      "if_no_response": "Proceed to Step 4 (high-dose lorazepam 8-24mg/day)."
+    },
+    {
+      "n": 4,
+      "action": "HIGH-DOSE BENZODIAZEPINE ESCALATION: If no response after 1-2 days on up to 4mg/day, increase to high-dose lorazepam 8-24mg/day. IV lorazepam or IV diazepam may be considered at this stage (an IM lorazepam 2-4mg + diazepam protocol has also demonstrated high response in mood-disorder and medical/substance catatonia).",
+      "drug": "Lorazepam (or IV Diazepam)",
+      "drug_id": "lorazepam",
+      "dose": "8-24mg/day",
+      "duration": "Assess over 1-2 days",
+      "if_no_response": "Proceed to Step 5 (ECT)."
+    },
+    {
+      "n": 5,
+      "action": "ELECTROCONVULSIVE THERAPY (ECT): If no response after 1-2 days of high-dose benzodiazepines — OR IMMEDIATELY WITHOUT WAITING if there is significant danger to life (e.g. malignant catatonia). Use liberal stimulus dosing in malignant catatonia to ensure well-generalised seizures. Provide inpatient medical care for autonomic instability or poor dietary/fluid intake.",
+      "drug": "ECT",
+      "drug_id": "",
+      "dose": "Liberal stimulus dosing in malignant catatonia",
+      "duration": "Emergency/urgent course until resolution",
+      "if_no_response": "See Catatonia (Part 2 of 2) for non-benzodiazepine and experimental options (Table 1.34)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Stupor in psychotic illness where NMS is RULED OUT and patient is NOT taking an antipsychotic",
+      "action": "Consider an SGA (e.g. clozapine or olanzapine); some authorities advise co-therapy with benzodiazepines. If stupor followed abrupt antipsychotic non-adherence (especially clozapine withdrawal), early re-establishment of the antipsychotic plus adjunctive benzodiazepine is recommended. If no response after 1-2 days, switch to the benzodiazepine/ECT protocol. (Caution: antipsychotics can themselves induce catatonia, and NMS risk in catatonic schizophrenia is substantially higher than in non-catatonic schizophrenia; an alternative strategy reserves antipsychotics until after catatonia resolves or benzodiazepines/ECT fail.)"
+    },
+    {
+      "condition": "Catatonia in schizophrenia (acute vs chronic)",
+      "action": "Benzodiazepines alone resolve acute catatonia in 40-50% of schizophrenia cases; ECT is the treatment of choice if benzodiazepines fail. Chronic catatonia in schizophrenia failed to respond to lorazepam up to 6mg/day in a crossover RCT."
+    },
+    {
+      "condition": "Malignant catatonia or life-threatening complications",
+      "action": "Do NOT wait for sequential benzodiazepine trials to fail before giving ECT if life is threatened. Manage autonomic instability, hyperthermia, dehydration, and VTE/pneumonia risk in an inpatient medical setting."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 1.4 Algorithm for treating catatonic stupor (p.157)",
+      "headers": [
+        "Clinical presentation / Stage",
+        "Recommended action",
+        "Escalation / Key caveats"
+      ],
+      "rows": [
+        [
+          "All patients (initial step)",
+          "Exclude or treat underlying physical/toxic illness",
+          "Prevent dehydration, DVT/PE, pneumonia; review drug withdrawals (clozapine, zolpidem, benzodiazepines)"
+        ],
+        [
+          "Affective or conversion stupor (OR psychotic stupor if NMS possible)",
+          "Lorazepam up to 4mg/day: start 2mg, give further 2mg after 3 hours if no effect",
+          "Sublingual (tasteless, absorbed well) if unable to swallow; IM subsequently"
+        ],
+        [
+          "No response after 1-2 days (Stage 2)",
+          "High-dose lorazepam 8-24mg/day",
+          "IV lorazepam or IV diazepam may be considered here"
+        ],
+        [
+          "No response after 1-2 days (Stage 3) OR life-threatening",
+          "ECT",
+          "Do NOT wait to give ECT if significant danger to life; liberal stimulus dosing in malignant catatonia"
+        ],
+        [
+          "Psychotic stupor: NMS ruled out & not taking antipsychotic",
+          "Consider SGA (e.g. clozapine, olanzapine) +/- benzodiazepine",
+          "Uncertain risk/benefit (antipsychotics can trigger catatonia/NMS); if no response in 1-2 days, move to benzodiazepine/ECT protocol"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Autonomic vital signs (BP, temperature, HR, RR) & hydration/nutritional status",
+      "when": "Continuously / closely throughout acute catatonia",
+      "action_threshold": "Autonomic instability or poor dietary intake requires inpatient medical care and urgent consideration of ECT"
+    },
+    {
+      "test": "VTE / DVT, pulmonary embolism & aspiration pneumonia surveillance",
+      "when": "Daily during immobility/stupor",
+      "action_threshold": "Prompt catatonia resolution and VTE prophylaxis to prevent fatal complications"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Exclude dementia and physical/neurological causes carefully in older adults presenting with stupor.",
+    "children": "Consider genetic/autoimmune causes (e.g. Prader-Willi syndrome, anti-NMDAR encephalitis) in younger presentations.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Malignant catatonia causes severe autonomic instability (raised BP, tachycardia, tachypnoea) requiring medical inpatient monitoring.",
+    "substance_use": "Abrupt withdrawal from benzodiazepines or zolpidem can trigger catatonia; medical/substance-induced catatonia responded well (18/21) to the IM lorazepam-diazepam protocol."
+  },
+  "warnings": [
+    "Do NOT delay ECT if there is significant danger to life (especially malignant catatonia with fever and autonomic instability).",
+    "ALWAYS rule out NMS before giving any antipsychotic in psychotic stupor — NMS risk in catatonic schizophrenia is much higher than in non-catatonic schizophrenia, and antipsychotics can also induce catatonia.",
+    "Prompt treatment is essential: untreated catatonia carries high risk of dehydration, DVT/PE, pneumonia, and death.",
+    "Abrupt cessation of clozapine, zolpidem, or benzodiazepines can precipitate acute catatonia."
+  ],
+  "notes": [
+    "Three clinical subtypes described: retarded/stuporous (mutism, rigidity, psychomotor retardation, negativism, posturing, waxy flexibility, catalepsy), excited (agitation, combativeness, impulsivity, purposeless overactivity), and malignant catatonia.",
+    "IM lorazepam 2-4mg (within a lorazepam-diazepam protocol) succeeded in 10/12 mood-disorder patients and 18/21 medical/substance catatonia patients (p.155).",
+    "A 10mg zolpidem challenge or IV lorazepam test dose may help predict responsiveness to benzodiazepine therapy."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

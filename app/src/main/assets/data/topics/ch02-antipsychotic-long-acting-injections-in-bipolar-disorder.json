@@ -1,0 +1,170 @@
+{
+  "id": "ch02-antipsychotic-long-acting-injections-in-bipolar-disorder",
+  "title": "Antipsychotic Long-Acting Injections (LAIs) in Bipolar Disorder: RCT Evidence, SGA vs FGA LAIs & Relapse Prevention",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "bipolar-prophylaxis-monitoring",
+    "antipsychotic-lai-depots",
+    "acute-mania-hypomania"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "lithium",
+    "olanzapine",
+    "paliperidone",
+    "risperidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Best-evidenced SGA LAI alongside risperidone (Abilify Maintena FDA-approved for bipolar I); Calabrese 2017 RCT 26.5% vs 51.1% placebo relapse at 12 mo; protects against mania only (neutral on depression); monthly & 2-monthly open studies supportive",
+    "flupentixol": "Table 2.5 Ahlfors 1981 RCT (n=33 vs lithium 18 mo) showed no improvement; open study (n=85, 20 mg q2–3w) reduced elevated mood; overall FGA LAI evidence weak",
+    "fluphenazine": "p.306: Little evidence supporting clinical lore that fluphenazine LAI provokes depressive relapse",
+    "haloperidol": "p.306: Little controlled evidence that haloperidol LAI increases depressive relapse, though oral haloperidol in mania switches to depression more than SGAs -> caution required",
+    "lithium": "Table 2.5 Ahlfors 1981 RCT comparator; p.306 depressive surge in open flupentixol study occurred only when lithium was stopped abruptly pre-study",
+    "olanzapine": "Table 2.5 Vieta 2012 comparator: 18-mo recurrence oral olanzapine 23.8% vs risperidone LAI 38.9% vs placebo 56.4% — ONLY olanzapine reduced depressive relapse",
+    "paliperidone": "pp.305–306: Mirror-image studies show reduced admissions/bed days; oral paliperidone prevents manic relapse; LAI assumed similar to risperidone LAI",
+    "risperidone": "Table 2.5 (3 RCTs: Macfadden 2009 adjunct, Quiroz 2010 & Vieta 2012 monotherapy): robustly reduces manic/hypomanic/mixed relapse vs placebo, neutral on depression, less effective than oral olanzapine"
+  },
+  "synonyms": [
+    "bipolar LAI",
+    "bipolar depot",
+    "aripiprazole LAI bipolar",
+    "risperidone LAI bipolar",
+    "paliperidone LAI bipolar",
+    "flupentixol bipolar",
+    "Table 2.5"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Antipsychotic long-acting injections in bipolar disorder",
+    "book_pages": "305-307",
+    "pdf_pages": "329-331",
+    "tables_figures": [
+      "Table 2.5 Randomised controlled trials (RCTs) of the use of long-acting injections (LAIs) in bipolar affective disorder (p.305)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Risperidone LAI or Aripiprazole LAI (SGA LAIs Preferred Over FGA LAIs for Manic Relapse Prevention When Oral Adherence Is Poor)",
+      "drug_id": "aripiprazole",
+      "dose": "None licensed in the UK for bipolar disorder (off-label); Abilify Maintena is FDA-approved in the USA (monthly & 2-monthly open data supportive). Robustly prevents mania/hypomania — NO protection against depression",
+      "evidence": "Maudsley 15e (pp.305–307, Table 2.5): Only 5 sufficiently powered RCTs exist (3 risperidone LAI, 1 aripiprazole LAI, 1 flupentixol decanoate). LAIs offer transparent adherence monitoring but limited evidence of superiority over oral antipsychotics."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "LICENSING, OBSERVATIONAL DATA & SGA LAI RCTs (pp.305–306, Table 2.5): LAIs are widely used in bipolar disorder, though NONE is formally licensed in the UK (Abilify Maintena is FDA-approved in the USA). Mirror-image, cohort and population studies uniformly show reduced admissions and bed days after switching from oral drugs to aripiprazole LAI or paliperidone LAI (prospective open-label studies support both monthly and 2-monthly aripiprazole LAI). Only 5 of 7 RCTs were sufficiently powered (Table 2.5): (1) RISPERIDONE LAI is clearly effective as monotherapy (Quiroz 2010: 24-mo relapse 30% vs 56% placebo; Vieta 2012: 18-mo recurrence 38.9% vs 56.4% placebo vs 23.8% oral olanzapine) or adjunct (Macfadden 2009, 12 mo), protecting ONLY against manic, hypomanic and mixed-manic episodes (neither decreases nor increases depressive relapse; may be less effective than oral olanzapine, which alone reduced depression in Vieta 2012). (2) ARIPIPRAZOLE LAI monotherapy (Calabrese 2017, 12 mo: relapse 26.5% vs 51.1% placebo; open follow-on 87–98% well at 12 mo) protects against manic relapse with no clear effect on depression. (3) PALIPERIDONE LAI is assumed similar to risperidone LAI (oral paliperidone prevents manic relapse; supportive mirror-image & case series data).",
+      "drug": "Choose risperidone LAI or aripiprazole LAI (or paliperidone LAI) when predominant risk is manic/mixed relapse with poor oral adherence",
+      "drug_id": "risperidone",
+      "dose": "Combine with mood stabiliser/antidepressant prophylaxis if depressive relapse is a major clinical risk",
+      "duration": "Observational data suggest effectiveness requires continuation for at least 6 months",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "FGA LAIs & DEPRESSIVE SWITCH CONTROVERSY (p.306): Data for FGA LAIs in bipolar disorder are scarce and mostly low quality. Open studies suggest reduced relapse vs prior treatment (largest open study n=85: flupentixol decanoate 20 mg every 2–3 weeks reduced elevated mood), yet the sole flupentixol LAI RCT (Ahlfors 1981, n=33 vs lithium, 18 mo) showed NO effect and no superiority over lithium. Clinical lore claiming flupentixol LAI worsens mania and haloperidol/fluphenazine LAIs provoke depression rests almost solely on Ahlfors' open study where increased depression occurred ONLY in patients whose lithium had been abruptly stopped pre-study. Nevertheless, oral haloperidol causes depressive switch more often than oral SGAs in mania, and a Taiwanese retrospective cohort found higher depressive recurrence and hospitalisation with FGA LAIs (50% flupentixol, 25% haloperidol, 25% others) vs risperidone LAI — plus extremely poor 1-year retention overall (7.2% risperidone LAI vs 2.2% FGA LAIs).",
+      "drug": "Avoid FGA LAIs unless SGA LAIs have failed/are unsuitable; never stop lithium abruptly when transitioning to an LAI",
+      "drug_id": "flupentixol",
+      "dose": "Support for FGA LAIs is weak: limited mania benefit, do NOT prevent depression & may increase depressive risk",
+      "duration": "Monitor closely for depressive relapse and high early discontinuation rates",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CLINICAL CONCLUSIONS & PLACE IN THERAPY (p.306): (1) Support for FGA LAIs in bipolar disorder is weak (may slightly reduce mania/hypomania, do not prevent depression and may increase depressive risk). (2) Risperidone LAI and aripiprazole LAI robustly reduce recurrence of mania/hypomania vs placebo, with NO effect on depressive recurrence. (3) Evidence for superiority of LAIs over oral antipsychotic maintenance in bipolar disorder is limited. (4) Key practical advantage is adherence transparency — the injection is either administered or it is not.",
+      "drug": "Use SGA LAIs primarily to ensure transparent adherence in patients with recurrent manic relapses on oral therapy",
+      "drug_id": "paliperidone",
+      "dose": "Document off-label rationale & consent (UK); review bipolar depressive cover separately",
+      "duration": "Maintain >=6 months to assess prophylactic benefit",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with bipolar disorder has frequent depressive relapses as well as manic relapses",
+      "action": "Do NOT rely on risperidone LAI or aripiprazole LAI monotherapy for depressive prophylaxis (neither reduces depressive recurrence; in Vieta 2012 only oral olanzapine reduced depression) — pair with dedicated mood-stabilising / antidepressant prophylaxis."
+    },
+    {
+      "condition": "Transitioning a patient from lithium to an antipsychotic LAI",
+      "action": "Taper lithium gradually rather than stopping abruptly (abrupt pre-study lithium withdrawal accounted for the depressive surge in Ahlfors' open flupentixol study)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.5 Randomised Controlled Trials (RCTs) of LAIs in Bipolar Affective Disorder (p.305)",
+      "headers": [
+        "Trial (N)",
+        "LAI vs Comparator",
+        "Duration",
+        "Outcome"
+      ],
+      "rows": [
+        [
+          "Ahlfors et al., 1981 (N=33; 19/14)",
+          "Flupentixol decanoate vs Lithium",
+          "18 months",
+          "Neither treatment improved main outcome (number of mood episodes)"
+        ],
+        [
+          "Macfadden et al., 2009* (N=124; 65/59)",
+          "Risperidone LAI (adjunct) vs Placebo (adjunct)",
+          "12 months",
+          "Risperidone LAI reduced relapse rate vs placebo (printed 'relative risk 2.3' = higher risk on placebo; see verify_flags)"
+        ],
+        [
+          "Quiroz et al., 2010* (N=303; 154/149)",
+          "Risperidone LAI monotherapy vs Placebo",
+          "24 months",
+          "Overall relapse 30% risperidone vs 56% placebo; did NOT protect against depressive relapse"
+        ],
+        [
+          "Vieta et al., 2012* (N=398; 132/135/131)",
+          "Risperidone LAI monotherapy vs Placebo or oral Olanzapine",
+          "18 months",
+          "Any mood recurrence: oral olanzapine 23.8%, risperidone LAI 38.9%, placebo 56.4%. Both reduced elevated mood, ONLY olanzapine reduced depression"
+        ],
+        [
+          "Calabrese et al., 2017* (N=266; 133/133)",
+          "Aripiprazole LAI monotherapy vs Placebo",
+          "12 months",
+          "Any mood relapse 26.5% aripiprazole vs 51.1% placebo; no clear effect on depression (open follow-on: 87–98% remained well over 12 mo)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Mood polarity (especially depressive recurrence), adherence/retention & standard antipsychotic cardiometabolic/EPS monitoring",
+      "when": "At every LAI clinic visit, with formal efficacy review after >=6 months of continuous therapy",
+      "action_threshold": "Emergent depression on SGA/FGA LAI requires adding depressive prophylaxis; high real-world 1-year discontinuation (only 7.2% risperidone / 2.2% FGA LAIs in Taiwanese cohort) warrants proactive engagement."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NO UK LICENCE: No antipsychotic LAI is formally licensed in the UK for bipolar disorder (Abilify Maintena is FDA-approved in the USA) — follow off-label prescribing governance.",
+    "NO DEPRESSIVE PROTECTION: Risperidone LAI and aripiprazole LAI robustly prevent mania/hypomania but do NOT prevent depressive recurrence; FGA LAIs may increase depressive risk.",
+    "HIGH REAL-WORLD DISCONTINUATION: In a Taiwanese cohort, only 7.2% initiated on risperidone LAI and 2.2% on FGA LAIs remained on treatment at 1 year."
+  ],
+  "notes": [
+    "*Asterisked RCTs in Table 2.5 (Macfadden 2009, Quiroz 2010, Vieta 2012, Calabrese 2017) were sponsored by the manufacturer."
+  ],
+  "verify_flags": [
+    "Ambiguous relative risk direction & minor wording typo (Book pp.305–306 | PDF pp.329–330): (1) Table 2.5 (Macfadden et al. 2009) states 'Risperidone LAI reduced rate of relapse compared with placebo (relative risk 2.3)' — RR 2.3 is the 2.3-fold higher risk of relapse on placebo compared with risperidone LAI (i.e. RR ~0.43 for risperidone vs placebo); (2) p.306 paragraph 3 prints 'based on solely the observed increase'."
+  ],
+  "status": "approved"
+}

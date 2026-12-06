@@ -1,0 +1,192 @@
+{
+  "id": "ch01-diabetes-and-impaired-glucose-tolerance-p2",
+  "title": "Diabetes and Impaired Glucose Tolerance (Part 2 of 2): Monitoring Schedule (Table 1.39), Antipsychotic Switching, GLP-1 Agonists & Evidence Base",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "antipsychotic-metabolic-adverse-effects",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "brexpiprazole",
+    "cariprazine",
+    "clozapine",
+    "liraglutide",
+    "lurasidone",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "semaglutide",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "MOST COMPELLING switching evidence for reversing antipsychotic-induced glucose dysregulation/prediabetes (e.g. Stroup RCT switching from olanzapine/quetiapine/risperidone; Chen 12-month prospective switch study)",
+    "brexpiprazole": "Recommended lower-cardiometabolic-risk switch option for patients developing prediabetes/diabetes on clozapine, olanzapine, or quetiapine",
+    "cariprazine": "Recommended lower-cardiometabolic-risk switch option for patients developing prediabetes/diabetes on clozapine, olanzapine, or quetiapine",
+    "clozapine": "Requires INTENSIFIED glucose monitoring (Table 1.39: OGTT or FPG after 1 month, then every 4–6 months); adjunctive GLP-1 agonists (e.g. liraglutide RCT) or antidiabetic therapy used when switching is inappropriate (TRS)",
+    "liraglutide": "GLP-1 receptor agonist increasingly used for antipsychotic-related diabetes/prediabetes; demonstrated efficacy on prediabetes & overweight/obesity in clozapine- or olanzapine-treated schizophrenia spectrum disorder (Larsen RCT)",
+    "lurasidone": "Compelling switching evidence for reversing antipsychotic-related glucose intolerance/diabetes (including case reversal of clozapine-induced T2DM and 6-month switch data)",
+    "olanzapine": "Requires INTENSIFIED glucose monitoring (Table 1.39: OGTT or FPG after 1 month, then every 4–6 months); switch to lower-risk SGA or treat with antidiabetic/GLP-1 therapy if prediabetes/diabetes emerges",
+    "quetiapine": "Diabetogenic agent (especially ≥400 mg/day) from which switching to aripiprazole, brexpiprazole, cariprazine, lurasidone, or ziprasidone is recommended if prediabetes/diabetes develops",
+    "risperidone": "Moderate diabetogenic risk; Stroup RCT demonstrated cardiometabolic improvement when switching from olanzapine, quetiapine, or risperidone to aripiprazole",
+    "semaglutide": "GLP-1 receptor agonist increasingly used for antipsychotic-related type 2 diabetes and obesity in schizophrenia (Noda 2022; GLP-1 meta-analysis)",
+    "ziprasidone": "Strong switching evidence (alongside aripiprazole and lurasidone) for reversing antipsychotic-related glucose intolerance and atherogenic dyslipidaemia"
+  },
+  "synonyms": [
+    "Table 1.39 diabetes monitoring",
+    "antipsychotic OGTT HbA1c",
+    "antipsychotic diabetes switching",
+    "GLP-1 agonist antipsychotic diabetes",
+    "pioglitazone antipsychotic diabetes"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Diabetes and impaired glucose tolerance (Part 2 of 2: Monitoring, Treatment & References)",
+    "book_pages": "178-181",
+    "pdf_pages": "202-205",
+    "tables_figures": [
+      "Table 1.39 Recommended monitoring for diabetes in patients receiving antipsychotic drugs (p.177, referenced via pp.176–181)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Monitor Glucose Pragmatically (OGTT/FPG + HbA1c per Table 1.39; Minimum Annual RPG/UG + Symptoms) and Treat Antipsychotic-Related Diabetes by Switching to Aripiprazole/Ziprasidone/Lurasidone or Starting Standard Antidiabetic / GLP-1 Agonist Therapy",
+      "drug_id": "aripiprazole",
+      "dose": "Clozapine/olanzapine or high-risk: OGTT/FPG at baseline, 1 month, then q4–6 months | Other antipsychotics: OGTT/FPG + HbA1c at baseline, 4–6 months (NICE: 3 months), then every 12 months",
+      "evidence": "Maudsley 15e (pp.176–181, Table 1.39 & Refs 1–121): Screening rates remain poor in practice; any glucose test is supported over none, switching to aripiprazole/ziprasidone/lurasidone reverses glucose intolerance, and GLP-1 agonists (liraglutide, semaglutide, exenatide) and pioglitazone offer targeted benefits."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PRAGMATIC DIAGNOSTIC TESTS & TABLE 1.39 MONITORING SCHEDULE (pp.176–177, Refs 7, 13, 105–114): Formal guidelines disagree on exact test schedules, and real-world screening in the UK and globally has historically been poor — therefore ANY test for diabetes is supported (including urine glucose [UG] and random plasma glucose [RPG]) rather than missing screening altogether. TEST HIERARCHY: (1) OGTT is the MOST SENSITIVE test (ideally performed in all patients, and MANDATORY to follow up any abnormal FPG); (2) FPG is less sensitive but recommended; (3) RPG or HbA1c require no fasting and are practical in acutely ill, disorganised patients — HbA1c is useful for detection and long-term monitoring, BUT IS NOT SUITABLE FOR DETECTING SHORT-TERM CHANGE (e.g. acute clozapine/olanzapine hyperglycaemia). SCHEDULE: Table 1.39 recommends OGTT/FPG (or HbA1c if fasting impossible) at baseline, then for CLOZAPINE/OLANZAPINE or high-risk patients OGTT/FPG at 1 MONTH then EVERY 4–6 MONTHS; for ALL OTHER ANTIPSYCHOTICS OGTT/FPG + HbA1c at 4–6 MONTHS then EVERY 12 MONTHS (note UK NICE guidance advises plasma glucose or HbA1c at 3 MONTHS then annually). Minimum acceptable: UG/RPG at baseline and every 12 months with symptom review.",
+      "drug": "Perform OGTT or FPG at 1 month then every 4–6 months for clozapine/olanzapine (and baseline, 3–6 months, annually for all antipsychotics); never rely solely on HbA1c for short-term change",
+      "drug_id": "clozapine",
+      "dose": "Baseline + 1 month + q4–6m (clozapine/olanzapine/risk factors); baseline + 3–6m + annually (others); abnormal FPG -> perform OGTT",
+      "duration": "Lifelong monitoring; increase frequency with weight gain, family history, dyslipidaemia, or smoking",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SYMPTOM VIGILANCE & CARDIOVASCULAR RISK REDUCTION (pp.176–177, Refs 98–104): Tailor monitoring frequency to physical indicators (rapid weight gain, obesity, rising triglycerides) and established diabetes risk factors (older age, family history, certain ethnic groups, lower socioeconomic/educational attainment, dyslipidaemia, smoking). Counsel ALL patients to watch for and promptly report diabetes symptoms: FATIGUE, CANDIDA INFECTION, THIRST, and POLYURIA. Because both diabetes and antipsychotic medication markedly increase atherosclerotic cardiovascular mortality, concurrent management of hypercholesterolaemia and obesity is essential.",
+      "drug": "Educate all patients on warning symptoms (fatigue, candidiasis, thirst, polyuria) and co-manage obesity and dyslipidaemia",
+      "drug_id": "olanzapine",
+      "dose": "Symptom check at every review; escalate immediately if acute polyuria/polydipsia/vomiting suggest DKA",
+      "duration": "Continuous",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "TREATMENT OF ANTIPSYCHOTIC-RELATED DIABETES — SWITCHING & PHARMACOTHERAPY (pp.176–177, Refs 80, 88, 115–121): (1) ANTIPSYCHOTIC SWITCH -> Switching from a diabetogenic agent (clozapine [only if non-TRS/safe], olanzapine, quetiapine, risperidone) to a lower-cardiometabolic-risk antipsychotic is often effective in REVERSING impaired glucose tolerance/diabetes. MOST COMPELLING EVIDENCE: ARIPIPRAZOLE (Refs 115–116), followed by ZIPRASIDONE (Ref 116) and LURASIDONE (Refs 80, 117); BREXPIPRAZOLE and CARIPRAZINE are also recommended low-risk alternatives (Ref 88). (2) STANDARD ANTIDIABETIC THERAPY -> Otherwise treat according to standard diabetes guidelines (e.g. NICE NG28, Ref 7; Cernea 2020, Ref 88). (3) PIOGLITAZONE -> May have particular benefit for antipsychotic-associated metabolic abnormalities (RCT, Ref 118), BUT NOTE ITS HEPATOTOXIC POTENTIAL. (4) GLP-1 RECEPTOR AGONISTS -> LIRAGLUTIDE (RCT in clozapine/olanzapine prediabetes & obesity, Ref 119), EXENATIDE, and SEMAGLUTIDE (Ref 121; meta-analysis Ref 120) are increasingly used and show substantial cardiometabolic benefit.",
+      "drug": "Switch to aripiprazole (or ziprasidone/lurasidone/brexpiprazole/cariprazine) where psychiatrically safe, or initiate standard antidiabetic therapy / GLP-1 receptor agonist (liraglutide, semaglutide, exenatide)",
+      "drug_id": "liraglutide",
+      "dose": "Use standard antidiabetic/NICE NG28 regimens; consider GLP-1 agonists (liraglutide, semaglutide, exenatide) or pioglitazone (monitor LFTs for hepatotoxicity)",
+      "duration": "Ongoing collaborative care with primary care / endocrinology",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient develops prediabetes or new-onset type 2 diabetes on olanzapine, quetiapine, or risperidone",
+      "action": "Consider cross-tapering to a minimal-risk antipsychotic with proven reversal evidence — primarily aripiprazole, or ziprasidone or lurasidone (or brexpiprazole/cariprazine) — alongside lifestyle and standard antidiabetic care."
+    },
+    {
+      "condition": "Patient on clozapine (TRS) develops prediabetes or type 2 diabetes and cannot safely stop clozapine",
+      "action": "Maintain clozapine with intensified OGTT/FPG monitoring (q4–6 months), initiate standard antidiabetic therapy (NICE NG28), and strongly consider a GLP-1 receptor agonist (e.g. liraglutide or semaglutide) or pioglitazone (monitoring LFTs)."
+    },
+    {
+      "condition": "Patient is acutely psychotic or disorganised and unable to fast for FPG or OGTT",
+      "action": "Do not defer diabetes screening: obtain a non-fasting random plasma glucose (RPG) and/or HbA1c immediately (and urine glucose as minimum fallback), remembering HbA1c misses rapid short-term hyperglycaemia."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.39 Recommended Monitoring for Diabetes in Patients Receiving Antipsychotic Drugs (p.177)",
+      "headers": [
+        "Treatment Stage",
+        "Ideally",
+        "Minimum"
+      ],
+      "rows": [
+        [
+          "At baseline",
+          "OGTT or FPG. HbA1c if fasting not possible.",
+          "UG, RPG"
+        ],
+        [
+          "Continuing — All antipsychotic medications",
+          "OGTT or FPG + HbA1c at 4–6 months, then every 12 months (note: UK NICE advises plasma glucose or HbA1c at 3 months then annually). HbA1c is suitable for monitoring but NOT for detecting short-term change.",
+          "UG or RPG every 12 months, with symptom monitoring"
+        ],
+        [
+          "Continuing — Clozapine, olanzapine, or other risk factors present",
+          "OGTT or FPG after 1 month, then every 4–6 months (any abnormal FPG should provoke an OGTT).",
+          "UG or RPG every 12 months, with symptom monitoring (increase frequency for weight gain, family history, dyslipidaemia, smoking)"
+        ]
+      ]
+    },
+    {
+      "title": "Key Landmark Evidence Base for Antipsychotic Diabetes Monitoring & Management (Book pp.178–181, Refs 1–121)",
+      "headers": [
+        "Clinical Area",
+        "Key Study / Guideline (Reference)",
+        "Practical Clinical Takeaway"
+      ],
+      "rows": [
+        [
+          "Long-term clozapine incidence",
+          "Henderson DC et al., Am J Psychiatry 2000 (Ref 34); Koller E et al., Am J Med 2001 (Ref 35)",
+          "5-year naturalistic study showed up to 1/3 develop diabetes on clozapine; acute DKA (including fatalities) can occur within the first month."
+        ],
+        [
+          "Weight-independent insulin resistance & FEP",
+          "Teff KL et al., Diabetes 2013 (Ref 18); Pillinger T et al., JAMA Psychiatry 2017 (Ref 112)",
+          "Antipsychotics induce insulin resistance independent of weight gain; first-episode schizophrenia shows impaired glucose homeostasis early."
+        ],
+        [
+          "Switching to lower-risk SGAs",
+          "Stroup TS et al., Schizophr Res 2013 (Ref 115); Chen Y et al., J Psychopharmacol 2012 (Ref 116); Stahl SM et al., J Clin Psychiatry 2013 (Ref 80); Wang YH et al., Am J Ther 2023 (Ref 117)",
+          "Switching from olanzapine/quetiapine/risperidone (or clozapine where feasible) to aripiprazole, ziprasidone, or lurasidone reverses glucose dysregulation and improves 10-year CHD risk."
+        ],
+        [
+          "Targeted antidiabetic & GLP-1 therapy",
+          "Smith RC et al., Schizophr Res 2013 (Ref 118); Larsen JR et al., JAMA Psychiatry 2017 (Ref 119); Noda K et al., Diabetol Int 2022 (Ref 121); Patoulias D et al., Biomedicines 2023 (Ref 120)",
+          "Pioglitazone RCT improved metabolic abnormalities (watch hepatotoxicity); liraglutide RCT improved prediabetes/obesity on clozapine/olanzapine; semaglutide and GLP-1 agonists improve cardiometabolic outcomes."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "OGTT (most sensitive), FPG, HbA1c, or non-fasting RPG / urine glucose (UG) + symptom review",
+      "when": "Baseline; 1 month then every 4–6 months for clozapine/olanzapine or high-risk patients; 4–6 months (NICE: 3 months) then every 12 months for all other antipsychotics",
+      "action_threshold": "Abnormal FPG -> perform OGTT; confirmed prediabetes/T2DM -> switch to aripiprazole/ziprasidone/lurasidone where feasible or initiate NICE NG28 antidiabetic therapy / GLP-1 receptor agonist."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Youth exposed to antipsychotics have significantly elevated T2DM incidence (Galling B et al., JAMA Psychiatry 2016, Ref 91) and require rigorous baseline and ongoing glucose monitoring.",
+    "renal": "",
+    "hepatic": "If pioglitazone is used for antipsychotic-related diabetes/metabolic abnormalities, note its hepatotoxic potential and monitor liver function tests.",
+    "cardiac": "Intervention to reduce plasma glucose and co-manage obesity and hypercholesterolaemia is essential to reduce excess atherosclerotic cardiovascular mortality.",
+    "substance_use": "Smoking status is a key risk factor that should prompt more frequent cardiometabolic and diabetes monitoring."
+  },
+  "warnings": [
+    "HBA1C MISSES ACUTE HYPERGLYCAEMIA: While useful for long-term monitoring, HbA1c is NOT suitable for detecting short-term glucose surges (such as first-month clozapine/olanzapine hyperglycaemia or DKA) — use FPG/OGTT or RPG.",
+    "PIOGLITAZONE HEPATOTOXICITY: Pioglitazone may offer particular benefit in antipsychotic-related metabolic abnormalities, but clinicians must account for its hepatotoxic potential.",
+    "NEVER DEFER SCREENING DUE TO INABILITY TO FAST: Obtain non-fasting RPG, HbA1c, or urine glucose in acutely unwell patients rather than omitting diabetes screening altogether."
+  ],
+  "notes": [
+    "Book pages 178–181 contain the complete 121-reference bibliography for 'Diabetes and impaired glucose tolerance' (Book pp.174–177); this Part 2 protocol pairs the Table 1.39 monitoring schedule, switching/antidiabetic management (pp.176–177), and landmark reference evidence (pp.178–181).",
+    "Abbreviations in Table 1.39: FPG = fasting plasma glucose; HbA1c = glycated haemoglobin; OGTT = oral glucose tolerance test; RPG = random plasma glucose; UG = urine glucose."
+  ],
+  "verify_flags": [
+    "MONITORING INTERVAL DISCREPANCY & MINOR TYPOS (Book pp.176–177, 179 | PDF pp.200–201, 203): Page 176 states UK NICE recommends plasma glucose or HbA1c at 3 months after starting then annually, whereas Table 1.39 (p.177) advises 4–6 months then every 12 months (1 month then 4–6 months for clozapine/olanzapine). Also minor typos: 'thirst polyuria' (missing comma/and, p.177) and Ref 69 author name truncated as 'van WR, et al.' (p.179; should be van Winkel R, et al.)."
+  ],
+  "status": "approved"
+}

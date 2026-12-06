@@ -1,0 +1,15 @@
+{
+  "id": "clotiapine",
+  "generic_name": "Clotiapine",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Entumine"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-antipsychotics-minimum-effective-doses",
+    "ch01-equivalent-doses",
+    "ch14-site-of-administration-of-intramuscular-injections"
+  ],
+  "is_example": false
+}

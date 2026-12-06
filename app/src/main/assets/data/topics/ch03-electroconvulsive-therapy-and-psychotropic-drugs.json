@@ -1,0 +1,235 @@
+{
+  "id": "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+  "title": "Electroconvulsive Therapy (ECT) and Psychotropic Drugs: Seizure Threshold, Anaesthetic Interactions & Table 3.9",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "treatment-resistant-depression",
+    "major-depressive-disorder",
+    "antidepressant-adverse-effects-interactions"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "bupropion",
+    "carbamazepine",
+    "clozapine",
+    "duloxetine",
+    "esketamine",
+    "flumazenil",
+    "fluoxetine",
+    "hydroxyzine",
+    "ketamine",
+    "lamotrigine",
+    "liothyronine",
+    "lithium",
+    "melatonin",
+    "memantine",
+    "mirtazapine",
+    "paroxetine",
+    "quetiapine",
+    "selegiline",
+    "thiamine",
+    "valproate",
+    "venlafaxine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 3.9 Antipsychotics: Limited data, but appears safe during ECT",
+    "bupropion": "Table 3.9: Epileptogenic at higher doses (may prolong seizure duration), yet appears well tolerated with ECT in practice",
+    "carbamazepine": "Table 3.9 Antiseizure medication: Reduces ECT seizure duration & may inhibit neuromuscular blockade; small RCT found no seizure/cognition difference vs valproate",
+    "clozapine": "Table 3.9 Antipsychotics: Most likely (with phenothiazines) to prolong seizures, yet safe concurrent use is well documented and clozapine is now usually continued during ECT",
+    "duloxetine": "Table 3.9: Effect on seizure duration unknown; 1 uncomplicated case report, 1 case report linking duloxetine (+ lithium) to post-ECT ventricular tachycardia",
+    "esketamine": "p.384: Using esketamine as ECT anaesthetic does NOT ultimately improve ECT outcome",
+    "flumazenil": "p.384: Reduces seizure threshold (like caffeine) and can be used to enable or prolong seizures in ECT",
+    "fluoxetine": "Table 3.9 SSRIs: Generally safe with ECT, but isolated case reports of serotonin syndrome with fluoxetine + ECT",
+    "hydroxyzine": "Table 3.9 Benzodiazepines row: Consider hydroxyzine instead of benzodiazepines if sedation is needed during an ECT course",
+    "ketamine": "p.384: Using ketamine as ECT anaesthetic does NOT improve ultimate outcome, though may provide short-term early depressive symptom improvement",
+    "lamotrigine": "Table 3.9 Antiseizure medication: Associated with shorter seizure duration and reduced remission rates in one cohort study",
+    "liothyronine": "p.384: Only low-quality evidence for reducing cognitive AEs of ECT — NOT recommended",
+    "lithium": "p.384 & Table 3.9: Increases risk of post-ECT delirium/confusion & prolongs neuromuscular blockers; some stop 48h pre-ECT, UK often continues with low initial stimulus + very close monitoring; thiopental/propofol + lithium lowers seizure threshold",
+    "melatonin": "p.384: Very low-quality evidence for reducing cognitive AEs of ECT — NOT recommended",
+    "memantine": "p.384: Only low-quality evidence for reducing cognitive AEs of ECT — NOT recommended",
+    "mirtazapine": "Table 3.9: Minimal effect (small seizure increase); appears safe, may enhance ECT efficacy & may reduce post-ECT nausea and headache",
+    "paroxetine": "Table 3.9 SSRIs: Generally safe with ECT, but isolated case reports of serotonin syndrome with paroxetine + ECT",
+    "quetiapine": "Table 3.9 Antipsychotics: Limited data, but appears safe during ECT",
+    "selegiline": "Table 3.9 MAOIs row: Transdermal selegiline appears safe during ECT (inform anaesthetist regarding all MAOIs)",
+    "thiamine": "p.384: Very limited data support thiamine 200 mg daily for reducing post-ECT confusion",
+    "valproate": "Table 3.9 Antiseizure medication: Reduces ECT seizure duration & may prolong the effect of thiopental",
+    "venlafaxine": "Table 3.9: Minimal effect at standard doses, but >300 mg/day increases risk of transient asystole and is clearly epileptogenic at higher doses — ECG advised",
+    "ziprasidone": "Table 3.9 Antipsychotics: Limited data, but appears safe during ECT"
+  },
+  "synonyms": [
+    "ECT",
+    "electroconvulsive therapy",
+    "ECT drug interactions",
+    "Table 3.9",
+    "ECT lithium",
+    "ECT benzodiazepines",
+    "ECT seizure threshold"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Electroconvulsive therapy and psychotropic drugs",
+    "book_pages": "384-387",
+    "pdf_pages": "408-411",
+    "tables_figures": [
+      "Table 3.9 Effect of psychotropic drugs on seizure during electroconvulsive therapy (pp.384-385)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue Most Antidepressants & Antipsychotics During ECT While Avoiding Benzodiazepines and Monitoring High-Risk Agents (Lithium, Venlafaxine >300 mg, TCAs, MAOIs)",
+      "drug_id": "mirtazapine",
+      "dose": "Antidepressants often enhance ECT efficacy (mirtazapine may also reduce post-ECT nausea/headache); clozapine is usually continued. Avoid/taper benzodiazepines (use hydroxyzine for sedation); monitor ECG on venlafaxine >300 mg/day & avoid TCAs in elderly/cardiac patients; prevent headache with paracetamol/ibuprofen and treat with intranasal sumatriptan",
+      "evidence": "Maudsley 15e (pp.384–385, Table 3.9): Few well-controlled studies exist; coordinate every concomitant psychotropic with the ECT anaesthetist."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANAESTHETIC AGENTS, SEIZURE AUGMENTATION & POST-ECT SYMPTOM CARE (p.384): Choice of anaesthetic strongly affects seizure duration, post-ictal confusion, and efficacy. KETAMINE or ESKETAMINE as an anaesthetic does NOT improve final ECT outcome (though ketamine may offer early short-term depressive improvement). CAFFEINE and FLUMAZENIL lower seizure threshold and can enable or prolong seizures. Post-ECT confusion/delirium is increased by concurrent LITHIUM; DEXMEDETOMIDINE reduces post-ECT agitation; isolated reports of SEROTONIN SYNDROME occur with serotonergic drugs + ECT -> close observation essential. Cognitive-protection drugs (memantine, liothyronine, AChEIs, piracetam, melatonin) have only low/very low quality evidence and are NOT recommended (very limited data for THIAMINE 200 mg/day for post-ECT confusion). Post-ECT HEADACHE: prevent with PARACETAMOL or IBUPROFEN; treat with INTRANASAL SUMATRIPTAN.",
+      "drug": "Use paracetamol/ibuprofen to prevent and intranasal sumatriptan to treat post-ECT headache; dexmedetomidine for agitation; caffeine/flumazenil to prolong seizures",
+      "drug_id": "flumazenil",
+      "dose": "Do NOT routinely add memantine, liothyronine, AChEIs, piracetam, or melatonin for ECT cognition; observe closely for delirium & rare serotonin syndrome",
+      "duration": "Throughout the ECT course",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MOOD STABILISERS, BENZODIAZEPINES & ANTIPSYCHOTICS (Table 3.9, pp.384–385): (1) ANTIPSYCHOTICS: Generally safe with ECT; phenothiazines and CLOZAPINE are most likely to prolong seizures, yet clozapine is now usually continued safely; aripiprazole, quetiapine, ziprasidone appear safe (1 case series suggests antipsychotics may increase post-ictal cognitive dysfunction). (2) ANTISEIZURE MEDICATION: Reduces seizure duration — if mood stabiliser, continue & expect higher energy stimulus (some units omit ≥1 pre-ECT dose); if for epilepsy, normalises threshold. VALPROATE may prolong thiopental; CARBAMAZEPINE may inhibit neuromuscular blockade; LAMOTRIGINE linked to shorter seizures & lower remission in 1 cohort study. (3) BENZODIAZEPINES: Raise seizure threshold, complicate anaesthesia & may reduce ECT efficacy -> AVOID where possible (discontinue long-acting agents days before ECT; use HYDROXYZINE for sedation). If long-term essential -> continue and use higher bilateral stimulus. (4) LITHIUM: Conflicting data; increases delirium/confusion and potentiates neuromuscular blockers (note Table 3.9 mislabels suxamethonium as non-depolarising — see verify_flags!); thiopental/propofol + lithium lowers seizure threshold. Some stop lithium 48h pre-ECT; UK practice often continues with low initial stimulus and very close monitoring.",
+      "drug": "Avoid/stop benzodiazepines (substitute hydroxyzine); continue clozapine; manage lithium (hold 48h or low-stimulus close monitoring) & antiseizure mood stabilisers carefully",
+      "drug_id": "lithium",
+      "dose": "Coordinate pre-ECT holds (lithium 48h or anticonvulsant doses) and stimulus adjustments with ECT clinician & anaesthetist",
+      "duration": "Plan adjustments several days ahead for long-acting benzodiazepines",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIDEPRESSANTS & BARBITURATES DURING ECT (Table 3.9, p.385): Antidepressants often enhance ECT efficacy. (1) SSRIs: Minimal seizure effect (small increase possible); generally safe, though watch PK anaesthetic interactions and rare serotonin syndrome (FLUOXETINE, PAROXETINE). (2) MIRTAZAPINE: Safe, minimal seizure effect, may enhance efficacy & reduce post-ECT nausea/headache. (3) VENLAFAXINE: Minimal seizure effect at standard doses, BUT doses >300 mg/day increase risk of TRANSIENT ASYSTOLE and are clearly epileptogenic -> ECG ADVISED! (4) DULOXETINE: Seizure effect unknown (1 benign case, 1 VT case with lithium). (5) BUPROPION: Epileptogenic at high doses, yet well tolerated in practice. (6) TCAs: Lower seizure threshold and cause POST-ECT ARRHYTHMIAS -> AVOID in elderly & cardiac patients; in others, continuing during ECT is preferable with close monitoring (watch hypotension & prolonged seizures). (7) MAOIs: Minimal seizure effect; may continue during ECT, BUT MUST INFORM ANAESTHETIST (sympathomimetic pressors can trigger hypertensive crisis; watch hypotension; transdermal SELEGILINE seems safe). (8) BARBITURATES: Reduce seizure duration (used as anaesthetics; thiopental/methohexital linked to arrhythmia).",
+      "drug": "Continue SSRIs/mirtazapine/bupropion safely; get ECG on venlafaxine >300 mg/day; avoid TCAs in elderly/cardiac patients; ALWAYS alert anaesthetist to MAOIs",
+      "drug_id": "venlafaxine",
+      "dose": "Venlafaxine >300 mg/day -> mandatory ECG & vigilance for transient asystole / prolonged seizures",
+      "duration": "Monitor haemodynamics, ECG & seizure duration at every ECT session",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient receiving ECT is taking venlafaxine >300 mg/day",
+      "action": "Obtain ECG and alert the ECT team/anaesthetist — high-dose venlafaxine (>300 mg/day) is clearly epileptogenic and increases risk of transient asystole."
+    },
+    {
+      "condition": "Patient taking an MAOI requires ECT",
+      "action": "MAOIs may be continued during ECT (transdermal selegiline appears safe), but the anaesthetist MUST be explicitly informed to avoid interacting sympathomimetic vasopressors (hypertensive crisis) and manage hypotension."
+    },
+    {
+      "condition": "Patient on long-term essential benzodiazepines requires ECT",
+      "action": "Avoid abrupt withdrawal; continue essential benzodiazepines and adjust ECT to a higher stimulus bilaterally (consider flumazenil if seizure threshold remains too high)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.9 Effect of Psychotropic Drugs on Seizure Duration & Clinical Management During ECT (pp.384–385)",
+      "headers": [
+        "Drug / Class",
+        "Effect on Seizure Duration",
+        "Key Interactions & Clinical Guidance"
+      ],
+      "rows": [
+        [
+          "Antipsychotics (incl. clozapine, aripiprazole, quetiapine, ziprasidone)",
+          "Variable; ↑ with phenothiazines & clozapine; others no obvious effect",
+          "Generally safe; clozapine now usually continued safely; 1 case series suggests ↑post-ictal cognitive dysfunction"
+        ],
+        [
+          "Antiseizure meds (valproate, carbamazepine, lamotrigine)",
+          "Reduced",
+          "Mood stabiliser: continue & use higher energy (or omit ≥1 pre-ECT dose). Valproate prolongs thiopental; carbamazepine may inhibit NMB; lamotrigine linked to shorter seizures & lower remission"
+        ],
+        [
+          "Barbiturates (thiopental, methohexital)",
+          "Reduced",
+          "Widely used ECT anaesthetics; associated with cardiac arrhythmia"
+        ],
+        [
+          "Benzodiazepines",
+          "Probably reduced (mixed evidence)",
+          "Raise seizure threshold, complicate anaesthesia & reduce efficacy -> avoid/stop days prior (use hydroxyzine for sedation); if essential long-term, continue & use higher bilateral stimulus"
+        ],
+        [
+          "Bupropion",
+          "Possibly increased",
+          "Epileptogenic at high doses, but appears well tolerated in practice"
+        ],
+        [
+          "Duloxetine",
+          "Not known",
+          "1 uncomplicated case report; 1 case report linked duloxetine (+ lithium) to ventricular tachycardia"
+        ],
+        [
+          "Lithium",
+          "Possibly increased",
+          "↑Delirium/confusion; potentiates neuromuscular blockers (incl. suxamethonium); thiopental/propofol + lithium lowers threshold. Some stop 48h pre-ECT; UK often continues with low stimulus + close monitoring"
+        ],
+        [
+          "MAOIs (incl. transdermal selegiline)",
+          "Minimal effect",
+          "May continue during ECT, but MUST inform anaesthetist (sympathomimetic hypertensive crisis & hypotension risk); transdermal selegiline seems safe"
+        ],
+        [
+          "Mirtazapine",
+          "Minimal effect; small increase",
+          "Safe; may enhance ECT efficacy and reduce post-ECT nausea & headache"
+        ],
+        [
+          "SSRIs (fluoxetine, paroxetine)",
+          "Minimal effect; small increase possible",
+          "Generally safe; watch PK anaesthetic interactions and rare serotonin syndrome (fluoxetine, paroxetine)"
+        ],
+        [
+          "TCAs",
+          "Possibly increased",
+          "Lower seizure threshold & cause post-ECT arrhythmias -> AVOID in elderly & cardiac disease; otherwise continue with close monitoring (watch hypotension & prolonged seizures)"
+        ],
+        [
+          "Venlafaxine",
+          "Minimal effect at standard doses",
+          ">300 mg/day -> ↑risk of transient asystole & clearly epileptogenic -> ECG advised"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (venlafaxine >300 mg/day, TCAs, barbiturates), seizure duration/threshold, post-ictal delirium/agitation (lithium), neuromuscular recovery (lithium, carbamazepine), BP (MAOIs) & serotonin toxicity",
+      "when": "Pre-ECT anaesthetic review and at every ECT treatment session",
+      "action_threshold": "Prolonged seizures, transient asystole/arrhythmia, acute delirium, or serotonin syndrome requires immediate anaesthetist/ECT clinician intervention and medication review."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "TCAs should be avoided during ECT in elderly patients due to post-ECT arrhythmia risk.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Avoid TCAs during ECT in cardiac disease (arrhythmias); obtain ECG on venlafaxine >300 mg/day (transient asystole risk); duloxetine linked to VT in 1 case report; thiopental/methohexital associated with arrhythmias.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "VENLAFAXINE >300 mg/DAY ASYSTOLE & SEIZURE RISK: High-dose venlafaxine (>300 mg/day) is clearly epileptogenic and increases the risk of transient asystole during ECT — obtain ECG.",
+    "ALWAYS INFORM ANAESTHETIST OF MAOIs: Sympathomimetics used in anaesthesia can trigger severe hypertensive crisis; also monitor for hypotension.",
+    "TCAs & CARDIAC ARRHYTHMIA: Avoid TCAs during ECT in elderly patients and anyone with cardiac disease.",
+    "LITHIUM DELIRIUM & NEUROMUSCULAR BLOCKADE: Concurrent lithium increases post-ECT delirium/confusion and potentiates both depolarising (suxamethonium) and non-depolarising neuromuscular blockers.",
+    "SEROTONIN SYNDROME WITH ECT: Rare reports exist with serotonergic agents (fluoxetine, paroxetine, etc.) during ECT — maintain close post-treatment observation."
+  ],
+  "notes": [
+    "Caffeine and flumazenil can be used by the ECT team to lower seizure threshold and prolong inadequate seizures; dexmedetomidine reduces post-ECT agitation."
+  ],
+  "verify_flags": [
+    "PHARMACOLOGY CLASSIFICATION ERROR IN TABLE 3.9 (Book p.385 | PDF p.409): Under Lithium, states 'lithium potentiates the effects of non-depolarising neuromuscular blockers such as suxamethonium' — suxamethonium (succinylcholine) is a DEPOLARISING neuromuscular blocker (lithium potentiates both depolarising and non-depolarising blockers)."
+  ],
+  "status": "approved"
+}

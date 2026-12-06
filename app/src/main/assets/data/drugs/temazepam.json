@@ -1,0 +1,16 @@
+{
+  "id": "temazepam",
+  "generic_name": "Temazepam",
+  "drug_class": "Benzodiazepine",
+  "brands": [
+    "Restoril"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p1",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch13-driving-and-psychotropic-medicines"
+  ],
+  "is_example": false
+}

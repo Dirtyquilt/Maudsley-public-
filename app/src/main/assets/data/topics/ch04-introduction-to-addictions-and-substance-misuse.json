@@ -1,0 +1,134 @@
+{
+  "id": "ch04-introduction-to-addictions-and-substance-misuse",
+  "title": "Introduction to Addictions and Substance Misuse: Classification, Dependence Criteria & Dual Diagnosis",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "first_line",
+  "condition_tags": [
+    "alcohol-dependence",
+    "opioid-dependence",
+    "nicotine-smoking-cessation",
+    "stimulant-use-disorder",
+    "ghb-gbl-dependence",
+    "benzodiazepine-misuse",
+    "gambling-disorder"
+  ],
+  "drug_tags": [],
+  "drug_roles": {},
+  "synonyms": [
+    "addictions",
+    "substance misuse",
+    "substance use disorder",
+    "dual diagnosis",
+    "dependence syndrome",
+    "ICD-11",
+    "Orange Book"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Introduction",
+    "book_pages": "477-478",
+    "pdf_pages": "501-502",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Combined Psychosocial and Pharmacological Treatment",
+      "drug_id": "",
+      "dose": "Integrate structured psychosocial interventions with targeted pharmacotherapy (alcohol, opioids, nicotine, and selected sedative/stimulant harms) and coordinate dual-diagnosis psychiatric care",
+      "evidence": "Maudsley 15e (pp.477–478): NICE guidelines, UK Department of Health 'Orange Book' (2017) clinical guidelines, and Public Health England dual-diagnosis commissioning guidance."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SPECTRUM OF SUBSTANCE-RELATED DISORDERS & PROBLEMATIC SUBSTANCES (p.477): WHO ICD-11 classifies substance-related disorders into acute intoxication, harmful use, dependence syndrome, withdrawal state (with or without delirium), substance-induced psychotic disorder, substance-induced amnesic disorder, and other/unspecified mental and behavioural disorders. Problematic psychoactive substances span alcohol, opioids, benzodiazepines, GHB/GBL, stimulants, new psychoactive substances (NPS — including cathinones, synthetic cannabinoids, and phenylethylamines), khat, nitrates (printed text; clinically alkyl nitrites), hallucinogens, anabolic steroids, nitazenes, and tobacco.",
+      "drug": "Screen systematically across alcohol, opioids/nitazenes, sedatives (benzodiazepines, GHB/GBL), stimulants, NPS, and tobacco",
+      "drug_id": "",
+      "dose": "Distinguish acute intoxication, harmful use, dependence, withdrawal (with/without delirium), and substance-induced psychosis or amnesic disorder",
+      "duration": "At initial psychiatric assessment and any clinical deterioration",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DIAGNOSING DEPENDENCE SYNDROME (pp.477–478): Defined as 'a cluster of physiological, behavioural, and cognitive phenomena in which the use of a substance or a class of substances takes on a much higher priority for a given individual than other behaviours that once had greater value'. Maudsley 15e lists 6 diagnostic features (requiring ≥3 present together in the past year): (1) compulsion to take substance, (2) difficulties controlling substance-taking behaviour, (3) physiological withdrawal state, (4) evidence of tolerance, (5) neglect of alternative interests, and (6) persistent use despite harm. (Note: these 6 criteria reflect the classic ICD-10 checklist rather than ICD-11's consolidated 2-of-3 structure — see verify_flags.)",
+      "drug": "Assess all 6 clinical domains of substance dependence over the preceding 12 months",
+      "drug_id": "",
+      "dose": "Establish physiological dependence (tolerance and withdrawal) early to plan safe detoxification",
+      "duration": "Review longitudinally as patterns shift across polysubstance use",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DUAL DIAGNOSIS & INTEGRATED CARE DELIVERY (pp.477–478): Substance misuse is the norm rather than the exception among people with severe mental illness (SMI) and personality disorder. Because addiction services are frequently separated from general psychiatry and often rely on patient motivation to engage, unmotivated patients with SMI are frequently not assertively treated or followed up. Dedicated dual-diagnosis teams are not universally available, creating a high risk of suboptimal care. Combine psychosocial and pharmacological treatments in line with NICE guidelines, the UK 'Orange Book' (DHSC 2017), and upcoming UK national alcohol treatment guidelines.",
+      "drug": "Assertively coordinate general psychiatric and addiction services for dual-diagnosis patients",
+      "drug_id": "",
+      "dose": "Pair pharmacological treatment with psychosocial interventions rather than relying on medication alone",
+      "duration": "Maintain assertive engagement rather than discharging unmotivated SMI patients",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient has severe mental illness or personality disorder alongside substance misuse (dual diagnosis)",
+      "action": "Do not assume separate addiction services will assertively follow up unmotivated patients — actively coordinate dual-diagnosis care across general psychiatry and substance misuse teams."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Substance-Related Disorders & Dependence Criteria Summarised in Chapter 4 Introduction (pp.477–478)",
+      "headers": [
+        "Domain",
+        "Key Clinical Elements"
+      ],
+      "rows": [
+        [
+          "Classified disorder states",
+          "Acute intoxication; harmful use; dependence syndrome; withdrawal state (with or without delirium); substance-induced psychotic disorder; substance-induced amnesic disorder; other/unspecified disorders"
+        ],
+        [
+          "Major substances highlighted",
+          "Alcohol, opioids, nitazenes, benzodiazepines, GHB/GBL, stimulants, NPS (cathinones, synthetic cannabinoids, phenylethylamines), khat, nitrates (alkyl nitrites), hallucinogens, anabolic steroids, tobacco"
+        ],
+        [
+          "Dependence checklist (≥3 of 6 in past year — as printed)",
+          "Compulsion to take substance; impaired control; physiological withdrawal state; tolerance; neglect of alternative interests; persistent use despite harm"
+        ],
+        [
+          "Core UK reference frameworks",
+          "NICE guidelines & technology appraisals; DHSC 'Orange Book' (2017 Drug misuse and dependence guidelines); UK national alcohol clinical guidelines (consultation 2023)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Structured substance use history, withdrawal/tolerance assessment, and dual-diagnosis psychiatric engagement review",
+      "when": "At presentation and at every care-plan review",
+      "action_threshold": "Physiological withdrawal risk (alcohol, benzodiazepines, GHB/GBL, opioids) or disengagement in SMI requires prompt medical management and assertive multi-agency coordination."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Dual diagnosis (co-occurring SMI or personality disorder with substance misuse) is the norm in adult psychiatry; avoid service fragmentation and combine psychosocial + pharmacological care."
+  },
+  "warnings": [
+    "DUAL DIAGNOSIS SERVICE GAP: Separate addiction services typically require active motivation to engage, leaving unmotivated patients with severe mental illness without assertive follow-up unless general psychiatry actively coordinates care.",
+    "HIGH-POTENCY EMERGING DRUGS: Explicitly screen for nitazenes (synthetic opioids), GHB/GBL, and new psychoactive substances (cathinones, synthetic cannabinoids, phenylethylamines) alongside traditional substances."
+  ],
+  "notes": [
+    "Chapter 4 provides detailed pharmacological protocols primarily for alcohol, opioids, and nicotine, with shorter dedicated sections for benzodiazepines, GHB/GBL, stimulants, and gambling disorder."
+  ],
+  "verify_flags": [
+    "DIAGNOSTIC CRITERIA ATTRIBUTION (Book pp.477–478 | PDF pp.501–502): The text attributes the 6-item ('at least three of the following in the last year') dependence checklist to ICD-11, whereas those exact 6 criteria are ICD-10 dependence criteria (ICD-11 consolidates dependence into ≥2 of 3 core features: impaired control, increasing priority/salience, and physiological features over 12 months or ≥3 months continuous use).",
+    "TERMINOLOGY TYPO (Book p.477 | PDF p.501): Lists 'nitrates' among problematic psychoactive substances — recreational inhalants ('poppers') are alkyl nitrites rather than nitrates."
+  ],
+  "status": "approved"
+}

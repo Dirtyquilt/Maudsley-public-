@@ -1,0 +1,152 @@
+{
+  "id": "ch05-doses-of-commonly-used-psychotropic-drugs-in-children-and-adoles",
+  "title": "Doses of commonly used psychotropic drugs in children and adolescents: quick-reference oral starting doses for antipsychotics, SSRIs & mood/sleep agents (Table 5.12)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "child-adolescent-insomnia-rt-doses",
+    "child-adolescent-depression-bipolar-psychosis"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "citalopram",
+    "clozapine",
+    "escitalopram",
+    "fluoxetine",
+    "lithium",
+    "lurasidone",
+    "melatonin",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "valproate"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 5.12 starting dose: 2mg oral (adjust to response & AEs)",
+    "citalopram": "Table 5.12 starting dose: 10mg daily (effective dose 10-40mg; note QT effects)",
+    "clozapine": "Table 5.12 starting dose: 6.25-12.5mg oral (use plasma levels to guide maintenance dose)",
+    "escitalopram": "Table 5.12 starting dose: 5mg/day (effective dose 10-20mg; note QT effects)",
+    "fluoxetine": "Table 5.12 starting dose: 5-10mg/day (adjust to response & AEs)",
+    "lithium": "Table 5.12 starting dose: 100-200mg/day lithium carbonate (use plasma levels to guide maintenance dose)",
+    "lurasidone": "Table 5.12 starting dose: 18.5mg (20mg) to 37mg (40mg) oral (UK/EU base vs US HCl; adjust to response & AEs)",
+    "melatonin": "Table 5.12 starting dose: 1-2mg at night (effective dose 2-10mg)",
+    "olanzapine": "Table 5.12 starting dose: 2.5-5mg oral (adjust to response & AEs)",
+    "quetiapine": "Table 5.12 starting dose: 25mg oral (comment cites usual effective range 150-200mg/day; note higher mania doses in Table 5.5)",
+    "risperidone": "Table 5.12 starting dose: 0.25-2mg oral (lower end for <25kg; adjust to response & AEs)",
+    "sertraline": "Table 5.12 starting dose: 25mg daily (comment cites usual effective range 50-100mg/day; note up to 200mg in depression/anxiety/OCD)",
+    "valproate": "Table 5.12 prints 10-20mg/kg/day divided with female PPP warning — CRITICAL SAFETY FLAG: conflicts with pp.573/575 advising complete avoidance in ALL adolescents & Jan 2024 UK MHRA rules restricting initiation in BOTH males & females <55y"
+  },
+  "synonyms": [
+    "Table 5.12",
+    "paediatric psychotropic doses",
+    "child starting doses",
+    "adolescent psychotropic dosing",
+    "BNFc"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Doses of commonly used psychotropic drugs in children and adolescents",
+    "book_pages": "626",
+    "pdf_pages": "650",
+    "tables_figures": [
+      "Table 5.12 Starting doses of commonly used psychotropic drugs in children and adolescents (p.626)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Start at lower end of suggested range for children <25kg (Table 5.12)",
+      "drug_id": "",
+      "dose": "See Table 5.12 quick-reference oral starting doses; verify indication-specific target doses against BNF for Children & indication chapters",
+      "evidence": "Compiled from BNF for Children and Micromedex (p.626)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "APPLY BODY-WEIGHT STARTING RULE (<25KG) & CHECK INDICATION-SPECIFIC TARGETS (p.626, Table 5.12): Table 5.12 provides approximate oral starting doses across antipsychotics, SSRIs and mood/sleep agents. Always use the LOWER end of any suggested starting range for children weighing <25kg, and consult indication-specific chapters (depression, bipolar, psychosis, anxiety, OCD) plus the latest BNF for Children for full titration and maximum doses.",
+      "drug": "Weight-adjusted low-start paediatric oral dosing (Table 5.12)",
+      "drug_id": "",
+      "dose": "Use lower end of starting range if body weight <25kg",
+      "duration": "Initiation reference",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PLASMA-LEVEL-GUIDED AGENTS, QT CAUTIONS & VALPROATE RESTRICTION (p.626, Table 5.12): Use plasma levels to guide maintenance dosing of CLOZAPINE (start 6.25-12.5mg) and LITHIUM (start 100-200mg/day lithium carbonate). Note QT prolongation risk for CITALOPRAM (start 10mg; effective 10-40mg) and ESCITALOPRAM (start 5mg; effective 10-20mg). VALPROATE safety alert: although Table 5.12 lists 10-20mg/kg/day with a female Pregnancy Prevention Programme (PPP) warning, Chapter 5 Bipolar (pp.573 & 575) states valproate should be COMPLETELY AVOIDED in all peri-/post-pubertal children and adolescents, and Jan 2024 UK MHRA rules restrict valproate initiation in BOTH males and females aged <55 years.",
+      "drug": "Clozapine / Lithium TDM; Citalopram / Escitalopram QT check; Avoid Valproate",
+      "drug_id": "lithium",
+      "dose": "Clozapine 6.25-12.5mg; Lithium carbonate 100-200mg/d; Citalopram 10mg; Escitalopram 5mg",
+      "duration": "Adjust by clinical response, adverse effects & plasma levels",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Child weighing <25kg starting an oral psychotropic",
+      "action": "Always initiate at the lower end of the Table 5.12 suggested starting dose range."
+    },
+    {
+      "condition": "Valproate considered in any child or adolescent",
+      "action": "Follow Chapter 5 bipolar guidance (avoid completely in all adolescents/peri-pubertal youth) and 2024 UK MHRA restrictions covering both males and females <55y (two-specialist sign-off + PPP where applicable)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.12: Starting Doses of Commonly Used Psychotropic Drugs in Children and Adolescents* (p.626)",
+      "headers": [
+        "Class / Drug",
+        "Starting Oral Dose*",
+        "Comment (p.626)"
+      ],
+      "rows": [
+        ["Antipsychotic — Aripiprazole", "2mg", "Adjust dose according to response and adverse effects."],
+        ["Antipsychotic — Clozapine", "6.25-12.5mg", "Use plasma levels to determine maintenance dose."],
+        ["Antipsychotic — Lurasidone", "18.5mg (20mg) to 37mg (40mg)", "Adjust dose according to response and adverse effects (UK/EU base vs US HCl)."],
+        ["Antipsychotic — Olanzapine", "2.5-5mg", "Adjust dose according to response and adverse effects."],
+        ["Antipsychotic — Quetiapine", "25mg", "Effective dose usually 150-200mg daily (note: acute mania Table 5.5 up to 400mg/d)."],
+        ["Antipsychotic — Risperidone", "0.25-2mg", "Adjust dose according to response and adverse effects."],
+        ["Antidepressant — Citalopram", "10mg daily", "Effective dose 10-40mg (note QT effects)."],
+        ["Antidepressant — Escitalopram", "5mg/day", "Effective dose 10-20mg (note QT effects)."],
+        ["Antidepressant — Fluoxetine", "5-10mg/day", "Adjust dose according to response and adverse effects."],
+        ["Antidepressant — Sertraline", "25mg daily", "Effective dose usually 50-100mg daily (note: up to 200mg/d in depression/anxiety/OCD)."],
+        ["Other — Lithium", "100-200mg/day lithium carbonate", "Use plasma levels to determine maintenance dose."],
+        ["Other — Melatonin", "1-2mg at night", "Effective dose 2-10mg."],
+        ["Other — Valproate", "10-20mg/kg/day in divided doses", "Printed text notes plasma levels & female PPP — SEE CRITICAL SAFETY FLAG: avoid in ALL adolescents (pp.573/575) & apply 2024 UK MHRA rules for BOTH sexes <55y."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Plasma levels (clozapine, lithium) & ECG/QTc (citalopram, escitalopram)",
+      "when": "During titration and maintenance per indication-specific protocols",
+      "action_threshold": "Guide clozapine and lithium maintenance by validated plasma levels; monitor QT risk with citalopram/escitalopram."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Valproate is strictly restricted under UK MHRA 2024 rules (both males and females <55y; PPP mandatory for any female of childbearing potential).",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Use the lower end of any suggested starting dose range for children weighing <25kg. Always cross-check against the BNF for Children for indication-specific maxima.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Note QT prolongation effects of citalopram and escitalopram.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Valproate: Table 5.12 prints a starting dose with female-only PPP wording, but Chapter 5 (pp.573 & 575) advises completely avoiding valproate in all adolescents and UK MHRA (Jan 2024) restricts initiation in BOTH males and females <55 years.",
+    "Always select the lower end of suggested starting ranges for children <25kg and verify indication-specific target doses (e.g. mania vs depression/OCD).",
+    "Note QT prolongation risk with citalopram and escitalopram."
+  ],
+  "notes": [
+    "*Footnote p.626: Suggested approximate oral starting doses (see primary literature for doses in individual indications). Lower dose in suggested range is for children weighing less than 25kg.",
+    "References 1-3 (BNF for Children, Micromedex 2024, Gov.UK Valproate guidance) appear on Book p.626 (PDF p.650)."
+  ],
+  "verify_flags": [
+    "Internal safety inconsistency & outdated MHRA wording (Book p.626 vs pp.573, 575 | PDF p.650): Table 5.12 lists a valproate dose (10-20mg/kg/day) with 2018 female-only PPP wording, contradicting pp.573 & 575 ('completely avoided in all adolescents') and failing to reflect the Jan 2024 UK MHRA restriction covering BOTH male and female patients aged <55 years; also suggests using valproate plasma levels to determine psychiatric maintenance dose despite weak plasma-level efficacy correlation.",
+    "Cross-table target-dose discrepancy (Book p.626 vs pp.569, 577, 585 | PDF p.650): Table 5.12 cites usual effective ranges of quetiapine 150-200mg/day and sertraline 50-100mg/day, which are substantially lower than acute mania quetiapine dosing (up to 400-600mg/day, Tables 5.3 & 5.5) and depression/anxiety sertraline dosing (up to 200mg/day, Tables 5.2 & 5.7)."
+  ],
+  "status": "approved"
+}

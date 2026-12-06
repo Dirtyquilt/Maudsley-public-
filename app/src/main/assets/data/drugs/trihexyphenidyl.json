@@ -1,0 +1,18 @@
+{
+  "id": "trihexyphenidyl",
+  "generic_name": "Trihexyphenidyl",
+  "drug_class": "Anticholinergic (EPS)",
+  "brands": [
+    "Artane"
+  ],
+  "synonyms": [
+    "benzhexol"
+  ],
+  "topic_ids": [
+    "ch01-clozapine-common-adverse-effects",
+    "ch01-clozapine-induced-hypersalivation",
+    "ch01-extrapyramidal-symptoms",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1"
+  ],
+  "is_example": false
+}

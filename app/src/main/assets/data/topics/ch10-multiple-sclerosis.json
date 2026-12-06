@@ -1,0 +1,210 @@
+{
+  "id": "ch10-multiple-sclerosis",
+  "title": "Multiple Sclerosis (MS): Depression (Table 10.12), Anxiety, Pseudobulbar Affect (PBA), Bipolar, Psychosis, Cognition & Fatigue",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "neurological-conditions-psychiatry",
+    "major-depressive-disorder",
+    "anxiety-spectrum-disorders"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "amitriptyline",
+    "aripiprazole",
+    "bupropion",
+    "buspirone",
+    "citalopram",
+    "clozapine",
+    "diazepam",
+    "donepezil",
+    "duloxetine",
+    "fluoxetine",
+    "gabapentin",
+    "lithium",
+    "memantine",
+    "mirtazapine",
+    "moclobemide",
+    "modafinil",
+    "nortriptyline",
+    "olanzapine",
+    "paroxetine",
+    "pregabalin",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "valproate",
+    "venlafaxine",
+    "vortioxetine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amantadine": "p.837 Fatigue: Meta-analyses (11 RCTs & 2020) support benefit; NICE NG220 notes small benefit",
+    "amitriptyline": "p.836 PBA: Low-dose open-label efficacy; p.835 MS patients frequently take low-dose TCAs for pain/bladder -> watch serotonin syndrome with SSRIs!",
+    "aripiprazole": "p.837 Psychosis: Theoretical option due to low EPS risk",
+    "bupropion": "Table 10.12 & p.836: Cited from small 2023 RCT for MS depression & anxiety (see verify_flags)",
+    "buspirone": "p.836 Anxiety: Option to consider (no demonstrated MS-specific efficacy)",
+    "citalopram": "p.836 PBA: Reasonable efficacy & rapid response in post-stroke PBA",
+    "clozapine": "p.837 Psychosis: Recommended (with risperidone) for low EPS risk; possible beneficial immunomodulatory properties",
+    "diazepam": "p.837 Cognition: Commonly prescribed MS medication that can worsen cognitive impairment",
+    "donepezil": "p.837 Cognition: Two small positive trials, but larger multicentre RCT showed NO effect",
+    "duloxetine": "Table 10.12: SNRI option for MS depression with comorbid pain; used for MS pain management",
+    "fluoxetine": "Table 10.12: Small MS depression case series; p.836 PBA: open-label monotherapy & combined with dextromethorphan",
+    "gabapentin": "p.837 Cognition: Commonly prescribed MS medication that can worsen cognitive impairment",
+    "lithium": "p.836 Bipolar disorder: Diuresis worsens tolerance in MS-related bladder disorder",
+    "memantine": "p.837 Cognition: Weak supporting data",
+    "mirtazapine": "Table 10.12 Step 3: Widely used despite no MS trials, but may worsen fatigue initially",
+    "moclobemide": "Table 10.12 Step 3: Limited data showing effective & well tolerated if SSRIs fail/not tolerated",
+    "modafinil": "p.837 Fatigue: Mixed individual trials, but meta-analysis of 5 RCTs showed clear benefit; widely used in MS",
+    "nortriptyline": "p.836 PBA: Reasonable efficacy & rapid response in post-stroke PBA",
+    "olanzapine": "pp.836–837: Low-dose for mania with psychosis; effective for steroid-induced mania with psychosis; psychosis option & possible immunomodulatory effect",
+    "paroxetine": "Table 10.12 Step 2: Equivalent to placebo in one MS depression trial",
+    "pregabalin": "p.836 Anxiety: Licensed for anxiety & useful in MS especially when neuropathic pain relief is also needed",
+    "quetiapine": "p.837 Psychosis: Theoretical option due to low EPS & possible immunomodulatory properties",
+    "risperidone": "pp.836–837: Low-dose for mania with psychosis; recommended with clozapine for MS psychosis & possible immunomodulatory properties",
+    "sertraline": "Table 10.12 Step 2: As effective as CBT in one MS depression trial; p.836 post-stroke PBA efficacy",
+    "valproate": "p.836 PBA: Valproic acid may be effective",
+    "venlafaxine": "Table 10.12 & p.836: SNRI option for depression with comorbid pain and SSRI-refractory anxiety",
+    "vortioxetine": "Table 10.12 Step 2: May improve both depression and anxiety in MS",
+    "ziprasidone": "p.836 Bipolar disorder: Low-dose option for mania with psychosis"
+  },
+  "synonyms": [
+    "multiple sclerosis",
+    "MS depression",
+    "pseudobulbar affect",
+    "PBA",
+    "Nuedexta",
+    "dextromethorphan quinidine",
+    "MS fatigue",
+    "Table 10.12"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Multiple sclerosis",
+    "book_pages": "835-839",
+    "pdf_pages": "859-863",
+    "tables_figures": [
+      "Table 10.12 Recommendations for treatment for depression in multiple sclerosis (MS) (p.835)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Titrate Antidepressants from HALF the Usual Starting Dose (SSRIs/CBT First-Line; SNRIs/Pregabalin if Comorbid Pain) & Screen for Low-Dose TCA Serotonin Syndrome",
+      "drug_id": "sertraline",
+      "dose": "Depression lifetime prevalence <=50% (suicide 2–7.5× general population); anxiety <=50%; PBA ~25%; fatigue <=80%. Start at HALF dose due to poor tolerability; avoid lithium bladder clash & sedating cognitive offenders",
+      "evidence": "Maudsley 15e (pp.835–839, Table 10.12): Close liaison between neurologists and psychiatrists is essential to separate overlapping MS symptoms, iatrogenic medication effects (steroids, THC, diazepam/gabapentin/tizanidine) and primary psychiatric illness."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DEPRESSION & ANXIETY STEPWISE CARE (pp.835–836, Table 10.12): (1) DEPRESSION (14–31% point, <=50% lifetime; suicide 2–7.5× general population; >20% suicidality): Step 1: screen (PHQ-9, HADS, BDI, CES-D), rule out organic/iatrogenic causes & bipolar history; mild depression -> CBT or self-help. Step 2: SSRIs first-line (sertraline = CBT in 1 trial; fluoxetine case series; paroxetine = placebo in 1 trial) + CBT for moderate–severe depression (mindfulness may help; omega-3 ineffective). Consider SNRIs (duloxetine, venlafaxine) for comorbid pain; vortioxetine may help depression + anxiety; bupropion small 2023 RCT (see verify_flags); TCAs poorly tolerated (desipramine 1 RCT). START AT HALF DOSE (poor tolerability) and check for co-prescribed low-dose TCAs (pain/bladder) -> SEROTONIN SYNDROME risk! Step 3: moclobemide (limited data, well tolerated); venlafaxine/duloxetine/mirtazapine widely used (mirtazapine may worsen fatigue initially). Step 4: ECT for severe/actively suicidal depression (may trigger MS exacerbation, though some studies show none). (2) ANXIETY (point <=50%, lifetime 35–37%): CBT & SSRIs first-line; venlafaxine if non-responsive; PREGABALIN useful especially with comorbid pain; benzodiazepines strictly <=4 weeks for acute severe anxiety only; buspirone/beta-blockers lack MS data.",
+      "drug": "Start SSRIs (sertraline/fluoxetine) or SNRIs (duloxetine/venlafaxine if pain) at HALF usual dose + CBT; use pregabalin for comorbid anxiety + pain",
+      "drug_id": "duloxetine",
+      "dose": "Benzodiazepines strictly <=4 weeks max for acute severe anxiety; check existing low-dose TCAs before adding SSRIs",
+      "duration": "Coordinate with neurology on MS disease-modifying therapies & iatrogenic mood triggers",
+      "if_no_response": "Switch to moclobemide, SNRI or mirtazapine (watch initial fatigue); ECT for severe suicidal depression"
+    },
+    {
+      "n": 2,
+      "action": "PSEUDOBULBAR AFFECT (PBA), BIPOLAR DISORDER & PSYCHOSIS (pp.836–837): (1) PBA (~25% of MS; pathological laughing/crying, linked to advanced MS & cognitive impairment): low-dose TCAs (amitriptyline, nortriptyline) or SSRIs (fluoxetine, citalopram, sertraline — rapid response); valproic acid may help; DEXTROMETHORPHAN + LOW-DOSE QUINIDINE (DMq, FDA-approved Nuedexta; not marketed in EU) or dextromethorphan + fluoxetine (metabolic inhibitor) is effective. (2) BIPOLAR DISORDER (<10% lifetime): LITHIUM causes diuresis -> poorly tolerated with MS bladder dysfunction! Treat mania with psychosis using low-dose SGAs (risperidone, olanzapine, ziprasidone); OLANZAPINE is effective for steroid-induced mania with psychosis. (3) PSYCHOSIS (4.3% prevalence): risperidone or clozapine recommended for low EPS risk (olanzapine, aripiprazole, quetiapine also possible; risperidone/quetiapine/olanzapine & esp. clozapine may have beneficial immunomodulatory properties); ECT in refractory cases. Rarely psychosis signals an MS relapse -> supervised steroids may help. Watch THC-containing cannabinoid formulations (psychosis risk).",
+      "drug": "PBA: low-dose SSRI/TCA or dextromethorphan + quinidine/fluoxetine; Bipolar/Psychosis: low-dose olanzapine/risperidone (or clozapine) — avoid lithium if MS bladder disorder",
+      "drug_id": "olanzapine",
+      "dose": "Olanzapine specifically proven for steroid-induced mania with psychosis in MS",
+      "duration": "Monitor for steroid- or THC-induced psychosis in relapsing MS",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "COGNITIVE IMPAIRMENT & FATIGUE (p.837): (1) COGNITION (40–65% of MS): FIRST review & minimise cognitive-impairing co-medications (tizanidine, diazepam, gabapentin) and treat sleep, depression & fatigue. Donepezil (larger RCT negative) and memantine (weak data) have NO proven worthwhile efficacy — MS disease-modifying therapies hold greater promise. (2) FATIGUE (up to 80% of MS): combine non-pharmacological strategies (review contributors/depression/meds, activity pacing, exercise, CBT) with targeted pharmacotherapy — AMANTADINE (meta-analyses of 11 RCTs & 2020 confirm benefit; NICE notes small benefit), MODAFINIL (meta-analysis of 5 RCTs found clear benefit; widely used despite mixed individual trials), and VITAMIN D supplementation (2023 meta-analysis of 5 studies suggested benefit).",
+      "drug": "For MS fatigue: CBT/pacing/exercise + consider amantadine, modafinil or vitamin D; for cognition: deprescribe diazepam/gabapentin/tizanidine (no proven dementia drug)",
+      "drug_id": "amantadine",
+      "dose": "Avoid routine donepezil or memantine for MS cognitive impairment (no proven benefit)",
+      "duration": "Reassess fatigue and cognition after treating depression, sleep and sedative load",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "MS patient taking low-dose amitriptyline for neuropathic pain or bladder dysfunction starts an SSRI for depression",
+      "action": "Start at half dose and monitor closely for SEROTONIN SYNDROME (or consider switching to duloxetine/venlafaxine to treat both pain and depression as monotherapy)."
+    },
+    {
+      "condition": "MS patient develops acute mania with psychosis during high-dose corticosteroid relapse therapy",
+      "action": "Treat with low-dose olanzapine (shown effective for steroid-induced mania with psychosis in MS) rather than lithium (worsens MS bladder symptoms via diuresis)."
+    },
+    {
+      "condition": "MS patient presents with involuntary pathological laughing or crying (PBA) misdiagnosed as depression",
+      "action": "Distinguish PBA (~25% prevalence) from depression — treat with low-dose SSRI/TCA, valproic acid, or dextromethorphan combined with low-dose quinidine (DMq) or fluoxetine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "MS Neuropsychiatric Symptoms & Evidence-Based Pharmacotherapy (pp.835–837, Table 10.12)",
+      "headers": [
+        "Condition (Prevalence)",
+        "First-Line & Key Options",
+        "MS-Specific Cautions"
+      ],
+      "rows": [
+        [
+          "Depression (<=50% lifetime; suicide 2–7.5×)",
+          "Mild: CBT/self-help | Mod–severe: SSRIs (sertraline, fluoxetine) + CBT; SNRIs (duloxetine, venlafaxine) if pain; vortioxetine; Step 3: moclobemide, mirtazapine; Step 4: ECT",
+          "Start at HALF dose; screen low-dose pain/bladder TCAs for serotonin syndrome; mirtazapine may worsen initial fatigue; ECT may trigger MS relapse"
+        ],
+        [
+          "Anxiety (<=50% point)",
+          "CBT, SSRIs; venlafaxine if non-responsive; pregabalin (esp. with pain); buspirone/beta-blockers (no MS RCTs)",
+          "Benzodiazepines strictly <=4 weeks max for acute severe anxiety"
+        ],
+        [
+          "Pseudobulbar affect (~25%)",
+          "Low-dose TCAs (amitriptyline, nortriptyline), SSRIs (fluoxetine, citalopram, sertraline), valproic acid, DMq (Nuedexta) or dextromethorphan + fluoxetine",
+          "Associated with advanced MS & cognitive impairment; DMq FDA-approved but not marketed in EU"
+        ],
+        [
+          "Bipolar (<10%) & Psychosis (4.3%)",
+          "Mania/psychosis: low-dose olanzapine (also steroid-induced mania), risperidone, ziprasidone; Psychosis: risperidone, clozapine, quetiapine, aripiprazole; ECT if refractory",
+          "Lithium diuresis poorly tolerated in MS bladder disorder; screen THC cannabinoids & MS-relapse psychosis"
+        ],
+        [
+          "Cognitive impairment (40–65%) & Fatigue (<=80%)",
+          "Cognition: treat sleep/depression/fatigue; DMTs | Fatigue: pacing, exercise, CBT, amantadine, modafinil, vitamin D",
+          "Minimise tizanidine, diazepam & gabapentin; donepezil (large RCT negative) & memantine lack proven benefit"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Suicidality & depression screening (PHQ-9/HADS/BDI/CES-D), serotonin syndrome check (concomitant TCAs), MS bladder tolerance (lithium) & sedative/cognitive burden",
+      "when": "At MS neurology/psychiatry baseline, during half-dose initiation, and during steroid courses",
+      "action_threshold": "Active suicidality (>20% in MS) warrants urgent escalation; review cognition-impairing drugs (diazepam, gabapentin, tizanidine) whenever cognitive symptoms worsen."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Note small risk of psychotic reactions in MS patients prescribed tetrahydrocannabinol (THC)-containing cannabinoid formulations."
+  },
+  "warnings": [
+    "HIGH SUICIDE RISK IN MS: Suicide rates are 2–7.5× the general population and suicidality affects >20% of MS patients — screen routinely with PHQ-9/HADS/BDI/CES-D.",
+    "START AT HALF DOSE & CHECK FOR PAIN/BLADDER TCAs: Poor adverse-effect tolerability requires half-dose initiation; adding SSRIs to low-dose TCAs risks serotonin syndrome.",
+    "LITHIUM & MS BLADDER DISORDER: Lithium-induced diuresis significantly worsens tolerance in patients with MS-related bladder dysfunction.",
+    "ECT & MS EXACERBATION / COGNITIVE CULPRITS: ECT may trigger MS exacerbation (reserve for high-risk severe cases); tizanidine, diazepam and gabapentin worsen MS cognitive impairment."
+  ],
+  "notes": [
+    "Risperidone, quetiapine, olanzapine and particularly clozapine may possess beneficial immunomodulatory properties in MS (p.837)."
+  ],
+  "verify_flags": [
+    "Trial endpoint attribution & minor punctuation (Book pp.835–836 | PDF pp.859–860): Table 10.12 Step 2 (p.835) and Anxiety text (p.836) cite Ref 26 (Baghbanian et al. 2023) as a small RCT showing bupropion effective for MS depression and anxiety, whereas that RCT's primary endpoint was sexual dysfunction in female MS patients; Table 10.12 Step 1 also lacks a separator between 'PHQ-9' and 'HADS/BDI'."
+  ],
+  "status": "approved"
+}

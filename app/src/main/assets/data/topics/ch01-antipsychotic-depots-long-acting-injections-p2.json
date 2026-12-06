@@ -1,0 +1,155 @@
+{
+  "id": "ch01-antipsychotic-depots-long-acting-injections-p2",
+  "title": "Antipsychotic Depots / Long-Acting Injections (Part 2 of 2): Pipotiazine, Risperidone & Zuclopenthixol Dosing, Rules & Footnotes (Table 1.8 Continued)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "paliperidone",
+    "pipotiazine",
+    "risperidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Table 1.8 footnote: Aristada 441 mg is the only Aristada strength licensed for deltoid injection; establish oral tolerability/response before LAI",
+    "paliperidone": "Table 1.8 footnotes: Oral risperidone may be used to establish tolerability before paliperidone LAI; 3-monthly (Trevicta) requires ≥4 months of monthly LAI first; 6-monthly (Byannli) requires ≥4 months of 100/150 mg monthly LAI or ≥1 dose of 350/525 mg 3-monthly LAI",
+    "pipotiazine": "Table 1.8 Continued (Piportil): Gluteal test dose 25 mg; maintenance 50–200 mg every 4 weeks; lower incidence of EPS relative to other FGAs",
+    "risperidone": "Table 1.8 Continued: Risperdal Consta (deltoid/gluteal, 25–50 mg q2w, delayed release 2–3 wk -> oral cover required); Perseris (SC abdomen, 90–120 mg monthly, US brand); Okedi (deltoid/gluteal, 75–100 mg q28d, NO loading dose required)",
+    "zuclopenthixol": "Table 1.8 Continued (Clopixol): Buttock/thigh test dose 100 mg; 200 mg q3w to 600 mg/wk (q2–4w); high EPS risk; MAXIMUM LICENSED SINGLE DOSE (600 mg) overrides longer intervals (500 mg/wk is licensed, whereas 1000 mg q2w is NOT!)"
+  },
+  "synonyms": [
+    "Table 1.8 continued",
+    "Piportil",
+    "Risperdal Consta",
+    "Okedi",
+    "Perseris",
+    "Clopixol depot maximum single dose",
+    "LAI test dose wait 4-10 days"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotic depots/long-acting injections (Part 2 of 2)",
+    "book_pages": "78-80",
+    "pdf_pages": "102-104",
+    "tables_figures": [
+      "Table 1.8 (Continued) Long-acting injectable antipsychotic medications – doses and frequencies + Footnotes & Notes (p.78)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Follow Table 1.8 Adult Dosing, Test-Dose Intervals (Wait 4–10 Days), Oral Coverage Rules (Risperdal Consta), and Single-Dose Ceilings (Clopixol Max 600 mg/Injection)",
+      "drug_id": "risperidone",
+      "dose": "Establish oral tolerability first (oral risperidone accepted for paliperidone LAI); after FGA test dose wait 4–10 days before maintenance titration; avoid shortening intervals unless single-dose volume (>3–4 mL) or max single dose requires it",
+      "evidence": "Maudsley 15e (p.78, Table 1.8 Continued & Notes): Adult doses only — always check formal product labelling for elderly dosing and maximum licensed single-dose limits."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TABLE 1.8 CONTINUED — PIPOTIAZINE, RISPERIDONE LAIs & ZUCLOPENTHIXOL (p.78): (1) PIPOTIAZINE PALMITATE (Piportil): gluteal, test dose 25 mg, maintenance 50–200 mg every 4 weeks — lower EPS incidence relative to other FGAs. (2) RISPERIDONE MICROSPHERES (Risperdal Consta): deltoid or gluteal, no test dose, 25–50 mg every 2 weeks — DRUG RELEASE DELAYED FOR 2–3 WEEKS -> ORAL ANTIPSYCHOTIC COVER REQUIRED. (3) RISPERIDONE SC (Perseris — US brand): subcutaneous abdomen, no test dose, 90–120 mg every month. (4) RISPERIDONE ISM (Okedi): deltoid or gluteal, no test dose, 75–100 mg every 28 days — LOADING DOSE NOT REQUIRED at initiation. (5) ZUCLOPENTHIXOL DECANOATE (Clopixol): buttock or thigh, test dose 100 mg, 200 mg every 3 weeks to 600 mg/week (every 2–4 weeks) — HIGH RISK OF EPS.",
+      "drug": "Distinguish risperidone LAI kinetics carefully: Risperdal Consta needs 2–3 weeks oral cover, whereas Okedi needs no loading dose or oral cover",
+      "drug_id": "risperidone",
+      "dose": "Risperdal Consta 25–50 mg q2w (+ 2–3 wk oral cover); Okedi 75–100 mg q28d; Clopixol test 100 mg -> 200 mg q3w–600 mg/wk",
+      "duration": "Maintenance dosing per licensed interval",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MANDATORY TEST-DOSE, PRIOR-STABILISATION & MAXIMUM SINGLE-DOSE RULES (p.78 Footnotes & Notes): (1) PRIOR ORAL TOLERABILITY: Establish tolerability and response to oral equivalent before SGA LAIs (oral risperidone may be used before paliperidone LAI). (2) AFTER AN FGA TEST DOSE: Wait 4–10 DAYS before titrating to maintenance dose according to response. (3) LONG-INTERVAL PALIPERIDONE PREREQUISITES: 3-monthly (Trevicta) may NOT be started until completion of ≥4 MONTHS of monthly LAI; 6-monthly (Byannli) requires ≥4 MONTHS on 100 mg or 150 mg monthly LAI OR ≥1 injection of 350 mg or 525 mg 3-monthly LAI. (4) MAXIMUM LICENSED SINGLE DOSE OVERRIDES LONGER INTERVALS: Avoid shortening intervals EXCEPT when long intervals necessitate high injection volume (>3–4 mL) OR exceed the maximum single dose — e.g. ZUCLOPENTHIXOL 500 mg EVERY WEEK is licensed, whereas 1000 mg EVERY 2 WEEKS IS NOT LICENSED (exceeds 600 mg maximum single dose!). (5) ELDERLY: Table 1.8 doses are for ADULTS ONLY — check official SPC/labelling for older adults.",
+      "drug": "Enforce maximum single-dose ceilings (e.g. zuclopenthixol ≤600 mg/injection), 4–10 day post-test-dose waits, and ≥4-month monthly stabilisation before 3- or 6-monthly paliperidone",
+      "drug_id": "zuclopenthixol",
+      "dose": "Never exceed maximum licensed single dose (e.g. Clopixol 600 mg max per injection) or 3–4 mL single injection volume",
+      "duration": "Check official SPC for elderly adjustments and exact transition windows",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient requires zuclopenthixol decanoate equivalent to 500 mg/week",
+      "action": "Administer 500 mg weekly (licensed) rather than 1000 mg every 2 weeks (UNLICENSED — exceeds the 600 mg maximum single-dose limit)."
+    },
+    {
+      "condition": "Clinician plans to transition a patient to 3-monthly (Trevicta) or 6-monthly (Byannli) paliperidone palmitate",
+      "action": "Confirm ≥4 months stabilisation on monthly paliperidone first (for 6-monthly Byannli: ≥4 months on 100/150 mg monthly OR ≥1 injection of 350/525 mg 3-monthly)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.8 (Continued) Adult LAI Antipsychotic Doses & Frequencies (p.78)",
+      "headers": [
+        "Drug (Brand)",
+        "Site & Test Dose",
+        "Dose Range & Interval",
+        "Key Comments"
+      ],
+      "rows": [
+        [
+          "Pipotiazine palmitate (Piportil)",
+          "Gluteal region | Test: 25 mg",
+          "50–200 mg every 4 weeks (4 wk)",
+          "Lower incidence of EPS (relative to other FGAs)"
+        ],
+        [
+          "Risperidone microspheres (Risperdal Consta)",
+          "Deltoid or gluteal | Test: Not required",
+          "25–50 mg every 2 weeks (2 wk)",
+          "Drug release delayed for 2–3 weeks — oral therapy required"
+        ],
+        [
+          "Risperidone SC (Perseris — US)",
+          "Abdomen (SC) | Test: Not required",
+          "90–120 mg every month (4 wk)",
+          "Given subcutaneously in the abdomen"
+        ],
+        [
+          "Risperidone ISM (Okedi)",
+          "Deltoid or gluteal | Test: Not required",
+          "75–100 mg every 28 days (4 wk)",
+          "Loading dose not required at treatment initiation"
+        ],
+        [
+          "Zuclopenthixol decanoate (Clopixol)",
+          "Buttock or thigh | Test: 100 mg",
+          "200 mg q3w to 600 mg/wk (2–4 wk)",
+          "High risk of EPS; max single dose 600 mg overrides longer intervals"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Post-test-dose tolerability (4–10 days), injection volume (≤3–4 mL), oral overlap completion (Risperdal Consta ×2–3 wk), EPS & elderly dose checks",
+      "when": "At LAI initiation, transition between 1-/3-/6-monthly paliperidone formulations, and every dose adjustment",
+      "action_threshold": "Any acute EPS/allergy after test dose, injection volume >3–4 mL, or single dose exceeding SPC ceiling requires regimen modification."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Table 1.8 doses apply strictly to ADULTS — always check official manufacturer labelling for reduced elderly LAI doses.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "MAXIMUM SINGLE DOSE OVERRIDES LONGER INTERVALS: Zuclopenthixol 500 mg weekly is licensed, whereas 1000 mg every 2 weeks is NOT (exceeds 600 mg maximum licensed single dose); also avoid single injection volumes >3–4 mL.",
+    "RISPERDAL CONSTA DELAYED RELEASE: Drug release is delayed for 2–3 weeks — oral antipsychotic cover is mandatory during initiation (unlike Okedi, which needs no loading dose).",
+    "WAIT 4–10 DAYS AFTER TEST DOSE & RESPECT 4-MONTH PALIPERIDONE STABILISATION: Do not jump straight to maintenance after an FGA test dose, and do not initiate Trevicta/Byannli without required prior monthly/3-monthly stabilisation."
+  ],
+  "notes": [
+    "Oral risperidone may be used to establish tolerability prior to initiating paliperidone LAI.",
+    "Aristada 441 mg is the only Aristada dose licensed for deltoid injection."
+  ],
+  "verify_flags": [
+    "JURISDICTIONAL & SPELLING QUIRKS IN TABLE 1.8 CONTINUED (Book p.78 | PDF p.102): Lists 'Perseris' (US-only subcutaneous risperidone brand) under column header 'UK trade name', and uses legacy BAN spelling 'Pipothiazine' instead of rINN 'Pipotiazine'."
+  ],
+  "status": "approved"
+}

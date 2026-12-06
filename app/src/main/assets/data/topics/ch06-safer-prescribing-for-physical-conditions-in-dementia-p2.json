@@ -1,0 +1,168 @@
+{
+  "id": "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+  "title": "Safer Prescribing for Physical Conditions in Dementia (Part 2 of 3): Antiemetics, Antispasmodics, Analgesics, Antihistamines, Cardiovascular & GI Drugs",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "dementia-cognitive-decline",
+    "older-adults-depression-dosing"
+  ],
+  "drug_tags": [
+    "atropine",
+    "buprenorphine",
+    "donepezil",
+    "galantamine",
+    "hydroxyzine",
+    "hyoscine-hydrobromide",
+    "memantine",
+    "pirenzepine",
+    "promethazine",
+    "rivastigmine"
+  ],
+  "drug_roles": {
+    "atropine": "Hypersalivation (p.660): Sublingual solution / mouthwash sometimes used, though no BBB-penetration data exist for this route",
+    "buprenorphine": "Pain in dementia (p.661): Transdermal buprenorphine patches probably cause less severe adverse effects than many other opioids",
+    "donepezil": "Myasthenia gravis interaction (p.660): Combining central AChEI with peripheral pyridostigmine/neostigmine adds cholinomimetic AEs (consider memantine if intolerant)",
+    "galantamine": "Myasthenia gravis interaction (p.660): Combining central AChEI with peripheral pyridostigmine/neostigmine adds cholinomimetic AEs",
+    "hydroxyzine": "Antihistamines (p.661): 1st-gen H1 antagonist crossing BBB -> cognitive impairment, seizures, dyskinesia, dystonia & hallucinations; switch to 2nd-gen H1",
+    "hyoscine-hydrobromide": "Antispasmodics & hypersalivation (pp.659–660): Scopolamine strongly impairs memory/attention & causes confusion/hallucinations — rarely any good reason to use in dementia!",
+    "memantine": "Myasthenia gravis alternative (p.660): Consider memantine if combined central + peripheral AChEI cholinomimetic AEs are not tolerated",
+    "pirenzepine": "Hypersalivation (p.660): Relatively selective M1/M4 antagonist with minimal BBB crossing -> preferred over oral hyoscine hydrobromide",
+    "promethazine": "Antihistamines (p.661): 1st-gen H1 antagonist crossing BBB -> impairs cognition & can trigger seizures, dyskinesia, dystonia, hallucinations; avoid in dementia",
+    "rivastigmine": "Myasthenia gravis interaction (p.660): Combining central AChEI with peripheral pyridostigmine/neostigmine adds cholinomimetic AEs"
+  },
+  "synonyms": [
+    "physical health dementia",
+    "analgesics in dementia",
+    "opioids in dementia",
+    "statins dementia",
+    "PPI dementia",
+    "antihistamines dementia",
+    "hyoscine dementia"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Safer prescribing for physical conditions in dementia (Part 2 of 3)",
+    "book_pages": "659-662",
+    "pdf_pages": "683-686",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Choose Low-BBB-Penetration, Cognitively Neutral Medical Drugs Across Organ Systems in Dementia",
+      "drug_id": "",
+      "dose": "Prefer 5HT3 antiemetics (granisetron OD), peripheral antispasmodics (hyoscine butylbromide, mebeverine), pirenzepine for hypersalivation, paracetamol/topical NSAIDs/oxycodone/buprenorphine patches for pain, 2nd-gen H1 antihistamines (cetirizine/loratadine/fexofenadine), and prompt appropriate antibiotics for infections",
+      "evidence": "Maudsley 15e (pp.659–662): Systematic safety review of non-psychotropic medical classes in dementia."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIEMETICS, ANTISPASMODICS, BRONCHODILATORS, HYPERSALIVATION & MYASTHENIA GRAVIS (pp.659–660): (1) 5HT3 ANTAGONISTS: no negative cognitive effect (possible enhancement); caution in cardiac/QT-prolonging co-therapy; GRANISETRON can be given once daily (useful in dysphagia) and uses CYP3A4 exclusively (fewer interactions). (2) ANTISPASMODICS: NEVER routinely use HYOSCINE HYDROBROMIDE (scopolamine — extreme CNS anticholinergic toxicity, used experimentally to model dementia memory loss); prefer HYOSCINE BUTYLBROMIDE (Buscopan — topical GI action, rare CNS AEs) or alverine/mebeverine/peppermint oil. (3) BRONCHODILATORS: β-agonists cause tremor (can mimic Parkinson's & add to AChEI tremor); inhaled anticholinergics (ipratropium) have no significant cognitive harm; THEOPHYLLINE causes additive GI AEs with AChEIs and neurological AEs in up to 50% (headache, anxiety, behavioural disturbance, depression, and elderly seizure risk) without major cognitive decline. (4) HYPERSALIVATION: avoid oral hyoscine hydrobromide; prefer PIRENZEPINE (M1/M4-selective, minimal CNS entry); sublingual ATROPINE lacks BBB-penetration data. (5) MYASTHENIA GRAVIS: peripheral AChEIs (pyridostigmine, neostigmine) add GI/cholinomimetic AEs to central AChEIs (DONEPEZIL, RIVASTIGMINE, GALANTAMINE) -> consider MEMANTINE if poorly tolerated.",
+      "drug": "Avoid hyoscine hydrobromide; prefer granisetron, hyoscine butylbromide/mebeverine, inhaled anticholinergics, pirenzepine & memantine (if myasthenia AChEI intolerance)",
+      "drug_id": "pirenzepine",
+      "dose": "Watch additive tremor (β-agonists + AChEIs), seizures (theophylline), and cholinomimetic GI toxicity (myasthenia + Alzheimer AChEIs)",
+      "duration": "Ongoing review alongside dementia cholinesterase therapy",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANALGESICS & ANTIHISTAMINES IN DEMENTIA (pp.660–661): (1) PARACETAMOL & NSAIDs: Paracetamol is cognitively safe (delirium only in overdose). Chronic aspirin can cause confusion. NSAIDs carry case reports of delirium/psychosis (though naproxen/indomethacin trials showed no significant cognitive harm) plus serious CV and GI bleeding risks -> add gastroprotection or use TOPICAL NSAIDs. (2) OPIATES: All risk sedation and delirium (agitation, hallucinations, delusions). Avoid PETHIDINE (anticholinergic metabolites accumulate rapidly in renal impairment), CODEINE (falls + high interaction risk), TRAMADOL (interactions + variable response), and initiating FENTANYL PATCHES in frail older people (prolonged toxicity even after patch removal). MORPHINE is effective but prone to cognitive AEs. OXYCODONE (IR short half-life, few interactions, predictable response — note addiction risk) and BUPRENORPHINE transdermal patches (fewer severe AEs) are preferable opioid options. (3) ANTIHISTAMINES: AVOID 1st-gen H1 (chlorpheniramine, HYDROXYZINE, cyclizine, PROMETHAZINE — BBB penetration -> cognitive impairment, seizures, dyskinesia, dystonia, hallucinations); ALWAYS PREFER 2nd-gen H1 (loratadine, cetirizine, fexofenadine).",
+      "drug": "Use paracetamol, topical NSAIDs, oxycodone or buprenorphine patches (avoid pethidine/codeine/tramadol/initiating fentanyl); use 2nd-gen H1 antihistamines only",
+      "drug_id": "buprenorphine",
+      "dose": "Avoid 1st-gen antihistamines (promethazine, hydroxyzine, chlorpheniramine, cyclizine) and pethidine",
+      "duration": "Monitor for opioid-induced delirium, falls, and constipation",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CARDIOVASCULAR DRUGS, PPIs & ANTIBIOTICS IN DEMENTIA (pp.661–662): (1) STATINS: Cochrane reviews show statins neither treat/prevent dementia nor harm cognition; if rare subjective memory loss appears within 2 months of starting SIMVASTATIN, trial stopping and switch to ATORVASTATIN or PRAVASTATIN (less BBB crossing); retain statins for cardiovascular indications. (2) ANTIHYPERTENSIVES: Do NOT worsen cognition — long-term BP control reduces dementia risk. (3) ANTICOAGULANTS: Oral anticoagulation significantly lowers cognitive impairment/dementia in AF (DOACs may outperform vitamin K antagonists). (4) DIGOXIN & AMIODARONE: Digoxin can cause acute confusion and nightmares even at THERAPEUTIC levels (yet improved cognition in 25% of heart-failure patients); amiodarone has delirium case reports. (5) H2 BLOCKERS & PPIs: Cimetidine causes CYP interactions & CNS reactions; ranitidine recalled (NDMA); famotidine remains available. Large UK real-world linked health data did NOT confirm earlier observational PPI–dementia links (likely confounded by H. pylori, CVD, depression). (6) ANTIBIOTICS: Delirium reported across classes (and psychiatric reactions with antituberculous isoniazid), but NO consistent cognitive-decline pattern — treating infection is paramount, so ALWAYS use the most appropriate antibiotic.",
+      "drug": "Retain indicated statins/antihypertensives/DOACs/PPIs & treat infections promptly with optimal antibiotics; watch therapeutic-level digoxin confusion",
+      "drug_id": "",
+      "dose": "If subjective memory loss emerges ≤2 months after simvastatin, trial stopping then switching to atorvastatin or pravastatin",
+      "duration": "Do not withhold necessary cardiovascular or anti-infective therapy solely due to unconfirmed cognitive concerns",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with dementia develops subjective memory loss within 2 months of starting simvastatin",
+      "action": "Trial stopping simvastatin; if memory improves, switch to atorvastatin or pravastatin (less BBB penetration) to maintain cardiovascular protection."
+    },
+    {
+      "condition": "Patient with both myasthenia gravis (on pyridostigmine/neostigmine) and Alzheimer's disease develops severe GI/cholinomimetic adverse effects on donepezil",
+      "action": "Consider switching from the central acetylcholinesterase inhibitor to memantine."
+    },
+    {
+      "condition": "Frail older adult with dementia requires step-up opioid analgesia",
+      "action": "Avoid initiating fentanyl patches, pethidine, codeine, or tramadol — prefer low-dose IR oxycodone (predictable, short half-life) or transdermal buprenorphine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "System-by-System Physical Health Drug Safety Summary in Dementia (pp.659–662)",
+      "headers": [
+        "Therapeutic Class",
+        "Avoid / High Caution",
+        "Safer Preferred Options"
+      ],
+      "rows": [
+        [
+          "Antiemetics (5HT3)",
+          "Cardiac/QT-prolonging co-therapy caution",
+          "Granisetron (once daily, CYP3A4-only, cognitively neutral)"
+        ],
+        [
+          "Antispasmodics & hypersalivation",
+          "Hyoscine hydrobromide (scopolamine — severe cognitive toxicity)",
+          "Hyoscine butylbromide (Buscopan), alverine, mebeverine, peppermint oil; pirenzepine (or sublingual atropine) for hypersalivation"
+        ],
+        [
+          "Analgesics",
+          "Pethidine (renal anticholinergic toxicity), codeine, tramadol, initiating fentanyl patches in frail elderly, chronic aspirin, unguarded oral NSAIDs",
+          "Paracetamol, topical NSAIDs (or oral + gastroprotection), IR oxycodone, transdermal buprenorphine"
+        ],
+        [
+          "Antihistamines",
+          "1st-gen H1 (chlorpheniramine, hydroxyzine, cyclizine, promethazine — seizures/dyskinesia/hallucinations)",
+          "2nd-gen H1 (loratadine, cetirizine, fexofenadine)"
+        ],
+        [
+          "Cardiovascular, GI & infections",
+          "Digoxin (confusion/nightmares even at therapeutic levels), amiodarone (delirium), cimetidine (CYP/CNS), isoniazid (psychiatric AEs)",
+          "Statins (switch simvastatin -> atorvastatin/pravastatin if memory complaints), antihypertensives, DOACs in AF, PPIs (no confirmed UK dementia link), most appropriate antibiotic for infection"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Cognitive/delirium screen (digoxin, opioids, antibiotics), tremor/seizures (β-agonists, theophylline), GI bleeding (NSAIDs) & cholinomimetic GI burden (myasthenia + AChEI)",
+      "when": "After introducing or adjusting any systemic physical-health medication in dementia",
+      "action_threshold": "Therapeutic-level digoxin confusion, opioid delirium, or myasthenia+AChEI intolerance warrants prompt switching to safer alternatives."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Avoid hyoscine hydrobromide, 1st-gen antihistamines, pethidine, and initiating fentanyl patches in frail older adults with dementia; retain statins, antihypertensives, anticoagulants in AF, and appropriate antibiotics.",
+    "children": "",
+    "renal": "Pethidine anticholinergic metabolites accumulate rapidly in renal impairment — avoid in older adults.",
+    "hepatic": "",
+    "cardiac": "Use 5HT3 antagonists cautiously with cardiac comorbidities or QT-prolonging drugs; oral anticoagulants (especially DOACs) lower AF-related dementia risk; digoxin causes confusion even at therapeutic levels.",
+    "substance_use": "Exercise caution with oxycodone owing to addictive potential."
+  },
+  "warnings": [
+    "HYOSCINE HYDROBROMIDE (SCOPOLAMINE) SEVERE COGNITIVE TOXICITY: Rarely any good reason to prescribe in dementia — causes severe memory loss, confusion, and hallucinations at low doses.",
+    "NEVER INITIATE FENTANYL PATCHES IN FRAIL OLDER ADULTS: Long duration of action persists after patch removal, complicating adverse-effect management; also avoid pethidine (renal anticholinergic accumulation).",
+    "AVOID 1ST-GEN ANTIHISTAMINES: Chlorpheniramine, hydroxyzine, cyclizine, and promethazine cross the BBB and trigger cognitive impairment, seizures, dyskinesia, dystonia, and hallucinations.",
+    "DO NOT WITHHOLD ANTIBIOTICS FOR INFECTIONS: Although many antibiotics have delirium reports, untreated infection worsens dementia/delirium — always treat with the optimal antibiotic."
+  ],
+  "notes": [
+    "See Part 1 (pp.654–658) for AEC Table 6.4 and urological/GI drugs, and Part 3 (pp.663–666) for the complete consolidated Table 6.5 quick-reference guide."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

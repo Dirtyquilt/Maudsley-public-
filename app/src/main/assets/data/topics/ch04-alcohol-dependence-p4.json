@@ -1,0 +1,213 @@
+{
+  "id": "ch04-alcohol-dependence-p4",
+  "title": "Alcohol dependence (Part 4): comorbid nicotine dependence & psychiatric disorders in AUD (depression, bipolar disorder, anxiety/PTSD & schizophrenia)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "second_line",
+  "condition_tags": [
+    "alcohol-dependence",
+    "nicotine-smoking-cessation",
+    "major-depressive-disorder",
+    "bipolar-prophylaxis-monitoring",
+    "anxiety-spectrum-disorders",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "acamprosate",
+    "baclofen",
+    "buspirone",
+    "citalopram",
+    "clozapine",
+    "disulfiram",
+    "fluoxetine",
+    "imipramine",
+    "ketamine",
+    "lithium",
+    "naltrexone",
+    "nicotine-replacement-therapy",
+    "paroxetine",
+    "quetiapine",
+    "sertraline",
+    "trazodone",
+    "trimipramine",
+    "valproate"
+  ],
+  "drug_roles": {
+    "acamprosate": "Depression in AUD: modest indirect mood benefit via abstinence; Bipolar in AUD: offer if naltrexone ineffective; Anxiety in AUD: post-hoc benefit reducing anxiety; Schizophrenia in AUD: preferred relapse prevention alongside naltrexone",
+    "baclofen": "Anxiety in AUD: post-hoc analyses of alcohol-dependence trials show benefit in reducing anxiety",
+    "buspirone": "Anxiety in AUD: meta-analysis suggests effective for anxiety symptoms but does NOT reduce alcohol consumption",
+    "citalopram": "Depression in AUD: showed NO benefit when added to naltrexone (unlike sertraline)",
+    "clozapine": "Schizophrenia in AUD: optimise antipsychotic therapy and consider clozapine (though antipsychotics do not improve AUD itself)",
+    "disulfiram": "Bipolar in AUD: consider only if both naltrexone & acamprosate fail (explain risks); PTSD + AUD: improves drinking outcomes alone or with naltrexone; Schizophrenia in AUD: CONTRAINDICATED in psychosis",
+    "fluoxetine": "Depression in AUD: SSRIs (fluoxetine, sertraline) underperform mixed-pharmacology TCAs in meta-analyses, may be ineffective, and may worsen drinking behaviour",
+    "imipramine": "Depression in AUD: mixed-pharmacology TCA outperforming SSRIs in meta-analyses (modest effect), but rarely used due to cardiotoxicity & overdose toxicity",
+    "ketamine": "Depression in AUD: emerging treatment for AUD that may be helpful in comorbid depression",
+    "lithium": "Bipolar in AUD: electrolyte imbalance from continued drinking can precipitate lithium toxicity — probably best avoided completely in binge drinkers; adding sodium valproate improves drinking outcomes over lithium alone",
+    "naltrexone": "Depression in AUD: 100mg/day + sertraline 200mg/day improved both mood & drinking (Pettinati); Bipolar in AUD: offer EARLY to reduce drinking; PTSD + AUD: improves drinking outcomes alone or with disulfiram; Schizophrenia in AUD: preferred relapse prevention",
+    "nicotine-replacement-therapy": "Coexisting alcohol + nicotine dependence: offer nicotine patches/inhalator during in-patient assisted alcohol withdrawal; promote vaping as a safer alternative to tobacco",
+    "paroxetine": "Social anxiety in AUD: up to 60mg/day superior to placebo for social anxiety symptoms, though alcohol consumption unaffected",
+    "quetiapine": "Bipolar in AUD: adding quetiapine to lithium or valproate has NO effect on alcohol outcomes",
+    "sertraline": "Depression in AUD: monotherapy SSRIs may be ineffective/worsen drinking, BUT sertraline 200mg/day + naltrexone 100mg/day showed superior drinking AND mood outcomes vs placebo or either drug alone",
+    "trazodone": "Depression in AUD: may be effective for depressive symptoms in AUD",
+    "trimipramine": "Depression in AUD: mixed-pharmacology TCA outperforming SSRIs in meta-analyses (modest effect), but rarely used due to cardiotoxicity & overdose toxicity",
+    "valproate": "Bipolar in AUD: adding sodium valproate to lithium improves drinking outcomes vs lithium alone (no extra mood benefit over lithium alone)"
+  },
+  "synonyms": [
+    "dual diagnosis",
+    "no wrong door",
+    "depression in AUD",
+    "bipolar in AUD",
+    "anxiety in AUD",
+    "PTSD in AUD",
+    "schizophrenia in AUD"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Alcohol dependence",
+    "book_pages": "494-497",
+    "pdf_pages": "518-521",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Naltrexone or Acamprosate (relapse prevention across psychiatric comorbidities)",
+      "drug_id": "naltrexone",
+      "dose": "Standard relapse prevention doses (naltrexone 100mg/day used with sertraline 200mg/day in Pettinati depression+AUD trial)",
+      "evidence": "Offer early in bipolar + AUD (naltrexone -> acamprosate); preferred in schizophrenia + AUD (disulfiram contraindicated); improves drinking in PTSD + AUD"
+    },
+    {
+      "drug": "Nicotine patches / inhalator (coexisting nicotine dependence in-patient)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Offer during in-patient assisted alcohol withdrawal; refer for smoking cessation & promote vaping as safer alternative to tobacco",
+      "evidence": "Standard harm-reduction during assisted alcohol withdrawal (p.494)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ADDRESS COEXISTING NICOTINE & APPLY 'NO WRONG DOOR' PRINCIPLE (p.494): Encourage smoking cessation, refer to cessation services, offer nicotine patches/inhalator during in-patient alcohol detox, and promote vaping as a safer alternative to tobacco. Comorbid mental illness in AUD is 'the norm rather than the exception' (PHE: 'everyone's job', 'no wrong door'). AUD / substance use disorders must NEVER exclude a patient from crisis or specialist psychiatric services after detoxification.",
+      "drug": "Nicotine replacement therapy (patches/inhalator) + integrated psychiatric care",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "In-patient NRT patches/inhalator + cessation referral",
+      "duration": "During withdrawal and ongoing cessation support",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DEPRESSION IN AUD (p.494): Depressive & anxiety symptoms are common during withdrawal and usually subside by weeks 3-4 of abstinence; antidepressants show greater effect when depression is diagnosed after >=1 week of abstinence (independent > substance-induced). Meta-analyses favour mixed-pharmacology TCAs (imipramine, trimipramine) over SSRIs (fluoxetine, sertraline), though effects are modest and TCAs are rarely used due to cardiotoxicity & overdose toxicity. Trazodone may also help. SSRIs alone may be ineffective and MAY WORSEN DRINKING BEHAVIOUR. Consider combining relapse prevention with antidepressants: sertraline 200mg/day + naltrexone 100mg/day improved BOTH mood and drinking vs placebo or monotherapy (whereas citalopram + naltrexone showed NO benefit). Acamprosate yields a modest indirect mood benefit via abstinence. Ketamine is emerging for AUD + comorbid depression.",
+      "drug": "Sertraline + Naltrexone (or Trazodone / Acamprosate; avoid relying on SSRI monotherapy)",
+      "drug_id": "sertraline",
+      "dose": "Pettinati RCT: Sertraline 200mg/day + Naltrexone 100mg/day",
+      "duration": "Reassess independent depression after >=1 week (and 3-4 weeks) of abstinence",
+      "if_no_response": "Consider trazodone, acamprosate for abstinence-mediated mood improvement, or specialist assessment for emerging ketamine therapy."
+    },
+    {
+      "n": 3,
+      "action": "BIPOLAR AFFECTIVE DISORDER IN AUD (p.495): Treat bipolar phases per standard guidelines. Adding sodium valproate to lithium improves DRINKING outcomes vs lithium alone (no extra mood benefit; BAP 2012). Adding quetiapine to lithium or valproate has NO effect. WARNING: continued drinking causes electrolyte imbalance that can precipitate LITHIUM TOXICITY — lithium is probably best avoided completely in binge drinkers. Relapse prevention sequence: offer NALTREXONE early -> if ineffective, ACAMPROSATE -> if both fail, consider DISULFIRAM (ensuring patient understands risks).",
+      "drug": "Naltrexone early -> Acamprosate (plus Lithium + Valproate if not binge drinking)",
+      "drug_id": "naltrexone",
+      "dose": "Standard AUD relapse prevention + bipolar phase treatment; avoid lithium in binge drinkers",
+      "duration": "Long-term relapse prevention & mood stabilisation",
+      "if_no_response": "If both naltrexone and acamprosate fail to promote abstinence, consider disulfiram with full risk counselling."
+    },
+    {
+      "n": 4,
+      "action": "ANXIETY DISORDERS, PTSD & SCHIZOPHRENIA IN AUD (pp.495-496): Anxiety: requires assisted withdrawal + supported abstinence for up to 8 WEEKS to distinguish independent anxiety from AUD (still treat anxiety per guidelines if detox impossible). Benzodiazepines are controversial (misuse/dependence risk) — specialist addiction assessment only, avoid long-term use. Buspirone improves anxiety (not drinking); paroxetine up to 60mg/day improves social anxiety (not drinking); acamprosate & baclofen reduced anxiety in post-hoc AUD analyses; in PTSD + AUD, naltrexone or disulfiram (alone or combined) improves drinking vs placebo. Schizophrenia: offer alcohol-specific relapse prevention — usually NALTREXONE or ACAMPROSATE (DISULFIRAM IS CONTRAINDICATED IN PSYCHOSIS); optimise antipsychotic and consider CLOZAPINE (no single antipsychotic proven superior; antipsychotics do not improve AUD itself).",
+      "drug": "Naltrexone or Acamprosate (+ disorder-specific non-BZD anxiety/antipsychotic treatment)",
+      "drug_id": "acamprosate",
+      "dose": "Paroxetine up to 60mg/day for social anxiety in AUD; optimise antipsychotic / consider clozapine in schizophrenia",
+      "duration": "Supported abstinence up to 8 weeks before full anxiety re-evaluation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Bipolar patient who continues binge drinking",
+      "action": "Avoid lithium completely (electrolyte imbalance from drinking can precipitate lithium toxicity); consider sodium valproate and offer naltrexone early."
+    },
+    {
+      "condition": "Patient with schizophrenia / psychosis and AUD",
+      "action": "Do NOT prescribe disulfiram (CONTRAINDICATED in psychosis). Use naltrexone or acamprosate for relapse prevention, optimise antipsychotic therapy, and consider clozapine."
+    },
+    {
+      "condition": "Comorbid PTSD and alcohol dependence",
+      "action": "Offer naltrexone or disulfiram (alone or combined) to improve drinking outcomes alongside guideline-directed PTSD treatment."
+    },
+    {
+      "condition": "Anxiety disorder in AUD with request for benzodiazepines",
+      "action": "Avoid long-term benzodiazepines due to misuse/dependence risk; consider only after specialist addiction service assessment. Prioritise assisted withdrawal, relapse prevention (acamprosate/baclofen/naltrexone), and up to 8 weeks abstinence for full diagnosis."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Pharmacotherapy Across Psychiatric Comorbidities in AUD (pp.494-496)",
+      "headers": [
+        "Comorbidity",
+        "Diagnostic timing",
+        "Recommended / supported options",
+        "Avoid / ineffective"
+      ],
+      "rows": [
+        [
+          "Depression in AUD",
+          "Withdrawal depression fades by weeks 3-4; stronger drug effect if diagnosed after >=1 week abstinence",
+          "Sertraline 200mg + naltrexone 100mg (superior mood & drinking); trazodone; acamprosate (indirect benefit); emerging ketamine; TCAs (imipramine/trimipramine) efficacious in meta-analyses but high toxicity",
+          "SSRI monotherapy may be ineffective & may worsen drinking; citalopram + naltrexone showed NO benefit; TCAs rarely used (cardiotoxicity/OD risk)"
+        ],
+        [
+          "Bipolar disorder in AUD",
+          "Treat phases per standard guidelines",
+          "Offer naltrexone early -> acamprosate -> disulfiram (3rd-line with risk discussion); adding valproate to lithium improves drinking outcomes",
+          "Avoid lithium in binge drinkers (electrolyte-induced toxicity); adding quetiapine to lithium/valproate has NO effect"
+        ],
+        [
+          "Anxiety & PTSD in AUD",
+          "Assess fully after detox + up to 8 weeks supported abstinence",
+          "Relapse prevention (acamprosate/baclofen reduce anxiety post-hoc); PTSD+AUD: naltrexone or disulfiram (alone/combined); social anxiety: paroxetine <=60mg/day; GAD/anxiety: buspirone (symptoms only)",
+          "Avoid long-term benzodiazepines (specialist addiction assessment only)"
+        ],
+        [
+          "Schizophrenia in AUD",
+          "Assess & treat AUD alongside psychosis",
+          "Naltrexone or acamprosate; optimise antipsychotic; consider clozapine",
+          "DISULFIRAM CONTRAINDICATED in psychosis; antipsychotics do not improve AUD itself"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Mood & anxiety reassessment during sustained abstinence",
+      "when": ">=1 week and 3-4 weeks abstinence (depression); up to 8 weeks abstinence (anxiety)",
+      "action_threshold": "Distinguish alcohol-induced symptoms from independent psychiatric disorders before escalating psychotropic regimens."
+    },
+    {
+      "test": "Electrolytes & lithium plasma level (if lithium prescribed in comorbid bipolar/AUD)",
+      "when": "Close monitoring if any ongoing alcohol consumption",
+      "action_threshold": "Electrolyte disturbance precipitates lithium toxicity — avoid lithium altogether in binge drinkers."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Tricyclic antidepressants (imipramine, trimipramine) are rarely used for depression in AUD due to cardiotoxicity and toxicity in overdose.",
+    "substance_use": "Never exclude patients with AUD from crisis or specialist psychiatric services after completion of detoxification ('no wrong door')."
+  },
+  "warnings": [
+    "Disulfiram is CONTRAINDICATED in psychosis / schizophrenia.",
+    "Lithium is probably best avoided completely in binge drinkers — alcohol-related electrolyte imbalance can precipitate lithium toxicity.",
+    "SSRIs alone may be ineffective for depression in AUD and may WORSEN drinking behaviour.",
+    "Substance use disorders / AUD must NEVER be used as a reason to exclude a patient from crisis or specialist psychiatric services after detoxification."
+  ],
+  "notes": [
+    "References 1–59 for the entire Alcohol dependence chapter span pp.496-497 (PDF pp.520-521).",
+    "Large placebo effects often mask antidepressant efficacy in AUD clinical trials."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

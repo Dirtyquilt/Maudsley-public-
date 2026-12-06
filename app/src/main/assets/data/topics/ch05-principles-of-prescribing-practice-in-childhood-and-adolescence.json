@@ -1,0 +1,358 @@
+{
+  "id": "ch05-principles-of-prescribing-practice-in-childhood-and-adolescence",
+  "title": "Principles of Prescribing Practice in Childhood and Adolescence & Regulatory Approvals (Table 5.1)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-depression-bipolar-psychosis",
+    "child-adolescent-anxiety-ocd-ptsd",
+    "child-adolescent-adhd",
+    "child-adolescent-asd-tics",
+    "child-adolescent-insomnia-rt-doses"
+  ],
+  "drug_tags": [
+    "amitriptyline",
+    "aripiprazole",
+    "asenapine",
+    "atomoxetine",
+    "brexpiprazole",
+    "clomipramine",
+    "clonidine",
+    "dexamfetamine",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "guanfacine",
+    "imipramine",
+    "lisdexamfetamine",
+    "lithium",
+    "lurasidone",
+    "melatonin",
+    "methylphenidate",
+    "olanzapine",
+    "paliperidone",
+    "promethazine",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "sulpiride",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amitriptyline": "Table 5.1: Approved for enuresis (UK/EMA 6–17y) and depressive disorder (US FDA 12+y)",
+    "aripiprazole": "Table 5.1: Approved for bipolar manic episodes (UK/EMA 13+y; FDA manic/mixed 10+y), schizophrenia (UK/EMA 15+y; FDA 13+y), ASD irritability (FDA 6–17y), and Tourette's disorder (FDA 6–18y)",
+    "asenapine": "Table 5.1: Approved for bipolar manic or mixed episodes (US FDA 10+y)",
+    "atomoxetine": "Table 5.1: Approved for ADHD (UK MHRA, EMA & US FDA 6+y)",
+    "brexpiprazole": "Table 5.1: Approved for schizophrenia (US FDA 13+y)",
+    "clomipramine": "Table 5.1: Approved for OCD (US FDA 10+y)",
+    "clonidine": "Table 5.1: Extended-release clonidine approved for ADHD (US FDA 6–17y)",
+    "dexamfetamine": "Table 5.1: Approved for ADHD (UK/EMA 6–17y; US FDA IR 3–16y, SR 6–16y)",
+    "duloxetine": "Table 5.1: Approved for GAD (US FDA 7+y)",
+    "escitalopram": "Table 5.1: Approved for GAD (US FDA 7+y) and depressive disorder (US FDA 12+y)",
+    "fluoxetine": "Table 5.1: Approved for depressive disorder (UK/EMA/FDA 8+y), OCD (US FDA 7+y), and bipolar depression in olanzapine–fluoxetine combination (US FDA 10+y)",
+    "fluvoxamine": "Table 5.1: Approved for OCD (UK MHRA, EMA & US FDA 8+y)",
+    "guanfacine": "Table 5.1: Extended-release guanfacine approved for ADHD (UK MHRA, EMA & US FDA 6–17y)",
+    "imipramine": "Table 5.1: Approved for enuresis (UK/FDA 6–17y; EMA 5–18y)",
+    "lisdexamfetamine": "Table 5.1: Approved for ADHD (UK/EMA 6+y; US FDA 6–17y)",
+    "lithium": "Table 5.1: Approved for bipolar manic or mixed episodes (US FDA IR 7+y; ER 12+y)",
+    "lurasidone": "Table 5.1: Approved for schizophrenia (UK MHRA & US FDA 13+y) and bipolar depression (US FDA 10+y)",
+    "melatonin": "Table 5.1: Extended-release approved for ASD/Smith–Magenis insomnia (UK 6–17y, EMA 2–18y); immediate-release approved for ADHD insomnia (UK 6–17y)",
+    "methylphenidate": "Table 5.1: Approved for ADHD (UK MHRA 6+y, EMA 6–18y, US FDA 6+y)",
+    "olanzapine": "Table 5.1: Approved for schizophrenia (US FDA 13+y), bipolar manic/mixed (US FDA 13+y), and bipolar depression with fluoxetine (US FDA 10+y)",
+    "paliperidone": "Table 5.1: Approved for schizophrenia (UK/EMA 15+y; US FDA 12+y)",
+    "promethazine": "Table 5.1: Approved for short-term insomnia (UK MHRA 5+y)",
+    "quetiapine": "Table 5.1: Approved for schizophrenia (US FDA 13+y) and bipolar manic/mixed episodes as ER (US FDA 10+y)",
+    "risperidone": "Table 5.1: Approved for conduct disorder (UK/EMA 5–18y), ASD irritability (US FDA 5–17y), bipolar manic/mixed (US FDA 10+y), and schizophrenia (US FDA 13+y)",
+    "sertraline": "Table 5.1: Approved for OCD (UK MHRA, EMA & US FDA 6+y)",
+    "sulpiride": "Table 5.1: Approved for schizophrenia (UK MHRA 14+y; EMA 6+y)",
+    "ziprasidone": "Table 5.1: Approved for bipolar manic or mixed episodes (EMA 10+y)"
+  },
+  "synonyms": [
+    "paediatric prescribing",
+    "children and adolescents",
+    "CAMHS",
+    "off-label paediatric",
+    "Table 5.1",
+    "MHRA EMA FDA paediatric",
+    "transition to adult services"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Principles of prescribing practice in childhood and adolescence",
+    "book_pages": "561-565",
+    "pdf_pages": "585-589",
+    "tables_figures": [
+      "Table 5.1 Psychotropic medications approved by the UK MHRA, EMA and US FDA for children and adolescents (January 2024) (pp.563-564)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Symptom-Targeted, Start-Low/Go-Slow Paediatric Prescribing Using Licensed Preparations Where Possible",
+      "drug_id": "",
+      "dose": "Start lower than adult doses (or calculate mg/kg/day), titrate slowly to minimum effective dose, change one drug at a time, allow ≥8 weeks for severe inpatient depression/schizophrenia trials, and state the child's age on every prescription (legally required <12 years)",
+      "evidence": "Maudsley 15e (pp.561–564, Table 5.1): Grounded in paediatric PK/PD differences, BAP off-label guidance, BNF for Children, and UK MHRA/EMA/US FDA approval tables (January 2024)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS, PK/PD DIFFERENCES & START LOW, GO SLOW (p.561): Diagnosis in youth is challenging and comorbidity is very common -> generally target key impairing symptoms while using a working diagnosis (illnesses evolve over time). Paediatric pharmacokinetic and pharmacodynamic differences explain more pronounced or unforeseen adverse effects and altered dose–effect relationships compared with adults. Always START LOW, GO SLOW AND MONITOR: initiate below adult doses (or calculate in mg/kg/day), titrate slowly to the minimum dose controlling symptoms with minimal adverse effects, and regularly review whether continuation remains necessary.",
+      "drug": "Target key symptoms, start low (or mg/kg/day), titrate slowly, and monitor tolerability closely",
+      "drug_id": "",
+      "dose": "Lower starting doses than adults; aim for minimum effective dose",
+      "duration": "Regularly reassess ongoing need as child grows through adolescence",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DURATION OF TRIALS, POLYPHARMACY & MULTI-SETTING MONITORING (pp.561–562): (1) ADEQUATE DURATION: Children are often relatively more severely ill than adults and respond more slowly — an adequate trial for inpatient depression or schizophrenia may require ≥8 WEEKS. (2) POLYPHARMACY: Monotherapy is ideal, but severe childhood-onset illness often requires psychosocial therapy plus >1 drug; manage drug interactions carefully and CHANGE ONE DRUG AT A TIME (ideally removing one when adding another). (3) MONITOR IN >1 SETTING: Symptoms vary across home and school (e.g. ADHD stimulant doses titrated solely to parent reports may be excessive during daytime school hours).",
+      "drug": "Allow adequate trial duration (≥8 weeks in severe inpatient illness), change one drug at a time, and gather both home and school ratings",
+      "drug_id": "",
+      "dose": "Prefer monotherapy; when polypharmacy is unavoidable, alter only one agent at a time",
+      "duration": "≥8 weeks for severe inpatient depression or schizophrenia before declaring non-response",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "EDUCATION, LONG-TERM REVIEW, TRANSITION & LEGAL/OFF-LABEL GOVERNANCE (p.562): First medication experiences strongly shape lifelong adherence -> educate both child and parents on target symptoms, expected adverse effects, monitoring, and how to ask for regimen adjustments. Re-evaluate doses and emergent/waning adverse effects as youth grow through adolescence. Plan TRANSITION TO ADULT SERVICES early to prevent discontinuity and relapse. Most adult psychotropics are unlicensed/off-label in youth; prefer licensed preparations (Table 5.1) where possible, but informed off-label/unlicensed prescribing is permitted under UK Medicines Act 1968 and European law provided the prescriber ensures adequate safety/efficacy support. Legally state the patient's AGE on all POM prescriptions for children <12 years (best practice for ALL paediatric prescriptions).",
+      "drug": "Prefer licensed paediatric agents (Table 5.1), document informed off-label rationale, state child's age on prescriptions, and plan early adult transition",
+      "drug_id": "",
+      "dose": "Adjust doses dynamically with growth/puberty; state age on every prescription (<12y legal requirement)",
+      "duration": "Continuous review through adolescence and structured handover to adult mental health services",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "ADHD or behavioural medication appears under-dosed at home but child seems over-medicated at school",
+      "action": "Always collect structured efficacy and side-effect feedback from BOTH home and school before escalating doses."
+    },
+    {
+      "condition": "No UK MHRA-licensed medication exists for the child's target indication",
+      "action": "Check Table 5.1 for EMA/FDA paediatric approvals and BAP off-label guidance; document informed consent with child/parents covering off-label status, efficacy evidence, and monitoring."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.1 Psychotropic Medications Approved by UK MHRA, EMA & US FDA for Children & Adolescents (Jan 2024) (pp.563–564)",
+      "headers": [
+        "Condition & Drug",
+        "UK MHRA Age (years)",
+        "EMA Age* (years)",
+        "US FDA Age (years)"
+      ],
+      "rows": [
+        [
+          "ADHD: Amfetamine–dexamfetamine mixed salts (IR / ER)",
+          "– / –",
+          "– / –",
+          "3+ / 6+"
+        ],
+        [
+          "ADHD: Atomoxetine",
+          "6+",
+          "6+",
+          "6+"
+        ],
+        [
+          "ADHD: Clonidine ER",
+          "–",
+          "–",
+          "6–17"
+        ],
+        [
+          "ADHD: Dexamfetamine (IR / SR)",
+          "6–17 / –",
+          "6–17 / –",
+          "3–16 / 6–16"
+        ],
+        [
+          "ADHD: Dexmethylphenidate",
+          "–",
+          "–",
+          "6+"
+        ],
+        [
+          "ADHD: Guanfacine ER",
+          "6–17",
+          "6–17",
+          "6–17"
+        ],
+        [
+          "ADHD: Lisdexamfetamine",
+          "6+",
+          "6+",
+          "6–17"
+        ],
+        [
+          "ADHD: Methamphetamine",
+          "–",
+          "–",
+          "6–17"
+        ],
+        [
+          "ADHD: Methylphenidate",
+          "6+",
+          "6–18",
+          "6+"
+        ],
+        [
+          "ADHD: Viloxazine",
+          "–",
+          "–",
+          "6+"
+        ],
+        [
+          "Anxiety disorders (GAD): Duloxetine / Escitalopram",
+          "– / –",
+          "– / –",
+          "GAD 7+ / GAD 7+"
+        ],
+        [
+          "ASD (irritability): Aripiprazole / Risperidone",
+          "– / –",
+          "– / –",
+          "6–17 / 5–17"
+        ],
+        [
+          "Bipolar depression: Lurasidone / Olanzapine–fluoxetine",
+          "– / –",
+          "– / –",
+          "10+ / 10+"
+        ],
+        [
+          "Bipolar manic/mixed: Aripiprazole",
+          "Manic 13+",
+          "Manic 13+",
+          "Manic/mixed 10+"
+        ],
+        [
+          "Bipolar manic/mixed: Asenapine / Quetiapine ER / Risperidone",
+          "– / – / –",
+          "– / – / –",
+          "10+ / 10+ / 10+"
+        ],
+        [
+          "Bipolar manic/mixed: Lithium (IR / ER)",
+          "– / –",
+          "– / –",
+          "7+ / 12+"
+        ],
+        [
+          "Bipolar manic/mixed: Olanzapine / Ziprasidone",
+          "– / –",
+          "– / 10+",
+          "13+ / –"
+        ],
+        [
+          "Conduct disorder: Risperidone",
+          "5–18",
+          "5–18",
+          "–"
+        ],
+        [
+          "Depressive disorder: Fluoxetine",
+          "8+",
+          "8+",
+          "8+"
+        ],
+        [
+          "Depressive disorder: Amitriptyline / Escitalopram",
+          "– / –",
+          "– / –",
+          "12+ / 12+"
+        ],
+        [
+          "Enuresis: Amitriptyline / Imipramine",
+          "6–17 / 6–17",
+          "6–17 / 5–18",
+          "– / 6–17"
+        ],
+        [
+          "Insomnia (ASD / Smith–Magenis): Melatonin ER",
+          "6–17",
+          "2–18",
+          "–"
+        ],
+        [
+          "Insomnia (ADHD): Melatonin IR",
+          "6–17",
+          "–",
+          "–"
+        ],
+        [
+          "Insomnia (short term): Promethazine",
+          "5+",
+          "–",
+          "–"
+        ],
+        [
+          "OCD: Sertraline / Fluvoxamine",
+          "6+ / 8+",
+          "6+ / 8+",
+          "6+ / 8+"
+        ],
+        [
+          "OCD: Fluoxetine / Clomipramine",
+          "– / –",
+          "– / –",
+          "7+ / 10+"
+        ],
+        [
+          "Schizophrenia: Aripiprazole / Paliperidone",
+          "15+ / 15+",
+          "15+ / 15+",
+          "13+ / 12+"
+        ],
+        [
+          "Schizophrenia: Lurasidone / Sulpiride",
+          "13+ / 14+",
+          "– / 6+",
+          "13+ / –"
+        ],
+        [
+          "Schizophrenia: Brexpiprazole / Olanzapine / Quetiapine / Risperidone",
+          "–",
+          "–",
+          "13+ (all four)"
+        ],
+        [
+          "Tourette's disorder: Aripiprazole",
+          "–",
+          "–",
+          "6–18"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Multi-setting symptom ratings (home & school), developmental growth/adolescent dose review, adverse effects, and transition readiness",
+      "when": "At baseline, throughout slow titration, regularly during growth/adolescence, and well ahead of adult-service transition",
+      "action_threshold": "Emergent adverse effects, growth-related dose drift, or lack of benefit after an adequate trial (≥8 weeks in severe inpatient depression/schizophrenia) warrants regimen adjustment or discontinuation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Core paediatric prescribing framework: start low (or mg/kg/day), go slow, monitor across home and school, allow ≥8-week trials in severe inpatient illness, state age on all prescriptions (legally required <12 years), and plan early transition to adult care.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "HEIGHTENED ADVERSE EFFECT SUSCEPTIBILITY: Paediatric PK/PD differences produce more pronounced and unexpected adverse reactions than in adults — always start low and titrate slowly.",
+    "LEGAL PRESCRIPTION REQUIREMENT: Including the child's age is legally required in most countries on prescription-only medicines for children <12 years (and recommended on all paediatric prescriptions).",
+    "TRANSITION RELAPSE RISK: Loss of continuity during handover from paediatric to adult psychiatric services causes distress and increases relapse risk — begin transition planning early."
+  ],
+  "notes": [
+    "Table 5.1 reflects regulatory approvals as of January 2024; EMA national approvals may vary across individual European countries."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

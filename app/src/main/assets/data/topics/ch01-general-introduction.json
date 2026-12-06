@@ -1,0 +1,170 @@
+{
+  "id": "ch01-general-introduction",
+  "title": "Antipsychotic Drugs — General Introduction: Classification (NbN vs FGA/SGA), Relative Efficacy, Adverse Effects & LAIs",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "first_line",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "chlorpromazine",
+    "clozapine",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "pimozide",
+    "pipotiazine",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "trifluoperazine",
+    "xanomeline-trospium",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Substituted benzamide (low EPS); high prolactin risk (worse than typicals); ranked #1 for positive symptoms (2019 NMA) and #2 overall behind clozapine; strong case as a pre-clozapine trial (OPTiMiSE: continuing amisulpride equalled switching to olanzapine)",
+    "aripiprazole": "Dopamine partial agonist (beneficial on depressive symptoms); marginally less efficacious than olanzapine in head-to-head summary data; SGA LAI has well-defined licensed dose range (300–400 mg/month)",
+    "chlorpromazine": "First antipsychotic (aliphatic phenothiazine — intermediate EPS liability)",
+    "clozapine": "Only completely atypical antipsychotic (with possibly quetiapine); synthesised 1959 yet classed as SGA; clear drug of choice in treatment-resistant schizophrenia (best overall & for negative symptoms in 2019 NMA); OPTiMiSE suggested clozapine might even be best placed as 2nd drug",
+    "flupentixol": "Thioxanthene (high EPS liability); UK depot range 50 mg q4w to 400 mg/wk, yet optimal maintenance dose is ~40 mg every 2 weeks (just 5% of maximum allowed)",
+    "fluphenazine": "Piperazine phenothiazine (highest EPS liability class)",
+    "haloperidol": "Butyrophenone (highest EPS liability class); poor overall performance in first-episode NMA; only clozapine, amisulpride, and olanzapine showed clear efficacy advantages over haloperidol",
+    "olanzapine": "Patented 1971 yet classed as SGA; wide EPS-free therapeutic window; ranked #3 overall (behind clozapine & amisulpride), marginally more effective than aripiprazole/risperidone/quetiapine/ziprasidone, longer-term advantages; Maudsley advises olanzapine should probably be one of the two pre-clozapine drugs",
+    "paliperidone": "SGA that causes worse hyperprolactinaemia than typical drugs",
+    "pimavanserin": "Recently introduced antipsychotic causing no EPS with almost nothing pharmacologically/chemically in common with other atypicals",
+    "pimozide": "Diphenylbutylpiperidine (intermediate EPS liability)",
+    "pipotiazine": "Piperidine phenothiazine (lowest EPS liability among older chemical classes)",
+    "quetiapine": "Possibly the only other completely atypical drug alongside clozapine (very low/zero EPS liability); marginally less efficacious than olanzapine and risperidone",
+    "risperidone": "At maximum 16 mg/day is effectively 'typical' for EPS; causes worse hyperprolactinaemia than typical drugs; high ranking for positive symptoms and minor efficacy advantage over quetiapine and ziprasidone",
+    "sulpiride": "Substituted benzamide (low EPS; marketed as atypical, often classed as typical); among strongest beneficial effects on depressive symptoms",
+    "trifluoperazine": "Piperazine phenothiazine (highest EPS liability class)",
+    "xanomeline-trospium": "Xanomeline (muscarinic antipsychotic) has antipsychotic activity without EPS and little in common with classical atypicals",
+    "ziprasidone": "Marginally less efficacious than olanzapine and risperidone in head-to-head summary data"
+  },
+  "synonyms": [
+    "antipsychotic classification",
+    "NbN",
+    "Neuroscience-based Nomenclature",
+    "FGA vs SGA",
+    "relative efficacy antipsychotics",
+    "GASS",
+    "Glasgow Antipsychotic Side-effect Scale"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "General introduction",
+    "book_pages": "1-6",
+    "pdf_pages": "25-30",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Individualise First-Line Choice Using Shared Decision-Making (NICE) and Individual Drug Pharmacology (NbN) — No Single Agent Suits Everyone",
+      "drug_id": "amisulpride",
+      "dose": "Consider individual efficacy, tolerability (metabolic, prolactin, EPS, sedation), and patient preference; strongly consider LAIs early/first-line rather than waiting for oral relapse",
+      "evidence": "Maudsley 15e (pp.1–4): FGA/SGA dichotomy is historical convention only (Neuroscience-based Nomenclature [NbN] strongly recommended). Small but potentially clinically important efficacy advantages exist for clozapine, amisulpride, olanzapine, and risperidone."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CLASSIFICATION & LIMITATIONS OF FGA / SGA (pp.1–2): Older chemical classes predicted EPS risk: HIGHEST = piperazine phenothiazines (fluphenazine, trifluoperazine), butyrophenones (haloperidol), thioxanthenes (flupentixol); INTERMEDIATE = aliphatic phenothiazines (chlorpromazine), diphenylbutylpiperidines (pimozide); LOWEST = piperidine phenothiazines (pipotiazine), substituted benzamides (sulpiride, amisulpride). The typical/atypical and FGA/SGA (pre- vs post-1990) splits are flawed — only CLOZAPINE (and possibly QUETIAPINE) is completely EPS-free; risperidone at 16 mg/day is essentially 'typical'; risperidone, paliperidone, and amisulpride raise prolactin MORE than typicals; clozapine was synthesised in 1959 and olanzapine patented in 1971; newer non-D2 drugs (pimavanserin, xanomeline) share almost nothing with older atypicals. Maudsley retains FGA/SGA only as shorthand and STRONGLY RECOMMENDS Neuroscience-based Nomenclature (NbN) and choosing by individual drug properties.",
+      "drug": "Select antipsychotics by individual pharmacological & side-effect profile (NbN) rather than FGA vs SGA label",
+      "drug_id": "olanzapine",
+      "dose": "The real practical distinction is ease of choosing an effective licensed dose without EPS (e.g. wide window with olanzapine vs narrow window with haloperidol)",
+      "duration": "Individualised treatment selection",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "RELATIVE EFFICACY & SHARED DECISION-MAKING (pp.2–4): NICE emphasises patient choice rather than mandating a single first-line drug/class. WPA review (post-CATIE & CUtLASS) found no convincing class-wide efficacy advantage for SGAs over carefully dosed FGAs (SGAs have lower EPS/TD offset by higher metabolic risk). However, individual differences emerge in meta-analyses: (1) FIRST-EPISODE PSYCHOSIS -> small efficacy advantages for OLANZAPINE & AMISULPRIDE, poor performance for HALOPERIDOL; (2) ACUTE MULTI-EPISODE (2019 NMA of 32 drugs) -> AMISULPRIDE #1 for positive symptoms, CLOZAPINE #1 for negative & overall symptoms; OLANZAPINE & RISPERIDONE also ranked highly for positive symptoms (only clozapine, amisulpride, and olanzapine showed clear advantages over haloperidol); (3) DEPRESSIVE SYMPTOMS -> greatest benefit with sulpiride, clozapine, amisulpride, olanzapine, and dopamine partial agonists (avoiding FGA-induced dysphoria); (4) LONGER-TERM -> olanzapine may have advantages over some other drugs.",
+      "drug": "Weigh modest efficacy rankings (clozapine, amisulpride, olanzapine, risperidone) against each patient's metabolic, prolactin, and EPS vulnerability",
+      "drug_id": "risperidone",
+      "dose": "Standard individualised titration; note newer drugs appear to have lower effect sizes partly due to rising placebo response since 1970",
+      "duration": "Systematic assessment of response and tolerability",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SYSTEMATIC ADVERSE-EFFECT MONITORING, EARLY LAI USE & TIMELY CLOZAPINE ESCALATION (pp.3–4): (1) ADVERSE EFFECTS -> Patients rarely volunteer side effects spontaneously and psychiatrists underestimate patient distress; use systematic enquiry, physical exam, bloods, plus structured checklists — Glasgow Antipsychotic Side-effect Scale (GASS, patient-completed) and Antipsychotic Non-Neurological Side-Effects Rating Scale (clinician-completed). (2) EARLY LAIs -> Non-adherence is common and LAIs substantially cut relapse and rehospitalisation -> logically LAIs should be FIRST-LINE treatments rather than reserved for post-relapse; SGA LAIs have better-defined therapeutic dose ranges (e.g. aripiprazole 300–400 mg/month vs flupentixol licensed 50 mg q4w–400 mg/wk where optimal dose is ~40 mg q2w = 5% of max). (3) REFRACTORY SCHIZOPHRENIA -> After inadequate response to ≥2 adequate sequential antipsychotics, CLOZAPINE is the clear drug of choice (NICE & all major guidelines). OLANZAPINE should probably be one of the two pre-clozapine drugs (a strong case also exists for AMISULPRIDE; OPTiMiSE even suggested clozapine could be placed 2nd because switching amisulpride -> olanzapine gave no benefit over staying on amisulpride).",
+      "drug": "Monitor systematically (GASS), consider LAIs early, ensure olanzapine (and/or amisulpride) is trialled, and escalate promptly to clozapine after 2 failed trials",
+      "drug_id": "clozapine",
+      "dose": "Initiate clozapine after ≥2 adequate sequential antipsychotic trials (including olanzapine)",
+      "duration": "Ongoing structured review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient fails two adequate sequential antipsychotic trials (ideally including olanzapine and/or amisulpride)",
+      "action": "Initiate clozapine promptly — it is the clear drug of choice for treatment-resistant schizophrenia across all major guidelines."
+    },
+    {
+      "condition": "Patient is starting maintenance treatment and adherence is uncertain or relapse risk is high",
+      "action": "Offer a long-acting injectable (LAI) antipsychotic early (even first-line) rather than waiting for relapse on oral therapy."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Older Antipsychotic Chemical Classes & Relative EPS Propensity (p.1)",
+      "headers": [
+        "EPS Propensity",
+        "Chemical Class",
+        "Example Drugs"
+      ],
+      "rows": [
+        [
+          "Highest",
+          "Piperazine phenothiazines; butyrophenones; thioxanthenes",
+          "Fluphenazine, trifluoperazine; haloperidol; flupentixol"
+        ],
+        [
+          "Intermediate",
+          "Aliphatic phenothiazines; diphenylbutylpiperidines",
+          "Chlorpromazine; pimozide"
+        ],
+        [
+          "Lowest",
+          "Piperidine phenothiazines; substituted benzamides",
+          "Pipotiazine; sulpiride, amisulpride"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Systematic side-effect enquiry (GASS, Antipsychotic Non-Neurological Side-Effects Rating Scale), physical examination, and metabolic/endocrine blood tests",
+      "when": "Baseline and regularly throughout acute and maintenance therapy",
+      "action_threshold": "Unrecognised or poorly tolerated adverse effects (weight/lipids/glucose, hyperprolactinaemia, EPS/TD, sexual dysfunction, orthostasis, VTE, fracture risk) drive non-adherence and require dose adjustment or drug switch."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Monitor for cardiovascular and orthostatic hypotension risks alongside metabolic risk across FGAs and SGAs.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "DO NOT ASSUME ALL SGAs ARE PROLACTIN- OR EPS-FREE: Risperidone, paliperidone, and amisulpride raise prolactin MORE than typicals, and high-dose risperidone (16 mg/day) behaves like a typical drug for EPS.",
+    "FLUPENTIXOL DEPOT WIDE LICENSED RANGE: Optimal flupentixol decanoate dose (~40 mg every 2 weeks) is only 5% of the UK licensed maximum (400 mg/week) — avoid inadvertent overdosing.",
+    "ACTIVELY SCREEN FOR ADVERSE EFFECTS: Patients frequently do not volunteer side effects spontaneously; use GASS and systematic physical/biochemical checks."
+  ],
+  "notes": [
+    "Use Neuroscience-based Nomenclature (NbN) to discuss drug pharmacology and adverse effects clearly with patients and carers.",
+    "The apparent lower efficacy of newer antipsychotics in trials partly reflects the substantial rise in placebo response rates since 1970."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

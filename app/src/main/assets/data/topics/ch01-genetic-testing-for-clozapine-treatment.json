@@ -1,0 +1,166 @@
+{
+  "id": "ch01-genetic-testing-for-clozapine-treatment",
+  "title": "Genetic Testing for Clozapine Treatment: BEN (ACKR1), Metabolism/Dose Prediction (CYP1A2/3A/NFIB), Response & Agranulocytosis Variants",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "clozapine-adverse-effects"
+  ],
+  "drug_tags": [
+    "clozapine"
+  ],
+  "drug_roles": {
+    "clozapine": "Pharmacogenomic testing informs four domains: (1) MANDATORY-RECOMMENDED BEN testing (ACKR1 rs2814778 CC / Duffy Null) for ALL patients starting clozapine; (2) MOST ACCURATE target-dose prediction via CYP1A2, CYP3A4, CYP3A5, NFIB rs28379954 & rs2472297 (note CYP2D6 plays almost NO role); (3) Response probability (HTR2A rs6313/rs6314, HTR3A rs1062613); (4) Agranulocytosis risk stratification (HLA-DQB1/HLA-B/HLA-DRB1 variants)"
+  },
+  "synonyms": [
+    "clozapine pharmacogenomics",
+    "clozapine genetic testing",
+    "ACKR1 rs2814778",
+    "Duffy null BEN",
+    "HLA-DQB1 6672G>C",
+    "NFIB rs28379954",
+    "rs2472297",
+    "CYP1A2 clozapine"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Genetic testing for clozapine treatment",
+    "book_pages": "275-278",
+    "pdf_pages": "299-302",
+    "tables_figures": [
+      "Genetic variants summary lists: Response, Agranulocytosis, BEN, and Metabolism (pp.275-277)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Perform Genetic Testing for Benign Ethnic Neutropenia (ACKR1 rs2814778 CC / Duffy Null) in ALL Patients Starting Clozapine, and Use Pharmacogenomic Metabolic Panels (CYP1A2, CYP3A4/5, NFIB, rs2472297) for Accurate Target-Dose Prediction",
+      "drug_id": "clozapine",
+      "dose": "ALL clozapine starters -> test ACKR1 rs2814778 (BEN); CYP2D6 plays almost NO role in clozapine metabolism; agranulocytosis HLA variants have high specificity/NPV (>99.6% reassuring) but low sensitivity",
+      "evidence": "Maudsley 15e (pp.275–277, Refs 1–22): Single genetic variants carry small effects unless mathematically combined; ACKR1 testing prevents unnecessary clozapine withholding in undiagnosed BEN, and gene-variant models predict effective clozapine dose most accurately."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "UNIVERSAL BENIGN ETHNIC NEUTROPENIA (BEN) TESTING — HIGHEST CLINICAL PRIORITY (p.276): The CC genotype at ACKR1 rs2814778 (DUFFY NULL STATUS) is considered the genetic cause of benign ethnic neutropenia (BEN). MAUDSLEY RECOMMENDATION: 'ALL PATIENTS STARTING CLOZAPINE SHOULD UNDERGO GENETIC TESTING FOR BEN.' Identifying Duffy-null status proactively avoids unnecessary clozapine delays, inappropriate AMBER/RED stops, and under-utilisation in affected patients.",
+      "drug": "Order ACKR1 rs2814778 (Duffy Null) genotyping for ALL patients starting clozapine",
+      "drug_id": "clozapine",
+      "dose": "ACKR1 rs2814778 CC genotype confirms BEN (register patient under BEN haematological thresholds)",
+      "duration": "Baseline prior to or at clozapine initiation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "METABOLISM & TARGET-DOSE PREDICTION (pp.276–277): Clozapine is metabolised primarily by CYP1A2 and to a lesser extent CYP3A4/5 — DESPITE EARLY REPORTS, CYP2D6 PLAYS ALMOST NO ROLE! Classifying poor (PM), intermediate (IM), or extensive (EM) metaboliser status via genetic analysis is the MOST ACCURATE METHOD OF PREDICTING INDIVIDUAL CLOZAPINE TARGET DOSE, and can explain unexpectedly low plasma levels to guide selection of appropriate enzyme inhibitors. KEY METABOLIC VARIANTS: (1) CYP1A2 (*1F/*1C/*1A/*1K); (2) CYP3A4 (minor route, yet metaboliser status affects blood concentration); (3) CYP3A5 (PM status associated with ELEVATED clozapine blood levels); (4) NFIB rs28379954 T>C -> CT carriers have MUCH LOWER clozapine plasma levels than TT carriers in BOTH smokers and non-smokers; (5) rs2472297 -> independently predicts plasma levels (C/C HIGHEST > C/T intermediate > T/T LOWEST).",
+      "drug": "Use CYP1A2, CYP3A4/5, NFIB rs28379954, and rs2472297 genotyping to predict target clozapine dose and diagnose unexplained subtherapeutic plasma concentrations",
+      "drug_id": "clozapine",
+      "dose": "Do NOT use CYP2D6 genotyping to guide clozapine dosing (plays almost no role); expect lower clozapine levels in NFIB rs28379954 CT carriers and rs2472297 T/T carriers",
+      "duration": "Baseline dose estimation or when unexplained low/high clozapine levels occur",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "INTERPRETING AGRANULOCYTOSIS & RESPONSE VARIANTS — PPV, NPV & LIMITATIONS (pp.275–277): Because individual variants have small effects, clinical utility requires mathematical modelling. Sensitivity is typically LOW while specificity is VERY HIGH. Combining sensitivity/specificity with population agranulocytosis incidence (~0.4% -> baseline non-event rate 99.6%) yields PPV and NPV: presence of a risk allele prompts caution/closer testing, whereas absence with NPV >99.6% offers some reassurance. (1) AGRANULOCYTOSIS VARIANTS: HLA-DQB1 6672G>C (REC 21G / rs113332494) -> 1,175% higher risk (sensitivity 21.5%, specificity 98.4%, PPV 5.1%, NPV 99.7%; European ancestry: sensitivity 53.7%, 10× risk); HLA-DQB1*0502 (associated in 5/7 studies); HLA-B*59:01 (rare in East Asians, almost absent in Europeans; sensitivity 31.8%, specificity 95.3%, PPV 6.4%, NPV 99.3%); HLA-DQB1 126Q & HLA-B 158T (39/95 cases vs 175/206 controls without either; sensitivity 41.0%, specificity 85.0%; note HLA-DQB1 and HLA-B variants are in LINKAGE DISEQUILIBRIUM and likely convey the same signal); HLA-DRB1*04:02 (6× risk, NPV 99.3%). (2) THERAPEUTIC RESPONSE VARIANTS (3 reliable loci for combined probability modelling): HTR2A rs6313 (CC 54% vs CT/TT 62% response), HTR2A rs6314 (C 56% vs T 43%), HTR3A rs1062613 (C 63% vs T 72%). (3) OTHER ADVERSE EFFECTS: Genetic predictors of myocarditis and weight gain/lipids are currently TOO WEAK for clinical application.",
+      "drug": "Interpret HLA agranulocytosis and HTR2A/HTR3A response panels probabilistically alongside standard FBC monitoring — never replace mandatory blood testing with genetic testing",
+      "drug_id": "clozapine",
+      "dose": "Risk-variant positivity -> heightened monitoring/caution (not automatic contraindication); negative HLA test does NOT remove mandatory FBC monitoring",
+      "duration": "Adjunctive risk stratification and counselling",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient starting clozapine tests positive for ACKR1 rs2814778 CC (Duffy Null Status)",
+      "action": "Confirm benign ethnic neutropenia (BEN) and register the patient under BEN reference neutrophil ranges so clozapine is not needlessly withheld or prematurely stopped."
+    },
+    {
+      "condition": "Patient has persistently subtherapeutic clozapine plasma levels despite confirmed adherence and high doses",
+      "action": "Consider pharmacogenomic testing of CYP1A2, CYP3A4/5, NFIB rs28379954 (CT carriers have much lower levels regardless of smoking), and rs2472297 (T/T lowest) to identify rapid metabolism and guide targeted enzyme-inhibitor selection."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Clozapine Pharmacogenomic Markers: BEN, Metabolism, Response & Agranulocytosis (pp.275–277)",
+      "headers": [
+        "Clinical Domain",
+        "Gene / Variant",
+        "Effect Size & Predictive Performance"
+      ],
+      "rows": [
+        [
+          "Benign Ethnic Neutropenia (BEN)",
+          "ACKR1 rs2814778 (CC genotype / Duffy Null)",
+          "Causal variant for BEN — Maudsley recommends testing ALL patients starting clozapine."
+        ],
+        [
+          "Metabolism / Dose Prediction",
+          "CYP1A2 (*1F/*1C/*1A/*1K), CYP3A4, CYP3A5",
+          "PM/IM/EM status predicts target dose most accurately (CYP3A5 PM -> ↑clozapine levels; CYP2D6 plays almost NO role)."
+        ],
+        [
+          "Non-CYP Metabolism",
+          "NFIB rs28379954 (T>C) & rs2472297",
+          "NFIB CT carriers have much LOWER clozapine levels than TT (in smokers & non-smokers); rs2472297 levels: C/C highest > C/T > T/T lowest."
+        ],
+        [
+          "Therapeutic Response",
+          "HTR2A rs6313 | HTR2A rs6314 | HTR3A rs1062613",
+          "rs6313 CC 54% vs CT/TT 62% | rs6314 C 56% vs T 43% | rs1062613 C 63% vs T 72% (combine mathematically for response probability)."
+        ],
+        [
+          "Agranulocytosis",
+          "HLA-DQB1 6672G>C (REC 21G)",
+          "1,175% higher risk; Sens 21.5%, Spec 98.4%, PPV 5.1%, NPV 99.7% (Europeans: Sens 53.7%, 10× risk)."
+        ],
+        [
+          "Agranulocytosis",
+          "HLA-DQB1*0502 | HLA-DRB1*04:02",
+          "DQB1*0502 associated in 5/7 studies (variable effect); DRB1*04:02 confers 6× risk (NPV 99.3%)."
+        ],
+        [
+          "Agranulocytosis",
+          "HLA-B*59:01 | HLA-DQB1 126Q + HLA-B 158T",
+          "B*59:01 rare in East Asians, almost absent in Europeans (Sens 31.8%, Spec 95.3%, PPV 6.4%, NPV 99.3%); 126Q/158T Sens 41.0%, Spec 85.0% (36%/89% elsewhere); in linkage disequilibrium."
+        ],
+        [
+          "Myocarditis / Weight Gain",
+          "Candidate genomic loci",
+          "Associations currently TOO WEAK to allow clinical application."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ACKR1 rs2814778 (BEN) genotyping + optional metabolic/HLA pharmacogenomic panel alongside mandatory FBC & clozapine plasma levels",
+      "when": "At clozapine pre-initiation (all starters for BEN; targeted dose prediction or unexplained subtherapeutic/toxic plasma levels for CYP/NFIB)",
+      "action_threshold": "ACKR1 CC -> apply BEN FBC thresholds; HLA agranulocytosis risk variant -> heighten vigilance/monitoring; NFIB CT or CYP ultrarapid profile -> anticipate higher dose requirement or targeted inhibitor strategy."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "CYP1A2 and CYP3A4/5 genetic metaboliser status (plus NFIB rs28379954 and rs2472297) governs hepatic clozapine clearance; CYP2D6 plays almost no role.",
+    "cardiac": "Genetic predictors of clozapine-induced myocarditis are currently too weak for routine clinical use — rely on clinical and CRP/troponin/BNP surveillance.",
+    "substance_use": "NFIB rs28379954 CT carriers exhibit markedly lower clozapine plasma concentrations than TT carriers in BOTH smokers and non-smokers."
+  },
+  "warnings": [
+    "GENETIC TESTING DOES NOT REPLACE MANDATORY FBC MONITORING: Even high-NPV HLA markers (>99.6%) have low sensitivity and low PPV (~5–6%) — never waive standard clozapine blood monitoring.",
+    "DO NOT USE CYP2D6 FOR CLOZAPINE DOSE PREDICTION: Despite early literature, CYP2D6 plays almost no role in clozapine metabolism (focus on CYP1A2, CYP3A4/5, NFIB rs28379954, and rs2472297).",
+    "ANCESTRY-SPECIFIC HLA VARIANTS: HLA-B*59:01 is rare in East Asians and virtually absent in Europeans, whereas HLA-DQB1 6672G>C shows much higher sensitivity (53.7%) in European ancestry — interpret results strictly by patient ancestry."
+  ],
+  "notes": [
+    "Book page 278 (PDF p.302) is a blank separator page concluding Chapter 1.",
+    "HLA-DQB1 and HLA-B agranulocytosis variants are in linkage disequilibrium (inherited together) and likely convey the same association signal."
+  ],
+  "verify_flags": [
+    "MISCITED REFERENCE FOR WEIGHT GAIN & MINOR SNP NOTATION (Book p.277 | PDF p.301): Under 'Other adverse effects' (p.277), the text cites Ref 22 for genetic predictors of 'weight gain', whereas Ref 22 (Li N et al., 2020) reviews genetic polymorphisms related to LIPID DISTURBANCES induced by atypical antipsychotics (clozapine weight gain is actually covered in Ref 1, Gressier et al., 2016). Also minor: p.275 writes 'HTR2A rs6313C' instead of the standard dbSNP identifier 'rs6313'."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dextromethorphan-bupropion",
+  "generic_name": "Dextromethorphan/bupropion",
+  "drug_class": "Antidepressant (NMDA/NDRI)",
+  "brands": [
+    "Auvelity"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-recognised-minimum-effective-doses-of-antidepressants",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p1",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch10-bariatric-surgery-p1",
+    "ch13-psychotropics-in-overdose-p1"
+  ],
+  "is_example": false
+}

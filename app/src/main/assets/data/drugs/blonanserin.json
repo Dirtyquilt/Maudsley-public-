@@ -1,0 +1,19 @@
+{
+  "id": "blonanserin",
+  "generic_name": "Blonanserin",
+  "drug_class": "Antipsychotic (SGA)",
+  "brands": [
+    "Lonasen"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-alternative-routes-of-administration",
+    "ch01-alternatives-to-clozapine-p1",
+    "ch01-antipsychotics-minimum-effective-doses",
+    "ch01-equivalent-doses",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1"
+  ],
+  "is_example": false
+}

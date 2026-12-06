@@ -1,0 +1,151 @@
+{
+  "id": "ch04-benzodiazepine-misuse",
+  "title": "Benzodiazepine misuse: iatrogenic vs illicit/designer BZDs, NICE withdrawal principles (Table 4.23), polysubstance cap, pregnancy & diazepam schedule (Table 4.24)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "benzodiazepine-misuse",
+    "benzodiazepines-z-drugs-gabapentinoids"
+  ],
+  "drug_tags": [
+    "buspirone",
+    "diazepam",
+    "valproate"
+  ],
+  "drug_roles": {
+    "buspirone": "Table 4.23 NICE NG215: benzodiazepine withdrawal symptoms should NOT be treated with buspirone",
+    "diazepam": "Standard long-acting switch & withdrawal agent (Table 4.24 iatrogenic schedule: 30 -> 25 -> 20 -> 18 -> 16 -> 14 -> 12 -> 10mg/day over 14w, then -2mg q2w); avoid prescribing >30mg diazepam eq/day in polysubstance misuse (harm risk); may stabilise pregnant dependent women before gradual reduction",
+    "valproate": "Table 4.23 NICE NG215: benzodiazepine withdrawal symptoms should NOT be treated with sodium valproate"
+  },
+  "synonyms": [
+    "Table 4.23",
+    "Table 4.24",
+    "designer benzodiazepines",
+    "etizolam",
+    "flualprazolam",
+    "iatrogenic BZD dependence",
+    "non-iatrogenic BZD dependence",
+    "NICE NG215"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Benzodiazepine misuse",
+    "book_pages": "540-542",
+    "pdf_pages": "564-566",
+    "tables_figures": [
+      "Table 4.23 Psychosocial and pharmacological interventions in benzodiazepine withdrawal (p.541)",
+      "Table 4.24 Typical diazepam withdrawal schedule for iatrogenic dependence (p.542)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Gradual Diazepam reduction + CBT / psychosocial support",
+      "drug_id": "diazepam",
+      "dose": "Proportionate step-wise reduction (e.g. ~1/8th daily dose q2w or Table 4.24 from 30mg/day); avoid >30mg diazepam eq/day in polysubstance misuse",
+      "evidence": "NICE NG215 shared decision-making; Cochrane supports CBT alongside dose reduction and finds NO effective pharmacological add-on (Table 4.23)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CLASSIFY DEPENDENCE & IDENTIFY NOVEL/DESIGNER BENZODIAZEPINES (p.540): Distinguish iatrogenic dependence (low daily prescribed doses over years) from non-iatrogenic dependence (high illicit/internet-purchased doses, often >100mg diazepam eq/day, frequently intermittent and comorbid with opioids). Beware novel 'designer' illicit BZDs (diclazepam, etizolam, flualprazolam, flunitrazolam, norfludiazepam) whose harms are similar to or worse than established BZDs.",
+      "drug": "Assessment of iatrogenic vs non-iatrogenic / designer BZD use",
+      "drug_id": "",
+      "dose": "Identify total daily BZD intake & primary comorbid substance (often opioids)",
+      "duration": "Baseline assessment & regular scheduled reviews",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "APPLY NICE NG215 WITHDRAWAL PRINCIPLES & AVOID INEFFECTIVE ADD-ONS (pp.540-541, Table 4.23): Use shared decision-making with detailed education on benefits, withdrawal symptoms & scheduled reviews. Switching to equivalent long-acting DIAZEPAM is commonplace (though not always effective). Reduce gradually (NEVER abruptly) at a slow, step-wise rate proportionate to existing dose (smaller decrements at lower doses — e.g. ~1/8th of daily dose every 2 weeks; some complete in <6 months; if unsuccessful, prevent further dose escalation and retry later). Combine with CBT (Cochrane-supported), contingency management, or multifaceted support in older adults. Do NOT add another dependence-forming drug, SODIUM VALPROATE, or BUSPIRONE (2018 Cochrane found NO effective pharmacological add-on).",
+      "drug": "Diazepam gradual taper + CBT",
+      "drug_id": "diazepam",
+      "dose": "Reduce ~1/8th daily dose q2w (proportionate/hyperbolic; see Table 4.24 & Ch 3 Fig 3.5)",
+      "duration": "Individualised (sometimes <6 months; longer if needed)",
+      "if_no_response": "If reduction fails, stop further dose escalation, review regularly, and reconsider tapering later."
+    },
+    {
+      "n": 3,
+      "action": "POLYSUBSTANCE MISUSE CAP (<=30MG/DAY) & PREGNANCY MANAGEMENT (pp.541-542, Table 4.24): In polysubstance dependence, there is NO evidence that substitute BZD prescribing reduces BZD misuse — treat with gradual withdrawal and AVOID prescribing >30mg diazepam equivalent/day (harm risk). Pregnancy: BZDs are not major human teratogens but ideally discontinue before planned pregnancy; if pregnant, withdraw gradually over as short a time as safely possible, balancing withdrawal seizure risk to mother & fetus (may stabilise on diazepam first; seek specialist advice / Chapter 7). Table 4.24 illustrates a typical iatrogenic diazepam taper from 30mg/day.",
+      "drug": "Diazepam (cap <=30mg/day in polysubstance misuse)",
+      "drug_id": "diazepam",
+      "dose": "Table 4.24: 30 -> 25 (W2) -> 20 (W4) -> 18 (W6) -> 16 (W8) -> 14 (W10) -> 12 (W12) -> 10mg/d (W14) -> -2mg q2w if tolerated",
+      "duration": "Individualised; shortest safe gradual withdrawal in pregnancy",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with polysubstance dependence taking >100mg/day illicit diazepam equivalents",
+      "action": "Do NOT match illicit megadoses — substitute prescribing lacks evidence for reducing misuse, and prescribing >30mg diazepam equivalent/day may cause harm (avoid >30mg/day if at all possible)."
+    },
+    {
+      "condition": "Pregnant patient dependent on benzodiazepines",
+      "action": "Perform specialist risk-benefit analysis (Chapter 7); may stabilise on diazepam before gradual withdrawal over as short a safe period as possible to prevent maternal/fetal withdrawal seizures."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.23: Psychosocial vs Pharmacological Interventions in Benzodiazepine Withdrawal (p.541)",
+      "headers": [
+        "Psychosocial (Supported)",
+        "Pharmacological (Not supported / Avoid)"
+      ],
+      "rows": [
+        [
+          "CBT alongside dose reduction (Cochrane-supported); contingency management & patient education; targeted non-pharmacological supportive therapies; multifaceted prescribing + psychological support for older patients",
+          "2018 Cochrane found NO pharmaceutical add-on facilitating withdrawal. Do NOT treat withdrawal symptoms with another dependence-forming medicine, sodium valproate, or buspirone (NICE NG215)."
+        ]
+      ]
+    },
+    {
+      "title": "Table 4.24: Typical Diazepam Withdrawal Schedule for Iatrogenic Dependence (p.542 — see verify flag on final low-dose steps)",
+      "headers": [
+        "Week",
+        "Diazepam daily dose"
+      ],
+      "rows": [
+        ["Baseline", "30mg/day"],
+        ["Week 2", "25mg/day"],
+        ["Week 4", "20mg/day"],
+        ["Week 6", "18mg/day"],
+        ["Week 8", "16mg/day"],
+        ["Week 10", "14mg/day"],
+        ["Week 12", "12mg/day"],
+        ["Week 14", "10mg/day"],
+        ["Week 16+", "Then reduce by 2mg/day every 2 weeks if tolerated (note: for true hyperbolic tapering <10mg, see Ch 3 Fig 3.5 / Box 3.13)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Withdrawal symptoms, re-emergence of anxiety/insomnia & illicit top-ups",
+      "when": "Regular scheduled reviews throughout reduction",
+      "action_threshold": "Slow or pause taper if distressing withdrawal arises; never allow further dose escalation if taper stalls."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Not major human teratogens; ideally discontinue pre-conception. If pregnant, gradually withdraw over shortest safe time balancing withdrawal seizure risk; stabilising on diazepam before tapering may be appropriate (specialist advice / Chapter 7).",
+    "breastfeeding": "",
+    "elderly": "Multifaceted prescribing interventions (usually including psychological support) are recommended for older patients (Table 4.23).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Non-iatrogenic users often take >100mg diazepam eq/day alongside opioids; avoid prescribing >30mg diazepam equivalent/day."
+  },
+  "warnings": [
+    "Avoid prescribing >30mg diazepam equivalent/day in polysubstance benzodiazepine misuse — higher doses may cause harm and substitute prescribing has not been shown to reduce misuse.",
+    "Do NOT treat benzodiazepine withdrawal symptoms with another dependence-forming drug, sodium valproate, or buspirone.",
+    "Never stop benzodiazepines abruptly (seizure risk, including maternal/fetal risk in pregnancy)."
+  ],
+  "notes": [
+    "See also Chapter 3 (pp.464-470) for hyperbolic GABA-A occupancy tapering below 10mg diazepam and detailed diazepam equivalence tables."
+  ],
+  "verify_flags": [
+    "Internal inconsistency (Book pp.541-542 | PDF pp.565-566): Summary bullet 1 states 'withdrawn using a hyperbolic tapering schedule (Table 4.24)', but Table 4.24 uses fixed linear 2mg drops from 20mg all the way down to zero (whereas true hyperbolic tapering in Chapter 3 pp.467-470 shrinks decrements exponentially below 10mg to <1mg)."
+  ],
+  "status": "approved"
+}

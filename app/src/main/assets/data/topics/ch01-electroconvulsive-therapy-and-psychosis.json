@@ -1,0 +1,145 @@
+{
+  "id": "ch01-electroconvulsive-therapy-and-psychosis",
+  "title": "Electroconvulsive Therapy (ECT) and Psychosis: Augmentation of Antipsychotics & Clozapine-Resistant Schizophrenia",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine"
+  ],
+  "drug_roles": {
+    "clozapine": "ECT augmentation of clozapine is at least as effective as (or more effective than) ECT augmentation of other antipsychotics in TRS — response is unrelated to clozapine level changes; 50% vs 0% responded in open/single-blind bilateral ECT RCT, though a recent 10-wk sham-controlled RCT (n=40) found no superiority on 50% PANSS reduction; maintenance ECT + clozapine has provisional evidence"
+  },
+  "synonyms": [
+    "ECT schizophrenia",
+    "ECT clozapine resistant schizophrenia",
+    "clozapine plus ECT",
+    "maintenance ECT psychosis"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Electroconvulsive therapy and psychosis",
+    "book_pages": "108-110",
+    "pdf_pages": "132-134",
+    "tables_figures": [
+      "Summary section (p.109)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Consider ECT Augmentation of Continuing Antipsychotic (Particularly Clozapine) in Treatment-Refractory Schizophrenia or When Rapid Global Improvement Is Urgent",
+      "drug_id": "clozapine",
+      "dose": "Continue antipsychotic/clozapine alongside bilateral ECT course (e.g. 8 weeks; response is unrelated to post-ECT clozapine plasma level changes); consider maintenance ECT if sustained benefit follows acute response",
+      "evidence": "Maudsley 15e (pp.108–109): Evidence remains somewhat inconclusive (a 2023 sham-controlled RCT n=40 was negative), but overall Cochrane reviews (2005, 2019), meta-analyses, and a 2,074-patient mirror-image cohort tend to support ECT + clozapine as potentially efficacious and relatively safe in TRS."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "INDICATIONS & OVERALL EVIDENCE IN SCHIZOPHRENIA (p.108): Prospective RCTs and retrospective studies indicate ECT augmentation of continuing antipsychotic therapy can improve persistent positive symptoms, including medication-resistant schizophrenia. (1) 2005 Cochrane review: real ECT beat placebo/sham with fewer short-term relapses and higher hospital discharge -> valid option when RAPID GLOBAL IMPROVEMENT is needed (e.g. high risk of AGGRESSION OR SELF-HARM) or after limited medication response. (2) Large mirror-image study (n=2,074): ECT + antipsychotic reduced 1-year psychiatric hospitalisation vs continuing antipsychotics alone, with most pronounced benefit in patients on CLOZAPINE or medium-to-high antipsychotic doses. Long-term effectiveness, cognitive, and quality-of-life data remain limited.",
+      "drug": "Consider ECT + continuing antipsychotic when rapid symptom control is vital (aggression/self-harm) or persistent positive symptoms fail medication alone",
+      "drug_id": "clozapine",
+      "dose": "Continue concurrent antipsychotic treatment during ECT (do not withdraw clozapine/antipsychotic unnecessarily)",
+      "duration": "Acute ECT course with objective PANSS/BPRS tracking",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "TREATMENT-REFRACTORY & CLOZAPINE-RESISTANT SCHIZOPHRENIA (pp.108–109): (1) 2019 Cochrane review in TRS: moderate-quality RCT evidence of positive medium-term clinical response (more high-quality trials needed); 2016 RCT meta-analysis of ECT + non-clozapine antipsychotic beat monotherapy for symptom reduction, response, and remission; small pilot also showed benefit in TRS with dominant negative symptoms. (2) CLOZAPINE + ECT: May be at least as effective as (or more effective than) ECT + other antipsychotics, and response is UNRELATED to post-ECT clozapine level changes. Observational cohorts reported ~2/3 responders (≥30% PANSS reduction; majority sustained over mean 30 months) and ~3/4 acute CGI responders (3/4 out of hospital at 1 year). Single-blind RCT (Petrides): 50% response (≥40% BPRS psychotic drop at 8 weeks) with bilateral ECT + clozapine vs 0% with clozapine alone (nearly 50% of controls responded upon open ECT crossover). CAVEAT: Sham-controlled RCTs are scarce, and a recent 10-week double-blind sham-controlled RCT (n=40, Melzer-Ribiero 2023) found NO superiority of real vs sham ECT (only 1 patient achieved the stringent 50% PANSS drop). Provisional evidence supports MAINTENANCE ECT + clozapine.",
+      "drug": "Offer ECT augmentation as a potentially efficacious specialist option in clozapine-resistant schizophrenia after optimising clozapine levels/adherence; consider maintenance ECT in responders",
+      "drug_id": "clozapine",
+      "dose": "Standard bilateral ECT augmentation course alongside optimised clozapine (clozapine plasma levels do not explain ECT response)",
+      "duration": "Typically 8-week acute trial; evaluate maintenance ECT if relapsing post-course",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "TOLERABILITY & ADVERSE EFFECTS (p.109): ECT augmentation of continuing antipsychotic medication is generally well tolerated. Reported adverse effects in a minority of cases include transient retrograde and anterograde amnesia (cognitive effects are generally mild and transient), drowsiness, headaches, nausea, post-ECT blood pressure elevation, and PROLONGED SEIZURES (especially important to monitor with clozapine).",
+      "drug": "Monitor cognition/memory, post-ECT blood pressure, and seizure duration closely during clozapine + ECT",
+      "drug_id": "clozapine",
+      "dose": "Coordinate closely with ECT anaesthetist regarding seizure threshold and post-ECT BP management",
+      "duration": "Before, during, and after each ECT session",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with clozapine-resistant schizophrenia fails pharmacological augmentation or requires rapid reduction of aggression/self-harm",
+      "action": "Consider bilateral ECT augmentation of continuing clozapine (counsel transparently on encouraging open/single-blind trials vs the negative 2023 sham-controlled RCT and mild transient memory risks)."
+    },
+    {
+      "condition": "Patient responds robustly to acute clozapine + ECT but begins relapsing after finishing the course",
+      "action": "Consider continuation/maintenance ECT combined with clozapine (supported by provisional evidence)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Key Clinical Trial Evidence for ECT Augmentation in Schizophrenia & TRS (pp.108–109)",
+      "headers": [
+        "Study / Review",
+        "Population & Comparator",
+        "Key Finding"
+      ],
+      "rows": [
+        [
+          "2005 Cochrane review",
+          "Schizophrenia/schizoaffective: ECT vs sham/placebo/meds",
+          "More improvement, fewer short-term relapses, greater hospital discharge; valid when rapid improvement (aggression/self-harm) needed"
+        ],
+        [
+          "Mirror-image cohort (n=2,074)",
+          "ECT + antipsychotic vs antipsychotic alone",
+          "Reduced 1-year psychiatric hospitalisation; greatest benefit with clozapine or medium–high antipsychotic doses"
+        ],
+        [
+          "2019 Cochrane review (TRS)",
+          "ECT + standard care in TRS",
+          "Moderate-quality evidence for positive medium-term clinical response"
+        ],
+        [
+          "Single-blind RCT (Petrides)",
+          "Clozapine-resistant TRS: bilateral ECT + clozapine vs clozapine alone (8 wk)",
+          "50% response (≥40% BPRS psychotic drop) vs 0% clozapine alone; nearly 50% responded on open crossover"
+        ],
+        [
+          "2023 Sham-controlled RCT (n=40)",
+          "Clozapine-resistant TRS: real vs sham ECT (10 wk)",
+          "No superiority over sham (stringent 50% PANSS primary outcome achieved by only 1 patient in real ECT arm)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Seizure duration (prolonged seizures), post-ECT blood pressure, transient retrograde/anterograde memory, headache/nausea/drowsiness & objective PANSS/BPRS response",
+      "when": "At every ECT session and longitudinally post-course",
+      "action_threshold": "Prolonged seizures, severe hypertension, or troubling cognitive impairment require anaesthetic/stimulus parameter adjustment or pause."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Post-ECT increases in blood pressure have been reported; monitor haemodynamics during and immediately after treatments.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "PROLONGED SEIZURES & POST-ECT HYPERTENSION: Monitor seizure duration and blood pressure closely during ECT combined with antipsychotics/clozapine.",
+    "EVIDENCE REMAINS INCONCLUSIVE: While open/single-blind trials and meta-analyses favour ECT + clozapine, a recent 10-week double-blind sham-controlled RCT (n=40) found no superiority over sham ECT — discuss uncertainties during informed consent.",
+    "TRANSIENT COGNITIVE EFFECTS: Retrograde/anterograde amnesia, drowsiness, headache, and nausea occur in a minority (generally mild and transient)."
+  ],
+  "notes": [
+    "Clinical response to ECT augmentation of clozapine is probably unrelated to post-ECT changes in clozapine plasma concentrations.",
+    "Provisional evidence supports continuation/maintenance ECT alongside clozapine."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

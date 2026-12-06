@@ -1,0 +1,34 @@
+{
+  "id": "promethazine",
+  "generic_name": "Promethazine",
+  "drug_class": "Sedative Antihistamine",
+  "brands": [
+    "Phenergan"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-acutely-disturbed-or-violent-behaviour-p1",
+    "ch01-acutely-disturbed-or-violent-behaviour-p2",
+    "ch01-general-principles-of-prescribing",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch05-principles-of-prescribing-practice-in-childhood-and-adolescence",
+    "ch05-rapid-tranquillisation-rt-in-children-and-adolescents",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3",
+    "ch07-drug-choice-in-breastfeeding-p3",
+    "ch07-drug-choice-in-pregnancy-p3",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch09-eating-disorders",
+    "ch10-atrial-fibrillation",
+    "ch13-driving-and-psychotropic-medicines",
+    "ch14-site-of-administration-of-intramuscular-injections",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

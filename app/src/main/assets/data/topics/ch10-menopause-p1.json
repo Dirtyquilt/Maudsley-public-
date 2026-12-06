@@ -1,0 +1,170 @@
+{
+  "id": "ch10-menopause-p1",
+  "title": "Menopause (Part 1 of 2): Symptoms, Psychosis, Oestrogen–CYP Interactions (Table 10.21), Raloxifene & Preferred Antipsychotics (Box 10.7)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "cardiac-metabolic-endocrine-comorbidities",
+    "schizophrenia",
+    "hyperprolactinaemia-sexual-dysfunction",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "clozapine",
+    "haloperidol",
+    "lurasidone",
+    "metformin",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "risperidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "amisulpride": "Box 10.7: AVOID where possible in menopausal women (prolactin elevation worsens hypo-oestrogenism, osteoporosis & breast cancer risk)",
+    "aripiprazole": "Box 10.7: FIRST OPTION antipsychotic in menopausal women! Table 10.21: CYP3A4 & CYP2D6 substrate -> doses may require LOWERING at menopause",
+    "clozapine": "Box 10.7: SECOND OPTION; Table 10.21: CYP1A2 (major) & CYP2C19 (minor) substrate inhibited by oestrogen -> doses may need INCREASING at menopause (esp. in smokers); TDM recommended",
+    "haloperidol": "Table 10.21: CYP2D6 substrate; Box 10.7: AVOID FGAs where possible (higher QTc/EPS/prolactin vulnerability)",
+    "lurasidone": "Box 10.7: FIRST OPTION antipsychotic in menopausal women! Table 10.21: CYP3A4 substrate -> lower doses may be needed at menopause",
+    "metformin": "Box 10.7: Consider adding metformin (where appropriate) to prevent excess menopausal antipsychotic weight gain",
+    "olanzapine": "Box 10.7: SECOND OPTION; Table 10.21: CYP1A2 substrate inhibited by oestrogen -> doses may need INCREASING at menopause (extra care in smokers)",
+    "paliperidone": "Box 10.7: AVOID where possible in menopausal women (prolactin-raising)",
+    "quetiapine": "Box 10.7: SECOND OPTION; Table 10.21: CYP3A4 substrate -> lower doses may be needed at menopause if adverse effects rise",
+    "risperidone": "Table 10.21: CYP2D6 substrate; Box 10.7: AVOID where possible in menopausal women (prolactin-raising)",
+    "zuclopenthixol": "Table 10.21: CYP2D6 substrate; Box 10.7: AVOID FGAs where possible"
+  },
+  "synonyms": [
+    "menopause",
+    "perimenopause",
+    "raloxifene schizophrenia",
+    "menopause psychosis",
+    "oestrogen CYP1A2 CYP3A4",
+    "Table 10.20",
+    "Table 10.21",
+    "Box 10.7"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Menopause",
+    "book_pages": "857-860",
+    "pdf_pages": "881-884",
+    "tables_figures": [
+      "Table 10.20 Menopause symptoms (p.857)",
+      "Table 10.21 Summary of antipsychotic/oestrogen interactions (p.859)",
+      "Box 10.7 Summary of preferred antipsychotic options for menopausal women (p.860)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "HRT First-Line for Menopausal Anxiety/Depression/Insomnia; Aripiprazole or Lurasidone First-Line Antipsychotics + Early Raloxifene (60–120 mg/day) or HRT Augmentation",
+      "drug_id": "aripiprazole",
+      "dose": "CYP1A2 substrates (clozapine, olanzapine) may need HIGHER doses at menopause; CYP3A4/2D6 substrates (aripiprazole, lurasidone, quetiapine) may need LOWER doses! Avoid prolactin-raising agents (amisulpride, risperidone, paliperidone, FGAs)",
+      "evidence": "Maudsley 15e (pp.857–860, Tables 10.20–10.21 & Box 10.7): Perimenopause increases depression risk 2–5× (~6% suicidal ideation), and declining oestrogen reduces D2 binding affinity and doubles post-40 first psychosis admission rates in women (21% vs 10% men)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS, SYMPTOMS & PSYCHIATRIC IMPACT (pp.857–858, Table 10.20): Menopause = 12 months after LMP (normal age 45–55; early <45; POI <40); perimenopause begins 2–7 years earlier with erratic hormones. 75% have symptoms (vasomotor, physical, genitourinary, psychological — anxiety, low mood, brain fog, poor concentration/word-finding, mood swings, irritability, insomnia), 25% severe, 20% lifelong. Consider in ALL women >40 (and earlier in POI). Clinical diagnosis via Greene Climacteric questionnaire is sufficient >45 y (or >40 y with typical symptoms); in women <45 y with inconclusive symptoms, confirm via TWO FSH levels >30 mIU/mL taken 6 weeks apart on cycle days 2–5. Depression risk rises 2–5× in perimenopause (~6% report suicidal ideation) -> HRT IS FIRST-LINE for menopausal insomnia, anxiety and depression! Loss of protective oestrogen also drives a second peak of psychosis (first admission >40 y: 21% women vs 10% men).",
+      "drug": "Diagnose clinically (Greene Climacteric scale; 2× FSH >30 mIU/mL 6 weeks apart if <45 y) and consider HRT first-line for menopausal mood/anxiety/insomnia",
+      "drug_id": "",
+      "dose": "Always screen for suicidal ideation (~6%) and herbal/OTC polypharmacy interactions",
+      "duration": "See Part 2 (pp.861–864) for HRT contraindications, regimens (Tables 10.22–10.25) & GSM treatment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PHARMACODYNAMIC & CYP450 SHIFTS AT MENOPAUSE (pp.858–859, Table 10.21): (1) PHARMACODYNAMICS: oestrogen enhances antipsychotic binding to brain D2 receptors (women have higher D2 density) -> oestrogen loss lowers antipsychotic activity, so many women need higher doses post-menopause to stay well. Declining oestrogen/progesterone also raises binding glycoproteins -> less free antipsychotic entering brain. (2) ENZYME-SPECIFIC CYP SHIFTS (Table 10.21): Oestrogen INHIBITS CYP1A2 (and possibly CYP2C19) -> menopause removes inhibition -> CLOZAPINE and OLANZAPINE doses may need INCREASING (extra vigilance in smokers + TDM!). Conversely, oestrogen INDUCES CYP3A4 (and possibly CYP2D6) -> menopause lowers CYP3A4 activity -> ARIPIPRAZOLE, QUETIAPINE and LURASIDONE doses may need LOWERING if adverse effects rise! (3) LAIs: switching to a depot avoids first-pass CYP metabolism if oral drugs lose efficacy; longer LAI dosing intervals may suit older women due to slower elimination.",
+      "drug": "Adjust antipsychotic doses by CYP pathway + TDM (higher clozapine/olanzapine vs lower aripiprazole/lurasidone/quetiapine); consider LAI if oral efficacy wanes",
+      "drug_id": "clozapine",
+      "dose": "Check therapeutic drug monitoring (TDM) when perimenopausal relapse or new adverse effects appear",
+      "duration": "Review dosing longitudinally across perimenopause and post-menopause",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ADVERSE EFFECT VULNERABILITY, PROLACTIN, RALOXIFENE & PREFERRED OPTIONS (pp.859–860, Box 10.7): Ageing + oestrogen loss heightens vulnerability to QTc prolongation, motor AEs (parkinsonism, akathisia, tardive dyskinesia) and metabolic disease (adiposity, insulin resistance, diabetes, sleep apnoea, CVD, hypertriglyceridaemia). Persistently elevated PROLACTIN induces iatrogenic hypo-oestrogenism -> worsens psychosis, cognition, osteoporosis, genitourinary/sexual dysfunction and possibly breast cancer risk! PREFERRED OPTIONS (Box 10.7): First options = ARIPIPRAZOLE, LURASIDONE; Second options = olanzapine, quetiapine, clozapine; AVOID where possible = amisulpride, risperidone, paliperidone, FGAs. Consider switching to prolactin-sparing drugs, adding METFORMIN for weight gain, and EARLY augmentation (perimenopause/menopause onset) with RALOXIFENE 60–120 mg/day (SERM: oestrogenic in brain/bone, anti-oestrogenic in breast/uterus -> lowers breast & uterine cancer risk, safer long-term than HRT) or HRT — balancing VTE risk individually!",
+      "drug": "Prefer aripiprazole or lurasidone; switch off prolactin-raising antipsychotics; consider early raloxifene 60–120 mg/day or HRT + metformin if weight gain",
+      "drug_id": "lurasidone",
+      "dose": "Raloxifene 60–120 mg/day (assess VTE history first — both HRT & SERMs raise VTE risk)",
+      "duration": "Monitor weight, BMD, BP, glucose, lipids, prolactin & TDM routinely",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Previously stable woman on clozapine or olanzapine relapses during perimenopause/menopause",
+      "action": "Check TDM and review dose — loss of oestrogen-mediated CYP1A2 inhibition (plus reduced D2 affinity) lowers effective activity, especially in smokers; consider dose increase, LAI switch, or early raloxifene (60–120 mg/day)/HRT augmentation."
+    },
+    {
+      "condition": "Menopausal woman on amisulpride, risperidone, paliperidone or FGA develops worsening symptoms, sexual/genitourinary problems or osteoporosis risk",
+      "action": "Measure prolactin and switch to a prolactin-sparing first-line agent (aripiprazole or lurasidone) — hyperprolactinaemia worsens hypo-oestrogenism, cognition, bone loss and breast cancer risk."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.21 Oestrogen–CYP Antipsychotic Interactions & Box 10.7 Preferred Options (pp.859–860)",
+      "headers": [
+        "CYP / Tier",
+        "Drugs",
+        "Menopause Effect & Clinical Recommendation"
+      ],
+      "rows": [
+        [
+          "CYP1A2 (oestrogen inhibits) & CYP2C19 (minor)",
+          "Clozapine, olanzapine",
+          "Loss of inhibition at menopause -> doses may need INCREASING (extra care in smokers); use regular TDM"
+        ],
+        [
+          "CYP3A4 (oestrogen induces)",
+          "Aripiprazole, quetiapine, lurasidone",
+          "Reduced CYP3A4 at menopause -> LOWER doses may be required if adverse effects emerge"
+        ],
+        [
+          "CYP2D6 (oestrogen possibly induces)",
+          "Aripiprazole, haloperidol, risperidone, zuclopenthixol",
+          "Small clinical effect (genetic variability); aripiprazole doses may need lowering (also CYP3A4)"
+        ],
+        [
+          "Box 10.7 Preferred Antipsychotics",
+          "1st: Aripiprazole, lurasidone | 2nd: Olanzapine, quetiapine, clozapine",
+          "AVOID where possible: amisulpride, risperidone, paliperidone & FGAs. Consider early raloxifene (60–120 mg/day) or HRT, metformin for weight gain, and LAIs if oral wanes"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Weight, bone mineral density (BMD), BP, blood glucose, cholesterol, prolactin & antipsychotic TDM",
+      "when": "At perimenopause/menopause onset and regularly during hormonal fluctuations",
+      "action_threshold": "Elevated prolactin -> switch to prolactin-sparing agent; waning efficacy or rising side effects -> check TDM and adjust per CYP pathway."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Older women eliminate drugs more slowly than men (longer LAI dosing intervals may help) and are more vulnerable to QTc prolongation, parkinsonism, akathisia and tardive dyskinesia.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Menopausal oestrogen decline differentially alters hepatic CYP1A2 (loss of inhibition) vs CYP3A4/CYP2D6 (loss of induction).",
+    "cardiac": "Increased vulnerability to QTc prolongation and cardiovascular/cerebrovascular events; both HRT and SERMs (raloxifene) increase VTE risk — avoid oestrogen augmentation in thromboembolic history.",
+    "substance_use": "Take extra care dosing CYP1A2 antipsychotics (clozapine, olanzapine) in menopausal women who smoke."
+  },
+  "warnings": [
+    "OPPOSITE CYP SHIFTS AT MENOPAUSE: Clozapine/olanzapine (CYP1A2) may lose efficacy and need HIGHER doses (esp. in smokers), whereas aripiprazole/lurasidone/quetiapine (CYP3A4) may accumulate and need LOWER doses!",
+    "AVOID PROLACTIN-RAISING ANTIPSYCHOTICS: Amisulpride, risperidone, paliperidone and FGAs deepen hypo-oestrogenism, osteoporosis, cognitive/psychotic worsening and potential breast cancer risk.",
+    "VTE RISK WITH RALOXIFENE & HRT: Both SERMs (raloxifene 60–120 mg/day) and HRT elevate venous thromboembolism risk — screen thromboembolic history before augmenting psychosis.",
+    "HERBAL REMEDIES & POLYPHARMACY: Menopausal women frequently use OTC/herbal remedies and sleep/pain/mood drugs that interact with antipsychotics and alter protein binding."
+  ],
+  "notes": [
+    "See Part 2 (pp.861–864) for HRT contraindications/precautions/risks (Table 10.22), HRT regimens (Table 10.23), topical GSM therapies (Table 10.24) and HRT adverse-effect management (Table 10.25)."
+  ],
+  "verify_flags": [
+    "Minor spelling typo (Book p.857 | PDF p.881): Intro paragraph prints 'a women's last menstrual period' and 'a women's LMP' (should read 'a woman's')."
+  ],
+  "status": "approved"
+}

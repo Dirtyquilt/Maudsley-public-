@@ -1,0 +1,34 @@
+{
+  "id": "modafinil",
+  "generic_name": "Modafinil",
+  "drug_class": "Wakefulness-Promoting Agent",
+  "brands": [
+    "Provigil"
+  ],
+  "synonyms": [
+    "armodafinil"
+  ],
+  "topic_ids": [
+    "ch01-clozapine-common-adverse-effects",
+    "ch01-treatment-of-antipsychotic-induced-weight-gain",
+    "ch02-bipolar-depression-p2",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-psychostimulants-in-depression",
+    "ch03-treatment-resistant-depression-other-reported-treatments",
+    "ch04-gambling-disorder",
+    "ch05-adhd-in-children-and-adolescents-p1",
+    "ch07-drug-choice-in-breastfeeding-p3",
+    "ch07-drug-choice-in-breastfeeding-p4",
+    "ch07-drug-choice-in-pregnancy-p3",
+    "ch07-drug-choice-in-pregnancy-p4",
+    "ch10-bariatric-surgery-p2",
+    "ch10-huntingtons-disease",
+    "ch10-multiple-sclerosis",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p2",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

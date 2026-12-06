@@ -1,0 +1,14 @@
+{
+  "id": "lecanemab",
+  "generic_name": "Lecanemab",
+  "drug_class": "Anti-Amyloid Monoclonal Antibody",
+  "brands": [
+    "Leqembi"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch06-dementia-p4",
+    "ch06-dementia-p5"
+  ],
+  "is_example": false
+}

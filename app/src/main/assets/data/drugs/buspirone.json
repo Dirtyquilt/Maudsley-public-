@@ -1,0 +1,30 @@
+{
+  "id": "buspirone",
+  "generic_name": "Buspirone",
+  "drug_class": "Anxiolytic (5-HT1A Agonist)",
+  "brands": [
+    "Buspar"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-anxiety-spectrum-disorders-p1",
+    "ch03-treatment-resistant-depression-other-reported-treatments",
+    "ch04-alcohol-dependence-p4",
+    "ch04-benzodiazepine-misuse",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch05-anxiety-disorders-in-children-and-adolescents",
+    "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p2",
+    "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p2",
+    "ch08-renal-impairment-p2",
+    "ch10-huntingtons-disease",
+    "ch10-multiple-sclerosis",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p2",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

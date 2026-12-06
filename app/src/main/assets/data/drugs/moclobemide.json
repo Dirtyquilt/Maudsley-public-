@@ -1,0 +1,41 @@
+{
+  "id": "moclobemide",
+  "generic_name": "Moclobemide",
+  "drug_class": "Antidepressant (RIMA)",
+  "brands": [
+    "Manerix"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-clozapine-common-adverse-effects",
+    "ch01-clozapine-induced-hypersalivation",
+    "ch02-bipolar-depression-p2",
+    "ch03-antidepressant-induced-arrhythmia",
+    "ch03-antidepressant-induced-hyponatraemia",
+    "ch03-antidepressant-withdrawal-symptoms",
+    "ch03-antidepressants-and-diabetes-mellitus",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-recognised-minimum-effective-doses-of-antidepressants",
+    "ch03-ssris-and-bleeding-p1",
+    "ch03-switching-antidepressants-p1",
+    "ch03-switching-antidepressants-p2",
+    "ch04-interactions-between-illicit-drugs-and-prescribed-psychotropic-d",
+    "ch06-depression-in-older-adults",
+    "ch07-drug-choice-in-breastfeeding-p2",
+    "ch07-drug-choice-in-pregnancy-p2",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p2",
+    "ch08-renal-impairment-p4",
+    "ch10-epilepsy-p1",
+    "ch10-multiple-sclerosis",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

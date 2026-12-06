@@ -1,0 +1,178 @@
+{
+  "id": "ch03-management-of-treatment-resistant-depression-commonly-used-treat",
+  "title": "Treatment-resistant depression (TRD): commonly used, well-supported augmentations & combinations (Table 3.3)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-depression",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "brexpiprazole",
+    "cariprazine",
+    "lithium",
+    "olanzapine",
+    "fluoxetine",
+    "quetiapine",
+    "bupropion",
+    "venlafaxine",
+    "mianserin",
+    "mirtazapine"
+  ],
+  "drug_roles": {
+    "aripiprazole": "commonly used TRD adjunct (2-20mg/day; low doses 2-10mg/day may suffice); strong NMA support; watch akathisia (>=10mg/day) & insomnia",
+    "brexpiprazole": "effective D2 partial agonist adjunct alongside aripiprazole in TRD (Table 3.3)",
+    "cariprazine": "effective D2 partial agonist adjunct alongside aripiprazole in TRD (Table 3.3)",
+    "lithium": "well-established, NICE-recommended TRD adjunct — target plasma level 0.4-0.8mmol/L initially, increasing up to 1.0mmol/L if suboptimal response",
+    "olanzapine": "combine with fluoxetine (US licensed 6.25-12.5mg + 25-50mg/day [Symbyax 6/25-12/50mg], or 5+20mg -> 10+40mg/day); olanzapine + TCA or olanzapine alone may also be effective; weight gain risk",
+    "fluoxetine": "combine with olanzapine (25-50mg/day in US combo, or 20->40mg/day separately) for TRD",
+    "quetiapine": "commonly used adjunct to SSRI/SNRI (150mg or 300mg/day); strong evidence, possibly more effective than lithium; watch dry mouth, sedation, constipation, weight gain",
+    "bupropion": "combine with SSRI (up to 400mg/day); well tolerated & may improve sexual adverse effects; unlicensed for depression in UK",
+    "venlafaxine": "combine with mianserin (30mg/day) or mirtazapine (30-45mg/day) — NICE recommended",
+    "mianserin": "combine with SSRI or venlafaxine (30mg/day); NICE recommended; watch blood dyscrasia risk & theoretical serotonin syndrome",
+    "mirtazapine": "combine with SSRI or venlafaxine (30-45mg/day); NICE recommended & widely used, though one primary-care RCT (MIR) showed no advantage; watch weight gain, sedation & theoretical serotonin syndrome"
+  },
+  "synonyms": [
+    "Table 3.3",
+    "TRD",
+    "difficult-to-treat depression",
+    "DTD",
+    "STAR*D",
+    "Maudsley staging method",
+    "SGA augmentation",
+    "lithium augmentation"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Management of treatment-resistant depression – commonly used treatments",
+    "book_pages": "348-350",
+    "pdf_pages": "372-374",
+    "tables_figures": [
+      "Table 3.3 (pp.348-349)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Add Aripiprazole (or Brexpiprazole / Cariprazine) to antidepressant",
+      "drug_id": "aripiprazole",
+      "start_dose": "2-5mg/day",
+      "usual_dose": "2-10mg/day (low doses may be effective; range 2-20mg/day)",
+      "max_dose": "20mg/day",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Strong evidence base and meta-analytic support; usually well tolerated and safe. Akathisia/restlessness common at standard doses (>=10mg/day); insomnia can be problematic."
+    },
+    {
+      "drug": "Add Quetiapine to SSRI/SNRI",
+      "drug_id": "quetiapine",
+      "start_dose": "50-150mg/day",
+      "usual_dose": "150mg or 300mg/day",
+      "max_dose": "300mg/day (Table 3.3 TRD range)",
+      "route": "PO",
+      "frequency": "Daily (usually night)",
+      "notes": "Strong evidence base; possibly more effective than lithium. Watch dry mouth, sedation, constipation, and longer-term weight gain."
+    },
+    {
+      "drug": "Add Lithium to antidepressant",
+      "drug_id": "lithium",
+      "start_dose": "Standard initiation (400mg ON; 200mg elderly)",
+      "usual_dose": "Target 12h plasma level 0.4-0.8mmol/L initially",
+      "max_dose": "Up to 1.0mmol/L if suboptimal response",
+      "route": "PO",
+      "frequency": "Once daily at night",
+      "notes": "Well-established, NICE-recommended, supported by meta-analyses. Requires essential plasma-level monitoring and usually specialist referral."
+    },
+    {
+      "drug": "SSRI or Venlafaxine + Mirtazapine (or Mianserin)",
+      "drug_id": "mirtazapine",
+      "start_dose": "Mirtazapine 15-30mg/day (or Mianserin 30mg/day)",
+      "usual_dose": "Mirtazapine 30-45mg/day (or Mianserin 30mg/day)",
+      "max_dose": "Mirtazapine 45mg/day; Mianserin 30mg/day",
+      "route": "PO",
+      "frequency": "Once daily at night",
+      "notes": "NICE recommended and widely used. Counsel patient on theoretical serotonin syndrome risk; watch weight gain/sedation (mirtazapine) and blood dyscrasias (mianserin). Note: one primary-care RCT (MIR) showed no advantage for adding mirtazapine to SSRI/SNRIs."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EXCLUDE UNRECOGNISED BIPOLAR DEPRESSION & STAGE SEVERITY: Before escalating polypharmacy, actively screen for unrecognised bipolar depression — a significant minority of apparently resistant unipolar depression is bipolar depression (which responds poorly to standard antidepressants; manage per Chapter 2). Follow evidence-based protocols and grade severity (e.g. Maudsley Staging Method); frame expectations realistically ('difficult-to-treat depression'). Note STAR*D limitations: high dropout, open/unblinded, 93% of 1,518 remitters relapsed/dropped out by 12 months, and original-protocol reanalysis found 35% overall remission (not the claimed 67%).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Diagnostic & adherence review",
+      "duration": "Mandatory before TRD escalation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SELECT AN EVIDENCE-BASED AUGMENTATION OR COMBINATION (Table 3.3 — no preference implied by order): (1) Add Aripiprazole 2-20mg/day (2-10mg/day often effective; brexpiprazole & cariprazine also effective); (2) Add Quetiapine 150mg or 300mg/day to SSRI/SNRI (possibly more effective than lithium); (3) Add Lithium (0.4-0.8mmol/L initially -> up to 1.0mmol/L if suboptimal); (4) Combine Olanzapine + Fluoxetine (5+20mg -> 10+40mg/day where combo unavailable; US licensed 6.25-12.5mg + 25-50mg/day; olanzapine + TCA or alone may also help); (5) Combine SSRI + Bupropion up to 400mg/day (may improve sexual AEs; unlicensed for depression in UK); (6) Combine SSRI or Venlafaxine + Mianserin 30mg/day or Mirtazapine 30-45mg/day (NICE recommended).",
+      "drug": "Aripiprazole / Quetiapine / Lithium / Olanzapine+Fluoxetine / Bupropion / Mirtazapine or Mianserin",
+      "drug_id": "aripiprazole",
+      "dose": "See Table 3.3 specific regimens",
+      "duration": "Adequate augmentation trial",
+      "if_no_response": "Proceed to Table 3.4 well-supported specialist options (ketamine/esketamine, lamotrigine, ECT, tri-iodothyronine)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Sexual dysfunction on SSRI requiring TRD augmentation",
+      "action": "Consider SSRI + Bupropion (up to 400mg/day) — well tolerated and may improve antidepressant-induced sexual adverse effects (note: unlicensed for depression in the UK)."
+    },
+    {
+      "condition": "Patient develops akathisia or insomnia on aripiprazole augmentation",
+      "action": "Use low doses (2-10mg/day) — akathisia and restlessness are common at standard doses (>=10mg/day) whereas lower doses are often effective."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.3 Commonly used, well-supported treatments for treatment-resistant depression (no order preference, pp.348-349)",
+      "headers": [
+        "Treatment & dose",
+        "Advantages",
+        "Disadvantages"
+      ],
+      "rows": [
+        ["Add Aripiprazole 2-20mg/day to antidepressant (Brexpiprazole & Cariprazine also effective)", "Good evidence base; usually well tolerated & safe; low doses (2-10mg/day) may be effective; meta-analysis support", "Akathisia & restlessness common at >=10mg/day; insomnia may be problematic"],
+        ["Add Lithium (0.4-0.8mmol/L initially -> up to 1.0mmol/L if suboptimal)", "Well established & well supported; NICE recommended; meta-analysis support", "Poorer tolerability at higher levels; potentially toxic; usually needs specialist referral; plasma level monitoring essential"],
+        ["Combine Olanzapine + Fluoxetine (6.25-12.5mg + 25-50mg/day US*; 5+20mg -> 10+40mg/day if separate)", "Well researched; usually well tolerated; olanzapine + TCA or olanzapine alone may also work", "Weight gain risk; limited clinical experience outside USA; most data are from bipolar depression"],
+        ["Add Quetiapine 150mg or 300mg/day to SSRI/SNRI", "Good evidence base; usually well tolerated; plausible antidepressant mechanism; possibly more effective than lithium", "Dry mouth, sedation, constipation; longer-term weight gain risk"],
+        ["SSRI + Bupropion (up to 400mg/day)", "Well tolerated; may improve sexual adverse effects", "Not licensed for depression in the UK"],
+        ["SSRI or Venlafaxine + Mianserin (30mg/day) or Mirtazapine (30-45mg/day)", "NICE recommended; usually well tolerated; widely used", "Theoretical serotonin syndrome risk (inform patient); blood dyscrasia risk (mianserin); weight gain & sedation (mirtazapine); one RCT (MIR) showed no advantage for mirtazapine added to SSRI/SNRIs"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Agent-specific safety monitoring (lithium 12h levels/eGFR/TFTs; metabolic panel for olanzapine/quetiapine; FBC for mianserin; akathisia for aripiprazole)",
+      "when": "Baseline and regularly during augmentation",
+      "action_threshold": "Maintain lithium 0.4-0.8mmol/L (up to 1.0mmol/L); watch serotonin syndrome symptoms with SSRI/SNRI + mirtazapine/mianserin; check FBC if fever/sore throat/infection on mianserin."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Always rule out unrecognised bipolar depression before escalating antidepressant polypharmacy.",
+    "Inform patients of the theoretical risk of serotonin syndrome when combining SSRIs/venlafaxine with mirtazapine or mianserin.",
+    "Mianserin carries a risk of blood dyscrasias — monitor clinically and check FBC if infection symptoms occur.",
+    "Aripiprazole >=10mg/day commonly causes akathisia and restlessness — try 2-10mg/day first."
+  ],
+  "notes": [
+    "Reanalysis of STAR*D using original protocol criteria yielded an overall remission rate of 35% (versus the widely quoted 67%), with 93% of 1,518 remitted patients relapsing or dropping out by 12 months.",
+    "Book pp.349-350 contain References."
+  ],
+  "verify_flags": [
+    "Minor strength rounding discrepancy in Table 3.3 (Book p.349 | PDF p.373): prints US licensed olanzapine/fluoxetine dose as '6.25-12.5mg + 25-50mg daily', whereas the actual US Symbyax capsule strengths are 6/25mg and 12/50mg (as printed correctly in Table 2.9, p.320)."
+  ],
+  "status": "approved"
+}

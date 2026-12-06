@@ -1,0 +1,33 @@
+{
+  "id": "donepezil",
+  "generic_name": "Donepezil",
+  "drug_class": "Cholinesterase Inhibitor",
+  "brands": [
+    "Aricept"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-treatment-of-tardive-dyskinesia",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch06-dementia-p1",
+    "ch06-dementia-p2",
+    "ch06-dementia-p3",
+    "ch06-dementia-p4",
+    "ch06-dementia-p5",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p1",
+    "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch10-epilepsy-p2",
+    "ch10-multiple-sclerosis",
+    "ch10-parkinsons-disease",
+    "ch11-drug-interactions-with-alcohol",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

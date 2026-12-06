@@ -1,0 +1,226 @@
+{
+  "id": "ch01-acutely-disturbed-or-violent-behaviour-p2",
+  "title": "Rapid tranquillisation protocol, post-RT monitoring & zuclopenthixol acetate (Part 2)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "acutely-disturbed-behaviour",
+    "schizophrenia",
+    "qt-prolongation-ecg",
+    "neuroleptic-malignant-syndrome"
+  ],
+  "drug_tags": [
+    "lorazepam",
+    "promethazine",
+    "midazolam",
+    "olanzapine",
+    "risperidone",
+    "quetiapine",
+    "haloperidol",
+    "aripiprazole",
+    "diazepam",
+    "ketamine",
+    "flumazenil",
+    "procyclidine",
+    "zuclopenthixol",
+    "droperidol"
+  ],
+  "drug_roles": {
+    "lorazepam": "Step 2 oral (1–2mg if on regular antipsychotic); Step 3 IM (2mg; 4mg used in some centres); IV route also possible",
+    "promethazine": "Step 2 oral (25–50mg); Step 3 IM (50mg, no dilution needed, max 100mg/day, assess at 1–2h; helpful if benzodiazepine-tolerant)",
+    "midazolam": "Step 2 buccal (10mg, unlicensed); Step 3 IM alternative (5–15mg; 5mg usually adequate; higher respiratory depression risk); IV option",
+    "olanzapine": "Step 2 oral (10mg if not on regular/LAI antipsychotic); Step 3 IM (10mg; strictly avoid co-administration with IM benzodiazepine)",
+    "risperidone": "Step 2 oral (1–2mg if not on regular/LAI antipsychotic)",
+    "quetiapine": "Step 2 oral (50–100mg if not on regular/LAI antipsychotic)",
+    "haloperidol": "Step 2 oral (5mg + promethazine 25mg, UK/EU ECG required); Step 3 last-choice IM (5mg + IM promethazine, pretreatment ECG, IM procyclidine ready)",
+    "aripiprazole": "Step 3 IM (9.75mg; lower hypotension risk than olanzapine, lower efficacy)",
+    "diazepam": "Step 4 IV (10mg over >=2 min, repeat every 5–10 min up to 3 doses; flumazenil ready)",
+    "ketamine": "Step 5 expert advice: transfer to medical unit for IM ketamine",
+    "flumazenil": "antidote kept ready for parenteral benzodiazepine respiratory depression",
+    "procyclidine": "IM anticholinergic kept ready whenever IM haloperidol is used",
+    "zuclopenthixol": "zuclopenthixol acetate (Acuphase): unsuitable for RT (slow onset; peak 36h, duration ~72h); reserved for repeated short-acting IM requirement",
+    "droperidol": "Step 5 IV option (adverse effects common)"
+  },
+  "synonyms": [
+    "RT summary",
+    "rapid tranquillisation protocol",
+    "Acuphase",
+    "zuclopenthixol acetate",
+    "ZA",
+    "post-RT monitoring",
+    "buccal midazolam"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Acutely disturbed or violent behaviour (Part 2 of 3)",
+    "book_pages": "66-69",
+    "pdf_pages": "90-93",
+    "tables_figures": [
+      "Zuclopenthixol acetate (Acuphase) box (p.67)",
+      "Rapid tranquillisation summary (pp.68-69)",
+      "Rapid tranquillisation physical monitoring box (p.69)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Oral Lorazepam (patient on regular antipsychotic)",
+      "drug_id": "lorazepam",
+      "start_dose": "1–2mg",
+      "usual_dose": "1–2mg",
+      "max_dose": "Escalate to IM after 2 failed oral doses",
+      "route": "Oral",
+      "frequency": "Repeat after 45–60 min if required",
+      "notes": "Alternatives if on regular antipsychotic: oral promethazine 25–50mg, or buccal midazolam 10mg (unlicensed). If NOT taking regular/LAI antipsychotic: oral olanzapine 10mg, risperidone 1–2mg, quetiapine 50–100mg, or haloperidol 5mg + promethazine 25mg (ECG required in UK/EU)."
+    },
+    {
+      "drug": "IM Lorazepam (Step 3 IM rapid tranquillisation)",
+      "drug_id": "lorazepam",
+      "start_dose": "2mg (some centres use 4mg)",
+      "usual_dose": "2mg",
+      "max_dose": "Repeat after 30–60 min if inadequate effect",
+      "route": "IM (verify manufacturer dilution instructions)",
+      "frequency": "Repeat after 30–60 min if required",
+      "notes": "Keep flumazenil ready. Alternative IM benzodiazepine: midazolam 5–15mg (5mg usually adequate; higher respiratory depression risk). Other IM options: promethazine 50mg (max 100mg/day), olanzapine 10mg, aripiprazole 9.75mg, haloperidol 5mg (last resort)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Rule out an acute medical cause, optimise regular medication, and apply non-pharmacological interventions first (de-escalation, time out, safe placement). Goal is calming without over-sedation; reduce doses in children, adolescents, and older adults.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": "Offer oral/buccal medication (Step 2)."
+    },
+    {
+      "n": 2,
+      "action": "Offer oral (or buccal) medication based on baseline antipsychotic exposure. Repeat once after 45–60 min if needed; may combine a sedative with an antipsychotic.",
+      "drug": "Lorazepam / Promethazine / Buccal Midazolam / Oral SGA",
+      "drug_id": "lorazepam",
+      "dose": "Taking regular AP: lorazepam 1–2mg PO, promethazine 25–50mg PO, or midazolam 10mg buccal (unlicensed). Not taking regular/LAI AP: olanzapine 10mg PO, risperidone 1–2mg PO, quetiapine 50–100mg PO, or haloperidol 5mg PO + promethazine 25mg PO (ECG required UK/EU)",
+      "duration": "Reassess and repeat after 45–60 min if needed",
+      "if_no_response": "Escalate to Step 3 (IM) after two failed oral doses, or immediately if severe risk to self or others."
+    },
+    {
+      "n": 3,
+      "action": "Administer IM treatment (never mix drugs in one syringe; never pair IM olanzapine with IM benzodiazepine). Reassess and repeat after 30–60 min if inadequate response (allow 1–2 hours after IM promethazine).",
+      "drug": "Lorazepam / Promethazine / Olanzapine / Aripiprazole / Haloperidol",
+      "drug_id": "lorazepam",
+      "dose": "Lorazepam 2mg IM (or 4mg; alt midazolam 5–15mg IM, 5mg usually enough) | Promethazine 50mg IM (max 100mg/day, undiluted) | Olanzapine 10mg IM | Aripiprazole 9.75mg IM | Haloperidol 5mg IM (last choice + IM promethazine + IM procyclidine ready + pretreatment ECG)",
+      "duration": "Repeat after 30–60 min (1–2h for promethazine)",
+      "if_no_response": "If monotherapy fails, consider IM haloperidol + lorazepam or IM haloperidol + promethazine. If still ineffective, move to Step 4."
+    },
+    {
+      "n": 4,
+      "action": "IV benzodiazepine when immediate sedation is essential (avoids delayed IM absorption accumulation; diazepam minimises local vein irritation; IV lorazepam or IV midazolam are alternatives, though IV midazolam frequently depresses respiration). Keep flumazenil immediately ready.",
+      "drug": "Diazepam",
+      "drug_id": "diazepam",
+      "dose": "10mg IV over at least 2 minutes",
+      "duration": "Repeat every 5–10 minutes if needed (maximum 3 repeat doses)",
+      "if_no_response": "Escalate to Step 5 (expert consultation)."
+    },
+    {
+      "n": 5,
+      "action": "Obtain senior/specialist advice: consider transfer to a medical unit for IM ketamine. Remaining last-resort options (IV olanzapine, IV droperidol, IV haloperidol) carry high adverse-effect rates; ECT is another option.",
+      "drug": "Ketamine",
+      "drug_id": "ketamine",
+      "dose": "IM ketamine in a medical setting",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 6,
+      "action": "Mandatory post-parenteral monitoring: record temperature, pulse, blood pressure, and respiratory rate every 15 min for 1 hour, then hourly until ambulatory. Maintain continuous line-of-sight observation for at least 1 hour and until clearly walking.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "q15min x 1h, then hourly until ambulatory",
+      "if_no_response": "If patient sleeps or loses consciousness, use continuous pulse oximetry and assign a nurse to stay until ambulatory. Manage complications per Part 3 (p.70)."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Zuclopenthixol acetate (Acuphase) — strict restrictions (pp.66–67)",
+      "action": "NOT a rapid tranquilliser (sedation starts at 2–4h, antipsychotic effect >=8h, peak plasma ~36h, duration ~72h). Only consider after an acutely psychotic patient needs repeated short-acting injections (ideally with prior known good Acuphase response). Wait >=15 min after IV or >=60 min after IM injections before giving ZA. Contraindicated in physically struggling patients (intravasation/oil embolus risk) and antipsychotic-naive patients (prolonged EPS risk)."
+    },
+    {
+      "condition": "Benzodiazepine-tolerant patient requiring IM RT",
+      "action": "Prefer IM promethazine 50mg (no dilution needed, max 100mg/day; allow 1–2 hours to judge response)."
+    },
+    {
+      "condition": "Patient refuses vital sign checks post-RT",
+      "action": "Maintain continuous visual observation for fever, hypoxia, hypotension, over-sedation, and physical distress."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Rapid tranquillisation dosing quick-reference (pp.68–69)",
+      "headers": [
+        "Stage & route",
+        "Drug",
+        "Dose & repeat timing",
+        "Key safety notes"
+      ],
+      "rows": [
+        ["Step 2 Oral (on regular AP)", "Lorazepam", "1–2mg; repeat 45–60 min", "Disinhibition risk in young, elderly, brain injury"],
+        ["Step 2 Oral (on regular AP)", "Promethazine", "25–50mg; repeat 45–60 min", "Slow onset; max 100mg/day"],
+        ["Step 2 Buccal (on regular AP)", "Midazolam", "10mg buccal; repeat 45–60 min", "Unlicensed; may avoid IM injection"],
+        ["Step 2 Oral (no regular/LAI AP)", "Olanzapine", "10mg; repeat 45–60 min", "Switch to IM if 2 doses fail"],
+        ["Step 2 Oral (no regular/LAI AP)", "Risperidone", "1–2mg; repeat 45–60 min", "Switch to IM if 2 doses fail"],
+        ["Step 2 Oral (no regular/LAI AP)", "Quetiapine", "50–100mg; repeat 45–60 min", "Switch to IM if 2 doses fail"],
+        ["Step 2 Oral (no regular/LAI AP)", "Haloperidol + Promethazine", "5mg + 25mg", "ECG required in UK/EU"],
+        ["Step 3 IM", "Lorazepam", "2mg (or 4mg); repeat 30–60 min", "Check brand dilution; flumazenil ready; alt midazolam 5–15mg IM (5mg usually adequate)"],
+        ["Step 3 IM", "Promethazine", "50mg (max 100mg/day); wait 1–2h", "Undiluted IM; useful if BZD-tolerant; rare NMS; may inhibit haloperidol metabolism on repeat dosing"],
+        ["Step 3 IM", "Olanzapine", "10mg; repeat 30–60 min", "NEVER combine with IM benzodiazepine (especially with alcohol)"],
+        ["Step 3 IM", "Aripiprazole", "9.75mg; repeat 30–60 min", "Less hypotension than olanzapine, lower efficacy"],
+        ["Step 3 IM", "Haloperidol", "5mg; repeat 30–60 min", "Last choice; combine with IM promethazine; IM procyclidine ready; pretreatment ECG required"],
+        ["Step 4 IV", "Diazepam", "10mg IV over >=2 min; repeat 5–10 min (up to 3x)", "Flumazenil ready; avoids local site reactions"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Temperature, pulse, blood pressure, respiratory rate",
+      "when": "Every 15 minutes for 1 hour post-parenteral RT, then hourly until ambulatory",
+      "action_threshold": "Act immediately on RR <10/min, SpO2 <90%, pulse <50/min or irregular, BP drop >30mmHg or diastolic <50mmHg, or fever (see Part 3 p.70)"
+    },
+    {
+      "test": "Continuous observation & pulse oximetry",
+      "when": "In-sight observation >=1 hour until ambulatory; continuous SpO2 + dedicated nurse if asleep/unconscious",
+      "action_threshold": "Oxygen/airway escalation if SpO2 <90% or over-sedation"
+    },
+    {
+      "test": "ECG and bloods (haematology / electrolytes)",
+      "when": "Strongly advised for parenteral antipsychotics (especially high doses); mandatory for haloperidol",
+      "action_threshold": "Stress, agitation, and hypokalaemia amplify arrhythmia/QTc risk"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Reduce RT doses; heightened benzodiazepine disinhibition risk.",
+    "children": "Reduce RT doses in children/adolescents; heightened benzodiazepine disinhibition risk in the very young.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Pretreatment ECG required for haloperidol; ECG strongly advised after parenteral antipsychotics.",
+    "substance_use": "Strictly avoid combining IM olanzapine with IM benzodiazepines, particularly after alcohol intake."
+  },
+  "warnings": [
+    "NEVER co-administer IM olanzapine with an IM benzodiazepine, particularly if alcohol has been consumed.",
+    "NEVER mix separate RT drugs in the same syringe.",
+    "Haloperidol is the LAST IM option: co-prescribe IM promethazine, keep IM procyclidine ready, and obtain pretreatment ECG.",
+    "NEVER use zuclopenthixol acetate (Acuphase) for rapid tranquillisation, in physically resistant patients (oil embolus/intravasation risk), or in antipsychotic-naive patients (prolonged EPS).",
+    "Keep flumazenil immediately available for all parenteral benzodiazepines; midazolam carries higher respiratory depression risk than lorazepam."
+  ],
+  "notes": [
+    "Promethazine note (p.69): slow onset, undiluted IM, max 100mg/day, wait 1–2h to judge effect; rare NMS reported; repeated co-use with haloperidol may inhibit haloperidol metabolism.",
+    "Minimum interval before zuclopenthixol acetate: 15 min after IV or 60 min after IM short-acting agents."
+  ],
+  "verify_flags": [
+    "Rapid tranquillisation summary (book pp.68–69, PDF pp.92–93): Footnote 'c' (IM promethazine) is printed in Notes on p.69, whereas the Step 3 'Promethazine 50mg' entry on p.68 omits the superscript 'c' indicator."
+  ],
+  "status": "approved"
+}

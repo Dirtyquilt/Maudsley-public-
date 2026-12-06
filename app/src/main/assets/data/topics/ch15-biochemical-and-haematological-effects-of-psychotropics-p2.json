@@ -1,0 +1,355 @@
+{
+  "id": "ch15-biochemical-and-haematological-effects-of-psychotropics-p2",
+  "title": "Biochemical and Haematological Effects of Psychotropics (Part 2 of 2): Electrolytes, Prolactin & Thyroid (Table 15.1) + Complete Haematology (Table 15.2)",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "biochemical-haematological-and-non-psychotropic-ae"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "amitriptyline",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "buprenorphine",
+    "bupropion",
+    "buspirone",
+    "carbamazepine",
+    "cariprazine",
+    "chlordiazepoxide",
+    "chlorpromazine",
+    "citalopram",
+    "clomipramine",
+    "clonazepam",
+    "clonidine",
+    "clozapine",
+    "deutetrabenazine",
+    "dexamfetamine",
+    "diazepam",
+    "disulfiram",
+    "donepezil",
+    "duloxetine",
+    "fluoxetine",
+    "fluphenazine",
+    "fluvoxamine",
+    "galantamine",
+    "haloperidol",
+    "imipramine",
+    "lamotrigine",
+    "levomepromazine",
+    "liothyronine",
+    "lithium",
+    "lorazepam",
+    "loxapine",
+    "lumateperone",
+    "lurasidone",
+    "memantine",
+    "methadone",
+    "methylphenidate",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "modafinil",
+    "naltrexone",
+    "olanzapine",
+    "oxazepam",
+    "paliperidone",
+    "paroxetine",
+    "phenelzine",
+    "pimozide",
+    "pirenzepine",
+    "prazosin",
+    "pregabalin",
+    "promethazine",
+    "propranolol",
+    "quetiapine",
+    "reboxetine",
+    "risperidone",
+    "rivastigmine",
+    "sertraline",
+    "sulpiride",
+    "tetrabenazine",
+    "thiothixene",
+    "topiramate",
+    "tranylcypromine",
+    "trazodone",
+    "trifluoperazine",
+    "valbenazine",
+    "valproate",
+    "venlafaxine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 15.1: Strongly raises prolactin (>600 mU/L); lowers sodium (antipsychotic SIADH)",
+    "amitriptyline": "Tables 15.1 & 15.2: Raises prolactin & basophils (TCAs), eosinophils; lowers sodium (SIADH), platelets; associated with leucopenia & agranulocytosis (TCAs)",
+    "aripiprazole": "Tables 15.1 & 15.2: Minimal prolactin rise — MAY LOWER PROLACTIN! Raises TSH (rarely lowers T4); lowers Hb; rare agranulocytosis",
+    "asenapine": "Tables 15.1 & 15.2: Minimal effect on prolactin; reported leucopenia",
+    "brexpiprazole": "Table 15.1: Minimal effect on prolactin",
+    "buprenorphine": "Table 15.2: Lowers ESR, Hb, PCV & RBC",
+    "bupropion": "Table 15.2: Raises eosinophils & neutrophils; lowers Hb & platelets; reported leucopenia",
+    "buspirone": "Tables 15.1 & 15.2: Raises prolactin & eosinophils; lowers platelets",
+    "carbamazepine": "Tables 15.1 & 15.2: Raises TSH, urea, eosinophils, neutrophils (or lowers†), RDW; lowers phosphate, sodium (SIADH), T4 & total T3, Hb, RBC, reticulocytes (PURE RED CELL APLASIA!), platelets, PT/INR; AGRANULOCYTOSIS & leucopenia",
+    "cariprazine": "Tables 15.1 & 15.2: Minimal effect on prolactin; reported leucopenia",
+    "chlordiazepoxide": "Table 15.2: Lowers Hb, platelets (plus IMPAIRED PLATELET AGGREGATION), RBC & reticulocytes; raises RDW; rare agranulocytosis",
+    "chlorpromazine": "Table 15.2: Raises aPTT (phenothiazines esp. CPZ!), eosinophils, neutrophils; lowers Hb, platelets, RBC, reticulocytes; AGRANULOCYTOSIS & leucopenia",
+    "citalopram": "Table 15.2: Raises neutrophils & RDW; reported leucopenia; IMPAIRED PLATELET AGGREGATION (SSRIs); lowers sodium (SIADH)",
+    "clomipramine": "Table 15.2: Reported leucopenia (plus TCA class effects)",
+    "clonazepam": "Table 15.2: Raises eosinophils & RDW; lowers platelets; reported leucopenia",
+    "clonidine": "Tables 15.1 & 15.2: Lowers sodium & platelets",
+    "clozapine": "Tables 15.1 & 15.2: Minimal prolactin; raises urate, basophils, eosinophils, ESR, Hb, neutrophils (or lowers† — AGRANULOCYTOSIS, neutropenia, leucopenia & MORNING PSEUDO-NEUTROPENIA‡!), PCV (rare); lowers lymphocytes, platelets†, reticulocytes (PURE RED CELL APLASIA!) & rarely T4",
+    "deutetrabenazine": "Table 15.1: Raises prolactin",
+    "dexamfetamine": "Tables 15.1 & 15.2: Raises phosphate & ESR; heavy amfetamine rarely raises T4",
+    "diazepam": "Tables 15.1 & 15.2: Raises testosterone & RDW; lowers platelets (plus IMPAIRED PLATELET AGGREGATION); rare agranulocytosis",
+    "disulfiram": "Tables 15.1 & 15.2: Lowers potassium; raises PT/INR",
+    "donepezil": "Tables 15.1 & 15.2: Lowers sodium, Hb, platelets & RBC; raises eosinophils",
+    "duloxetine": "Table 15.2: Raises neutrophils; lowers Hb & platelets; reported leucopenia",
+    "fluoxetine": "Table 15.2: Raises neutrophils & PT/INR; lowers platelets (plus IMPAIRED PLATELET AGGREGATION); reported leucopenia",
+    "fluphenazine": "Table 15.2: Raises eosinophils & neutrophils; lowers platelets; agranulocytosis & leucopenia",
+    "fluvoxamine": "Table 15.2: Raises PT/INR; IMPAIRED PLATELET AGGREGATION",
+    "galantamine": "Table 15.2: Lowers Hb; reported leucopenia",
+    "haloperidol": "Tables 15.1 & 15.2: Strongly raises prolactin; lowers potassium & RBC; raises eosinophils, monocytes & neutrophils; agranulocytosis & leucopenia",
+    "imipramine": "Table 15.2: Especially implicated among TCAs in AGRANULOCYTOSIS",
+    "lamotrigine": "Table 15.2: Raises neutrophils, platelets (or lowers!) & RDW; reported leucopenia",
+    "levomepromazine": "Table 15.2: Raises ESR",
+    "liothyronine": "Table 15.1: Lowers thyroxine (T4)",
+    "lithium": "Tables 15.1 & 15.2: Raises potassium (or lowers!), sodium (in OVERDOSE; lowers in SIADH!), TSH, neutrophils, platelets† & RBC; lowers phosphate, T4 (decreases secretion), total T3 & lymphocytes",
+    "lorazepam": "Table 15.2: Reported leucopenia",
+    "loxapine": "Table 15.2: Raises eosinophils",
+    "lumateperone": "Table 15.2: Reported leucopenia",
+    "lurasidone": "Tables 15.1 & 15.2: Minimal prolactin effect; reported leucopenia",
+    "memantine": "Tables 15.1 & 15.2: Lowers sodium & Hb; raises RDW; reported leucopenia",
+    "methadone": "Tables 15.1 & 15.2: Raises triiodothyronine (T3); lowers platelets (opioids raise lymphocytes & lower testosterone/T4)",
+    "methylphenidate": "Table 15.2: Raises eosinophils (IV abuse only); lowers platelets",
+    "mianserin": "Tables 15.1 & 15.2: Lowers phosphate, potassium & Hb; AGRANULOCYTOSIS & leucopenia",
+    "mirtazapine": "Table 15.2: Raises PT/INR & RDW; lowers lymphocytes (rare) & platelets; AGRANULOCYTOSIS & leucopenia",
+    "moclobemide": "Table 15.1: Lowers TSH; rarely raises T4",
+    "modafinil": "Table 15.2: Raises eosinophils; rarely lowers aPTT; reported leucopenia",
+    "naltrexone": "Table 15.2: Raises eosinophils (parenteral) & lymphocytes; lowers PCV & platelets",
+    "olanzapine": "Tables 15.1 & 15.2: Minimal prolactin; raises urate, eosinophils & neutrophils; rarely lowers total protein; lowers platelets; agranulocytosis & leucopenia",
+    "oxazepam": "Table 15.2: Reported leucopenia",
+    "paliperidone": "Tables 15.1 & 15.2: Strongly raises prolactin; raises eosinophils & neutrophils; lowers platelets; agranulocytosis & leucopenia",
+    "paroxetine": "Table 15.2: IMPAIRED PLATELET AGGREGATION (SSRIs); lowers sodium (SIADH)",
+    "phenelzine": "Table 15.2: Reported leucopenia (MAOIs raise prolactin & lower Hb)",
+    "pimozide": "Table 15.1: Strongly raises prolactin",
+    "pirenzepine": "Tables 15.1 & 15.2: Lowers prolactin & platelets; rare agranulocytosis",
+    "prazosin": "Table 15.1: Raises urate (uric acid)",
+    "pregabalin": "Tables 15.1 & 15.2: Lowers potassium; reported leucopenia",
+    "promethazine": "Table 15.2: Raises eosinophils; lowers Hb & platelets; agranulocytosis & leucopenia",
+    "propranolol": "Table 15.1: Rarely raises T4; lowers total T3 (beta-blockers raise potassium & eosinophils; lower platelets)",
+    "quetiapine": "Tables 15.1 & 15.2: Minimal prolactin; raises TSH (rarely lowers T4), eosinophils & neutrophils; lowers platelets & RBC; reported leucopenia",
+    "reboxetine": "Table 15.1: Lowers potassium",
+    "risperidone": "Tables 15.1 & 15.2: Strongly raises prolactin; raises eosinophils & neutrophils; lowers platelets; agranulocytosis & leucopenia",
+    "rivastigmine": "Tables 15.1 & 15.2: Raises TSH (rarely lowers T4) & neutrophils; lowers potassium, sodium, Hb & platelets",
+    "sertraline": "Tables 15.1 & 15.2: Raises TSH (rarely lowers T4) & RDW; slightly lowers urate; lowers platelets (plus IMPAIRED PLATELET AGGREGATION); neutropenia",
+    "sulpiride": "Table 15.1: Strongly raises prolactin",
+    "tetrabenazine": "Table 15.1: Raises prolactin",
+    "thiothixene": "Table 15.2 ('tiotixene'): Raises neutrophils; lowers PT/INR",
+    "topiramate": "Table 15.1: Raises urate; lowers phosphate & potassium",
+    "tranylcypromine": "Table 15.2: Lowers platelets; raises RDW; agranulocytosis & leucopenia",
+    "trazodone": "Table 15.2: Raises neutrophils & RDW; lowers platelets; neutropenia",
+    "trifluoperazine": "Table 15.2: Lowers Hb, platelets, RBC & reticulocytes",
+    "valbenazine": "Table 15.1: Raises prolactin",
+    "valproate": "Tables 15.1 & 15.2: Slightly raises TSH, lowers T4 & free T3; lowers sodium; raises eosinophils, lymphocytes, PT/INR & RDW; lowers platelets (THROMBOCYTOPENIA & IMPAIRED PLATELET AGGREGATION!) & reticulocytes (PURE RED CELL APLASIA!); agranulocytosis, leucopenia & neutropenia",
+    "venlafaxine": "Tables 15.1 & 15.2: Raises prolactin, eosinophils, neutrophils & RDW; lowers platelets; leucopenia",
+    "ziprasidone": "Tables 15.1 & 15.2: Minimal prolactin effect; lowers platelets; leucopenia"
+  },
+  "synonyms": [
+    "Table 15.1",
+    "Table 15.2",
+    "haematological effects psychotropics",
+    "agranulocytosis",
+    "morning pseudo-neutropenia",
+    "pure red cell aplasia",
+    "SSRI platelet aggregation",
+    "lithium thyroid"
+  ],
+  "source": {
+    "chapter": 15,
+    "section": "Biochemical and haematological effects of psychotropics",
+    "book_pages": "964-968",
+    "pdf_pages": "1015-1019",
+    "tables_figures": [
+      "Table 15.1 Summary of biochemical changes associated with psychotropics — Phosphate to Urea (pp.964-965)",
+      "Table 15.2 Summary of haematological changes associated with psychotropics (pp.965-967)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Critical Haematological Emergencies: Agranulocytosis (Clozapine, Carbamazepine, Mirtazapine, Mianserin, Chlorpromazine, TCAs, Valproate), Pure Red Cell Aplasia & Impaired Platelet Aggregation",
+      "drug_id": "clozapine",
+      "dose": "Benign ethnic neutropenia lowers baseline ANC in African descent; CLOZAPINE MORNING PSEUDO-NEUTROPENIA -> repeat FBC later in the day!",
+      "evidence": "Maudsley 15e (pp.965-967, Table 15.2): Pure red cell aplasia linked to carbamazepine, clozapine & valproate; SSRIs, valproate, diazepam & chlordiazepoxide impair platelet aggregation."
+    },
+    {
+      "drug": "Critical Electrolyte & Endocrine Patterns: Hyponatraemia (SIADH), Hyperprolactinaemia (>600 mU/L) & Hypothyroidism (Lithium, Carbamazepine, Valproate, Quetiapine)",
+      "drug_id": "lithium",
+      "dose": "Sodium <133 mmol/L: SSRIs/SNRIs, ALL antipsychotics, CBZ, VPA, lithium (lithium OVERDOSE raises Na+!) | Prolactin: amisulpride/sulpiride/risperidone/paliperidone/haloperidol/pimozide high; aripiprazole LOWERS!",
+      "evidence": "Maudsley 15e (pp.964-965, Table 15.1): Lithium decreases T4 secretion (raises TSH, lowers T4/total T3) and can both raise and lower potassium."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ELECTROLYTES, PROLACTIN, THYROID, URATE & UREA (pp.964-965, Table 15.1): (1) SODIUM (133–146 mmol/L): Raised by LITHIUM (in overdose); LOWERED via SIADH by antidepressants (esp. SSRIs/SNRIs), ALL antipsychotics, carbamazepine, lithium, valproate, benzos, clonidine, donepezil, rivastigmine & memantine. (2) POTASSIUM (3.5–5.3 mmol/L): Raised by beta-blockers & lithium; lowered by alcohol/delirium tremens, disulfiram, haloperidol, lithium, mianserin, pregabalin, reboxetine, rivastigmine, topiramate, zonisamide, caffeine/cocaine/sympathomimetics. (3) PHOSPHATE (0.8–1.5 mmol/L): Raised by dexamfetamine & NMS; lowered by CBZ, lithium, mianserin, topiramate. (4) PROLACTIN (Normal <350, Abnormal >600 mU/L): Strongly raised by amisulpride, sulpiride, risperidone/paliperidone, haloperidol, pimozide, MAOIs/TCAs/amoxapine, SSRIs/venlafaxine, VMAT2 inhibitors (tetrabenazine/deutetrabenazine/valbenazine), opioids; minimal rise with aripiprazole (MAY LOWER!), asenapine, brexpiprazole, cariprazine, clozapine, lurasidone, olanzapine, quetiapine, ziprasidone; lowered by aripiprazole, dopamine agonists & pirenzepine. (5) THYROID: TSH (0.3–4.0 mU/L) raised by lithium, CBZ, quetiapine, aripiprazole, rivastigmine, sertraline, valproate (slightly); T4 (Free 9–26 pmol/L, Total 60–150 nmol/L) lowered by lithium (decreased secretion), CBZ, valproate, barbiturates, phenytoin, opioids, liothyronine (rarely aripiprazole/clozapine/quetiapine/rivastigmine/sertraline); Free T3 lowered by valproate, Total T3 by CBZ/lithium/propranolol (methadone/heroin raise T3). (6) URATE (F 0.16–0.36, M 0.21–0.43 mmol/L): Raised by clozapine, olanzapine, topiramate, prazosin, acute alcohol, caffeine (false positive); lowered slightly by sertraline. (7) UREA (2.5–7.8 mmol/L): CBZ, levodopa, anticonvulsant hypersensitivity, rhabdomyolysis. (8) TRIGLYCERIDES: Reference range & raising agents omitted in source (see verify_flags!).",
+      "drug": "Check Na+ (SIADH), K+ (DTs/lithium/topiramate), Prolactin (>600 mU/L), TFTs (lithium/CBZ/VPA/quetiapine) & Urate",
+      "drug_id": "lithium",
+      "dose": "Aripiprazole lowers prolactin; lithium overdose raises Na+; chronic SIADH drugs lower Na+",
+      "duration": "Monitor routinely per drug-specific protocols (Chapters 1–3)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "WHITE BLOOD CELLS & NEUTROPHILS (pp.965-966, Table 15.2): (1) NEUTROPHILS (2.0–7.5×10^9/L — lower baseline in BENIGN ETHNIC NEUTROPENIA in African descent!): AGRANULOCYTOSIS reported with CLOZAPINE, CARBAMAZEPINE, chlorpromazine, fluphenazine, haloperidol, olanzapine, risperidone/paliperidone, aripiprazole, mianserin, mirtazapine, TCAs (esp. imipramine), amoxapine, tranylcypromine, valproate, barbiturates, diazepam/chlordiazepoxide, promethazine, pirenzepine, meprobamate & adulterated cocaine! NEUTROPENIA: clozapine, sertraline, trazodone, valproate. LEUCOPENIA: wide list across antipsychotics, antidepressants, CBZ, LTG, VPA, benzos, pregabalin, modafinil, galantamine, memantine. CLINICAL PEARL (Footnote ‡): Clozapine rarely causes 'MORNING PSEUDO-NEUTROPENIA' due to circadian neutrophil variation -> REPEAT FBC LATER IN THE DAY! Note lithium, clozapine†, carbamazepine† & many psychotropics can also RAISE neutrophils. (2) EOSINOPHILS (0.04–0.40×10^9/L): Raised by clozapine, CBZ, VPA, antipsychotics, SSRIs/TCAs/venlafaxine/bupropion, buspirone, clonazepam, donepezil, modafinil, parenteral naltrexone, IV methylphenidate abuse & drug hypersensitivity syndromes (DRESS!). (3) BASOPHILS (0.0–0.1×10^9/L): Clozapine, TCAs (esp. desipramine). (4) LYMPHOCYTES (1.5–4.5×10^9/L): Raised by valproate, naltrexone, opioids, smoking, hypersensitivity; lowered by chronic alcohol, clozapine, lithium, chloral hydrate, rare mirtazapine. (5) MONOCYTES (0.2–0.8×10^9/L): Haloperidol.",
+      "drug": "Recognise agranulocytosis culprits, benign ethnic neutropenia, clozapine morning pseudo-neutropenia & DRESS eosinophilia",
+      "drug_id": "clozapine",
+      "dose": "Unexpected morning neutropenia on clozapine -> repeat FBC later in the same day before abandoning treatment (follow monitoring protocol!)",
+      "duration": "Urgent FBC if sore throat, fever or infection develops on any high-risk psychotropic",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "PLATELETS, COAGULATION & RED CELL INDICES (pp.965-967, Table 15.2): (1) PLATELETS (150–450×10^9/L): Raised by lamotrigine & lithium†; LOWERED (thrombocytopenia) by valproate, carbamazepine, clozapine†, antipsychotics, SSRIs/SNRIs/TCAs, mirtazapine, bupropion, buspirone, benzos, methadone, methylphenidate, naltrexone, donepezil, rivastigmine, alcohol, beta-blockers, hypersensitivity syndromes. IMPAIRED PLATELET AGGREGATION (bleeding risk!): SSRIs (citalopram, fluoxetine, fluvoxamine, paroxetine, sertraline), valproate, diazepam, chlordiazepoxide, piracetam. (2) COAGULATION: aPTT (23–33 s) prolonged by phenothiazines (esp. chlorpromazine — lupus anticoagulant!), rarely shortened by modafinil. PT/INR (10–13 s / 0.8–1.2) RAISED by valproate, fluoxetine, fluvoxamine, mirtazapine, disulfiram, chloral hydrate (+ warfarin interactions); LOWERED by enzyme inducers (CBZ, barbiturates, phenytoin) & thiothixene. (3) RED CELLS, Hb, MCV & RETICULOCYTES: Hb (F 115–165, M 130–180 g/L) raised by clozapine, testosterone & tobacco; lowered by CBZ, CPZ, aripiprazole, bupropion, duloxetine, MAOIs, mianserin, AChEIs, memantine, buprenorphine, trifluoperazine. Megaloblastic macrocytosis (high MCV) with anticonvulsants, nitrous oxide & alcohol. PURE RED CELL APLASIA (low reticulocytes, 0.5–2.5%): CARBAMAZEPINE, CLOZAPINE & VALPROATE! ESR raised by clozapine, dexamfetamine, levomepromazine, SSRIs (lowered by buprenorphine).",
+      "drug": "Watch thrombocytopenia & impaired aggregation (SSRIs/valproate), INR shifts (fluoxetine/fluvoxamine/VPA/CBZ) & pure red cell aplasia (CBZ/clozapine/VPA)",
+      "drug_id": "valproate",
+      "dose": "Valproate impairs BOTH platelet count AND platelet aggregation and can prolong PT/INR",
+      "duration": "Check FBC & coagulation prior to surgery or if unexplained bruising/bleeding occurs",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on clozapine has borderline low morning neutrophil count without infection",
+      "action": "Consider circadian 'morning pseudo-neutropenia' (Table 15.2 footnote ‡) — repeat the FBC later in the day alongside mandatory clozapine monitoring service guidance, and verify benign ethnic neutropenia status in African-ancestry patients."
+    },
+    {
+      "condition": "Patient on carbamazepine, clozapine or valproate develops severe progressive anaemia with very low reticulocytes",
+      "action": "Suspect drug-induced PURE RED CELL APLASIA (Table 15.2, p.967) — request urgent haematology review and evaluate discontinuing the causative agent."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 15.1 (Part B): Remaining Biochemical Effects — Phosphate to Urea (pp.964-965)",
+      "headers": [
+        "Parameter (Ref Range)",
+        "Agents Raising Levels",
+        "Agents Lowering Levels"
+      ],
+      "rows": [
+        [
+          "Phosphate (0.8–1.5 mmol/L)",
+          "Dexamfetamine; NMS",
+          "Carbamazepine, lithium, mianserin, topiramate"
+        ],
+        [
+          "Potassium (3.5–5.3 mmol/L)",
+          "Beta-blockers, lithium",
+          "Alcohol/DTs, disulfiram, haloperidol, lithium, mianserin, pregabalin, reboxetine, rivastigmine, topiramate, zonisamide, caffeine/cocaine/sympathomimetics"
+        ],
+        [
+          "Prolactin (Normal <350; Abn >600 mU/L)",
+          "Amisulpride, sulpiride, risp/pali, haloperidol, pimozide; MAOIs, TCAs, amoxapine, SSRIs, venlafaxine; benzos, buspirone, opioids, (deu)tetrabenazine, valbenazine",
+          "Aripiprazole†, dopamine agonists, pirenzepine (minimal rise: asenapine, brexpiprazole, cariprazine, clozapine, lurasidone, olanzapine, quetiapine, ziprasidone)"
+        ],
+        [
+          "Sodium (133–146 mmol/L)",
+          "Lithium (in overdose)",
+          "SIADH: antidepressants (esp. SSRIs/SNRIs), ALL antipsychotics, CBZ, lithium, valproate, benzos, clonidine, donepezil, memantine, rivastigmine"
+        ],
+        [
+          "Testosterone (F 0.22–2.9, M 9.9–27.8 nmol/L)",
+          "Diazepam",
+          "Opioids, ramelteon"
+        ],
+        [
+          "TSH (0.3–4.0 mU/L) / T4 (Free 9–26) / T3 (Free 3.0–6.8 pmol/L)",
+          "TSH: aripiprazole, CBZ, lithium, quetiapine, rivastigmine, sertraline, valproate | T4 (rare): heavy amfetamine, moclobemide, propranolol | T3: heroin, methadone",
+          "TSH: moclobemide, thyroid | T4: lithium, CBZ, VPA, barbiturates, phenytoin, opioids, T3 (rarely arip/cloz/quet/rivast/sert) | Free T3: VPA; Total T3: CBZ, lithium, propranolol"
+        ],
+        [
+          "Triglycerides / Urate / Urea / Total Protein",
+          "Triglycerides: [OMITTED IN SOURCE — see verify_flags!] | Urate: alcohol, caffeine (false +), clozapine, olanzapine, prazosin, topiramate, zonisamide | Urea: CBZ, levodopa, hypersensitivity, rhabdo",
+          "Urate: sertraline (slightly) | Total protein: olanzapine (rare)"
+        ]
+      ]
+    },
+    {
+      "title": "Table 15.2: Complete Summary of Haematological Changes Associated with Psychotropics (pp.965-967)",
+      "headers": [
+        "Parameter (Ref Range)",
+        "Agents Raising Counts / Levels",
+        "Agents Lowering Counts / Levels"
+      ],
+      "rows": [
+        [
+          "aPTT (23–33 s) & PT/INR (10–13 s / 0.8–1.2)",
+          "aPTT: phenothiazines (esp. CPZ) | PT/INR: chloral hydrate, disulfiram, fluoxetine, fluvoxamine, mirtazapine, valproate, warfarin interactions",
+          "aPTT: modafinil (rare) | PT/INR: barbiturates, carbamazepine, phenytoin, thiothixene"
+        ],
+        [
+          "Basophils (0–0.1) & Eosinophils (0.04–0.40 ×10^9/L)",
+          "Basophils: clozapine, TCAs (esp. desipramine) | Eosinophils: clozapine, CBZ, VPA, CPZ, halo, olanzapine, quetiapine, risp/pali, SSRIs/TCAs/venlafaxine/bupropion, buspirone, clonazepam, donepezil, modafinil, DRESS",
+          "None known"
+        ],
+        [
+          "Neutrophils (2.0–7.5 ×10^9/L; lower in BEN)",
+          "Bupropion, CBZ†, citalopram, CPZ, clozapine†, duloxetine, fluoxetine, fluphenazine, halo, LTG, lithium, olanzapine, quetiapine, risp/pali, rivastigmine, thiothixene, trazodone, venlafaxine",
+          "AGRANULOCYTOSIS: clozapine‡, CBZ, CPZ, fluphenazine, halo, olanzapine, risp/pali, aripiprazole, mianserin, mirtazapine, TCAs (esp. imipramine), tranylcypromine, VPA, benzos, promethazine, pirenzepine | NEUTROPENIA: clozapine, sertraline, trazodone, VPA (+ wide leucopenia list)"
+        ],
+        [
+          "Lymphocytes (1.5–4.5) & Monocytes (0.2–0.8 ×10^9/L)",
+          "Lymphocytes: naltrexone, opioids, smoking, valproate, hypersensitivity | Monocytes: haloperidol",
+          "Lymphocytes: alcohol (chronic), chloral hydrate, clozapine, lithium, mirtazapine (rare)"
+        ],
+        [
+          "Platelets (150–450 ×10^9/L)",
+          "Lamotrigine, lithium†",
+          "Thrombocytopenia: VPA, CBZ, clozapine†, antipsychotics, SSRIs/SNRIs/TCAs, mirtazapine, bupropion, benzos, methadone, methylphenidate, alcohol, DRESS | IMPAIRED AGGREGATION: SSRIs (cital/fluox/fluvox/parox/sert), valproate, diazepam, chlordiazepoxide, piracetam"
+        ],
+        [
+          "Hb (F 115–165, M 130–180 g/L), RBC, PCV & Reticulocytes (0.5–2.5%)",
+          "Hb: clozapine, testosterone, smoking | PCV: clozapine (rare), testosterone | RBC: lithium, testosterone | ESR: clozapine, dexamfetamine, levomepromazine, SSRIs",
+          "Hb/RBC: CBZ, CPZ, buprenorphine, donepezil, halo, quetiapine, trifluoperazine, aripiprazole, bupropion, duloxetine, MAOIs, mianserin, memantine, rivastigmine | PURE RED CELL APLASIA (retics): carbamazepine, clozapine, valproate"
+        ],
+        [
+          "MCV (80–100 fL), MCH (27–32 pg) & RDW (11.5–14.5%)",
+          "MCV/MCH: megaloblastic anaemia (anticonvulsants, nitrous oxide), alcohol | RDW: anaemia-causing agents (CBZ, benzos, citalopram, LTG, memantine, mirtazapine, sertraline, tranylcypromine, trazodone, VPA, venlafaxine)",
+          "None known"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "FBC with differential & reticulocytes (if anaemic), U&Es (Na+/K+), TFTs, prolactin & coagulation (PT/INR, aPTT) when indicated",
+      "when": "Baseline & scheduled intervals for clozapine, lithium, carbamazepine, valproate & antipsychotics, or urgently with fever/sore throat, bleeding, confusion or anaemia",
+      "action_threshold": "Act urgently on agranulocytosis/neutropenia, severe hyponatraemia, pure red cell aplasia or symptomatic hyperprolactinaemia (>600 mU/L); repeat afternoon FBC if morning clozapine pseudo-neutropenia suspected."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "High risk of SSRI/SNRI/antipsychotic SIADH hyponatraemia and SSRI/valproate bleeding; ESR & urate increase with age.",
+    "children": "",
+    "renal": "Lithium overdose elevates sodium and impairs renal handling; monitor U&Es closely.",
+    "hepatic": "Severe liver disease compounds PT/INR elevation and thrombocytopenia.",
+    "cardiac": "Hypokalaemia (alcohol/DTs, haloperidol, topiramate, lithium) increases QTc/TdP arrhythmia risk.",
+    "substance_use": "Chronic alcohol raises MCV & lowers lymphocytes/platelets/K+; tobacco raises Hb & lymphocytes; IV methylphenidate abuse causes eosinophilia; adulterated cocaine causes agranulocytosis (levamisole)."
+  },
+  "warnings": [
+    "AGRANULOCYTOSIS & PURE RED CELL APLASIA: Clozapine, carbamazepine & valproate cause BOTH agranulocytosis AND pure red cell aplasia — counsel patients to report fever, sore throat, infection or progressive fatigue immediately!",
+    "CLOZAPINE MORNING PSEUDO-NEUTROPENIA & BENIGN ETHNIC NEUTROPENIA: Circadian shifts can falsely depress morning ANC on clozapine (repeat FBC later in the day); baseline ANC is physiologically lower in people of African descent.",
+    "IMPAIRED PLATELET AGGREGATION & INR SHIFTS: SSRIs (citalopram, fluoxetine, fluvoxamine, paroxetine, sertraline) & valproate impair platelet aggregation; fluoxetine, fluvoxamine, mirtazapine & valproate elevate PT/INR.",
+    "OMITTED TRIGLYCERIDES ENTRY IN SOURCE TABLE 15.1 (p.965): Reference range and triglyceride-raising psychotropics (e.g. clozapine, olanzapine, quetiapine, phenothiazines) are blank in the printed 15th Edition table — continue full lipid monitoring!"
+  ],
+  "notes": [
+    "†May raise or lower counts/levels (e.g. carbamazepine & clozapine neutrophils; lithium & clozapine platelets); ‡clozapine morning pseudo-neutropenia."
+  ],
+  "verify_flags": [
+    "MAJOR OMITTED TABLE CONTENT (Book p.965 | PDF p.1016, Table 15.1 Triglycerides): The 'Triglycerides' row prints BLANK cells for both 'Reference range' and 'Agents reported to raise levels' (leaving only 'None known' under lower levels) — inadvertently omitting normal fasting triglyceride limits and all hypertriglyceridaemia-causing antipsychotics (e.g. clozapine, olanzapine, quetiapine, phenothiazines).",
+    "Red-cell index row alignment note (Book p.966 | PDF p.1017, Table 15.2): Lists 'Medications associated with megaloblastic anaemia, e.g. all anticonvulsants, nitrous oxide' spanning MCH/MCHC rather than MCV (megaloblastic anaemia elevates MCV and MCH, not MCHC); footnote ‡ also contains minor repetition ('lower levels of circulating neutrophil levels')."
+  ],
+  "status": "approved"
+}

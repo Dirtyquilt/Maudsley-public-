@@ -1,0 +1,15 @@
+{
+  "id": "isocarboxazid",
+  "generic_name": "Isocarboxazid",
+  "drug_class": "Antidepressant (MAOI)",
+  "brands": [
+    "Marplan"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch07-drug-choice-in-breastfeeding-p1",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli"
+  ],
+  "is_example": false
+}

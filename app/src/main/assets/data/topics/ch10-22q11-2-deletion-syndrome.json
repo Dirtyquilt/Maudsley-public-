@@ -1,0 +1,159 @@
+{
+  "id": "ch10-22q11-2-deletion-syndrome",
+  "title": "22q11.2 Deletion Syndrome (DiGeorge / Velocardiofacial): Clinical Risks, Endocrine Correction & Psychotropic Prescribing",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "neurodevelopmental-genetic-conditions",
+    "schizophrenia",
+    "child-adolescent-adhd",
+    "anxiety-spectrum-disorders"
+  ],
+  "drug_tags": [
+    "bupropion",
+    "clozapine",
+    "fluoxetine",
+    "methylphenidate"
+  ],
+  "drug_roles": {
+    "bupropion": "Table 10.7 Depression/anxiety: Exercise caution with drugs that lower seizure threshold such as bupropion",
+    "clozapine": "Table 10.7 Schizophrenia: Effective at LOWER doses (median 200–250 mg/day vs 450 mg/day controls), but 50% experienced >=1 serious AE (esp. seizures, myocarditis, neutropenia, thrombocytopenia); consider adjunctive anticonvulsant & slower titration",
+    "fluoxetine": "Table 10.7 OCD: 30–60 mg/day improved symptoms by mean 35% in 4 patients with 22q11.2DS and was well tolerated",
+    "methylphenidate": "Table 10.7 ADHD: 3 studies support efficacy & tolerability in children with 22q11.2DS; obtain cardiology advice first if congenital heart disease is present"
+  },
+  "synonyms": [
+    "22q11.2DS",
+    "DiGeorge syndrome",
+    "velocardiofacial syndrome",
+    "VCFS",
+    "metyrosine 22q11.2",
+    "Table 10.6",
+    "Table 10.7",
+    "Box 10.2"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "22q11.2 deletion syndrome",
+    "book_pages": "820-823",
+    "pdf_pages": "844-847",
+    "tables_figures": [
+      "Table 10.6 Selected clinical features and risks in people with 22q11.2 deletion syndrome (p.820)",
+      "Box 10.2 General principles of prescribing in 22q11.2 deletion syndrome (p.821)",
+      "Table 10.7 Management of psychiatric disorders in people with 22q11.2 deletion syndrome (pp.821-822)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Correct Hypocalcaemia, Hypomagnesaemia & Hypothyroidism FIRST, Then Follow Standard Protocols with Low-QT / Low-Seizure-Risk Drugs & Slow Titration",
+      "drug_id": "clozapine",
+      "dose": "~60% lifetime psychiatric disorder (1 in 4–5 adults develops schizophrenia); start low, titrate slowly, monitor ECG/Ca/Mg/lipids; clozapine works at lower doses (median 200–250 mg/day) but carries ~50% serious AE rate",
+      "evidence": "Maudsley 15e (pp.820–823, Tables 10.6–10.7 & Box 10.2): Most common human microdeletion (1 in 2,148 live births); standard protocols apply once multisystem endocrine, cardiac and neurological risks are addressed."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MULTISYSTEM SCREENING & ENDOCRINE CORRECTION BEFORE PRESCRIBING (pp.820–821, Table 10.6 & Box 10.2): 22q11.2DS (DiGeorge / velocardiofacial syndrome; ~1 in 2,148 live births) carries ~60% lifetime psychiatric morbidity (children: anxiety, ADHD, ASD; adults: 2–3× anxiety, schizophrenia in 1 in 4–5 adults). ALWAYS screen and correct endocrine abnormalities BEFORE initiating psychotropics — hypoparathyroidism/hypocalcaemia (causes seizures & prolongs QTc!), hypomagnesaemia and hypothyroidism mimic psychiatric illness and worsen psychotropic toxicity. Also check baseline ECG/cardiology status (congenital heart disease, arrhythmias, aortic root dilation), metabolic risk (obesity, T2DM, fatty liver), renal anomalies, haematology (thrombocytopenia, mild cytopenias, impaired haemostasis), obstructive sleep apnoea and early-onset Parkinson's disease / dystonia / myoclonus.",
+      "drug": "Check & correct calcium, magnesium, PTH, thyroid function, ECG and FBC before starting any psychotropic",
+      "drug_id": "",
+      "dose": "Remember hypocalcaemia independently precipitates seizures AND prolongs the QTc interval",
+      "duration": "Repeat calcium/magnesium immediately whenever a seizure occurs on an antipsychotic",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ADHD, DEPRESSION, ANXIETY & OCD MANAGEMENT (p.821, Table 10.7): Follow standard population protocols with syndrome-specific safeguards: (1) ADHD: despite a theoretical risk of stimulant-induced psychosis, standard protocols apply — 3 studies support METHYLPHENIDATE efficacy and tolerability in children with 22q11.2DS. Seek CARDIOLOGY advice before starting stimulants in congenital heart disease, and perform comprehensive cardiovascular assessment before and during treatment. (2) DEPRESSION & ANXIETY: generally respond favourably to SSRIs; exercise caution with seizure-threshold-lowering antidepressants (e.g. BUPROPION). (3) OCD: fluoxetine 30–60 mg/day achieved a mean 35% symptom reduction and was well tolerated in a small series (n=4).",
+      "drug": "Use SSRIs (e.g. fluoxetine 30–60 mg/day for OCD) and methylphenidate (after cardiology clearance in CHD); avoid bupropion if seizure-prone",
+      "drug_id": "methylphenidate",
+      "dose": "Fluoxetine 30–60 mg/day (OCD); standard methylphenidate titration with BP/HR/cardiac monitoring",
+      "duration": "Follow standard protocols if first-line treatment fails",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SCHIZOPHRENIA, CLOZAPINE & SEIZURE / PARKINSONISM SAFEGUARDS (p.822, Table 10.7): Standard antipsychotic protocols apply (41% remission across published case reports; 8–19% resistance, often due to poor tolerability). Use LOW starting doses, SLOW titration, close ECG and metabolic monitoring, and prefer low-QT antipsychotics. Distinguish antipsychotic-induced parkinsonism from early-onset Parkinson's disease (neurology review & neuroimaging recommended to avoid delayed PD diagnosis). CLOZAPINE: effective at LOWER doses than controls (median 200–250 mg/day vs 450 mg/day), but 50% of 20 patients developed >=1 serious AE — primarily SEIZURES (generalised or myoclonic), myocarditis, neutropenia and thrombocytopenia! Use lower starting doses, slower titration and CONSIDER ADJUNCTIVE ANTICONVULSANT prophylaxis with clozapine. For seizures on other antipsychotics: always check & correct Ca2+ and Mg2+ first (do NOT give prophylactic anticonvulsants routinely). Catecholamine-depleting alternatives: metyrosine (effective in 22/29 patients as mono/adjunctive therapy) and a single positive methyldopa case report.",
+      "drug": "Start antipsychotics low & slow (low-QT agents preferred); on clozapine expect lower target doses (~200–250 mg/day) & consider adjunctive anticonvulsant",
+      "drug_id": "clozapine",
+      "dose": "Median effective clozapine dose 200–250 mg/day (vs 450 mg/day controls); check Ca2+, Mg2+, FBC/platelets & ECG closely",
+      "duration": "Involve neurology (and neuroimaging) if parkinsonism emerges to exclude early-onset Parkinson's disease",
+      "if_no_response": "Consider clozapine (with slow titration & anticonvulsant cover) or specialist catecholamine-targeted options (metyrosine)"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with 22q11.2DS experiences a seizure (generalised or myoclonic) on clozapine or another antipsychotic",
+      "action": "Immediately measure and correct serum CALCIUM and MAGNESIUM levels (hypocalcaemia/hypomagnesaemia are primary triggers); consider adjunctive anticonvulsant (especially on clozapine) and slow dose titration."
+    },
+    {
+      "condition": "Adult with 22q11.2DS on an antipsychotic develops bradykinesia, rigidity or tremor",
+      "action": "Do NOT automatically assume antipsychotic EPS — seek specialist neurological opinion and neuroimaging to distinguish antipsychotic parkinsonism from 22q11.2DS-associated early-onset Parkinson's disease."
+    },
+    {
+      "condition": "Child/adult with 22q11.2DS and congenital heart disease requires ADHD stimulant therapy",
+      "action": "Obtain formal cardiology clearance BEFORE initiating methylphenidate/stimulants and maintain comprehensive cardiovascular monitoring throughout treatment."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.6 & Table 10.7: 22q11.2DS Multisystem Risks & Psychiatric Treatment Summary (pp.820–822)",
+      "headers": [
+        "Domain / Disorder",
+        "Key Risks & Prescribing Recommendations"
+      ],
+      "rows": [
+        [
+          "Endocrine & Metabolic",
+          "Hypocalcaemia/hypoparathyroidism, hypomagnesaemia, hypothyroidism -> CORRECT BEFORE PSYCHOTROPICS! High obesity & T2DM risk -> monitor metabolic profile closely"
+        ],
+        [
+          "Cardiovascular & Haematology",
+          "Congenital heart disease, arrhythmias, heart failure, aortic root dilation -> close ECG & low-QT antipsychotics (hypocalcaemia also prolongs QTc!). Mild cytopenias & thrombocytopenia -> monitor FBC closely on clozapine"
+        ],
+        [
+          "Neurology & Sleep",
+          "Seizures (often secondary to hypocalcaemia), early-onset Parkinson's disease (neurology/neuroimaging if EPS emerges), dystonia/myoclonus, obstructive sleep apnoea"
+        ],
+        [
+          "ADHD / Depression / Anxiety / OCD",
+          "ADHD: methylphenidate effective & tolerated (cardiology review first if CHD) | Depression/anxiety: SSRIs favourable; caution with bupropion (seizures) | OCD: fluoxetine 30–60 mg/day (35% improvement)"
+        ],
+        [
+          "Schizophrenia & Clozapine",
+          "Low starting doses, slow titration, low-QT agents. Clozapine effective at lower doses (median 200–250 mg/day) but ~50% serious AEs (seizures, myocarditis, neutropenia, thrombocytopenia) -> consider adjunctive anticonvulsant. Metyrosine (22/29) & methyldopa case evidence"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Serum calcium, magnesium, PTH, TFTs, ECG (QTc), FBC (including platelets), fasting glucose/lipids & weight",
+      "when": "Baseline BEFORE starting psychotropics, during titration, and urgently after any seizure or cardiac symptom",
+      "action_threshold": "Correct hypocalcaemia/hypomagnesaemia/hypothyroidism immediately; check cardiology before stimulants in CHD; consider adjunctive anticonvulsant on clozapine."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Elevated paediatric rates of anxiety, ADHD and ASD; 3 studies support methylphenidate efficacy and tolerability in children with 22q11.2DS (with cardiology clearance if congenital heart disease).",
+    "renal": "Congenital renal anomalies, renal cysts and renal failure occur in 22q11.2DS — verify renal function before renally cleared psychotropics.",
+    "hepatic": "Fatty liver is an associated gastrointestinal/metabolic feature.",
+    "cardiac": "Congenital cardiac defects, hypertension, arrhythmias, heart failure and aortic root dilation increase QTc prolongation risk — prefer low-QT antipsychotics, monitor ECG closely, and obtain cardiology advice prior to stimulants.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CORRECT ENDOCRINE ABNORMALITIES FIRST: Hypocalcaemia, hypomagnesaemia and hypothyroidism mimic psychiatric illness, lower seizure threshold and prolong QTc.",
+    "CLOZAPINE HIGH SERIOUS-AE RATE (~50%): Effective at lower doses (median 200–250 mg/day) but causes high rates of seizures (generalised/myoclonic), myocarditis, neutropenia and thrombocytopenia — titrate slowly and consider adjunctive anticonvulsant.",
+    "DO NOT MISS EARLY-ONSET PARKINSON'S DISEASE: Misattributing 22q11.2DS motor signs to antipsychotic EPS delays Parkinson's diagnosis — seek neurology review and neuroimaging.",
+    "CONGENITAL HEART DISEASE & STIMULANTS: Always seek cardiology advice before initiating stimulants and monitor cardiovascular status before and during therapy."
+  ],
+  "notes": [
+    "Prevalence is ~1 in 2,148 live births; ~60% meet criteria for a psychiatric disorder across the lifespan and 1 in 4–5 adults is diagnosed with schizophrenia."
+  ],
+  "verify_flags": [
+    "Minor spelling typo (Book p.820 | PDF p.844): Intro paragraph prints 'heterogenous' instead of 'heterogeneous'."
+  ],
+  "status": "approved"
+}

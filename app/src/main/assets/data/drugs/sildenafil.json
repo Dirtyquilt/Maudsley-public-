@@ -1,0 +1,15 @@
+{
+  "id": "sildenafil",
+  "generic_name": "Sildenafil",
+  "drug_class": "PDE5 Inhibitor (Sexual Dysfunction)",
+  "brands": [
+    "Viagra"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch11-drug-interactions-with-alcohol"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,316 @@
+{
+  "id": "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+  "title": "Biochemical and Haematological Effects of Psychotropics (Part 1 of 2): Clinical Principles & Table 15.1 (ALT through Lipoproteins LDL)",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "biochemical-haematological-and-non-psychotropic-ae"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "aripiprazole",
+    "asenapine",
+    "atomoxetine",
+    "baclofen",
+    "benperidol",
+    "brexpiprazole",
+    "buprenorphine",
+    "bupropion",
+    "buspirone",
+    "carbamazepine",
+    "cariprazine",
+    "chlordiazepoxide",
+    "chlorpromazine",
+    "citalopram",
+    "clonidine",
+    "clozapine",
+    "dexamfetamine",
+    "disulfiram",
+    "donepezil",
+    "duloxetine",
+    "fluoxetine",
+    "fluphenazine",
+    "gabapentin",
+    "galantamine",
+    "haloperidol",
+    "iloperidone",
+    "imipramine",
+    "lamotrigine",
+    "lithium",
+    "loxapine",
+    "lumateperone",
+    "lurasidone",
+    "memantine",
+    "methadone",
+    "mianserin",
+    "milnacipran",
+    "mirtazapine",
+    "modafinil",
+    "naltrexone",
+    "nortriptyline",
+    "olanzapine",
+    "paliperidone",
+    "paroxetine",
+    "pimozide",
+    "prazosin",
+    "pregabalin",
+    "promethazine",
+    "quetiapine",
+    "risperidone",
+    "rivastigmine",
+    "sertraline",
+    "suvorexant",
+    "topiramate",
+    "trazodone",
+    "trifluoperazine",
+    "valbenazine",
+    "valproate",
+    "venlafaxine",
+    "vortioxetine",
+    "zolpidem"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 15.1: Reported to raise ALT/AST",
+    "amitriptyline": "Table 15.1: Raises bilirubin; TCAs raise ALT/AST, GGT, glucose (or lower*), LDH; lower bicarbonate/chloride via SIADH",
+    "aripiprazole": "Table 15.1: Rarely raises total cholesterol",
+    "asenapine": "Table 15.1: Reported to raise ALT/AST",
+    "atomoxetine": "Table 15.1: Reported to raise ALT/AST & bilirubin",
+    "baclofen": "Table 15.1: Reported to raise ALP, AST & glucose",
+    "benperidol": "Table 15.1: Reported to raise ALT/AST & GGT",
+    "brexpiprazole": "Table 15.1: Reported to raise creatine kinase (CK)",
+    "buprenorphine": "Table 15.1: Rarely raises CRP; lowers ALP",
+    "bupropion": "Table 15.1: Raises ALT/AST & glucose (may also cause hypoglycaemia*)",
+    "buspirone": "Table 15.1: Reported to raise ALT/AST",
+    "carbamazepine": "Table 15.1: Raises ALT/AST, ALP, ammonia, amylase (pancreatitis), bilirubin, total cholesterol, GGT, HDL, LDL; lowers bicarbonate/chloride (SIADH) & calcium",
+    "cariprazine": "Table 15.1: Reported to raise ALT/AST & creatine kinase (CK)",
+    "chlordiazepoxide": "Table 15.1: Raises bilirubin (benzodiazepines also raise ALT/AST, ALP, LDH & rhabdo creatinine)",
+    "chlorpromazine": "Table 15.1: Raises ALT/AST, bilirubin, GGT, glucose, LDL, total cholesterol; phenothiazines lower HDL & bicarbonate/chloride (SIADH)",
+    "citalopram": "Table 15.1: Raises ALP & bilirubin; SSRIs raise ALT/AST, glucose, rarely amylase; lower bicarbonate/chloride (SIADH) & HbA1c",
+    "clonidine": "Table 15.1: Raises creatine kinase (CK) & glucose",
+    "clozapine": "Table 15.1: Raises ALT/AST, ALP, amylase (pancreatitis), bilirubin, CRP (myocarditis!), total cholesterol, CK (seizures/NMS), creatinine, GGT, glucose, LDH, LDL; microalbuminuria (metabolic); lowers bicarbonate/chloride (SIADH)",
+    "dexamfetamine": "Table 15.1: Raises CK, creatinine (rhabdomyolysis), GGT & glucose; chronic amfetamine lowers albumin",
+    "disulfiram": "Table 15.1: Raises ALT/AST, ALP, bilirubin & total cholesterol",
+    "donepezil": "Table 15.1: Raises amylase, CK & glucose",
+    "duloxetine": "Table 15.1: Raises ALP & rarely total cholesterol (SNRIs raise ALT/AST & glucose); rarely lowers glucose",
+    "fluoxetine": "Table 15.1: Lowers ALP (in children); SSRIs raise ALT/AST & lower bicarbonate/chloride (SIADH) & HbA1c",
+    "fluphenazine": "Table 15.1: Raises bilirubin & GGT",
+    "gabapentin": "Table 15.1: Reported to raise glucose",
+    "galantamine": "Table 15.1: Raises ALP & glucose",
+    "haloperidol": "Table 15.1: Raises ALT/AST, ALP, GGT & glucose (may also lower*); lowers bicarbonate/chloride (SIADH) & calcium",
+    "iloperidone": "Table 15.1: Reported to raise LDL",
+    "imipramine": "Table 15.1: Raises bilirubin & especially LDH (TCAs also ALT/AST, GGT, glucose)",
+    "lamotrigine": "Table 15.1: Raises ALT/AST, bilirubin & GGT",
+    "lithium": "Table 15.1: Raises calcium (rare!), creatinine & glucose (may also lower*); lowers HbA1c",
+    "loxapine": "Table 15.1: Raises ALT/AST & ALP",
+    "lumateperone": "Table 15.1: Raises ALT/AST & creatine kinase (CK)",
+    "lurasidone": "Table 15.1: Reported to raise creatinine",
+    "memantine": "Table 15.1: Raises ALP, total cholesterol (rare) & LDL",
+    "methadone": "Table 15.1: Raises glucose & LDH (opioids also raise ALT/AST & amylase)",
+    "mianserin": "Table 15.1: Reported to raise ALT/AST",
+    "milnacipran": "Table 15.1: Reported to raise bilirubin",
+    "mirtazapine": "Table 15.1: Raises ALT/AST, GGT, LDL & rarely total cholesterol",
+    "modafinil": "Table 15.1: Raises ALP, GGT, LDL & rarely total cholesterol",
+    "naltrexone": "Table 15.1: Reported to raise ALT/AST",
+    "nortriptyline": "Table 15.1: Reported to raise ALP (plus TCA class effects)",
+    "olanzapine": "Table 15.1: Raises ALT/AST, ALP, amylase (pancreatitis), bilirubin, total cholesterol, CK, GGT, glucose (or lowers*), LDL; lowers HDL & bicarbonate/chloride (SIADH)",
+    "paliperidone": "Table 15.1: Raises ALT/AST & LDL; lowers bicarbonate/chloride (SIADH)",
+    "paroxetine": "Table 15.1: Especially implicated among SSRIs in raising ALT/AST & GGT",
+    "pimozide": "Table 15.1: Lowers bicarbonate & chloride (via SIADH)",
+    "prazosin": "Table 15.1: Lowers total cholesterol & LDL",
+    "pregabalin": "Table 15.1: Raises amylase, CK & creatinine (rhabdomyolysis); rarely lowers glucose",
+    "promethazine": "Table 15.1: Raises ALT/AST & bilirubin",
+    "quetiapine": "Table 15.1: Raises ALT/AST, total cholesterol, GGT, glucose & LDL; lowers bicarbonate/chloride (SIADH)",
+    "risperidone": "Table 15.1: Raises ALT/AST & LDL; lowers bicarbonate/chloride (SIADH)",
+    "rivastigmine": "Table 15.1: Raises amylase, LDL & rarely total cholesterol",
+    "sertraline": "Table 15.1: Especially implicated among SSRIs in raising ALT/AST & GGT; raises ALP, bilirubin & rarely total cholesterol",
+    "suvorexant": "Table 15.1: Reported to raise ALT/AST",
+    "topiramate": "Table 15.1: Raises ALP, ammonia & chloride (hyperchloraemic metabolic acidosis!); lowers bicarbonate",
+    "trazodone": "Table 15.1: Raises ALT/AST, ALP & GGT",
+    "trifluoperazine": "Table 15.1: Reported to lower AST",
+    "valbenazine": "Table 15.1: Raises ALP, bilirubin & glucose",
+    "valproate": "Table 15.1: Raises ALT/AST, ALP, AMMONIA (encephalopathy!), amylase (pancreatitis), bilirubin, creatinine, GGT & LDH; lowers calcium & HDL",
+    "venlafaxine": "Table 15.1: Raises GGT, LDL & rarely total cholesterol (SNRIs raise ALT/AST & glucose)",
+    "vortioxetine": "Table 15.1: Reported to raise ALT/AST",
+    "zolpidem": "Table 15.1: Raises ALT/AST; rarely lowers ALP"
+  },
+  "synonyms": [
+    "Table 15.1",
+    "biochemical effects psychotropics",
+    "LFTs psychotropics",
+    "ammonia valproate",
+    "creatine kinase antipsychotics",
+    "amylase pancreatitis",
+    "metabolic acidosis topiramate"
+  ],
+  "source": {
+    "chapter": 15,
+    "section": "Biochemical and haematological effects of psychotropics",
+    "book_pages": "959-963",
+    "pdf_pages": "1010-1014",
+    "tables_figures": [
+      "Table 15.1 Summary of biochemical changes associated with psychotropics — ALT to Lipoproteins LDL (pp.960-963)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Interpreting Abnormal Blood Tests on Psychotropics: Most Are Rare (<1%) & Reversible — Screen Comorbidity, Alcohol/Drugs & High-Risk Signatures First",
+      "drug_id": "clozapine",
+      "dose": "High-risk red flags: Valproate/topiramate/CBZ -> AMMONIA (encephalopathy); Clozapine -> CRP (myocarditis!) & amylase (pancreatitis); NMS/SIADH -> CK & creatinine; Topiramate -> low HCO3/high Cl acidosis",
+      "evidence": "Maudsley 15e (pp.959-963, Table 15.1): Routine monitoring is mandatory where incidence is high or effects are potentially fatal (e.g. clozapine FBC/CRP). Consider withdrawal/rechallenge only if temporal link is unclear and safe; consult specialist advice when uncertain."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "GENERAL CLINICAL PRINCIPLES (p.959): Almost all psychotropics can perturb routine biochemistry or haematology. Most changes are idiosyncratic, rare (<1%), clinically insignificant, and reversible upon stopping the offending drug; others (e.g. clozapine agranulocytosis) carry fatal risk and mandate regular monitoring. Always evaluate medical comorbidity, polypharmacy, alcohol and illicit drugs before blaming a psychotropic. Evidence in Tables 15.1–15.2 comes largely from case reports, case series, BNF, Meyler's, LiverTox, Martindale & SPCs — consult specialist guidance whenever causality or clinical significance is unclear.",
+      "drug": "Differentiate benign idiosyncratic shifts (<1%) from high-risk toxicities (myocarditis, pancreatitis, encephalopathy, NMS, SIADH)",
+      "drug_id": "",
+      "dose": "Account for demographic reference-range shifts: ALT rises in obesity; CK higher in non-European ethnicities; GGT 2× higher in African ancestry",
+      "duration": "See Part 2 (pp.964-968) for electrolytes, prolactin, thyroid & Table 15.2 haematology",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HEPATIC, PANCREATIC & AMMONIA SIGNATURES (pp.960-963, Table 15.1): (1) ALT (F <=34, M <=45 U/L; preferred indicator of liver injury over AST!) & AST: Raised by many antipsychotics (asenapine, benperidol, cariprazine, clozapine, haloperidol, loxapine, lumateperone, olanzapine, phenothiazines, quetiapine, risperidone/paliperidone), antidepressants (agomelatine, bupropion, MAOIs, mianserin, mirtazapine, SNRIs, SSRIs especially paroxetine/sertraline, TCAs, trazodone, vortioxetine), anxiolytics/hypnotics, mood stabilisers (CBZ, lamotrigine, valproate), disulfiram, naltrexone, atomoxetine, alcohol & opioids (vigabatrin lowers ALT/AST; trifluoperazine lowers AST). (2) ALP (50–120 U/L) & BILIRUBIN (<=21 µmol/L): Cholestatic/hepatic injury & NMS (buprenorphine/fluoxetine in children/zolpidem lower ALP; barbiturates lower bilirubin). (3) GGT (F <=38, M <=55 U/L; 2× HIGHER IN AFRICAN ANCESTRY!): Raised by enzyme inducers (CBZ, phenobarbitone, phenytoin, modafinil, alcohol, tobacco), antipsychotics, antidepressants & valproate. (4) AMMONIA (11–32 µmol/L; rises post-meal/exercise): VALPROATE (may cause ENCEPHALOPATHY!), topiramate, carbamazepine, barbiturates & tobacco smoking. (5) AMYLASE (28–100 U/L): PANCREATITIS with alcohol, carbamazepine, clozapine, olanzapine & valproate; also raised by donepezil, rivastigmine, pregabalin, opioids, rarely SSRIs. (6) CDT (<=1.5%) & FERRITIN: Alcohol biomarkers (CDT 1.6–1.9% high, >=2% excessive).",
+      "drug": "Check ALT (preferred liver marker), ammonia (valproate/topiramate encephalopathy) & amylase (pancreatitis on VPA/CBZ/clozapine/olanzapine)",
+      "drug_id": "valproate",
+      "dose": "Remember GGT upper limit is 2× higher in African ancestry; ammonia rises transiently after meals & exercise",
+      "duration": "Stop offending drug & seek urgent medical review for symptomatic pancreatitis, hepatotoxicity or hyperammonaemic encephalopathy",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ACID–BASE, INFLAMMATORY, MUSCLE, RENAL & METABOLIC MARKERS (pp.961-963, Table 15.1): (1) BICARBONATE (22–29 mmol/L) & CHLORIDE (95–108 mmol/L): TOPIRAMATE & zonisamide cause hyperchloraemic metabolic acidosis (high Cl, low HCO3); SIADH agents (all antidepressants, antipsychotics, carbamazepine) lower BOTH HCO3 & Cl; laxative abuse raises HCO3 & lowers Cl. (2) CRP (<10 mg/L): Elevated in CLOZAPINE MYOCARDITIS (rarely buprenorphine). (3) CALCIUM (2.20–2.60 total; 1.15–1.34 ionised mmol/L): Raised rarely by LITHIUM (hyperparathyroidism); lowered by carbamazepine, valproate, haloperidol & barbiturates. (4) CREATINE KINASE (F 25–200, M 40–320 U/L European; higher in other ethnic groups): Raised by NMS, SIADH, ANY IM INJECTION, clozapine seizures, olanzapine, brexpiprazole, cariprazine, lumateperone, dexamfetamine, cocaine, pregabalin, donepezil, clonidine & bremelanotide. (5) CREATININE (F 55–100, M 60–120 µmol/L): Lithium, clozapine, lurasidone, valproate, thioridazine, rhabdomyolysis (benzos, dexamfetamine, pregabalin), renal injury, NMS & SIADH. (6) LIPIDS & GLUCOSE: Clozapine, olanzapine, quetiapine & phenothiazines drive high total cholesterol, LDL, glucose & microalbuminuria (olanzapine/phenothiazines/valproate/beta-blockers lower HDL; prazosin lowers total cholesterol & LDL; carbamazepine/nicotine/phenytoin raise HDL!). Glucose also lowered by alcohol & rarely duloxetine/haloperidol/pregabalin/TCAs; HbA1c lowered by lithium/MAOIs/SSRIs.",
+      "drug": "Watch CRP (clozapine myocarditis), CK (NMS/IM injections/seizures), hyperchloraemic acidosis (topiramate) & metabolic lipids/glucose",
+      "drug_id": "topiramate",
+      "dose": "Check fasting glucose/HbA1c/lipids routinely on clozapine, olanzapine, quetiapine & phenothiazines",
+      "duration": "See Part 2 (pp.964-968) for electrolytes, prolactin, thyroid & full haematology (Table 15.2)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on valproate (or topiramate/carbamazepine) develops confusion, sedation or lethargy",
+      "action": "Measure plasma AMMONIA urgently (even if LFTs are normal!) — valproate-induced hyperammonaemic encephalopathy can occur at normal transaminases."
+    },
+    {
+      "condition": "Patient on clozapine develops unexplained fever, tachycardia, chest pain or elevated CRP",
+      "action": "Investigate immediately for CLOZAPINE-INDUCED MYOCARDITIS (CRP, troponin, ECG, echo) — Table 15.1 specifically flags clozapine myocarditis as a key cause of raised CRP."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 15.1 (Part A): Psychotropic Biochemical Effects — ALT through Lipoproteins LDL (pp.960-963)",
+      "headers": [
+        "Parameter (Ref Range)",
+        "Agents Raising Levels",
+        "Agents Lowering Levels"
+      ],
+      "rows": [
+        [
+          "ALT (F <=34, M <=45 U/L; higher in obesity) & AST",
+          "Antipsychotics (clozapine, olanzapine, quetiapine, risp/pali, halo, phenothiazines, asenapine, cariprazine, lumateperone, benperidol, loxapine); Antidepressants (agomelatine, bupropion, MAOIs, mirtazapine, SNRIs, SSRIs esp. parox/sert, TCAs, trazodone, vortioxetine); CBZ, LTG, VPA; disulfiram, naltrexone, atomoxetine, alcohol, benzos (+ baclofen for AST)",
+          "Vigabatrin (ALT & AST); Trifluoperazine (AST)"
+        ],
+        [
+          "Albumin (35–50 g/L; falls >40 y)",
+          "Microalbuminuria (urine — see verify_flags) in metabolic syndrome (phenothiazines, clozapine, olanzapine, ?quetiapine)",
+          "Chronic amfetamine or cocaine"
+        ],
+        [
+          "ALP (50–120 U/L)",
+          "Baclofen, beta-blockers, benzos, caffeine, CBZ, citalopram, clozapine, disulfiram, duloxetine, galantamine, haloperidol, loxapine, memantine, modafinil, nortriptyline, olanzapine, phenytoin, sertraline, topiramate, trazodone, valbenazine, valproate; NMS",
+          "Buprenorphine, fluoxetine (children), zolpidem (rare)"
+        ],
+        [
+          "Ammonia (11–32 µmol/L; rises post-meal/exercise)",
+          "Valproate (encephalopathy!), topiramate, carbamazepine, barbiturates, tobacco smoking",
+          "None known"
+        ],
+        [
+          "Amylase (28–100 U/L)",
+          "Pancreatitis: alcohol, CBZ, clozapine, olanzapine, valproate; also acute alcohol, donepezil, rivastigmine, pregabalin, opioids, rarely SSRIs",
+          "None known"
+        ],
+        [
+          "Bicarbonate (22–29 mmol/L) & Chloride (95–108 mmol/L)",
+          "HCO3: laxative abuse | Cl: topiramate, zonisamide (hyperchloraemic metabolic acidosis)",
+          "BOTH HCO3 & Cl: SIADH (all antidepressants, antipsychotics, CBZ) | HCO3: acidosis (topiramate, zonisamide, alcohol, cocaine) | Cl: laxatives"
+        ],
+        [
+          "Bilirubin (<=21 µmol/L)",
+          "Amitriptyline, atomoxetine, benzos, CBZ, chlordiazepoxide, chlorpromazine, citalopram, clomethiazole, clozapine, disulfiram, fluphenazine, imipramine, lamotrigine, milnacipran, olanzapine, phenothiazines, phenytoin, promethazine, sertraline, valbenazine, valproate; cholestasis",
+          "Barbiturates"
+        ],
+        [
+          "CRP (<10 mg/L) & Calcium (2.20–2.60 mmol/L)",
+          "CRP: clozapine (myocarditis!), buprenorphine (rare) | Ca: lithium (rare)",
+          "CRP: none | Ca: barbiturates, carbamazepine, haloperidol, valproate"
+        ],
+        [
+          "CDT (<=1.5%) & Ferritin (F 15–150, M 30–400 mcg/L)",
+          "Alcohol (CDT 1.6–1.9% high, >=2% excessive; ferritin acute & alcoholic liver disease)",
+          "None known"
+        ],
+        [
+          "Creatine kinase (F 25–200, M 40–320 U/L Eur.)",
+          "NMS, SIADH, IM injections, clozapine (seizures), olanzapine, brexpiprazole, cariprazine, lumateperone, dexamfetamine, cocaine, donepezil, pregabalin, clonidine, bremelanotide",
+          "None known"
+        ],
+        [
+          "Creatinine (F 55–100, M 60–120 µmol/L)",
+          "Clozapine, lithium, lurasidone, thioridazine, valproate; rhabdomyolysis (benzos, dexamfetamine, pregabalin); renal impairment, NMS, SIADH",
+          "None known"
+        ],
+        [
+          "GGT (F <=38, M <=55 U/L; 2× higher African ancestry)",
+          "Antidepressants (mirtazapine, SSRIs esp. parox/sert, TCAs, trazodone, venlafaxine); CBZ, LTG, VPA, phenytoin, phenobarbitone; antipsychotics (benperidol, CPZ, clozapine, fluphenazine, halo, olanzapine, quetiapine); alcohol, modafinil, dexamfetamine, tobacco",
+          "None known"
+        ],
+        [
+          "Glucose (Fasting 2.8–6.1, Random <11.1 mmol/L) & HbA1c (20–39 mmol/mol)",
+          "MAOIs, SSRIs/SNRIs*, TCAs*; chlorpromazine, clozapine, haloperidol*, olanzapine*, quetiapine; opioids/methadone/amfetamine; baclofen, beta-blockers*, bupropion*, caffeine* (diabetics), clonidine, donepezil, gabapentin, galantamine, lithium*, nicotine, valbenazine (*also hypoglycaemia)",
+          "Glucose: alcohol; rarely duloxetine, haloperidol, pregabalin, TCAs | HbA1c: lithium, MAOIs, SSRIs"
+        ],
+        [
+          "LDH (90–200 U/L) & Lipids (Chol <=5.2, HDL >1.2, LDL <3.5 mmol/L)",
+          "LDH: benzos, clozapine, methadone, TCAs (esp. imipramine), valproate, NMS | Chol/LDL: clozapine, olanzapine, quetiapine, phenothiazines, CBZ, mirtazapine, modafinil, venlafaxine, rivastigmine, beta-blockers | HDL: CBZ, nicotine, phenobarbital, phenytoin",
+          "Chol/LDL: prazosin (and thyroid for Chol) | HDL: beta-blockers, olanzapine, phenothiazines, valproate"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Targeted biochemistry (LFTs/ALT, fasting lipids/glucose/HbA1c, U&Es/creatinine, CRP, CK, ammonia, amylase) guided by drug profile & symptoms",
+      "when": "Baseline and routine intervals per drug protocol, or immediately if red-flag symptoms (encephalopathy, pancreatitis, myocarditis, NMS) arise",
+      "action_threshold": "ALT is preferred over AST for hepatic injury; interpret GGT (2× higher African ancestry) & CK (higher non-European) with demographic norms."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Serum albumin gradually declines after age 40; LDH and ferritin rise gradually with age.",
+    "children": "Fluoxetine has been reported to lower alkaline phosphatase (ALP) in children.",
+    "renal": "Lithium, clozapine, lurasidone, valproate & rhabdomyolysis-associated drugs elevate serum creatinine.",
+    "hepatic": "ALT is preferred over AST for hepatic injury; beware hepatotoxic psychotropics (agomelatine, valproate, CBZ, chlorpromazine, disulfiram).",
+    "cardiac": "Elevated CRP on clozapine is a vital warning sign of clozapine-induced myocarditis.",
+    "substance_use": "Alcohol elevates CDT (>=2% excessive), ferritin, GGT, ALT/AST & amylase (pancreatitis) and lowers glucose; tobacco elevates ammonia & GGT; chronic stimulants lower albumin."
+  },
+  "warnings": [
+    "VALPROATE & TOPIRAMATE HYPERAMMONAEMIA: Valproate (plus topiramate, carbamazepine & barbiturates) raises blood ammonia and can present with encephalopathy — check ammonia promptly in confused/sedated patients!",
+    "DRUG-INDUCED PANCREATITIS (RAISED AMYLASE): Associated with alcohol, carbamazepine, clozapine, olanzapine & valproate.",
+    "CLOZAPINE MYOCARDITIS (RAISED CRP) & NMS / IM INJECTION (RAISED CK): Always investigate raised CRP on clozapine for myocarditis, and remember IM injections, seizures, NMS & SIADH elevate CK.",
+    "TOPIRAMATE HYPERCHLORAEMIC METABOLIC ACIDOSIS: Lowers serum bicarbonate while raising serum chloride."
+  ],
+  "notes": [
+    "See Part 2 (pp.964-968) for the remainder of Table 15.1 (Phosphate, Potassium, Prolactin, Sodium, Thyroid, Triglycerides, Urate, Urea) and complete Table 15.2 (Haematological effects)."
+  ],
+  "verify_flags": [
+    "Table entry & layout issues (Book pp.960 & 963 | PDF pp.1011 & 1014, Table 15.1): (1) Under 'Albumin' (serum 35–50 g/L, p.960), the 'Agents reported to raise levels' column lists 'Microalbuminuria' (which is elevated URINE albumin, not raised serum albumin); (2) On p.963, 'Glucose' and 'HbA1c' share an unseparated middle column so HbA1c has no distinct 'raise levels' list while 'Lithium, MAOIs, SSRIs' sit opposite HbA1c under 'lower levels'."
+  ],
+  "status": "approved"
+}

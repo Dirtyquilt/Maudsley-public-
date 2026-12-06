@@ -1,0 +1,181 @@
+{
+  "id": "ch04-opioid-dependence-p1",
+  "title": "Opioid dependence (Part 1): OST safety (Box 4.4), opioid overdose & naloxone (Figure 4.2), assessment, withdrawal timing (Table 4.9) & COWS (Table 4.10)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "opioid-dependence"
+  ],
+  "drug_tags": [
+    "buprenorphine",
+    "methadone",
+    "naloxone",
+    "naltrexone"
+  ],
+  "drug_roles": {
+    "buprenorphine": "NICE-recommended OST Controlled Drug (milder withdrawal than full agonists; sublingual onset 24-48h, peak 3-5d, end 8-10d; LAI shows minimal withdrawal; high receptor affinity means repeated naloxone boluses may be needed in overdose)",
+    "methadone": "NICE-recommended OST Controlled Drug with low lethal dose (withdrawal onset 12-24h, peak 4-6d, end up to 40 days; requires full CD prescription compliance)",
+    "naloxone": "Opioid antagonist reversing overdose: 400mcg IM/IV (prescribe PRN for all in-patients with suspected harmful opioid use/dependence & keep in ward resus bag) OR 2mg concentrated intranasal spray (equivalent onset, longer peak); repeat with 3 cycles BLS; supply take-home naloxone on discharge",
+    "naltrexone": "Relapse prevention option in opioid dependence (low patient acceptability; detailed protocol in Parts 4-5)"
+  },
+  "synonyms": [
+    "OST",
+    "Box 4.4",
+    "Figure 4.2",
+    "Table 4.9",
+    "Table 4.10",
+    "COWS",
+    "OOWS",
+    "take-home naloxone",
+    "nitazenes",
+    "fentanyl overdose",
+    "opiate withdrawal"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Opioid dependence",
+    "book_pages": "498-502",
+    "pdf_pages": "522-526",
+    "tables_figures": [
+      "Box 4.4 Considerations when initiating opioid substitution treatment (OST) (p.498)",
+      "Figure 4.2 Flowchart for naloxone administration (p.499)",
+      "Table 4.9 Timing of withdrawal symptoms of different opioids (p.501)",
+      "Table 4.10 Clinical Opiate Withdrawal Scale (COWS) (p.502)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Naloxone (emergency overdose reversal & take-home harm minimisation)",
+      "drug_id": "naloxone",
+      "dose": "400mcg IM/IV OR 1 dose (2mg) concentrated intranasal naloxone; repeat alongside 3 cycles BLS (30:2) until breathing normally or ambulance arrives",
+      "evidence": "WHO Figure 4.2; prescribe 400mcg IM/IV PRN for every opioid-dependent in-patient & supply take-home naloxone + training on discharge"
+    },
+    {
+      "drug": "Methadone or Buprenorphine (NICE-recommended OST)",
+      "drug_id": "methadone",
+      "dose": "Confirm physiological dependence first; safe initial dose & cautious titration with daily supervised consumption for high-risk patients (see Parts 2-3)",
+      "evidence": "NICE TA114 & UK Orange Book mainstay for detoxification or long-term maintenance"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RECOGNISE & REVERSE OPIOID OVERDOSE IMMEDIATELY (pp.498-499, Figure 4.2): Suspect overdose (heroin, fentanyl, nitazenes, methadone, buprenorphine) with unconsciousness, respiratory rate <12/min, pin-point pupils, cyanosis, and cold/clammy skin. Algorithm (Figure 4.2): Call 999 for ambulance -> 30 chest compressions + 2 rescue breaths -> give naloxone 400mcg IM (or IV) OR 1 dose concentrated intranasal naloxone (2mg/kit; equivalent onset to 400mcg IM with longer-lasting peak) -> 3 cycles BLS (30:2) -> repeat naloxone + 3 cycles BLS until ambulance arrives or normal breathing resumes. Repeated boluses may be required for high-affinity opioids (buprenorphine, fentanyl, nitazenes). Prescribe naloxone 400mcg IM/IV PRN for ALL in-patients with suspected harmful opioid use/dependence and provide take-home naloxone + loss-of-tolerance warning on discharge.",
+      "drug": "Naloxone (IM/IV or Intranasal)",
+      "drug_id": "naloxone",
+      "dose": "400mcg IM/IV OR 2mg concentrated intranasal spray; repeat as needed with BLS",
+      "duration": "Until normal breathing or emergency services take over",
+      "if_no_response": "Continue repeating naloxone boluses and 3-cycle BLS (30:2) — high-affinity agonists (buprenorphine, fentanyl, nitazenes) often require repeated doses."
+    },
+    {
+      "n": 2,
+      "action": "BALANCE OST TOXICITY RISK AGAINST SELF-DISCHARGE MORTALITY (Box 4.4, p.498): OST can be fatal (all opioids depress respiration; methadone & buprenorphine have low lethal doses in opioid-naive patients; tolerance is lost within DAYS), whereas opioid withdrawal is NOT life-threatening. HOWEVER, untreated withdrawal drives hospital self-discharge against medical advice, carrying an EIGHTFOLD increased probability of drug-related death in the 2 days following self-discharge. Ask & document 3 safety questions before every OST prescription: (1) Is OST warranted (confirmed current dependence)? (2) Will the patient tolerate the planned dose? (3) Document clinical reasoning for prescribing or withholding.",
+      "drug": "Box 4.4 Pre-OST Safety Verification",
+      "drug_id": "",
+      "dose": "Confirm current opioid dependence & tolerance; follow local protocol or contact specialist addiction service",
+      "duration": "Prior to every OST initiation or continuation",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CONFIRM PHYSIOLOGICAL DEPENDENCE & COMPLETE FULL ASSESSMENT (pp.500-501): Before starting OST, verify clear clinical evidence of opioid withdrawal (using COWS or OOWS), positive UDS if possible, and collateral verification of recent OST (drug service, dispensing pharmacy, dated/named methadone bottles). Assess: exact opioids/amounts/route/last use; alcohol, BZDs & gabapentinoids; COPD & cardiac disease; interacting drugs (respiratory depressants, QT-prolonging meds); prior treatment & accidental/intentional overdoses; take-home naloxone status; injection-site exam.",
+      "drug": "COWS / OOWS + UDS + Pharmacy/Service Collateral",
+      "drug_id": "",
+      "dose": "Verify last dispensed OST dose & objective withdrawal signs",
+      "duration": "Baseline before first OST dose",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "SCORE WITHDRAWAL SEVERITY & PRESCRIBE CONTROLLED DRUGS SAFELY (pp.501-502, Tables 4.9–4.10): Know withdrawal trajectories (Table 4.9): Heroin starts 4-6h (peaks 32-72h, ends 5d); Methadone starts 12-24h (peaks 4-6d, lasts up to 40d); Sublingual buprenorphine starts 24-48h (peaks 3-5d, ends 8-10d; milder than full agonists; 4-week taper gives less withdrawal than faster tapers; LAI buprenorphine shows minimal withdrawal). Score COWS (Table 4.10, 11 items): 5-12 mild, 13-24 moderate, 25-36 moderately severe, >36 severe. Legal Controlled Drug rules for methadone/buprenorphine: write patient's name, DOB, address, daily dose AND total quantity in BOTH numbers and words, plus explicit supervision instructions (e.g. 'daily supervised consumption').",
+      "drug": "Methadone or Buprenorphine (licensed OST)",
+      "drug_id": "buprenorphine",
+      "dose": "Safe initial dose + cautious titration + daily supervised consumption if high OD risk (see Parts 2-3)",
+      "duration": "Short-term detoxification or long-term maintenance (months to years)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Overdose involving fentanyl, nitazenes or buprenorphine",
+      "action": "Expect need for REPEATED naloxone boluses alongside continuous BLS (30:2) because of high mu-opioid receptor affinity."
+    },
+    {
+      "condition": "Patient discharged from an in-patient ward with opioid use history",
+      "action": "Explicitly warn about loss of tolerance (lost within days), train patient and family in overdose response, and supply take-home naloxone."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.9: Timing of Withdrawal Symptoms of Different Opioids (p.501)",
+      "headers": [
+        "Drug",
+        "Onset",
+        "Peak",
+        "End"
+      ],
+      "rows": [
+        ["Heroin", "4-6 hours", "32-72 hours", "5 days"],
+        ["Methadone", "12-24 hours", "4-6 days", "Up to 40 days"],
+        ["Buprenorphine (sublingual)", "24-48 hours", "3-5 days", "8-10 days"]
+      ]
+    },
+    {
+      "title": "Table 4.10: Clinical Opiate Withdrawal Scale (COWS — 11 Items, p.502)",
+      "headers": [
+        "Item",
+        "Scoring anchors"
+      ],
+      "rows": [
+        ["Resting pulse rate (after 1 min sitting/lying)", "0: <=80 | 1: 81-100 | 2: 101-120 | 4: >120 bpm"],
+        ["Sweating (past 30 min)", "0: none | 1: chills/flushing report | 2: flushed/moist face | 3: beads of sweat | 4: streaming off face"],
+        ["Restlessness", "0: sits still | 1: difficulty sitting still | 3: frequent shifting/extraneous movements | 5: unable to sit still >few seconds"],
+        ["Pupil size", "0: pinned/normal | 1: possibly larger | 2: moderately dilated | 5: only rim of iris visible"],
+        ["Bone or joint aches (extra withdrawal component)", "0: none | 1: mild diffuse | 2: severe diffuse aches | 4: rubbing joints, unable to sit still"],
+        ["Runny nose or tearing", "0: none | 1: stuffiness/moist eyes | 2: running/tearing | 4: constantly running/streaming"],
+        ["GI upset (past 30 min)", "0: none | 1: stomach cramps | 2: nausea/loose stool | 3: vomiting/diarrhoea | 5: multiple episodes"],
+        ["Tremor (outstretched hands)", "0: none | 1: felt not seen | 2: slight observable | 4: gross tremor/muscle twitching"],
+        ["Yawning", "0: none | 1: 1-2x | 2: >=3x | 4: several times/minute"],
+        ["Anxiety or irritability", "0: none | 1: subjective increase | 2: obviously anxious/irritable | 4: participation difficult"],
+        ["Gooseflesh skin", "0: smooth | 3: piloerection felt/hairs standing | 5: prominent piloerection"],
+        ["Total COWS severity bands", "5-12: mild | 13-24: moderate | 25-36: moderately severe | >36: severe withdrawal"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Objective opioid withdrawal (COWS / OOWS) & urine drug screen",
+      "when": "Before OST initiation and during early stabilisation",
+      "action_threshold": "Confirm physiological dependence before prescribing OST; verify recent dispensing via pharmacy/drug service."
+    },
+    {
+      "test": "Respiratory rate, sedation & pupils",
+      "when": "Whenever opioid toxicity or overdose is suspected",
+      "action_threshold": "RR <12/min, unconsciousness, pin-point pupils, cyanosis -> initiate Figure 4.2 naloxone + BLS immediately."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Assess cardiac conditions & QT-prolonging co-medications prior to OST selection (see Part 2 for methadone QTc monitoring).",
+    "substance_use": "Assess concurrent alcohol, benzodiazepines & gabapentinoids (major respiratory depression risk); verify take-home naloxone supply."
+  },
+  "warnings": [
+    "OST can be FATAL (low lethal dose in opioid-naive patients; tolerance is lost within days), whereas opioid withdrawal itself is NOT life-threatening.",
+    "Discharge from hospital against medical advice due to untreated opioid withdrawal carries an EIGHTFOLD increased risk of drug-related death in the following 2 days.",
+    "Anyone can administer naloxone to save a life — prescribe naloxone 400mcg IM/IV PRN for every opioid-dependent in-patient and keep it in the ward resuscitation bag.",
+    "High-affinity opioids (buprenorphine, fentanyl, nitazenes) may require REPEATED naloxone boluses alongside continuous BLS."
+  ],
+  "notes": [
+    "Goals of OST: reduce/prevent withdrawal, reduce/eliminate illicit use, stabilise intake/lifestyle, reduce injecting harm, and enable clinical engagement.",
+    "Early indications suggest long-acting injectable buprenorphine is not associated with clinically significant withdrawal symptoms upon cessation."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

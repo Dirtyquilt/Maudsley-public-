@@ -1,0 +1,19 @@
+{
+  "id": "oxcarbazepine",
+  "generic_name": "Oxcarbazepine",
+  "drug_class": "Mood Stabiliser",
+  "brands": [
+    "Trileptal"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch02-carbamazepine",
+    "ch02-treatment-of-acute-mania-or-hypomania",
+    "ch05-bipolar-disorder-in-children-and-adolescents-p1",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p1",
+    "ch07-drug-choice-in-pregnancy-p3",
+    "ch10-epilepsy-p1"
+  ],
+  "is_example": false
+}

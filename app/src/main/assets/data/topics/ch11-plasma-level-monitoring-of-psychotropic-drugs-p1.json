@@ -1,0 +1,292 @@
+{
+  "id": "ch11-plasma-level-monitoring-of-psychotropic-drugs-p1",
+  "title": "Plasma Level Monitoring of Psychotropic Drugs (Part 1 of 3): PK Principles, Steady State, Sampling Timing, Target Ranges & Table 11.1",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "plasma-level-monitoring-tdm"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "amitriptyline",
+    "aripiprazole",
+    "carbamazepine",
+    "clozapine",
+    "lamotrigine",
+    "lithium",
+    "nortriptyline",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "risperidone",
+    "valproate"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 11.1: Target 200–320 mcg/L (20–60 mcg/L elderly); trough; steady state 3 days (see Part 2)",
+    "amitriptyline": "Table 11.1: Target 100–200 mcg/L; trough; steady state 2–3 days; rarely used & dubious benefit — use ECG to assess toxicity",
+    "aripiprazole": "Table 11.1: Target 100–210 mcg/L; trough; steady state 15–16 days; long half-life makes timing less critical (see Part 2)",
+    "carbamazepine": "Table 11.1: Target >7 mg/L in bipolar disorder; trough; steady state 2 weeks (auto-induces own metabolism)",
+    "clozapine": "Table 11.1: Target 350–600 mcg/L (responders span 250–1000 mcg/L; point of futility ~1000 mcg/L); trough; steady state 2–3 days; ±1–2 h timing shift can vary individual levels >50%",
+    "lamotrigine": "Table 11.1: Not established, suggest 2.5–15 mg/L (TRD response >12.7 µmol/L = 3.3 mg/L); trough; steady state 5 days (longer w/ auto-induction); toxicity rises >15 mg/L",
+    "lithium": "Table 11.1: Target 0.6–1.0 mmol/L (0.4 mmol/L may suffice for some; >1.0 mmol/L in mania; 0.6 mmol/L minimum for prophylaxis); 12 h post-dose; steady state 5 days",
+    "nortriptyline": "Table 11.1: Target 50–150 mcg/L; trough; steady state 2–3 days; rarely used & dubious benefit — use ECG to assess toxicity",
+    "olanzapine": "Table 11.1: Target 20–40 mcg/L; 12 h post-dose; steady state 1 week; long half-life makes sampling timing less critical (see Part 2)",
+    "paliperidone": "Table 11.1: Target 20–60 mcg/L (9-OH risperidone; therapeutic threshold 20 mcg/L = 65–70% D2 occupancy); trough; steady state 2–3 days oral / 2 months depot; routine TDM NOT recommended",
+    "quetiapine": "Table 11.1: Around 50–100 mcg/L? (poorly defined); trough?; steady state 2–3 days oral; plasma level monitoring NOT recommended (see Part 2)",
+    "risperidone": "Table 11.1: Target 20–60 mcg/L active moiety (risperidone + 9-OH risperidone; threshold 20 mcg/L = 65–70% D2 occupancy); trough; steady state 2–3 days oral / 6–8 weeks injection; routine TDM NOT recommended",
+    "valproate": "Table 11.1: Target 50–100 mg/L (epilepsy & bipolar; up to 125 mg/L tolerated/more effective in mania); trough; steady state 2–3 days; linearly related to plasma ammonia"
+  },
+  "synonyms": [
+    "therapeutic drug monitoring",
+    "TDM",
+    "steady state half-lives",
+    "trough sampling",
+    "Table 11.1",
+    "target ranges",
+    "first-order pharmacokinetics"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Plasma level monitoring of psychotropic drugs",
+    "book_pages": "865-869",
+    "pdf_pages": "889-893",
+    "tables_figures": [
+      "Steady state % reached vs number of half-lives table (p.866)",
+      "Table 11.1 Interpreting sample results for drugs with established target ranges (pp.868-869)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Golden Rule of TDM: 'Treat the Patient, Not the Level' + Record Exact Sampling & Last-Dose Times",
+      "drug_id": "",
+      "dose": "Always record BOTH time of sampling AND time of last dose; sample at steady state (>=3 half-lives approximates 87.5%, 4–5 half-lives = 94–97%)",
+      "evidence": "Maudsley 15e (pp.865-867): Act on assay results only alongside clinical observation. Do NOT routinely raise dose if responding below target range; consider dose reduction if intolerable adverse effects occur within target range."
+    },
+    {
+      "drug": "Correct Sampling Window: Trough Immediately Pre-Dose (or 11–13 h for 12-h Assays; Immediate if Toxicity Suspected)",
+      "drug_id": "clozapine",
+      "dose": "NEVER withhold the next dose by >1–2 h for a trough sample (falsely low level -> inappropriate dose increase); for 12-h sampling aim 11–13 h (10–14 h absolute max)",
+      "evidence": "A clozapine study (Ref 1, p.866) found ±1–2 h timing deviations caused <10% mean shift but >50% variation in individual patients. If toxicity is suspected, sample immediately regardless of schedule."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "FIRST-ORDER PHARMACOKINETICS & STEADY STATE (pp.865-866): Most psychotropics follow first-order elimination — clearance (L/h) is constant, so mass cleared rises proportionally with blood concentration (e.g. 10 L/h clearance × 5 mg/L = 50 mg/h; at 10 mg/L = 100 mg/h). Repeated dosing accumulates until steady state (stable peak-to-trough range) is reached logarithmically: 2 half-lives = 75%, 3 half-lives = 87.5%, 4 half-lives = 94%, 5 half-lives = 97%. Although the adage states 4–5 half-lives, 3 half-lives suffices to approximate steady state. CRUCIAL MISCONCEPTIONS: Therapeutic concentrations are often exceeded BEFORE steady state is reached; LOADING DOSES achieve therapeutic concentrations faster, but do NOT hasten reaching steady state.",
+      "drug": "Wait >=3 half-lives (ideally 4–5) for steady state; loading doses do NOT speed steady state",
+      "drug_id": "",
+      "dose": "2 t1/2 = 75% | 3 t1/2 = 87.5% | 4 t1/2 = 94% | 5 t1/2 = 97%",
+      "duration": "Drug-specific steady state times in Table 11.1 (2 days to 2 months)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SAMPLING TIMING & ADHERENCE INTERPRETATION (pp.866-867): (1) 12-HOUR SAMPLES (e.g. lithium, olanzapine): Draw 11–13 h post-dose (10–14 h only if essential). (2) TROUGH / PRE-DOSE SAMPLES: Draw immediately before the next dose is due; NEVER withhold the next dose >1–2 h (gives a falsely low result never seen during routine dosing -> risks inappropriate dose escalation). Timing is less critical for long half-life drugs (e.g. olanzapine, aripiprazole), yet ALWAYS record time of sampling AND time of last dose. If TOXICITY is suspected, draw immediately ignoring schedule. (3) ADHERENCE LIMITS: A level of ZERO only proves the drug was not taken over the past several days; a level >0 may still reflect erratic adherence or long-standing non-adherence disguised by recent dosing. (4) ANOMALOUS RESULTS: Always repeat a substantially unexpected level after checking dose, recent adherence and exact sample timing (most anomalies stem from altered sample timing).",
+      "drug": "Draw immediately before next dose (do not hold >1–2 h) or 11–13 h post-dose; repeat anomalous results",
+      "drug_id": "",
+      "dose": "Suspected toxicity -> sample STRAIGHTAWAY ignoring scheduled timing",
+      "duration": "Always document BOTH sample time and last-dose time on request form",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "INTERPRETING TARGET RANGES: THERAPEUTIC THRESHOLD VS POINT OF FUTILITY (pp.867-868): Target ranges carry substantial 'noise' (non-responders, placebo/spontaneous remitters, tolerance to side effects) and vary between labs; broadly ~25% of patients respond BELOW the target range and up to 25% tolerate levels ABOVE it (25th–75th quartiles match published ranges). Two distinct pharmacological patterns exist: (1) FIXED THERAPEUTIC THRESHOLD (e.g. risperidone/paliperidone): 20 mcg/L active moiety achieves 65–70% striatal D2 occupancy (full antipsychotic activity); higher levels add adverse effects without extra efficacy. (2) VARIABLE RESPONSE RANGE + POINT OF FUTILITY (clozapine): No fixed population threshold — ~10% respond below 350 mcg/L, up to 20% only respond above the range, and responders span 250–1000 mcg/L, with ~1000 mcg/L representing the point of futility above which no further responders emerge.",
+      "drug": "Apply 'treat the patient, not the level'; distinguish threshold drugs (risperidone) from variable-response drugs (clozapine)",
+      "drug_id": "risperidone",
+      "dose": "Risperidone/Paliperidone threshold: 20 mcg/L (65–70% D2 occupancy) | Clozapine responders: 250–1000 mcg/L",
+      "duration": "Combine assay results with clinical response and tolerability before altering doses",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MOOD STABILISER, ANTICONVULSANT & TCA TDM HIGHLIGHTS FROM TABLE 11.1 (pp.868-869): (1) LITHIUM: 0.6–1.0 mmol/L (12 h post-dose; steady state 5 days); 0.4 mmol/L may suffice for some patients/indications, >1.0 mmol/L required for mania, 0.6 mmol/L minimum for prophylaxis (Ref 19). (2) CARBAMAZEPINE: >7 mg/L in bipolar disorder (trough; 2 weeks steady state due to auto-induction). (3) LAMOTRIGINE: No established range, suggest 2.5–15 mg/L (trough; 5 days, longer w/ auto-induction); in TRD >12.7 µmol/L (3.3 mg/L) associated with response (Refs 12–13); toxicity increases >15 mg/L though usually well tolerated. (4) VALPROATE: 50–100 mg/L in epilepsy & bipolar (trough; 2–3 days; up to 125 mg/L tolerated & more effective in acute mania); plasma valproate levels correlate LINEARLY with plasma AMMONIA (Ref 26). (5) PHENYTOIN: 10–20 mg/L (trough; variable steady state — ZERO-ORDER kinetics; free levels sometimes useful). (6) TRICYCLICS: Nortriptyline 50–150 mcg/L, Amitriptyline 100–200 mcg/L (trough; 2–3 days) — rarely used, dubious benefit; USE ECG TO ASSESS TOXICITY.",
+      "drug": "Lithium 0.6–1.0 mmol/L (12 h); Valproate 50–100 mg/L (linear ammonia link); Carbamazepine >7 mg/L; TCAs use ECG for toxicity",
+      "drug_id": "lithium",
+      "dose": "Lamotrigine 2.5–15 mg/L (TRD >3.3 mg/L); Phenytoin 10–20 mg/L (zero-order); Valproate mania up to 125 mg/L",
+      "duration": "See Part 2 (pp.869-873) for individual antipsychotic TDM monographs & Part 3 (pp.873-878) for Table 11.2",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient responds well clinically, but plasma level is BELOW the quoted target range",
+      "action": "Do NOT normally increase the dose ('treat the patient, not the level' — around 25% of patients respond below the published target range)."
+    },
+    {
+      "condition": "Patient has intolerable adverse effects despite a plasma level WITHIN the target range",
+      "action": "Consider a cautious dose reduction rather than insisting on maintaining the quoted numerical range."
+    },
+    {
+      "condition": "Assay returns a markedly unexpected or anomalous plasma concentration",
+      "action": "Repeat the sample before making major dose changes; verify actual dose, recent adherence, and exact interval between last dose and blood draw."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Steady State Accumulation vs Number of Half-Lives (p.866)",
+      "headers": [
+        "Number of half-lives",
+        "% of steady state reached",
+        "Clinical note"
+      ],
+      "rows": [
+        [
+          "2",
+          "75%",
+          "Below steady state"
+        ],
+        [
+          "3",
+          "87.5%",
+          "Sufficient for practical approximation of steady state"
+        ],
+        [
+          "4",
+          "94%",
+          "Conventional steady state (4–5 half-lives)"
+        ],
+        [
+          "5",
+          "97%",
+          "Full steady state; loading doses do NOT speed this"
+        ]
+      ]
+    },
+    {
+      "title": "Table 11.1: Interpreting Sample Results for Drugs with Established Target Ranges (pp.868-869)",
+      "headers": [
+        "Drug",
+        "Target range",
+        "Sample timing",
+        "Time to steady state",
+        "Key comments"
+      ],
+      "rows": [
+        [
+          "Amisulpride",
+          "200–320 mcg/L (20–60 mcg/L elderly)",
+          "Trough",
+          "3 days",
+          "See Part 2 monograph"
+        ],
+        [
+          "Aripiprazole",
+          "100–210 mcg/L",
+          "Trough",
+          "15–16 days",
+          "See Part 2 monograph"
+        ],
+        [
+          "Carbamazepine",
+          ">7 mg/L (bipolar disorder)",
+          "Trough",
+          "2 weeks",
+          "Auto-induces metabolism; steady state depends on auto-induction"
+        ],
+        [
+          "Clozapine",
+          "350–600 mcg/L",
+          "Trough",
+          "2–3 days",
+          "See Part 2 & Table 11.4"
+        ],
+        [
+          "Lamotrigine",
+          "Not established; suggest 2.5–15 mg/L",
+          "Trough",
+          "5 days (longer w/ auto-induction)",
+          "Debated in bipolar; TRD response >12.7 µmol/L (3.3 mg/L); toxicity rises >15 mg/L"
+        ],
+        [
+          "Lithium",
+          "0.6–1.0 mmol/L (0.4 may suffice; >1.0 in mania)",
+          "12 hours post-dose",
+          "5 days",
+          "0.6 mmol/L minimum for prophylactic effect (Ref 19)"
+        ],
+        [
+          "Olanzapine",
+          "20–40 mcg/L",
+          "12 hours",
+          "1 week",
+          "See Part 2 monograph"
+        ],
+        [
+          "Paliperidone (9-OH risperidone)",
+          "20–60 mcg/L",
+          "Trough",
+          "2–3 days oral; 2 months depot",
+          "Same range as risperidone; routine TDM not recommended"
+        ],
+        [
+          "Phenytoin",
+          "10–20 mg/L",
+          "Trough",
+          "Variable",
+          "Zero-order kinetics; free levels useful in some circumstances"
+        ],
+        [
+          "Quetiapine",
+          "Around 50–100 mcg/L?",
+          "Trough?",
+          "2–3 days oral",
+          "Poorly defined range; TDM not recommended (see Part 2)"
+        ],
+        [
+          "Risperidone (active moiety: risp + 9-OH)",
+          "20–60 mcg/L",
+          "Trough",
+          "2–3 days oral; 6–8 weeks injection",
+          "Routine TDM not recommended (see Part 2)"
+        ],
+        [
+          "Tricyclics (Nortriptyline / Amitriptyline)",
+          "Nortriptyline 50–150 mcg/L; Amitriptyline 100–200 mcg/L",
+          "Trough",
+          "2–3 days",
+          "Rarely used, dubious benefit; USE ECG to assess toxicity"
+        ],
+        [
+          "Valproate",
+          "50–100 mg/L (epilepsy & bipolar)",
+          "Trough",
+          "2–3 days",
+          "Up to 125 mg/L in mania; levels linearly related to plasma ammonia"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Psychotropic TDM blood assay + documented last-dose time & sampling time (plus ECG for TCAs; ammonia if valproate toxicity suspected)",
+      "when": "At steady state (>=3 half-lives; see Table 11.1), immediately before next dose (trough) or 11–13 h post-dose (12-h assays), or immediately if toxicity suspected",
+      "action_threshold": "Never withhold next dose >1–2 h for trough sampling; repeat unexpected results before acting; interpret strictly alongside clinical response & tolerability."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Amisulpride target range in older adults is markedly lower: 20–60 mcg/L vs 200–320 mcg/L in younger adults (Table 11.1).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "For tricyclic antidepressants (amitriptyline, nortriptyline), plasma levels are of dubious benefit — use ECG to assess toxicity (Table 11.1).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NEVER WITHHOLD NEXT DOSE >1–2 HOURS for a trough sample — produces a falsely low level never reached during regular dosing and triggers inappropriate dose escalation.",
+    "ALWAYS RECORD BOTH TIME OF SAMPLING AND TIME OF LAST DOSE — ±1–2 h clozapine sampling shifts can alter individual concentrations by >50%.",
+    "IF TOXICITY IS SUSPECTED, draw the sample STRAIGHTAWAY, ignoring scheduled trough/12-hour timings.",
+    "VALPROATE plasma concentrations correlate linearly with plasma AMMONIA; PHENYTOIN follows zero-order kinetics (disproportionate rises); TRICYCLIC toxicity must be assessed via ECG."
+  ],
+  "notes": [
+    "See Part 2 (pp.869-873) for individual antipsychotic TDM monographs (amisulpride, aripiprazole, clozapine, olanzapine, quetiapine, risperidone/paliperidone) and Part 3 (pp.873-878) for Table 11.2 (33 other antipsychotics & antidepressants)."
+  ],
+  "verify_flags": [
+    "Arithmetical typo (Book p.865 | PDF p.889, First-order pharmacokinetics): Prints '50mg (10×50mg) will be cleared in an hour' instead of '50mg (10L/h × 5mg/L)' (10×50mg would equal 500mg).",
+    "Table column-wrap & unit typos (Book p.868 | PDF p.892, Table 11.1 Lithium): Prints '5 days post-dose' in the 'Time to steady state' column instead of placing 'post-dose' with '12 hours' in 'Sample timing' (steady state is 5 days), and prints '(0.4mmol may be sufficient...)' omitting '/L' ('0.4mmol/L')."
+  ],
+  "status": "approved"
+}

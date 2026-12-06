@@ -1,0 +1,206 @@
+{
+  "id": "ch02-valproate",
+  "title": "Valproate: formulations, indications, plasma levels, adverse effects, teratogenicity & interactions",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "first_line",
+  "condition_tags": [
+    "acute-mania-hypomania",
+    "bipolar-depression",
+    "rapid-cycling-bipolar",
+    "bipolar-prophylaxis-monitoring"
+  ],
+  "drug_tags": [
+    "valproate",
+    "lithium",
+    "olanzapine",
+    "aripiprazole",
+    "risperidone",
+    "clozapine",
+    "fluoxetine",
+    "clomipramine",
+    "lamotrigine",
+    "quetiapine"
+  ],
+  "drug_roles": {
+    "valproate": "mood stabiliser for acute mania, bipolar depression, and prophylaxis — CONTRAINDICATED / NOT recommended in women of childbearing potential (major human teratogen)",
+    "lithium": "BALANCE study: lithium numerically superior to valproate alone, and lithium + valproate statistically superior to valproate alone in bipolar relapse prevention",
+    "olanzapine": "may be more effective than valproate in acute mania and non-rapid-cycling 1-year manic outcomes; valproate significantly LOWERS plasma olanzapine levels (unknown mechanism) and exacerbates weight gain",
+    "aripiprazole": "aripiprazole + valproate is superior to valproate alone in bipolar prophylaxis",
+    "risperidone": "small RCT (n=16) showed no benefit of augmenting risperidone with valproate for hostility in schizophrenia",
+    "clozapine": "weight gain can be particularly significant when valproate is combined with clozapine",
+    "fluoxetine": "CYP inhibitor — can increase valproate plasma levels",
+    "clomipramine": "valproate inhibits glucuronidation and raises plasma TCA levels (particularly clomipramine)",
+    "lamotrigine": "valproate inhibits glucuronidation and increases plasma lamotrigine levels (requires adjusted titration)",
+    "quetiapine": "valproate inhibits glucuronidation and increases plasma quetiapine levels"
+  },
+  "synonyms": [
+    "sodium valproate",
+    "semi-sodium valproate",
+    "divalproex",
+    "valproic acid",
+    "Epilim Chrono",
+    "Depakote",
+    "Table 2.3",
+    "hyperammonaemia",
+    "teratogen",
+    "PCOS"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Valproate",
+    "book_pages": "289-294",
+    "pdf_pages": "313-318",
+    "tables_figures": [
+      "Table 2.3 (p.292)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Valproate (controlled-release sodium valproate or semi-sodium valproate)",
+      "drug_id": "valproate",
+      "start_dose": "Titrate upwards against response & adverse effects (caution: starting doses >750mg/day can occasionally cause lethargy & confusion; loading doses can be used and are generally well tolerated)",
+      "usual_dose": "Titrate to clinical response / trough plasma level (>50mg/L likely for maintenance; >94mg/L associated with most robust acute mania response; adverse effects rise sharply >100mg/L)",
+      "max_dose": "Guided by tolerability and trough plasma level (avoid >100mg/L where adverse effects rise sharply)",
+      "route": "PO",
+      "frequency": "Once daily for modified-release sodium valproate (Epilim Chrono); AT LEAST twice daily for all other sodium/semi-sodium preparations",
+      "notes": "UK formulations: sodium valproate & valproic acid (licensed for epilepsy), semi-sodium valproate (licensed for acute mania); all metabolise to active valproic acid with no important efficacy differences. Modified-release once-daily formulation produces lower peaks and may be better tolerated. CONTRAINDICATED in women of childbearing potential in many countries / NICE recommends NOT using in women of childbearing age."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "VERIFY REPRODUCTIVE SAFETY FIRST: Valproate is a major established human teratogen and causes impaired cognitive function in children exposed in utero. NICE recommends valproate MUST NOT be used for bipolar disorder in women of childbearing age (contraindicated in women of childbearing potential in many countries; see Chapter 7). Note: valproate may also affect male fertility, though paternal teratogenicity is disputed.",
+      "drug": "Valproate",
+      "drug_id": "valproate",
+      "dose": "Confirm patient is NOT of childbearing potential before prescribing",
+      "duration": "Pre-initiation mandatory gate",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ASSESS INDICATION & EVIDENCE POSITION: (1) Acute mania: effective (50% response rate, NNT 2-4), useful if lithium fails, though overall data less convincing than lithium/antipsychotics and may be less effective than olanzapine. (2) Bipolar depression: meta-analysis of 4 small RCTs shows small-to-medium effect (2020 NMA ranked divalproex 5th of 21); NICE recommends valproate + antidepressant (not in women of childbearing potential). (3) Prophylaxis: limited RCT data; BALANCE showed lithium numerically > valproate and lithium + valproate statistically > valproate alone; aripiprazole + valproate > valproate alone; adjunctive valproate adds relapse protection. (4) Rapid-cycling bipolar disorder: limited utility. (5) Other: sometimes used for aggression/agitation (weak data; small positive RCT in GAD).",
+      "drug": "Valproate",
+      "drug_id": "valproate",
+      "dose": "Choose once-daily MR sodium valproate (Epilim Chrono) or >=BD other forms",
+      "duration": "Acute or prophylactic",
+      "if_no_response": "Consider combining with lithium or aripiprazole for stronger relapse prevention."
+    },
+    {
+      "n": 3,
+      "action": "PRE-TREATMENT WORK-UP & INITIATION (Table 2.3): Obtain baseline FBC, LFTs, and weight/BMI. Titrate dose upwards against response and adverse effects (starting doses >750mg/day may occasionally cause lethargy and confusion; rapid loading regimens are generally well tolerated in acute mania). Modified-release sodium valproate (Epilim Chrono) can be given ONCE daily with lower peak levels and better tolerability; all other preparations require AT LEAST twice-daily dosing.",
+      "drug": "Valproate",
+      "drug_id": "valproate",
+      "dose": "Titrate to response (watch lethargy/confusion if starting >750mg/day)",
+      "duration": "Initiation",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "USE TROUGH PLASMA LEVELS & ON-TREATMENT MONITORING: Sample immediately before next dose (trough). Total valproate concentration is usually as useful as free levels, EXCEPT measure FREE valproate in clear hypoalbuminaemia. Acute mania: <55mg/L no better than placebo; >94mg/L associated with most robust response. Maintenance: likely >=50mg/L. Toxicity/adverse effects increase sharply >100mg/L. NICE recommends repeating FBC and LFTs after 6 months + BMI monitoring; SPCs advise more frequent LFTs during first 6 months (if LFTs raised — common early — evaluate clinically and check albumin & clotting time).",
+      "drug": "Valproate",
+      "drug_id": "valproate",
+      "dose": "Target trough >=50mg/L (maintenance) / up to ~94-100mg/L (acute mania)",
+      "duration": "Repeat FBC & LFTs at 6 months (more frequent early LFTs per SPC) & monitor BMI",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "MANAGE DRUG INTERACTIONS & SLOW DISCONTINUATION: Check protein-binding & metabolic interactions (aspirin >=300mg displaces valproate & inhibits metabolism -> toxicity; valproate displaces warfarin; CYP inhibitors erythromycin/fluoxetine/cimetidine raise valproate; valproate inhibits glucuronidation raising TCAs esp. clomipramine, lamotrigine, quetiapine, warfarin, phenobarbital; valproate LOWERS olanzapine levels). If stopping valproate, reduce slowly over AT LEAST 1 month, preferably longer (one retrospective study suggested possible bipolar rebound; withdrawal in epilepsy linked to depression, falls, and hospital admissions).",
+      "drug": "Valproate",
+      "drug_id": "valproate",
+      "dose": "Slow taper >=1 month (preferably longer)",
+      "duration": ">=1 month",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with raised LFTs on valproate",
+      "action": "Raised LFTs are common early in treatment, while fulminant hepatic failure is very rare (highest risk in young children on multiple anticonvulsants). Evaluate clinically and check synthetic liver function markers: serum albumin and clotting time."
+    },
+    {
+      "condition": "Patient with clear hypoalbuminaemia",
+      "action": "Valproate is highly protein-bound with saturable binding — measure FREE valproate concentration rather than relying solely on total plasma valproate."
+    },
+    {
+      "condition": "Parkinsonism with cognitive decline or troublesome tremor on valproate",
+      "action": "Dose-related intention/postural tremor occurs in up to 25% of patients; a very small proportion develop parkinsonism with cognitive decline — these symptoms are REVERSIBLE on discontinuing valproate."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.3 Valproate: prescribing and monitoring (p.292)",
+      "headers": [
+        "Domain",
+        "Guidance"
+      ],
+      "rows": [
+        ["Indications", "Mania, hypomania, bipolar depression and prophylaxis of bipolar affective disorder. May reduce aggression in a range of psychiatric disorders (weak data)."],
+        ["Pre-valproate work-up", "FBC and LFTs. Baseline measure of weight desirable."],
+        ["Prescribing", "Titrate dose upwards against response and adverse effects. Loading doses can be used and are generally well tolerated. Modified-release sodium valproate (Epilim Chrono) can be given once daily; all other formulations MUST be administered at least twice daily. Plasma levels can verify adequate dosing/compliance — draw blood immediately before next dose (trough)."],
+        ["Monitoring", "FBC and LFTs if clinically indicated (note p.291 NICE recommends repeating FBC & LFTs at 6 months, and SPCs advise more frequent LFTs in first 6 months). Weight (or BMI)."],
+        ["Stopping", "Reduce slowly over at least 1 month, preferably longer."]
+      ]
+    },
+    {
+      "title": "Valproate plasma level thresholds & key drug interactions (pp.290-292)",
+      "headers": [
+        "Category",
+        "Specific threshold or interacting drug",
+        "Clinical consequence"
+      ],
+      "rows": [
+        ["Acute mania plasma level", "<55mg/L vs >94mg/L", "<55mg/L no more effective than placebo; >94mg/L associated with most robust response"],
+        ["Maintenance plasma level", "Likely >=50mg/L", "Optimal maintenance level unknown; trough sampling immediately before next dose"],
+        ["Adverse-effect threshold", ">100mg/L", "Dose- and peak-related adverse effects increase sharply in frequency and severity"],
+        ["Aspirin (>=300mg)", "Protein-binding displacement + metabolism inhibition", "Increases free valproate -> valproate toxicity"],
+        ["Warfarin", "Protein-binding displacement + CYP/glucuronidation inhibition", "Higher free warfarin levels -> bleeding/toxicity risk"],
+        ["Erythromycin, fluoxetine, cimetidine", "CYP enzyme inhibition", "Increases plasma valproate levels"],
+        ["TCAs (esp. clomipramine), lamotrigine, quetiapine, phenobarbital", "Glucuronidation inhibition by valproate", "Increases plasma levels of the co-prescribed drug"],
+        ["Olanzapine", "Unknown mechanism", "Valproate significantly LOWERS plasma olanzapine concentrations (while both exacerbate weight gain)"],
+        ["Antipsychotics / Clozapine", "Pharmacodynamic interactions", "Antipsychotics antagonise anticonvulsant effect (lower seizure threshold); clozapine/olanzapine exacerbate weight gain"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "FBC, LFTs and weight / BMI",
+      "when": "Baseline; repeat FBC and LFTs at 6 months (NICE) and monitor BMI; SPCs advise more frequent LFTs during first 6 months",
+      "action_threshold": "If LFTs elevated, assess clinically and check serum albumin and clotting time. Watch for thrombocytopenia, leucopenia, red cell hypoplasia, and pancreatitis."
+    },
+    {
+      "test": "Trough plasma valproate (immediately pre-dose)",
+      "when": "To check adherence, adequate acute mania dosing, or suspected toxicity (measure FREE valproate if clear hypoalbuminaemia)",
+      "action_threshold": "Acute mania: <55mg/L sub-therapeutic, >94mg/L most robust response; Maintenance: >=50mg/L; Adverse effects escalate sharply >100mg/L."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "CONTRAINDICATED / MUST NOT BE USED in women of childbearing potential for bipolar disorder (established major human teratogen; impairs cognitive function in children exposed in utero; see Chapter 7). May also affect male fertility (paternal teratogenic risk is disputed).",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Young children receiving multiple anticonvulsants are at highest risk of very rare fulminant hepatic failure.",
+    "renal": "",
+    "hepatic": "Very rare fulminant hepatic failure; mild LFT rises common early — evaluate clinically and check albumin & clotting time. Measure free valproate if hypoalbuminaemia.",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "MAJOR HUMAN TERATOGEN: Do NOT use valproate for bipolar disorder in women of childbearing potential (causes major congenital malformations and impaired neurodevelopment/cognition in utero).",
+    "Serious haematological/organ toxicities: thrombocytopenia, leucopenia, red cell hypoplasia, pancreatitis, hyperammonaemia (causes nausea/encephalopathy), and very rare fulminant hepatic failure.",
+    "Valproate inhibits glucuronidation and raises plasma lamotrigine, clomipramine/TCAs, quetiapine, warfarin, and phenobarbital levels, while significantly LOWERING plasma olanzapine levels.",
+    "Antiseizure medications including valproate have been linked (inconsistently) with suicidal behaviour — monitor mood closely, especially in patients with depression.",
+    "Adverse effects rise sharply at plasma concentrations >100mg/L; starting doses >750mg/day can occasionally cause lethargy and confusion."
+  ],
+  "notes": [
+    "Mechanism: inhibits GABA catabolism, reduces arachidonic acid turnover, activates ERK pathway (synaptic plasticity), promotes BDNF, reduces protein kinase C, alters gene transcription/ion homeostasis, and may deplete inositol and indirectly inhibit voltage-gated sodium channels.",
+    "Other adverse effects: gastric irritation, nausea, significant weight gain (especially with clozapine/olanzapine), intention/postural tremor (up to 25%), rare reversible parkinsonism with cognitive decline, hair loss (with curly regrowth), peripheral oedema, hyperandrogenism in women (conflicting PCOS evidence).",
+    "Book pp.293-294 contain References."
+  ],
+  "verify_flags": [
+    "Internal monitoring frequency discrepancy: On-treatment monitoring text (Book p.291 | PDF p.315) states NICE recommends repeating FBC and LFTs after 6 months (and SPCs advise more frequent LFTs in the first 6 months), whereas Table 2.3 (Book p.292 | PDF p.316) lists Monitoring as 'FBC and LFTs if clinically indicated' without the 6-month repeat.",
+    "Minor spelling variant on Book p.291 (PDF p.315): 'hypalbuminaemia' (British/older variant of 'hypoalbuminaemia')."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,147 @@
+{
+  "id": "ch03-premenstrual-syndrome",
+  "title": "Premenstrual Syndrome & PMDD: First-Line SSRIs (Continuous or Luteal Phase), COCPs, Estradiol & GnRH Analogues (Figure 3.6)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "premenstrual-syndrome"
+  ],
+  "drug_tags": [],
+  "drug_roles": {},
+  "synonyms": [
+    "PMS",
+    "PMDD",
+    "premenstrual dysphoric disorder",
+    "Figure 3.6",
+    "luteal phase SSRI",
+    "allopregnanolone SSRI"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Premenstrual syndrome",
+    "book_pages": "474-476",
+    "pdf_pages": "498-500",
+    "tables_figures": [
+      "Figure 3.6 The pharmacological management of premenstrual dysphoric disorder (p.474)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Non-Hormonal First-Line: SSRI (Continuous OR Intermittent Luteal-Phase Dosing) + Treat Any Comorbid Psychiatric Disorder",
+      "drug_id": "",
+      "dose": "Standard SSRI doses taken continuously or intermittently during the luteal phase only (similar efficacy across different SSRIs; intermittent luteal dosing is as effective as continuous dosing)",
+      "evidence": "Maudsley 15e (p.474, Figure 3.6): UK RCOG Green-top Guideline No. 48 and meta-analyses support SSRIs as first-line; during intermittent dosing, SSRIs rapidly promote conversion of progesterone to allopregnanolone (a GABA-A positive allosteric modulator)."
+    },
+    {
+      "drug": "Hormonal First-Line: Combined Oral Contraceptive Pill (COCP — Cyclical or Back-to-Back for 3 Months)",
+      "drug_id": "",
+      "dose": "Cyclical or continuous/back-to-back (typically 3 months) to avoid hormone-withdrawal symptoms; no evidence that any single COCP is more efficacious than another",
+      "evidence": "Maudsley 15e (p.474, Figure 3.6): Choice between non-hormonal and hormonal options is governed by patient preference, and psychiatric and hormonal treatments MAY BE USED IN CONJUNCTION (note 2021 meta-analysis: COCPs improved overall premenstrual symptoms but NOT premenstrual depressive symptoms)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS & FIRST-LINE SELECTION (p.474, Figure 3.6): Premenstrual syndrome (PMS) comprises mood and physical symptoms during the luteal phase; premenstrual dysphoric disorder (PMDD, added to ICD-11) represents the severe end of the spectrum. Choice between NON-HORMONAL and HORMONAL first-line therapy is governed by patient preference, and both modalities may be combined. ALWAYS treat any comorbid psychiatric disorder. (1) SSRIs (UK RCOG first-line): Meta-analyses show similar efficacy across individual SSRIs, and INTERMITTENT LUTEAL-PHASE DOSING is as effective as continuous prescribing (rapidly promoting conversion of progesterone to allopregnanolone, an allosteric modulator of the GABA-A receptor). (2) COMBINED ORAL CONTRACEPTIVE PILL (COCP): Prescribed cyclically or back-to-back (typically for 3 months) to avoid hormone-withdrawal mood symptoms; no single COCP is proven superior, and a 2021 meta-analysis found COCPs improved overall premenstrual symptoms but NOT premenstrual depressive symptoms.",
+      "drug": "Offer first-line SSRI (continuous or luteal-phase dosing) and/or COCP (cyclical or 3-month back-to-back) guided by patient preference and depressive symptom dominance",
+      "drug_id": "",
+      "dose": "SSRI (continuous or luteal phase) ± COCP (cyclical or continuous/3-month tricycling)",
+      "duration": "Review symptom diaries over 2–3 menstrual cycles",
+      "if_no_response": "Escalate hormonal pathway to continuous percutaneous bioidentical estradiol (+ progestogen if uterus present) or combine SSRI + hormonal therapy."
+    },
+    {
+      "n": 2,
+      "action": "SECOND-LINE HORMONAL THERAPY — CONTINUOUS PERCUTANEOUS BIOIDENTICAL ESTRADIOL (pp.474–475, Figure 3.6): If COCPs are ineffective, poorly tolerated, or contraindicated, prescribe continuous percutaneous bioidentical estradiol (implants or transdermal preparations). CRITICAL SAFETY REQUIREMENT: In any patient WITH A UTERUS, co-prescription with a PROGESTOGEN is mandatory to reduce the risk of ENDOMETRIAL HYPERPLASIA.",
+      "drug": "Escalate to continuous transdermal/implant bioidentical estradiol + progestogenic endometrial protection (mandatory if uterus intact)",
+      "drug_id": "",
+      "dose": "Continuous percutaneous estradiol (transdermal/implant) + progestogen if uterus present",
+      "duration": "Ongoing gynaecological/psychiatric review",
+      "if_no_response": "Consider GnRH analogue (with addback hormone therapy) under specialist gynaecology supervision."
+    },
+    {
+      "n": 3,
+      "action": "THIRD-LINE / SPECIALIST OPTION — GnRH ANALOGUES (AGONISTS) WITH ADDBACK HORMONAL THERAPY (pp.474–475, Figure 3.6): Gonadotrophin-releasing hormone (GnRH) agonists induce a reversible medical menopause. They can serve as a diagnostic test for PMDD and/or predict the likely benefit of definitive hysterectomy and bilateral oophorectomy. Because of acute menopausal adverse effects (vasomotor symptoms, bone loss), an ADDBACK regimen of estradiol alone (if no uterus) OR estradiol combined with a progestogen (if uterus intact) is required.",
+      "drug": "Reserve GnRH agonist + addback estradiol (± progestogen if uterus present) for severe refractory PMDD or pre-surgical diagnostic trial",
+      "drug_id": "",
+      "dose": "Specialist gynaecology protocol with mandatory addback HRT (estradiol + progestogen if uterus intact)",
+      "duration": "Specialist review; evaluate response before considering irreversible surgery",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient has prominent premenstrual depressive symptoms rather than predominantly physical/general PMS symptoms",
+      "action": "Prioritise an SSRI (continuous or intermittent luteal-phase dosing) — a 2021 meta-analysis found COCPs improved overall premenstrual symptomatology but did NOT improve premenstrual depressive symptoms."
+    },
+    {
+      "condition": "Patient with an intact uterus is prescribed percutaneous estradiol or a GnRH agonist with addback estradiol",
+      "action": "Progestogenic protection MUST be co-prescribed alongside estradiol to prevent endometrial hyperplasia."
+    },
+    {
+      "condition": "Monotherapy with either SSRI or hormonal therapy provides partial response",
+      "action": "Figure 3.6 explicitly notes that psychiatric (SSRI) and hormonal treatments may be used in conjunction."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 3.6 Pharmacological Management Algorithm for PMDD / Severe PMS (pp.474–475)",
+      "headers": [
+        "Pathway / Line",
+        "Intervention",
+        "Key Clinical & Safety Notes"
+      ],
+      "rows": [
+        [
+          "Non-hormonal (1st line)",
+          "SSRI (continuous or intermittent luteal-phase dosing) + treat comorbid psychiatric disorder",
+          "UK RCOG first-line; similar efficacy across SSRIs; luteal-phase dosing as effective as continuous (promotes progesterone -> allopregnanolone GABA-A modulation)"
+        ],
+        [
+          "Hormonal (1st line)",
+          "Combined oral contraceptive pill (cyclical or back-to-back, typically 3 months)",
+          "Back-to-back avoids hormone-withdrawal symptoms; no COCP proven superior; 2021 meta-analysis improved overall PMS but NOT depressive symptoms"
+        ],
+        [
+          "Hormonal (2nd line)",
+          "Continuous percutaneous bioidentical estradiol (transdermal or implants)",
+          "Use when COCP ineffective/not tolerated/contraindicated; MUST add progestogen if patient has a uterus (endometrial hyperplasia risk)"
+        ],
+        [
+          "Hormonal (3rd line / specialist)",
+          "GnRH analogue (agonist) ± addback hormonal therapy",
+          "Induces reversible medical menopause; diagnostic test for PMDD and predictor of hysterectomy/oophorectomy benefit; requires addback estradiol (+ progestogen if uterus present)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Prospective luteal-phase symptom tracking, comorbid mood/anxiety review, and gynaecological/endometrial & menopausal bone-health monitoring (for estradiol/GnRH therapy)",
+      "when": "Baseline diagnosis and after 2–3 cycles of any new regimen",
+      "action_threshold": "Persistent severe PMDD or hormone-withdrawal flares -> switch to back-to-back COCP, add/combine SSRI, or escalate to percutaneous estradiol / specialist GnRH trial."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ENDOMETRIAL HYPERPLASIA PROTECTION MANDATORY: Whenever continuous percutaneous estradiol or GnRH addback estradiol is prescribed to a woman with an intact uterus, a progestogen MUST be co-prescribed.",
+    "COCPs MAY NOT RELIEVE PREMENSTRUAL DEPRESSION: A 2021 meta-analysis found COCPs improved overall premenstrual symptoms but not premenstrual depressive symptoms — favour or add an SSRI when mood symptoms dominate.",
+    "ACUTE MENOPAUSE ADVERSE EFFECTS WITH GnRH AGONISTS: Requires addback estradiol (± progestogen if uterus present) and specialist oversight."
+  ],
+  "notes": [
+    "PMDD was added to ICD-11 as the severe end of the PMS spectrum.",
+    "Psychiatric (SSRI) and hormonal treatments may be combined if needed, guided by patient preference."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

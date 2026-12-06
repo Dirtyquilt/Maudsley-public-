@@ -1,0 +1,228 @@
+{
+  "id": "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p1",
+  "title": "Management of BPSD (Part 1 of 3): Non-drug measures, analgesics, antipsychotics (risperidone/alternatives), monitoring, Table 6.6 tapering guide, cognitive enhancers & benzodiazepines",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "bpsd-inappropriate-sexual-behaviour",
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "brexpiprazole",
+    "clozapine",
+    "donepezil",
+    "galantamine",
+    "haloperidol",
+    "memantine",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "rivastigmine",
+    "valproate",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Off-label antipsychotic in BPSD; Table 6.6 deprescribing: usual 25-50mg/day -> reduce by 12.5-25mg every 1-2 weeks then stop",
+    "aripiprazole": "Off-label antipsychotic alternative for overall BPSD if risperidone unsuitable (lower parkinsonism; intermediate mortality risk); Table 6.6 taper: usual 5-15mg/day -> reduce by 5mg q1-2w (if on 5mg/d, drop to 2.5mg for 2w) then stop",
+    "brexpiprazole": "ONLY FDA-approved drug for agitation in Alzheimer's disease (2 or 3mg/day superior to placebo in 12w RCT; lower akathisia/EPS than aripiprazole) — NOT available in UK",
+    "clozapine": "Low-dose option that may be needed in Parkinson's disease or dementia with Lewy bodies (DLB) psychosis when quetiapine fails at tolerable doses",
+    "donepezil": "AChE-I: modest benefit in mild BPSD (especially depression, dysphoria, apathy & anxiety); consider optimising/initiating if not already prescribed",
+    "galantamine": "AChE-I: modest benefit in mild BPSD (especially depression, dysphoria, apathy & anxiety); consider if not already prescribed",
+    "haloperidol": "UK-licensed for BPSD ONLY in principle — AVOID in dementia (except delirium) due to HIGHEST antipsychotic mortality risk; Table 6.6 taper: reduce by 0.25-0.5mg q1-2w then stop",
+    "memantine": "Modest benefit in mild BPSD — particularly effective for agitation, aggression & delusions; consider adding/initiating if not already prescribed",
+    "olanzapine": "Off-label antipsychotic alternative for agitation/aggression in dementia if risperidone unsuitable (intermediate mortality risk; consider anticholinergic burden); Table 6.6 taper: usual 2.5-10mg/day -> reduce by 2.5mg q1-2w then stop",
+    "quetiapine": "Lowest relative mortality among antipsychotics & no clear dose-response mortality curve, often used at very low doses in PD/DLB for low EPS, BUT failed BPSD efficacy except at poorly tolerated 100-200mg/day; Table 6.6 taper: 12.5-100mg/d -> -12.5-25mg q1-2w; >100-300mg/d -> -25-50mg q1-2w (if 300mg/d -> drop to 150-200mg/d x1w then -50mg/w)",
+    "risperidone": "Antipsychotic OF CHOICE when drug treatment unavoidable: UK-licensed short-term (up to 6 weeks) for persistent aggression in moderate-to-severe AD unresponsive to non-drug measures with risk of harm; optimal dose 500mcg BD (1mg/day), licensed max 1mg BD; Table 6.6 taper: usual 0.25-2mg/d -> -0.25-0.5mg q1-2w then stop",
+    "rivastigmine": "AChE-I: modest benefit in mild BPSD (especially depression, dysphoria, apathy & anxiety); consider if not already prescribed",
+    "valproate": "Intermediate mortality risk in observational cohort data (alongside olanzapine/aripiprazole/ziprasidone); AVOID for BPSD (see Part 2)",
+    "ziprasidone": "Intermediate mortality risk in observational dementia cohort data (between haloperidol highest and quetiapine lowest)"
+  },
+  "synonyms": [
+    "BPSD",
+    "Table 6.6",
+    "agitation in dementia",
+    "aggression in dementia",
+    "antipsychotic deprescribing",
+    "risperidone BPSD",
+    "NHS Antipsychotic Prescribing Toolkit"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Management of behavioural and psychological symptoms of dementia",
+    "book_pages": "667-671",
+    "pdf_pages": "691-695",
+    "tables_figures": [
+      "Table 6.6 Guide to reducing and discontinuing antipsychotics in people with dementia (p.671)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Personalised multicomponent non-drug measures (1st-line for ALL BPSD)",
+      "drug_id": "",
+      "dose": "Exclude physical triggers (pain, infection, constipation, drug AEs) + sensory aids + ABC/sleep/pain charts + music therapy / carer psychoeducation / multicomponent nursing-home interventions",
+      "evidence": "BPSD occurs in >90% of people with dementia; drug evidence is weak with serious AEs. Music therapy is the only convincingly effective sensory intervention for agitation/aggression; caregiver psychoeducation sustains benefit for months."
+    },
+    {
+      "drug": "Assess & treat pain — stepwise analgesic trial (usually paracetamol)",
+      "drug_id": "",
+      "dose": "Regular paracetamol (acetaminophen) trial even when overt pain is not clearly expressed",
+      "evidence": "Stepwise pain-management RCT (predominantly paracetamol) significantly reduced agitation, neuropsychiatric symptoms & pain; Cochrane found insufficient evidence for opioids."
+    },
+    {
+      "drug": "Risperidone (antipsychotic of choice ONLY when severe psychosis/aggression poses harm and non-drug measures fail)",
+      "drug_id": "risperidone",
+      "dose": "Optimal 500mcg BD (1mg/day); UK licensed max 1mg BD; short-term (up to 6 weeks)",
+      "evidence": "Only risperidone and haloperidol are UK-licensed for BPSD; haloperidol carries highest mortality -> risperidone is agent of choice. Class-wide mortality & stroke boxed warnings apply."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEP 1 — EXCLUDE PHYSICAL CAUSES & DELIVER PERSONALISED NON-DRUG MEASURES (pp.667-668): BPSD affects >90% of patients with dementia (aggression, agitation, vocalisation, distress during care, disinhibition, hallucinations, delusions, apathy, low mood, anxiety). Follow 7 core principles: (1) individualised approach; (2) address physical factors FIRST (pain, infection, constipation, medication AEs); (3) reframe behaviour as distress/unmet need; (4) gather life history, direct observation, sleep/pain/ABC charts; (5) hold formulation meetings; (6) create clear carer care plans; (7) review & adjust. Evidence-backed psychosocial options: caregiver psychoeducation/behavioural management (months-long benefit), MUSIC THERAPY (only convincingly effective sensory intervention for agitation/aggression), multicomponent nursing-home interventions, animal-assisted therapy (esp. depression), doll therapy (agitation, aggression, wandering, apathy, delirium), bright light therapy (sundowning), aerobic exercise. Aromatherapy: 2020 Cochrane (13 studies, n=708) found NO benefit.",
+      "drug": "Personalised non-drug & psychosocial interventions",
+      "drug_id": "",
+      "dose": "Multicomponent carer-integrated plan + treat physical illness & sensory deficits (glasses/hearing aid batteries)",
+      "duration": "Ongoing 1st-line before and alongside any medication",
+      "if_no_response": "Trial stepwise analgesia (Step 2) and optimise dementia cognitive enhancers (Step 3)."
+    },
+    {
+      "n": 2,
+      "action": "STEP 2 — ASSESS & TREAT PAIN WITH ANALGESICS (p.668): Unrecognised pain is a major driver of agitation in dementia. A cluster RCT of stepwise pain management (mostly PARACETAMOL/ACETAMINOPHEN) significantly reduced agitation, overall neuropsychiatric symptoms and pain; staff education on pain/behaviour was equally effective. Cochrane found insufficient evidence for opioids. Even in patients without overt pain, a structured trial of analgesics (usually paracetamol) may be worthwhile before considering psychotropics.",
+      "drug": "Analgesic trial (usually paracetamol)",
+      "drug_id": "",
+      "dose": "Standard stepwise analgesic regimen (predominantly regular paracetamol); avoid routine opioids",
+      "duration": "Trial with documented behavioural outcome tracking",
+      "if_no_response": "Optimise cognitive enhancers for mild BPSD (Step 3), or complete strict pre-antipsychotic checklist (Step 4) if severe risk."
+    },
+    {
+      "n": 3,
+      "action": "STEP 3 — OPTIMISE COGNITIVE ENHANCERS FOR MILD BPSD & AVOID BENZODIAZEPINES (pp.671-672): If not already prescribed, consider cognitive enhancers for mild BPSD: AChE-Is (DONEPEZIL, RIVASTIGMINE, GALANTAMINE) show modest benefit especially for depression, dysphoria, apathy and anxiety; MEMANTINE helps agitation, aggression and delusions. AVOID BENZODIAZEPINES except as a single dose for emergency sedation — they accelerate cognitive decline and increase dementia risk, pneumonia, falls/hip fractures and all-cause mortality.",
+      "drug": "AChE inhibitor or Memantine (for mild BPSD)",
+      "drug_id": "memantine",
+      "dose": "Standard dementia titration (AChE-I for apathy/mood/anxiety; memantine for agitation/aggression/delusions)",
+      "duration": "Ongoing review",
+      "if_no_response": "If persistent severe aggression or psychosis with risk of harm despite non-drug measures, consider short-term antipsychotic (Step 4)."
+    },
+    {
+      "n": 4,
+      "action": "STEP 4 — PRE-ANTIPSYCHOTIC CHECKLIST & SHORT-TERM RISPERIDONE (OR ALTERNATIVES) (pp.668-670): Antipsychotics have small effect sizes, poor tolerability, and class-wide UK/US warnings for increased MORTALITY & CEREBROVASCULAR EVENTS (haloperidol highest mortality; quetiapine lowest relative mortality; olanzapine/aripiprazole/ziprasidone/valproate intermediate; dose-response mortality curve for all except quetiapine, steepest soon after starting; 2019 NMA [17 RCTs, n=5373] found no major effectiveness/safety differences across aripiprazole, olanzapine, quetiapine & risperidone). Mandatory pre-prescribing checklist: (1) treat physical illness/pain/constipation; (2) fix sensory deficits; (3) try non-drug options; (4) prescribe ONLY for psychosis or aggression; (5) assess fall & stroke risk; (6) discuss risks/benefits with carer (& patient if capacity); (7) document clearly; (8) schedule regular review & AE monitoring. Choose RISPERIDONE (UK-licensed up to 6 weeks for persistent aggression in moderate-severe AD with risk of harm; optimal 500mcg BD [1mg/day], licensed max 1mg BD). Avoid haloperidol except delirium. Off-label alternatives if risperidone unsuitable (EPS/prolactin): olanzapine (agitation/aggression), aripiprazole (overall BPSD; less parkinsonism), quetiapine (low EPS in PD/DLB, but failed BPSD efficacy except at poorly tolerated 100-200mg/day -> low-dose clozapine may be needed in PD/DLB). Brexpiprazole (2-3mg/d) is FDA-approved for AD agitation (not available in UK). Factor in anticholinergic burden.",
+      "drug": "Risperidone (1st-choice antipsychotic if unavoidable)",
+      "drug_id": "risperidone",
+      "dose": "Optimal 500mcg BD (1mg/day); UK licensed max 1mg BD (use lowest effective dose)",
+      "duration": "Short-term (up to 6 weeks); review at 4-6 weeks (earlier for in-patients), 3 months, then 6-monthly — consider stopping at EVERY review",
+      "if_no_response": "Stop ineffective antipsychotic using Table 6.6 taper (Step 5) and review non-antipsychotic options (Part 2)."
+    },
+    {
+      "n": 5,
+      "action": "STEP 5 — STRUCTURED ANTIPSYCHOTIC MONITORING & DEPRESCRIBING (pp.670-671, Table 6.6): If continued beyond a few weeks (and not terminally ill), follow the NHS Antipsychotic Prescribing Toolkit: baseline, 3 months, and annually -> BP & pulse, weight (ideally monthly for first 3m), fasting glucose/HbA1c, U&E/eGFR, FBC, fasting lipids, LFTs, prolactin, and ECG (repeat between 4 weeks and 3 months or when clinically indicated). HALT, DART-AD & COSMOS trials prove deprescribing improves ADL without worsening BPSD. Reduce/stop over ~4 weeks (Table 6.6; taper duration should not exceed treatment duration); stop IMMEDIATELY if serious AEs occur.",
+      "drug": "Antipsychotic tapering & discontinuation (Table 6.6)",
+      "drug_id": "",
+      "dose": "Taper over ~4 weeks (e.g. risperidone -0.25-0.5mg q1-2w; olanzapine -2.5mg q1-2w; aripiprazole -5mg q1-2w; quetiapine -12.5-50mg q1-2w)",
+      "duration": "~4 weeks (never longer than duration of treatment); stop immediately for serious AEs",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Parkinson's disease dementia (PDD) or dementia with Lewy bodies (DLB) with severe psychosis",
+      "action": "Avoid risperidone, haloperidol & olanzapine (severe EPS/neuroleptic sensitivity). Very low-dose quetiapine is often tried for low EPS but frequently lacks efficacy below 100-200mg/day -> low-dose clozapine (or pimavanserin where licensed; see Part 2) may be needed."
+    },
+    {
+      "condition": "Risperidone contraindicated or causes EPS / hyperprolactinaemia in AD",
+      "action": "Off-label alternatives: aripiprazole (overall BPSD; lower parkinsonism) or olanzapine (agitation/aggression; monitor anticholinergic & metabolic burden). Brexpiprazole 2-3mg/d is FDA-approved for AD agitation (not UK-available)."
+    },
+    {
+      "condition": "Serious adverse event on antipsychotic (e.g. stroke/TIA, severe EPS, marked QTc prolongation, severe sedation/falls)",
+      "action": "Stop antipsychotic IMMEDIATELY rather than tapering over 4 weeks."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.6: Guide to Reducing & Discontinuing Antipsychotics in Dementia (p.671)",
+      "headers": [
+        "Antipsychotic",
+        "Usual Daily Dose in Dementia",
+        "Suggested Reduction & Discontinuation Schedule (generally over ~4 weeks)"
+      ],
+      "rows": [
+        [
+          "Amisulpride",
+          "25-50mg/day",
+          "Reduce by 12.5-25mg every 1-2 weeks, then stop"
+        ],
+        [
+          "Aripiprazole",
+          "5-15mg/day",
+          "Reduce by 5mg every 1-2 weeks, then stop (if on 5mg/day, reduce to 2.5mg/day for 2 weeks then stop)"
+        ],
+        [
+          "Haloperidol",
+          "NOT recommended in dementia (except delirium)",
+          "Reduce by 0.25-0.5mg every 1-2 weeks, then stop"
+        ],
+        [
+          "Olanzapine",
+          "2.5-10mg/day",
+          "Reduce by 2.5mg every 1-2 weeks, then stop"
+        ],
+        [
+          "Quetiapine",
+          "12.5-300mg/day",
+          "12.5-100mg/day: reduce by 12.5-25mg q1-2w; >100-300mg/day: reduce by 25-50mg q1-2w; if on 300mg/day: drop to 150-200mg/day for 1w, then -50mg weekly, then stop"
+        ],
+        [
+          "Risperidone",
+          "0.25-2mg/day",
+          "Reduce by 0.25-0.5mg every 1-2 weeks, then stop"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical BPSD review & deprescribing check",
+      "when": "At 4-6 weeks (earlier for in-patients), 3 months, then 6-monthly",
+      "action_threshold": "Consider stopping antipsychotic at EVERY review; taper over ~4 weeks per Table 6.6 unless serious AE requires immediate cessation."
+    },
+    {
+      "test": "Physical health & bloods (NHS Antipsychotic Prescribing Toolkit): BP/pulse, weight, fasting glucose/HbA1c, U&E/eGFR, FBC, fasting lipids, LFTs, prolactin",
+      "when": "Baseline, 3 months, and annually (weight ideally monthly for first 3 months) if prescribed >a few weeks & not terminally ill",
+      "action_threshold": "Review metabolic, renal, hepatic, haematological or prolactin abnormalities and re-evaluate risk-benefit."
+    },
+    {
+      "test": "ECG (QTc / cardiac conduction)",
+      "when": "Baseline, repeat between 4 weeks and 3 months, then annually or when clinically indicated",
+      "action_threshold": "Stop or switch if clinically significant QTc prolongation or arrhythmia risk develops."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Antipsychotic mortality risk is dose-dependent (all agents except quetiapine) and steepest shortly after initiation; avoid haloperidol and benzodiazepines; check anticholinergic burden and fall/stroke risk before prescribing.",
+    "children": "",
+    "renal": "Monitor U&E/eGFR at baseline, 3 months and annually on antipsychotics.",
+    "hepatic": "Monitor LFTs at baseline, 3 months and annually on antipsychotics.",
+    "cardiac": "Assess stroke/cerebrovascular risk before initiating antipsychotics; perform baseline ECG and repeat between 4 weeks and 3 months.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ALL antipsychotics carry increased mortality and cerebrovascular event risks in dementia — mortality is highest with haloperidol, dose-dependent (except quetiapine), and highest soon after initiation.",
+    "Prescribe antipsychotics ONLY for severe psychosis or persistent aggression causing risk of harm after physical causes and non-drug measures fail; aim for <=6 weeks on risperidone (optimal 500mcg BD, max 1mg BD).",
+    "AVOID benzodiazepines in dementia (except single emergency sedation) — they accelerate cognitive decline and increase pneumonia, falls/hip fractures and all-cause mortality.",
+    "Stop antipsychotics IMMEDIATELY (do not taper) if serious adverse effects occur."
+  ],
+  "notes": [
+    "Aromatherapy showed NO benefit for dementia/BPSD in the 2020 Cochrane review (13 studies, n=708).",
+    "HALT, DART-AD and COSMOS studies show antipsychotic deprescribing in dementia is feasible and improves activities of daily living without worsening BPSD.",
+    "See Part 2 (pp.672-675) for antidepressants, mood stabilisers/antiseizure drugs, sleep medications, miscellaneous agents and ECT in BPSD."
+  ],
+  "verify_flags": [
+    "Wrong citation in source (Book p.669 & p.677 | PDF pp.693 & 701): The sentence stating UK licensing of oral risperidone for persistent aggression in moderate-to-severe AD cites Ref 49, which in the reference list (p.677) is the SmPC for RISPERDAL CONSTA (intramuscular long-acting injection), NOT oral risperidone.",
+    "Minor source typo (Book p.670 | PDF p.694, Monitoring list item 4): Prints duplicate closing parenthesis and awkward wording: 'ECG (repeat at between 4 weeks and 3 months or when clinically indicated)).'"
+  ],
+  "status": "approved"
+}

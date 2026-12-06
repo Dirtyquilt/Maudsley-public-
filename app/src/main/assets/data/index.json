@@ -1,0 +1,2557 @@
+{
+  "schema_version": "1.0",
+  "phase": 2,
+  "note": "Populated from The Maudsley Prescribing Guidelines in Psychiatry, 15th Edition (2025). Clinical protocols are extracted stepwise and verified directly against the 15e PDF pages.",
+  "conditions": [
+    {
+      "id": "schizophrenia",
+      "name": "Schizophrenia (first-episode, relapse & maintenance)",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Psychosis",
+      "synonyms": [
+        "FEP",
+        "psychosis",
+        "schizoaffective"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "treatment-resistant-schizophrenia",
+      "name": "Treatment-resistant schizophrenia & clozapine",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Psychosis",
+      "synonyms": [
+        "TRS",
+        "refractory schizophrenia",
+        "clozapine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "negative-symptoms",
+      "name": "Negative symptoms of schizophrenia",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Psychosis",
+      "synonyms": [
+        "primary negative symptoms"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "acutely-disturbed-behaviour",
+      "name": "Acutely disturbed or violent behaviour (rapid tranquillisation)",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Emergencies",
+      "synonyms": [
+        "RT",
+        "rapid tranquillisation",
+        "agitation",
+        "violence"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "antipsychotic-lai-depots",
+      "name": "Antipsychotic depots / long-acting injections (LAIs)",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Psychosis",
+      "synonyms": [
+        "depot",
+        "LAI",
+        "long-acting injection"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "extrapyramidal-symptoms",
+      "name": "Extrapyramidal symptoms (EPS) & akathisia",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Adverse Effects",
+      "synonyms": [
+        "EPS",
+        "EPSE",
+        "dystonia",
+        "parkinsonism",
+        "akathisia"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "tardive-dyskinesia",
+      "name": "Tardive dyskinesia (TD)",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Adverse Effects",
+      "synonyms": [
+        "TD",
+        "VMAT-2"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "neuroleptic-malignant-syndrome",
+      "name": "Neuroleptic malignant syndrome (NMS)",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Emergencies",
+      "synonyms": [
+        "NMS"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "catatonia",
+      "name": "Catatonia",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Emergencies",
+      "synonyms": [
+        "lorazepam challenge",
+        "malignant catatonia"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "qt-prolongation-ecg",
+      "name": "QT prolongation & ECG changes",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Physical Health",
+      "synonyms": [
+        "QTc",
+        "TdP",
+        "torsades",
+        "ECG"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "antipsychotic-metabolic-adverse-effects",
+      "name": "Antipsychotic-induced weight gain, dyslipidaemia & diabetes",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Adverse Effects",
+      "synonyms": [
+        "weight gain",
+        "lipids",
+        "diabetes",
+        "metabolic"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "hyperprolactinaemia-sexual-dysfunction",
+      "name": "Hyperprolactinaemia & antipsychotic sexual dysfunction",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Adverse Effects",
+      "synonyms": [
+        "prolactin",
+        "SD",
+        "sexual dysfunction"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "antipsychotic-hyponatraemia-bp-vte",
+      "name": "Antipsychotic hypotension, hyponatraemia, pneumonia & VTE",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Adverse Effects",
+      "synonyms": [
+        "SIADH",
+        "VTE",
+        "orthostatic hypotension",
+        "pneumonia"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "switching-stopping-antipsychotics",
+      "name": "Switching & stopping antipsychotics",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Prescribing",
+      "synonyms": [
+        "cross-taper",
+        "antipsychotic discontinuation"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "clozapine-adverse-effects",
+      "name": "Clozapine adverse effects (haematological, cardiac, CIGH, hypersalivation)",
+      "chapter": 1,
+      "chapter_title": "Schizophrenia and related psychoses",
+      "category": "Adverse Effects",
+      "synonyms": [
+        "neutropenia",
+        "agranulocytosis",
+        "myocarditis",
+        "cardiomyopathy",
+        "CIGH",
+        "sialorrhoea"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "acute-mania-hypomania",
+      "name": "Acute mania or hypomania",
+      "chapter": 2,
+      "chapter_title": "Bipolar disorder",
+      "category": "Bipolar Disorder",
+      "synonyms": [
+        "mania",
+        "hypomania",
+        "bipolar mania"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "bipolar-depression",
+      "name": "Bipolar depression",
+      "chapter": 2,
+      "chapter_title": "Bipolar disorder",
+      "category": "Bipolar Disorder",
+      "synonyms": [
+        "BD depression",
+        "TRBD"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "rapid-cycling-bipolar",
+      "name": "Rapid-cycling bipolar affective disorder",
+      "chapter": 2,
+      "chapter_title": "Bipolar disorder",
+      "category": "Bipolar Disorder",
+      "synonyms": [
+        "rapid cycling"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "bipolar-prophylaxis-monitoring",
+      "name": "Bipolar prophylaxis, monitoring & stopping mood stabilisers",
+      "chapter": 2,
+      "chapter_title": "Bipolar disorder",
+      "category": "Bipolar Disorder",
+      "synonyms": [
+        "bipolar maintenance",
+        "mood stabilisers",
+        "lithium monitoring"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "major-depressive-disorder",
+      "name": "Depression (major depressive disorder) & prophylaxis",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Depression",
+      "synonyms": [
+        "MDD",
+        "unipolar depression",
+        "antidepressant prophylaxis"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "treatment-resistant-depression",
+      "name": "Treatment-resistant depression (TRD) & ketamine",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Depression",
+      "synonyms": [
+        "TRD",
+        "augmentation",
+        "esketamine",
+        "ketamine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "psychotic-depression",
+      "name": "Psychotic depression",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Depression",
+      "synonyms": [
+        "depression with psychotic features"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "post-stroke-depression",
+      "name": "Post-stroke depression",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Depression",
+      "synonyms": [
+        "PSD",
+        "stroke"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "switching-stopping-antidepressants",
+      "name": "Switching & stopping antidepressants (withdrawal)",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Prescribing",
+      "synonyms": [
+        "antidepressant discontinuation",
+        "hyperbolic tapering",
+        "washout"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "antidepressant-adverse-effects-interactions",
+      "name": "Antidepressant adverse effects, cardiac risks, bleeding & interactions",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Adverse Effects",
+      "synonyms": [
+        "serotonin syndrome",
+        "hyponatraemia",
+        "GI bleed",
+        "PSSD",
+        "arrhythmia"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "anxiety-spectrum-disorders",
+      "name": "Anxiety spectrum disorders (GAD, panic, social anxiety, OCD, PTSD)",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Anxiety & Related",
+      "synonyms": [
+        "GAD",
+        "OCD",
+        "PTSD",
+        "panic disorder",
+        "social anxiety",
+        "BDD"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "benzodiazepines-z-drugs-gabapentinoids",
+      "name": "Benzodiazepines, z-drugs & gabapentinoids (use, withdrawal & disinhibition)",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Anxiety & Related",
+      "synonyms": [
+        "BZD",
+        "z-drugs",
+        "gabapentinoids",
+        "disinhibition"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "premenstrual-syndrome",
+      "name": "Premenstrual syndrome (PMS / PMDD)",
+      "chapter": 3,
+      "chapter_title": "Depression and anxiety disorders",
+      "category": "Other Psychiatric",
+      "synonyms": [
+        "PMS",
+        "PMDD"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "alcohol-dependence",
+      "name": "Alcohol dependence (withdrawal, Wernicke's & relapse prevention)",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Addictions",
+      "synonyms": [
+        "CIWA-Ar",
+        "delirium tremens",
+        "Wernicke",
+        "detox"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "opioid-dependence",
+      "name": "Opioid dependence (OST, detoxification & overdose)",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Addictions",
+      "synonyms": [
+        "OST",
+        "heroin",
+        "opiate withdrawal",
+        "methadone",
+        "buprenorphine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "nicotine-smoking-cessation",
+      "name": "Nicotine dependence & smoking cessation",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Addictions",
+      "synonyms": [
+        "NRT",
+        "smoking",
+        "vaping"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "stimulant-use-disorder",
+      "name": "Stimulant use disorder (SUD)",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Addictions",
+      "synonyms": [
+        "cocaine",
+        "amphetamine",
+        "methamphetamine",
+        "SUD"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "ghb-gbl-dependence",
+      "name": "GHB and GBL dependence",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Addictions",
+      "synonyms": [
+        "GHB",
+        "GBL"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "benzodiazepine-misuse",
+      "name": "Benzodiazepine misuse",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Addictions",
+      "synonyms": [
+        "benzodiazepine dependence"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "drug-induced-excited-state",
+      "name": "Drug-induced excited state & illicit drug interactions",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Emergencies",
+      "synonyms": [
+        "acute behavioural disturbance",
+        "NPS",
+        "illicit interactions"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "substance-misuse-in-pregnancy",
+      "name": "Substance misuse in pregnancy",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Special Populations",
+      "synonyms": [
+        "neonatal abstinence"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "gambling-disorder",
+      "name": "Gambling disorder",
+      "chapter": 4,
+      "chapter_title": "Addictions and substance misuse",
+      "category": "Addictions",
+      "synonyms": [
+        "pathological gambling"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "child-adolescent-depression-bipolar-psychosis",
+      "name": "Depression, bipolar & psychosis in children and adolescents",
+      "chapter": 5,
+      "chapter_title": "Prescribing in children and adolescents",
+      "category": "Children & Adolescents",
+      "synonyms": [
+        "CAMHS",
+        "EOSS",
+        "paediatric"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "child-adolescent-anxiety-ocd-ptsd",
+      "name": "Anxiety, OCD, BDD & PTSD in children and adolescents",
+      "chapter": 5,
+      "chapter_title": "Prescribing in children and adolescents",
+      "category": "Children & Adolescents",
+      "synonyms": [
+        "paediatric OCD",
+        "BDD",
+        "PANS",
+        "PANDAS"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "child-adolescent-adhd",
+      "name": "ADHD in children and adolescents",
+      "chapter": 5,
+      "chapter_title": "Prescribing in children and adolescents",
+      "category": "Children & Adolescents",
+      "synonyms": [
+        "ADHD",
+        "hyperkinetic"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "child-adolescent-asd-tics",
+      "name": "Autism spectrum disorder (ASD), tics & Tourette's in children",
+      "chapter": 5,
+      "chapter_title": "Prescribing in children and adolescents",
+      "category": "Children & Adolescents",
+      "synonyms": [
+        "ASD",
+        "Tourette",
+        "TS",
+        "tics"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "child-adolescent-insomnia-rt-doses",
+      "name": "Insomnia (melatonin), rapid tranquillisation & dosing in children",
+      "chapter": 5,
+      "chapter_title": "Prescribing in children and adolescents",
+      "category": "Children & Adolescents",
+      "synonyms": [
+        "paediatric RT",
+        "melatonin",
+        "child doses"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "dementia-cognitive-decline",
+      "name": "Dementia & safer prescribing for physical conditions",
+      "chapter": 6,
+      "chapter_title": "Prescribing in older people",
+      "category": "Older People",
+      "synonyms": [
+        "Alzheimer",
+        "AD",
+        "DLB",
+        "VaD",
+        "MCI",
+        "anticholinergic burden"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "bpsd-inappropriate-sexual-behaviour",
+      "name": "BPSD & inappropriate sexual behaviour in older adults",
+      "chapter": 6,
+      "chapter_title": "Prescribing in older people",
+      "category": "Older People",
+      "synonyms": [
+        "BPSD",
+        "agitation in dementia",
+        "ISB"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "older-adults-depression-dosing",
+      "name": "Depression, covert administration & psychotropic doses in older adults",
+      "chapter": 6,
+      "chapter_title": "Prescribing in older people",
+      "category": "Older People",
+      "synonyms": [
+        "elderly depression",
+        "covert medication",
+        "geriatric dosing"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "pregnancy-prescribing",
+      "name": "Prescribing in pregnancy",
+      "chapter": 7,
+      "chapter_title": "Prescribing in pregnancy and breastfeeding",
+      "category": "Perinatal",
+      "synonyms": [
+        "perinatal",
+        "teratogenicity",
+        "postpartum psychosis"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "breastfeeding-prescribing",
+      "name": "Prescribing in breastfeeding",
+      "chapter": 7,
+      "chapter_title": "Prescribing in pregnancy and breastfeeding",
+      "category": "Perinatal",
+      "synonyms": [
+        "lactation",
+        "RID",
+        "breast milk"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "hepatic-impairment",
+      "name": "Prescribing in hepatic impairment",
+      "chapter": 8,
+      "chapter_title": "Prescribing in hepatic and renal impairment",
+      "category": "Organ Impairment",
+      "synonyms": [
+        "liver disease",
+        "cirrhosis",
+        "Child-Pugh"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "renal-impairment",
+      "name": "Prescribing in renal impairment",
+      "chapter": 8,
+      "chapter_title": "Prescribing in hepatic and renal impairment",
+      "category": "Organ Impairment",
+      "synonyms": [
+        "CKD",
+        "eGFR",
+        "dialysis",
+        "CrCl"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "borderline-personality-disorder",
+      "name": "Borderline personality disorder (BPD)",
+      "chapter": 9,
+      "chapter_title": "Drug treatment of other psychiatric conditions",
+      "category": "Other Psychiatric",
+      "synonyms": [
+        "BPD",
+        "EUPD"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "eating-disorders",
+      "name": "Eating disorders (anorexia, bulimia & binge-eating)",
+      "chapter": 9,
+      "chapter_title": "Drug treatment of other psychiatric conditions",
+      "category": "Other Psychiatric",
+      "synonyms": [
+        "anorexia nervosa",
+        "bulimia nervosa",
+        "BED"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "adult-adhd",
+      "name": "Attention deficit hyperactivity disorder (ADHD) in adults",
+      "chapter": 9,
+      "chapter_title": "Drug treatment of other psychiatric conditions",
+      "category": "Other Psychiatric",
+      "synonyms": [
+        "adult ADHD",
+        "DIVA-5"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "hiv-psychiatry",
+      "name": "Psychiatric prescribing in HIV",
+      "chapter": 10,
+      "chapter_title": "Psychiatric symptoms in other conditions",
+      "category": "Medical Comorbidity",
+      "synonyms": [
+        "HIV",
+        "PLWH",
+        "antiretrovirals"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "epilepsy-psychiatry",
+      "name": "Psychiatric prescribing in epilepsy",
+      "chapter": 10,
+      "chapter_title": "Psychiatric symptoms in other conditions",
+      "category": "Medical Comorbidity",
+      "synonyms": [
+        "PWE",
+        "seizure threshold",
+        "anticonvulsants"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "neurodevelopmental-genetic-conditions",
+      "name": "22q11.2 deletion syndrome & learning disabilities",
+      "chapter": 10,
+      "chapter_title": "Psychiatric symptoms in other conditions",
+      "category": "Medical Comorbidity",
+      "synonyms": [
+        "22q11.2",
+        "DiGeorge",
+        "LD",
+        "intellectual disability"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "neurological-conditions-psychiatry",
+      "name": "Huntington's disease, multiple sclerosis & Parkinson's disease",
+      "chapter": 10,
+      "chapter_title": "Psychiatric symptoms in other conditions",
+      "category": "Medical Comorbidity",
+      "synonyms": [
+        "HD",
+        "MS",
+        "PD",
+        "pseudobulbar affect"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "cardiac-metabolic-endocrine-comorbidities",
+      "name": "Atrial fibrillation, bariatric surgery & menopause",
+      "chapter": 10,
+      "chapter_title": "Psychiatric symptoms in other conditions",
+      "category": "Medical Comorbidity",
+      "synonyms": [
+        "AF",
+        "DOACs",
+        "RYGB",
+        "bariatric",
+        "menopause",
+        "HRT"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "plasma-level-monitoring-tdm",
+      "name": "Plasma level monitoring (TDM), clozapine levels & postmortem levels",
+      "chapter": 11,
+      "chapter_title": "Pharmacokinetics",
+      "category": "Pharmacokinetics",
+      "synonyms": [
+        "TDM",
+        "therapeutic drug monitoring",
+        "norclozapine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "cyp-smoking-alcohol-interactions",
+      "name": "CYP450, smoking & alcohol interactions",
+      "chapter": 11,
+      "chapter_title": "Pharmacokinetics",
+      "category": "Pharmacokinetics",
+      "synonyms": [
+        "CYP1A2",
+        "CYP2D6",
+        "CYP3A4",
+        "smoking cessation",
+        "alcohol interactions"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "caffeine-and-nicotine",
+      "name": "Caffeine & nicotine effects on psychotropics",
+      "chapter": 12,
+      "chapter_title": "Other substances",
+      "category": "Pharmacokinetics",
+      "synonyms": [
+        "caffeine",
+        "nicotine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "psychotropics-in-overdose",
+      "name": "Psychotropics in overdose",
+      "chapter": 13,
+      "chapter_title": "Psychotropic drugs in special conditions",
+      "category": "Emergencies",
+      "synonyms": [
+        "overdose",
+        "toxicity",
+        "FTI",
+        "poisoning"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "driving-and-psychotropics",
+      "name": "Driving and psychotropic medicines",
+      "chapter": 13,
+      "chapter_title": "Psychotropic drugs in special conditions",
+      "category": "Special Conditions",
+      "synonyms": [
+        "DVLA",
+        "driving"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "adherence-restarting-off-label-mha-im",
+      "name": "Adherence, restarting after non-compliance, off-label, MHA & IM sites",
+      "chapter": 14,
+      "chapter_title": "Prescribing psychotropics",
+      "category": "Prescribing Practice",
+      "synonyms": [
+        "MHA",
+        "off-label",
+        "IM injection site",
+        "restarting"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "biochemical-haematological-and-non-psychotropic-ae",
+      "name": "Biochemical/haematological effects & psychiatric AE of non-psychotropics",
+      "chapter": 15,
+      "chapter_title": "Miscellany",
+      "category": "Miscellany",
+      "synonyms": [
+        "LFT",
+        "FBC",
+        "steroid psychosis",
+        "non-psychotropic"
+      ],
+      "is_example": false
+    }
+  ],
+  "drugs": [
+    {
+      "id": "acamprosate",
+      "generic_name": "Acamprosate",
+      "drug_class": "Alcohol Relapse Prevention",
+      "brands": [
+        "Campral"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "agomelatine",
+      "generic_name": "Agomelatine",
+      "drug_class": "Antidepressant (Melatonergic)",
+      "brands": [
+        "Valdoxan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "alprazolam",
+      "generic_name": "Alprazolam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Xanax"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "amantadine",
+      "generic_name": "Amantadine",
+      "drug_class": "Dopaminergic / EPS Adjunct",
+      "brands": [
+        "Symmetrel"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "amisulpride",
+      "generic_name": "Amisulpride",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Solian"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "amitriptyline",
+      "generic_name": "Amitriptyline",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Elavil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "aripiprazole",
+      "generic_name": "Aripiprazole",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Abilify",
+        "Abilify Maintena",
+        "Aristada"
+      ],
+      "synonyms": [
+        "aripiprazole LAI"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "asenapine",
+      "generic_name": "Asenapine",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Sycrest",
+        "Saphris",
+        "Secuado"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "atomoxetine",
+      "generic_name": "Atomoxetine",
+      "drug_class": "ADHD Medication (NRI)",
+      "brands": [
+        "Strattera"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "atropine",
+      "generic_name": "Atropine",
+      "drug_class": "Anticholinergic (Hypersalivation)",
+      "brands": [],
+      "synonyms": [
+        "atropine drops"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "baclofen",
+      "generic_name": "Baclofen",
+      "drug_class": "GABA-B Agonist",
+      "brands": [
+        "Lioresal"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "benperidol",
+      "generic_name": "Benperidol",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Anquil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "benztropine",
+      "generic_name": "Benztropine",
+      "drug_class": "Anticholinergic (EPS)",
+      "brands": [
+        "Cogentin"
+      ],
+      "synonyms": [
+        "benzatropine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "biperiden",
+      "generic_name": "Biperiden",
+      "drug_class": "Anticholinergic (EPS)",
+      "brands": [
+        "Akineton"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "blonanserin",
+      "generic_name": "Blonanserin",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Lonasen"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "brexpiprazole",
+      "generic_name": "Brexpiprazole",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Rexulti"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "bromocriptine",
+      "generic_name": "Bromocriptine",
+      "drug_class": "Dopamine Agonist (NMS)",
+      "brands": [
+        "Parlodel"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "buprenorphine",
+      "generic_name": "Buprenorphine",
+      "drug_class": "Opioid Substitution Treatment",
+      "brands": [
+        "Subutex",
+        "Suboxone",
+        "Buvidal",
+        "Espranor",
+        "Sublocade"
+      ],
+      "synonyms": [
+        "buprenorphine/naloxone"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "bupropion",
+      "generic_name": "Bupropion",
+      "drug_class": "Antidepressant (NDRI)",
+      "brands": [
+        "Zyban",
+        "Wellbutrin"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "buspirone",
+      "generic_name": "Buspirone",
+      "drug_class": "Anxiolytic (5-HT1A Agonist)",
+      "brands": [
+        "Buspar"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "carbamazepine",
+      "generic_name": "Carbamazepine",
+      "drug_class": "Mood Stabiliser",
+      "brands": [
+        "Tegretol"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "cariprazine",
+      "generic_name": "Cariprazine",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Reagila",
+        "Vraylar"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "chlordiazepoxide",
+      "generic_name": "Chlordiazepoxide",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Librium"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "chlorpromazine",
+      "generic_name": "Chlorpromazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Largactil",
+        "Thorazine"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "citalopram",
+      "generic_name": "Citalopram",
+      "drug_class": "Antidepressant (SSRI)",
+      "brands": [
+        "Cipramil",
+        "Celexa"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "clobazam",
+      "generic_name": "Clobazam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Frisium"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "clomipramine",
+      "generic_name": "Clomipramine",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Anafranil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "clonazepam",
+      "generic_name": "Clonazepam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Rivotril",
+        "Klonopin"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "clonidine",
+      "generic_name": "Clonidine",
+      "drug_class": "Alpha-2 Adrenergic Agonist",
+      "brands": [
+        "Catapres",
+        "Kapvay"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "clotiapine",
+      "generic_name": "Clotiapine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Entumine"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "clozapine",
+      "generic_name": "Clozapine",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Clozaril",
+        "Denzapine",
+        "Zaponex"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "cyproheptadine",
+      "generic_name": "Cyproheptadine",
+      "drug_class": "5-HT2 Antagonist (Serotonin Syndrome / Akathisia)",
+      "brands": [
+        "Periactin"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "cytisine",
+      "generic_name": "Cytisine",
+      "drug_class": "Smoking Cessation",
+      "brands": [
+        "Cytisinicline"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "dantrolene",
+      "generic_name": "Dantrolene",
+      "drug_class": "Muscle Relaxant (NMS)",
+      "brands": [
+        "Dantrium"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "daridorexant",
+      "generic_name": "Daridorexant",
+      "drug_class": "Hypnotic (Dual Orexin Receptor Antagonist)",
+      "brands": [
+        "Quviviq"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "desvenlafaxine",
+      "generic_name": "Desvenlafaxine",
+      "drug_class": "Antidepressant (SNRI)",
+      "brands": [
+        "Pristiq"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "deutetrabenazine",
+      "generic_name": "Deutetrabenazine",
+      "drug_class": "VMAT-2 Inhibitor (Tardive Dyskinesia)",
+      "brands": [
+        "Austedo"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "dexamfetamine",
+      "generic_name": "Dexamfetamine",
+      "drug_class": "Psychostimulant",
+      "brands": [
+        "Amfexa",
+        "Dexedrine"
+      ],
+      "synonyms": [
+        "dextroamphetamine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "dextromethorphan-bupropion",
+      "generic_name": "Dextromethorphan/bupropion",
+      "drug_class": "Antidepressant (NMDA/NDRI)",
+      "brands": [
+        "Auvelity"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "diamorphine",
+      "generic_name": "Diamorphine",
+      "drug_class": "Opioid Substitution Treatment",
+      "brands": [],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "diazepam",
+      "generic_name": "Diazepam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Valium"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "diphenhydramine",
+      "generic_name": "Diphenhydramine",
+      "drug_class": "Antihistamine / Anticholinergic",
+      "brands": [
+        "Benadryl"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "disulfiram",
+      "generic_name": "Disulfiram",
+      "drug_class": "Alcohol Relapse Prevention",
+      "brands": [
+        "Antabuse"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "donanemab",
+      "generic_name": "Donanemab",
+      "drug_class": "Anti-Amyloid Monoclonal Antibody",
+      "brands": [
+        "Kisunla"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "donepezil",
+      "generic_name": "Donepezil",
+      "drug_class": "Cholinesterase Inhibitor",
+      "brands": [
+        "Aricept"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "dosulepin",
+      "generic_name": "Dosulepin",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Prothiaden"
+      ],
+      "synonyms": [
+        "dothiepin"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "doxepin",
+      "generic_name": "Doxepin",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Sinequan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "droperidol",
+      "generic_name": "Droperidol",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Xomolix",
+        "Droleptan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "duloxetine",
+      "generic_name": "Duloxetine",
+      "drug_class": "Antidepressant (SNRI)",
+      "brands": [
+        "Cymbalta",
+        "Yentreve"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "escitalopram",
+      "generic_name": "Escitalopram",
+      "drug_class": "Antidepressant (SSRI)",
+      "brands": [
+        "Cipralex",
+        "Lexapro"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "esketamine",
+      "generic_name": "Esketamine",
+      "drug_class": "Antidepressant (NMDA Antagonist)",
+      "brands": [
+        "Spravato"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "eszopiclone",
+      "generic_name": "Eszopiclone",
+      "drug_class": "Hypnotic (Z-drug)",
+      "brands": [
+        "Lunesta"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "flumazenil",
+      "generic_name": "Flumazenil",
+      "drug_class": "Benzodiazepine Antagonist",
+      "brands": [
+        "Anexate"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "fluoxetine",
+      "generic_name": "Fluoxetine",
+      "drug_class": "Antidepressant (SSRI)",
+      "brands": [
+        "Prozac"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "flupentixol",
+      "generic_name": "Flupentixol",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Depixol",
+        "Fluanxol"
+      ],
+      "synonyms": [
+        "flupentixol decanoate"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "fluphenazine",
+      "generic_name": "Fluphenazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Modecate",
+        "Prolixin"
+      ],
+      "synonyms": [
+        "fluphenazine decanoate"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "fluvoxamine",
+      "generic_name": "Fluvoxamine",
+      "drug_class": "Antidepressant (SSRI)",
+      "brands": [
+        "Faverin",
+        "Luvox"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "gabapentin",
+      "generic_name": "Gabapentin",
+      "drug_class": "Gabapentinoid",
+      "brands": [
+        "Neurontin"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "galantamine",
+      "generic_name": "Galantamine",
+      "drug_class": "Cholinesterase Inhibitor",
+      "brands": [
+        "Reminyl"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "glycopyrrolate",
+      "generic_name": "Glycopyrrolate",
+      "drug_class": "Anticholinergic (Hypersalivation)",
+      "brands": [
+        "Robinul"
+      ],
+      "synonyms": [
+        "glycopyrronium"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "guanfacine",
+      "generic_name": "Guanfacine",
+      "drug_class": "ADHD Medication (Alpha-2A Agonist)",
+      "brands": [
+        "Intuniv"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "haloperidol",
+      "generic_name": "Haloperidol",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Haldol"
+      ],
+      "synonyms": [
+        "haloperidol decanoate"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "hydroxyzine",
+      "generic_name": "Hydroxyzine",
+      "drug_class": "Anxiolytic (Antihistamine)",
+      "brands": [
+        "Atarax",
+        "Vistaril"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "hyoscine-hydrobromide",
+      "generic_name": "Hyoscine hydrobromide",
+      "drug_class": "Anticholinergic (Hypersalivation)",
+      "brands": [
+        "Kwells",
+        "Scopoderm"
+      ],
+      "synonyms": [
+        "scopolamine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "iloperidone",
+      "generic_name": "Iloperidone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Fanapt"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "imipramine",
+      "generic_name": "Imipramine",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Tofranil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "isocarboxazid",
+      "generic_name": "Isocarboxazid",
+      "drug_class": "Antidepressant (MAOI)",
+      "brands": [
+        "Marplan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "ketamine",
+      "generic_name": "Ketamine",
+      "drug_class": "Antidepressant (NMDA Antagonist)",
+      "brands": [],
+      "synonyms": [
+        "racemic ketamine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "lamotrigine",
+      "generic_name": "Lamotrigine",
+      "drug_class": "Mood Stabiliser",
+      "brands": [
+        "Lamictal"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lecanemab",
+      "generic_name": "Lecanemab",
+      "drug_class": "Anti-Amyloid Monoclonal Antibody",
+      "brands": [
+        "Leqembi"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lemborexant",
+      "generic_name": "Lemborexant",
+      "drug_class": "Hypnotic (Dual Orexin Receptor Antagonist)",
+      "brands": [
+        "Dayvigo"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "levomepromazine",
+      "generic_name": "Levomepromazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Nozinan"
+      ],
+      "synonyms": [
+        "methotrimeprazine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "levomilnacipran",
+      "generic_name": "Levomilnacipran",
+      "drug_class": "Antidepressant (SNRI)",
+      "brands": [
+        "Fetzima"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "liothyronine",
+      "generic_name": "Liothyronine (T3)",
+      "drug_class": "Thyroid Hormone (Augmentation)",
+      "brands": [
+        "Triiodothyronine"
+      ],
+      "synonyms": [
+        "T3"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "liraglutide",
+      "generic_name": "Liraglutide",
+      "drug_class": "GLP-1 Receptor Agonist (Weight Gain)",
+      "brands": [
+        "Saxenda",
+        "Victoza"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lisdexamfetamine",
+      "generic_name": "Lisdexamfetamine",
+      "drug_class": "Psychostimulant",
+      "brands": [
+        "Elvanse",
+        "Vyvanse"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lithium",
+      "generic_name": "Lithium",
+      "drug_class": "Mood Stabiliser",
+      "brands": [
+        "Priadel",
+        "Camcolit",
+        "Liskonium",
+        "Li-Liquid"
+      ],
+      "synonyms": [
+        "lithium carbonate",
+        "lithium citrate"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "lofepramine",
+      "generic_name": "Lofepramine",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Gamanil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lofexidine",
+      "generic_name": "Lofexidine",
+      "drug_class": "Opioid Withdrawal Adjunct",
+      "brands": [
+        "BritLofex",
+        "Lucemyra"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lorazepam",
+      "generic_name": "Lorazepam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Ativan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "loxapine",
+      "generic_name": "Loxapine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Adasuve",
+        "Loxitane"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lumateperone",
+      "generic_name": "Lumateperone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Caplyta"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "lurasidone",
+      "generic_name": "Lurasidone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Latuda"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "melatonin",
+      "generic_name": "Melatonin",
+      "drug_class": "Hypnotic (Melatonergic)",
+      "brands": [
+        "Circadin",
+        "Slenyto"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "melperone",
+      "generic_name": "Melperone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Buronil",
+        "Melneurin"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "memantine",
+      "generic_name": "Memantine",
+      "drug_class": "NMDA Receptor Antagonist (Dementia)",
+      "brands": [
+        "Ebixa",
+        "Namenda"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "metformin",
+      "generic_name": "Metformin",
+      "drug_class": "Metabolic Adjunct (Weight Gain)",
+      "brands": [
+        "Glucophage"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "methadone",
+      "generic_name": "Methadone",
+      "drug_class": "Opioid Substitution Treatment",
+      "brands": [
+        "Physeptone"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "methylphenidate",
+      "generic_name": "Methylphenidate",
+      "drug_class": "Psychostimulant",
+      "brands": [
+        "Ritalin",
+        "Concerta",
+        "Medikinet",
+        "Equasym",
+        "Delmosart"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "mianserin",
+      "generic_name": "Mianserin",
+      "drug_class": "Antidepressant (Tetracyclic)",
+      "brands": [
+        "Tolvon"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "midazolam",
+      "generic_name": "Midazolam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Buccolam",
+        "Hypnovel"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "milnacipran",
+      "generic_name": "Milnacipran",
+      "drug_class": "Antidepressant (SNRI)",
+      "brands": [
+        "Ixel",
+        "Savella"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "mirtazapine",
+      "generic_name": "Mirtazapine",
+      "drug_class": "Antidepressant (NaSSA)",
+      "brands": [
+        "Zispin",
+        "Remeron"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "moclobemide",
+      "generic_name": "Moclobemide",
+      "drug_class": "Antidepressant (RIMA)",
+      "brands": [
+        "Manerix"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "modafinil",
+      "generic_name": "Modafinil",
+      "drug_class": "Wakefulness-Promoting Agent",
+      "brands": [
+        "Provigil"
+      ],
+      "synonyms": [
+        "armodafinil"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "molindone",
+      "generic_name": "Molindone",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Moban"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "nalmefene",
+      "generic_name": "Nalmefene",
+      "drug_class": "Alcohol Use Disorder",
+      "brands": [
+        "Selincro"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "naloxone",
+      "generic_name": "Naloxone",
+      "drug_class": "Opioid Antagonist",
+      "brands": [
+        "Prenoxad",
+        "Nyxoid",
+        "Narcan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "naltrexone",
+      "generic_name": "Naltrexone",
+      "drug_class": "Opioid / Alcohol Antagonist",
+      "brands": [
+        "Adepend",
+        "Vivitrol"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "nicotine-replacement-therapy",
+      "generic_name": "Nicotine replacement therapy (NRT)",
+      "drug_class": "Smoking Cessation",
+      "brands": [
+        "NiQuitin",
+        "Nicorette"
+      ],
+      "synonyms": [
+        "NRT",
+        "nicotine"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "nitrazepam",
+      "generic_name": "Nitrazepam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Mogadon"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "nortriptyline",
+      "generic_name": "Nortriptyline",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Allegron",
+        "Pamelor"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "olanzapine",
+      "generic_name": "Olanzapine",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Zyprexa",
+        "ZypAdhera",
+        "Lybalvi"
+      ],
+      "synonyms": [
+        "olanzapine pamoate",
+        "olanzapine LAI",
+        "olanzapine/samidorphan"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "oxazepam",
+      "generic_name": "Oxazepam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Serax"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "oxcarbazepine",
+      "generic_name": "Oxcarbazepine",
+      "drug_class": "Mood Stabiliser",
+      "brands": [
+        "Trileptal"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "paliperidone",
+      "generic_name": "Paliperidone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Invega",
+        "Xeplion",
+        "Trevicta",
+        "Byannli"
+      ],
+      "synonyms": [
+        "PP1M",
+        "PP3M",
+        "PP6M",
+        "paliperidone palmitate"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "paroxetine",
+      "generic_name": "Paroxetine",
+      "drug_class": "Antidepressant (SSRI)",
+      "brands": [
+        "Seroxat",
+        "Paxil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "penfluridol",
+      "generic_name": "Penfluridol",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Semap"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "pericyazine",
+      "generic_name": "Pericyazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Neulactil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "perospirone",
+      "generic_name": "Perospirone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Lullan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "perphenazine",
+      "generic_name": "Perphenazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Trilafon"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "phenelzine",
+      "generic_name": "Phenelzine",
+      "drug_class": "Antidepressant (MAOI)",
+      "brands": [
+        "Nardil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "pimavanserin",
+      "generic_name": "Pimavanserin",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Nuplazid"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "pimozide",
+      "generic_name": "Pimozide",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Orap"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "pipotiazine",
+      "generic_name": "Pipotiazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Piportil"
+      ],
+      "synonyms": [
+        "pipotiazine palmitate"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "pirenzepine",
+      "generic_name": "Pirenzepine",
+      "drug_class": "Anticholinergic (Hypersalivation)",
+      "brands": [
+        "Gastrozepin"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "prazosin",
+      "generic_name": "Prazosin",
+      "drug_class": "Alpha-1 Antagonist (PTSD Nightmares)",
+      "brands": [
+        "Hypovase",
+        "Minipress"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "pregabalin",
+      "generic_name": "Pregabalin",
+      "drug_class": "Gabapentinoid",
+      "brands": [
+        "Lyrica"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "procyclidine",
+      "generic_name": "Procyclidine",
+      "drug_class": "Anticholinergic (EPS)",
+      "brands": [
+        "Kemadrin"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "promazine",
+      "generic_name": "Promazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "promethazine",
+      "generic_name": "Promethazine",
+      "drug_class": "Sedative Antihistamine",
+      "brands": [
+        "Phenergan"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "propranolol",
+      "generic_name": "Propranolol",
+      "drug_class": "Beta-Blocker (Akathisia / Anxiety)",
+      "brands": [
+        "Inderal"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "protriptyline",
+      "generic_name": "Protriptyline",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Vivactil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "quetiapine",
+      "generic_name": "Quetiapine",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Seroquel"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "reboxetine",
+      "generic_name": "Reboxetine",
+      "drug_class": "Antidepressant (NRI)",
+      "brands": [
+        "Edronax"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "risperidone",
+      "generic_name": "Risperidone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Risperdal",
+        "Risperdal Consta",
+        "Okedi",
+        "Uzedy",
+        "Rykindo"
+      ],
+      "synonyms": [
+        "RLAI",
+        "risperidone LAI"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "rivastigmine",
+      "generic_name": "Rivastigmine",
+      "drug_class": "Cholinesterase Inhibitor",
+      "brands": [
+        "Exelon"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "selegiline",
+      "generic_name": "Selegiline",
+      "drug_class": "Antidepressant (MAOI)",
+      "brands": [
+        "Emsam"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "semaglutide",
+      "generic_name": "Semaglutide",
+      "drug_class": "GLP-1 Receptor Agonist (Weight Gain)",
+      "brands": [
+        "Wegovy",
+        "Ozempic"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "sertindole",
+      "generic_name": "Sertindole",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Serdolect"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "sertraline",
+      "generic_name": "Sertraline",
+      "drug_class": "Antidepressant (SSRI)",
+      "brands": [
+        "Lustral",
+        "Zoloft"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "sildenafil",
+      "generic_name": "Sildenafil",
+      "drug_class": "PDE5 Inhibitor (Sexual Dysfunction)",
+      "brands": [
+        "Viagra"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "st-johns-wort",
+      "generic_name": "St John's wort",
+      "drug_class": "Herbal Antidepressant",
+      "brands": [
+        "Hypericum perforatum"
+      ],
+      "synonyms": [
+        "SJW"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "sulpiride",
+      "generic_name": "Sulpiride",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Dolmatil",
+        "Sulpor"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "suvorexant",
+      "generic_name": "Suvorexant",
+      "drug_class": "Hypnotic (Dual Orexin Receptor Antagonist)",
+      "brands": [
+        "Belsomra"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "tadalafil",
+      "generic_name": "Tadalafil",
+      "drug_class": "PDE5 Inhibitor (Sexual Dysfunction)",
+      "brands": [
+        "Cialis"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "temazepam",
+      "generic_name": "Temazepam",
+      "drug_class": "Benzodiazepine",
+      "brands": [
+        "Restoril"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "tetrabenazine",
+      "generic_name": "Tetrabenazine",
+      "drug_class": "VMAT-2 Inhibitor (TD / Chorea)",
+      "brands": [
+        "Xenazine"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "thiamine",
+      "generic_name": "Thiamine (vitamin B1)",
+      "drug_class": "Alcohol / Wernicke Prophylaxis",
+      "brands": [
+        "Pabrinex"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "thiothixene",
+      "generic_name": "Thiothixene",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Navane"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "topiramate",
+      "generic_name": "Topiramate",
+      "drug_class": "Mood Stabiliser / Anticonvulsant",
+      "brands": [
+        "Topamax"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "tranylcypromine",
+      "generic_name": "Tranylcypromine",
+      "drug_class": "Antidepressant (MAOI)",
+      "brands": [
+        "Parnate"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "trazodone",
+      "generic_name": "Trazodone",
+      "drug_class": "Antidepressant (SARI)",
+      "brands": [
+        "Molipaxin",
+        "Desyrel"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "trifluoperazine",
+      "generic_name": "Trifluoperazine",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Stelazine"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "trihexyphenidyl",
+      "generic_name": "Trihexyphenidyl",
+      "drug_class": "Anticholinergic (EPS)",
+      "brands": [
+        "Artane"
+      ],
+      "synonyms": [
+        "benzhexol"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "trimipramine",
+      "generic_name": "Trimipramine",
+      "drug_class": "Antidepressant (TCA)",
+      "brands": [
+        "Surmontil"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "valbenazine",
+      "generic_name": "Valbenazine",
+      "drug_class": "VMAT-2 Inhibitor (Tardive Dyskinesia)",
+      "brands": [
+        "Ingrezza"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "valproate",
+      "generic_name": "Valproate",
+      "drug_class": "Mood Stabiliser",
+      "brands": [
+        "Depakote",
+        "Epilim",
+        "Convulex"
+      ],
+      "synonyms": [
+        "sodium valproate",
+        "semisodium valproate",
+        "valproic acid"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "varenicline",
+      "generic_name": "Varenicline",
+      "drug_class": "Smoking Cessation",
+      "brands": [
+        "Champix",
+        "Chantix"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "venlafaxine",
+      "generic_name": "Venlafaxine",
+      "drug_class": "Antidepressant (SNRI)",
+      "brands": [
+        "Efexor",
+        "Effexor"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "vilazodone",
+      "generic_name": "Vilazodone",
+      "drug_class": "Antidepressant (Multimodal)",
+      "brands": [
+        "Viibryd"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "vortioxetine",
+      "generic_name": "Vortioxetine",
+      "drug_class": "Antidepressant (Multimodal)",
+      "brands": [
+        "Brintellix",
+        "Trintellix"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "xanomeline-trospium",
+      "generic_name": "Xanomeline and trospium chloride",
+      "drug_class": "Antipsychotic (Muscarinic Agonist)",
+      "brands": [
+        "Cobenfy"
+      ],
+      "synonyms": [
+        "KarXT"
+      ],
+      "is_example": false
+    },
+    {
+      "id": "zaleplon",
+      "generic_name": "Zaleplon",
+      "drug_class": "Hypnotic (Z-drug)",
+      "brands": [
+        "Sonata"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "ziprasidone",
+      "generic_name": "Ziprasidone",
+      "drug_class": "Antipsychotic (SGA)",
+      "brands": [
+        "Geodon",
+        "Zeldox"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "zolpidem",
+      "generic_name": "Zolpidem",
+      "drug_class": "Hypnotic (Z-drug)",
+      "brands": [
+        "Stilnoct",
+        "Ambien"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "zopiclone",
+      "generic_name": "Zopiclone",
+      "drug_class": "Hypnotic (Z-drug)",
+      "brands": [
+        "Zimovane"
+      ],
+      "synonyms": [],
+      "is_example": false
+    },
+    {
+      "id": "zuclopenthixol",
+      "generic_name": "Zuclopenthixol",
+      "drug_class": "Antipsychotic (FGA)",
+      "brands": [
+        "Clopixol",
+        "Clopixol Acuphase"
+      ],
+      "synonyms": [
+        "zuclopenthixol acetate",
+        "ZA",
+        "zuclopenthixol decanoate"
+      ],
+      "is_example": false
+    }
+  ]
+}

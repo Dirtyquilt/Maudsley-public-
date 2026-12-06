@@ -1,0 +1,175 @@
+{
+  "id": "ch03-antidepressants-general-overview",
+  "title": "Antidepressants – General Overview: Effectiveness (NNT 3–5), Rapid Onset Myth-Busting, Relative AEs, CYP Interactions & Suicidality",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "first_line",
+  "condition_tags": [
+    "major-depressive-disorder",
+    "antidepressant-adverse-effects-interactions",
+    "anxiety-spectrum-disorders"
+  ],
+  "drug_tags": [
+    "amitriptyline",
+    "atomoxetine",
+    "citalopram",
+    "clozapine",
+    "duloxetine",
+    "fluoxetine",
+    "fluvoxamine",
+    "ketamine",
+    "mirtazapine",
+    "paroxetine",
+    "sertraline",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "amitriptyline": "Network meta-analysis (Cipriani 2018): Ranked most efficacious antidepressant overall, though TCA cardiovascular/overdose toxicity limits first-line use",
+    "atomoxetine": "p.339 Suicidality: Cited as example of non-depression-marketed agent also implicated in treatment-emergent suicidality warnings",
+    "citalopram": "Included in Hieronymus item-level meta-analyses demonstrating 91% superiority on depressed mood, rapid onset & dose–response relationship",
+    "clozapine": "p.339 CYP interaction example: Fluoxetine (potent CYP2D6 inhibitor) can increase seizure risk with clozapine",
+    "duloxetine": "Dual reuptake inhibitor (SNRI): generally less well tolerated than SSRIs but better tolerated than TCAs",
+    "fluoxetine": "Included in Hieronymus 91% depressed-mood meta-analysis; potent CYP2D6 inhibitor (↑clozapine seizure risk)",
+    "fluvoxamine": "p.339 CYP interaction example: Potent CYP1A2 inhibitor -> increases theophylline serum levels",
+    "ketamine": "p.339 Suicidality: Ketamine (in various forms) may have rapidly apparent anti-suicidal effects",
+    "mirtazapine": "Ranked 2nd most efficacious in Cipriani 2018 — post-hoc analysis showed superiority was driven by sleep/appetite & lack of GI AEs rather than core mood/suicidality",
+    "paroxetine": "More weight gain & higher sexual dysfunction than other SSRIs; potent CYP2D6 inhibitor causing tamoxifen pro-drug failure & ↑breast cancer mortality",
+    "sertraline": "Higher incidence of diarrhoea than other SSRIs; PANDA trial (2019) supports efficacy even in mild–moderate primary-care symptoms below diagnostic thresholds",
+    "venlafaxine": "Alongside SSRIs, showed relatively greater efficacy than mirtazapine on depressed mood, suicidality & psychic anxiety; SNRI tolerated less well than SSRIs but better than TCAs"
+  },
+  "synonyms": [
+    "antidepressant overview",
+    "antidepressant effectiveness",
+    "antidepressant onset",
+    "NNT antidepressants",
+    "PANDA trial",
+    "antidepressant suicidality",
+    "Psymatik"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressants – general overview",
+    "book_pages": "337-341",
+    "pdf_pages": "361-365",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "SSRIs First-Line for Moderate–Severe MDD (NNT = 3 vs No Treatment; NNT = 5 vs Placebo) — Expect Early Improvement Within 1–2 Weeks",
+      "drug_id": "sertraline",
+      "dose": "Rate of improvement peaks in weeks 1–2 (the 2–4 week 'lag' is a myth). Consider dose/drug change if NO discernible improvement by 2–4 weeks; continue 6–9 months after single-episode recovery or ≥2 years if recurrent",
+      "evidence": "Maudsley 15e (pp.337–340): All antidepressants beat placebo across mild/moderate/severe MDD and comorbid medical illness; 91% of SSRI trials favour drug on core 'depressed mood' item."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EFFECTIVENESS & REAL-WORLD MAGNITUDE OF BENEFIT (p.337): All antidepressants outperform placebo in adult MDD with broadly equal relative benefit across mild, moderate, and severe depression (and in depression with chronic medical illness). In moderate-to-severe depression: ~20% recover untreated, ~30% respond to placebo, and ~50% respond to antidepressants -> NNT = 3 vs no treatment and NNT = 5 vs placebo. Patient-level analysis of 18 RCTs (N=6,669: paroxetine, citalopram, sertraline, fluoxetine) showed 18/32 comparisons missed significance on total HAM-D, yet 29/32 (91%) favoured the SSRI on the core 'depressed mood' item — and placebo NEVER outperformed active drug. In Cipriani's network meta-analysis, AMITRIPTYLINE ranked 1st and MIRTAZAPINE 2nd, but post-hoc item analysis showed mirtazapine's edge stemmed from sleep, appetite, and absence of GI AEs, whereas SSRIs and VENLAFAXINE outperformed on depressed mood, suicidality, and psychic anxiety. The 2019 PANDA trial (SERTRALINE) supported SSRI prescribing even in mild–moderate primary-care symptoms below diagnostic thresholds, though improvements in quality of life and social functioning are modest.",
+      "drug": "Recognise robust core antidepressant efficacy (NNT 3–5); match agent to symptom profile (SSRIs/venlafaxine for mood/anxiety/suicidality; mirtazapine for sleep/appetite)",
+      "drug_id": "mirtazapine",
+      "dose": "Use personalised adverse-effect profiling (e.g. Psymatik Treatment Optimizer) alongside clinical efficacy",
+      "duration": "Evaluate core mood improvement, not solely somatic rating-scale totals",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ONSET OF ACTION — DEBUNKING THE 2–4 WEEK LAG MYTH (p.338): It is a MYTH that antidepressants do not act for 2–4 weeks! The rate of symptom improvement is HIGHEST during weeks 1 and 2 and lowest during weeks 4–6, and early response strongly predicts later remission. Statistically significant drug–placebo separation appears at 1 week in meta-analyses and is clinically visible in individuals by 2 weeks (rapid onset and dose–response confirmed for citalopram, paroxetine, and sertraline on depressed mood). If NO effect is evident after 2–3 weeks, consider a dose or drug change; virtually all eventual responders show at least minor improvement by 3–4 weeks — patients with ZERO discernible improvement at 3–4 weeks will likely NEVER respond at that dose (whereas small improvements at 3–4 weeks may still progress to full response).",
+      "drug": "Assess for early improvement by weeks 2–3; change dose or drug if zero discernible improvement by 3–4 weeks",
+      "drug_id": "citalopram",
+      "dose": "Distinguish 'small early improvement' (continue — may reach full response) from 'zero improvement at 3–4 weeks' (switch/escalate)",
+      "duration": "Assess closely at weeks 2–4 before continuing an inert regimen",
+      "if_no_response": "~1/3 fail the first antidepressant -> escalate dose, switch antidepressant, or augment (modest and broadly similar effect sizes)"
+    },
+    {
+      "n": 3,
+      "action": "CLASS SELECTION, ADVERSE EFFECTS & CRITICAL CYP INTERACTIONS (pp.338–339): SSRIs are universally recommended first-line over TCAs and MAOIs. Notable intra-class differences: PAROXETINE causes more weight gain and sexual dysfunction; SERTRALINE causes more diarrhoea. SNRIs (VENLAFAXINE, DULOXETINE) are less well tolerated than SSRIs but better tolerated than TCAs. Key class risks: SSRIs -> headache, GI upset, sexual dysfunction, hyponatraemia, GI bleeds; TCAs -> hypotension, tachycardia, QTc prolongation, and SEVERE OVERDOSE TOXICITY (worsened by diuretic electrolyte disturbances); MAOIs -> tyramine hypertensive crisis and (much more commonly) hypotension. Short half-life antidepressants cause the worst discontinuation symptoms. Dose-dependent CYP interactions: FLUVOXAMINE (potent CYP1A2 inhibitor -> ↑theophylline levels), FLUOXETINE (potent CYP2D6 inhibitor -> ↑CLOZAPINE seizure risk), and PAROXETINE (potent CYP2D6 inhibitor -> TAMOXIFEN pro-drug failure & ↑breast cancer mortality!).",
+      "drug": "Choose SSRIs first-line while screening for paroxetine/tamoxifen, fluoxetine/clozapine, fluvoxamine/theophylline & TCA cardiac/overdose hazards",
+      "drug_id": "paroxetine",
+      "dose": "Avoid paroxetine in patients taking tamoxifen; check CYP/PD interactions before every switch",
+      "duration": "6–9 months after single-episode recovery; ≥2 years after multiple episodes (many can safely taper after 2 years)",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "SUICIDALITY RISK MANAGEMENT & DURATION (pp.339–340): Antidepressants are associated with increased suicidal thoughts/acts especially in ADOLESCENTS AND YOUNG ADULTS -> warn patients during early weeks and ensure clear help-seeking plans. Suicide and self-harm rates rise BOTH when STARTING and when STOPPING antidepressants -> perform the SAME risk assessment on cessation as on initiation! Switching antidepressants also marks elevated suicidal behaviour risk in new users aged ≥75 YEARS. All antidepressants (and non-depression drugs like ATOMOXETINE) carry this warning, and patients who develop treatment-emergent suicidality on one agent are likelier to experience it again on subsequent trials. Nonetheless, absolute risk is very small and treating depression remains the most effective suicide-prevention strategy; KETAMINE may offer rapid anti-suicidal effects. Duration: continue 6–9 MONTHS after recovery from a single episode, and ≥2 YEARS after recurrent episodes (beyond 2 years offers some protection, though many can safely discontinue).",
+      "drug": "Perform identical suicide-risk assessments when STARTING, STOPPING, or SWITCHING (especially youth & age ≥75y)",
+      "drug_id": "ketamine",
+      "dose": "Maintain 6–9 months post-recovery (single episode) or ≥2 years (recurrent episodes)",
+      "duration": "Monitor closely during early weeks, switches, and discontinuation",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient shows zero discernible improvement after 3–4 weeks at a therapeutic antidepressant dose",
+      "action": "Unlikely to ever respond to that drug at that dose — escalate dose, switch to another antidepressant, or augment rather than waiting indefinitely."
+    },
+    {
+      "condition": "Woman receiving tamoxifen for breast cancer requires an antidepressant",
+      "action": "Strictly avoid paroxetine (and other potent CYP2D6 inhibitors such as fluoxetine), which block tamoxifen bioactivation and increase mortality."
+    },
+    {
+      "condition": "Patient is discontinuing an antidepressant or switching in older age (≥75 years)",
+      "action": "Conduct the same structured suicide/self-harm risk assessment as at treatment initiation."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antidepressant Overview: Key Clinical Metrics, Class Comparisons & CYP Alerts (pp.337–340)",
+      "headers": [
+        "Domain",
+        "Key Evidence & Clinical Guidance"
+      ],
+      "rows": [
+        [
+          "Response rates & NNT (moderate–severe MDD)",
+          "~20% no treatment, ~30% placebo, ~50% antidepressant -> NNT = 3 vs no treatment, NNT = 5 vs placebo; 91% of SSRI trials beat placebo on core 'depressed mood'"
+        ],
+        [
+          "Onset of action",
+          "Improvement rate peaks in weeks 1–2 (lowest weeks 4–6); observable clinically by 2 weeks; zero improvement at 3–4 weeks predicts non-response"
+        ],
+        [
+          "Comparative tolerability",
+          "SSRIs > SNRIs (venlafaxine, duloxetine) > TCAs/MAOIs. Paroxetine: ↑weight & sexual dysfunction; Sertraline: ↑diarrhoea; TCAs: cardiotoxic & lethal in overdose"
+        ],
+        [
+          "High-impact CYP interactions",
+          "Fluvoxamine (CYP1A2) -> ↑theophylline; Fluoxetine (CYP2D6) -> ↑clozapine seizures; Paroxetine (CYP2D6) -> tamoxifen failure & ↑mortality"
+        ],
+        [
+          "Suicidality & duration",
+          "Elevated risk in youth, on STARTING & STOPPING, and on switching at age ≥75y; ketamine may act rapidly against suicidality. Treat 6–9m (single) or ≥2y (recurrent)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Core depressed-mood response at weeks 2–4, suicide/self-harm risk (start, switch & stop), adverse effects (sexual, GI, weight, hyponatraemia, bleeding) & CYP interactions",
+      "when": "Baseline, weeks 1–4, at every switch or dose change, and during discontinuation",
+      "action_threshold": "Zero improvement by 3–4 weeks -> change dose/drug; emergent suicidality (which tends to recur across trials) -> urgent safety review."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Switching antidepressants is a marker of increased suicidal behaviour risk in people initiating antidepressant treatment aged 75 years and over.",
+    "children": "Adolescents and young adults are at highest risk of treatment-emergent suicidal thoughts and acts during early weeks of antidepressant therapy.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "TCAs cause hypotension, tachycardia, QTc prolongation, and severe overdose cardiotoxicity (compounded by diuretic-induced electrolyte disturbances).",
+    "substance_use": ""
+  },
+  "warnings": [
+    "PAROXETINE + TAMOXIFEN MORTALITY RISK: Potent CYP2D6 inhibition blocks conversion of tamoxifen pro-drug, causing treatment failure and increased breast cancer mortality.",
+    "SUICIDALITY RISK ON BOTH STARTING AND STOPPING: Apply the same rigorous suicide/self-harm risk assessment when discontinuing an antidepressant as when initiating it (and watch switching in age ≥75y and initiation in youth).",
+    "FLUVOXAMINE (CYP1A2) & FLUOXETINE (CYP2D6) INTERACTIONS: Fluvoxamine elevates theophylline levels; fluoxetine elevates clozapine seizure risk."
+  ],
+  "notes": [
+    "Approximately one-third of patients do not respond to their first antidepressant; dose escalation, switching, and augmentation offer modest, broadly comparable next-step effectiveness. Antidepressants are also first-line in anxiety spectrum disorders."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

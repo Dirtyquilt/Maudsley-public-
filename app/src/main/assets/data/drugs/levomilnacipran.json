@@ -1,0 +1,21 @@
+{
+  "id": "levomilnacipran",
+  "generic_name": "Levomilnacipran",
+  "drug_class": "Antidepressant (SNRI)",
+  "brands": [
+    "Fetzima"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressant-induced-arrhythmia",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-drug-treatment-of-depression",
+    "ch03-recognised-minimum-effective-doses-of-antidepressants",
+    "ch08-hepatic-impairment-p1",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3"
+  ],
+  "is_example": false
+}

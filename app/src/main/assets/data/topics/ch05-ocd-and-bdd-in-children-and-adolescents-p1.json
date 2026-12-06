@@ -1,0 +1,179 @@
+{
+  "id": "ch05-ocd-and-bdd-in-children-and-adolescents-p1",
+  "title": "OCD and BDD in children and adolescents (Part 1 of 2): NICE CG31 stepped care (Figure 5.1), 1st-line SSRIs, BDD rules, 12-week trials & refractory clomipramine / low-dose SGA augmentation",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-anxiety-ocd-ptsd"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "clomipramine",
+    "fluoxetine",
+    "fluvoxamine",
+    "paroxetine",
+    "risperidone",
+    "sertraline"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Off-label SSRI augmentation for refractory OCD (after >=3 months each of 2 max-tolerated SSRIs): max 2.5-5mg daily for 6-8 week trial (larger youth evidence base than risperidone; NOT recommended in BDD; stop if no response)",
+    "clomipramine": "Refractory OCD option AFTER 2 separate max-tolerated 3-month SSRI trials (NICE CG31; debatably more efficacious than SSRIs but sedation, dry mouth & cardiac monitoring limit use; specialist fluvoxamine + clomipramine carries serotonin syndrome risk)",
+    "fluoxetine": "NICE SSRI of choice for paediatric BDD (unlicensed; 80-90% have comorbid depression); strong alternative SSRI in OCD (especially with comorbid depression or poor compliance due to long t1/2; 2020 MA showed fluoxetine & sertraline > fluvoxamine)",
+    "fluvoxamine": "UK-licensed 1st-line SSRI for paediatric OCD from age 8 years (2020 MA found fluoxetine & sertraline more effective; specialist fluvoxamine + clomipramine combination alters clomipramine metabolism — serotonin syndrome risk)",
+    "paroxetine": "NOT recommended in children and young people",
+    "risperidone": "Off-label SSRI augmentation for refractory OCD (after >=3 months each of 2 max-tolerated SSRIs): max 0.5mg daily for 6-8 week trial (less youth evidence than aripiprazole; NOT recommended in BDD; stop if no response)",
+    "sertraline": "UK-licensed 1st-line SSRI for paediatric OCD from age 6 years (2020 MA showed sertraline & fluoxetine > fluvoxamine)"
+  },
+  "synonyms": [
+    "Figure 5.1",
+    "paediatric OCD",
+    "paediatric BDD",
+    "body dysmorphic disorder",
+    "NICE CG31",
+    "CY-BOCS",
+    "BDD-YBOCS",
+    "ERP"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Obsessive compulsive disorder (OCD) and body dysmorphic disorder (BDD) in children and adolescents",
+    "book_pages": "587-590",
+    "pdf_pages": "611-614",
+    "tables_figures": [
+      "Figure 5.1 Treatment options for children and young people with obsessive compulsive disorder (NICE CG31, p.589)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "CBT (+ ERP) first-choice; add Sertraline (>=6y) or Fluvoxamine (>=8y) for OCD, or Fluoxetine for BDD",
+      "drug_id": "sertraline",
+      "dose": "Start lowest effective dose and titrate upwards towards maximum tolerated effective SSRI dose (most youth with OCD require higher SSRI doses)",
+      "evidence": "NICE CG31 stepped care (Figure 5.1); medium-to-large SSRI effect size across 12 youth RCTs; 2020 MA: fluoxetine & sertraline > fluvoxamine; NICE recommends fluoxetine as SSRI of choice in BDD"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEPPED CARE ASSESSMENT & CBT + ERP FIRST-CHOICE (pp.587-589, Figure 5.1): Measure baseline severity with CY-BOCS (OCD) or BDD-YBOCS (BDD). Mild functional impairment -> guided self-help and family/carer information. Moderate-to-severe functional impairment (or mild failing/refusing self-help) -> offer CBT including exposure and response prevention (ERP) involving family/carers (individual or group). Medication alone may be necessary when young people refuse/cannot access CBT or have very poor insight (common in comorbid ASD and in BDD, where up to 50% hold delusional-intensity appearance beliefs) — regularly revisit CBT readiness.",
+      "drug": "CBT + ERP (with CY-BOCS / BDD-YBOCS baseline)",
+      "drug_id": "",
+      "dose": "Stepped care per NICE CG31 (Figure 5.1)",
+      "duration": "Initial first-line psychological trial",
+      "if_no_response": "Add SSRI alongside ongoing CBT + ERP (Step 2)."
+    },
+    {
+      "n": 2,
+      "action": "1ST-LINE SSRI — 12-WEEK TRIAL TO MAX TOLERATED DOSE (pp.587-589, Figure 5.1): Following multidisciplinary review, consider SSRI + ongoing CBT/ERP in 8-11-year-olds and offer to 12-18-year-olds. OCD UK-licensed SSRIs: SERTRALINE (from age 6) and FLUVOXAMINE (from age 8); FLUOXETINE is an effective off-label alternative (preferred with comorbid depression or poor adherence due to long t1/2; 2020 MA showed fluoxetine & sertraline > fluvoxamine). BDD (no UK-licensed drug): NICE recommends FLUOXETINE (80-90% have comorbid depression; delusional-intensity BDD responds equally well to SSRI monotherapy — antipsychotics are INEFFECTIVE and NOT recommended in BDD). Avoid PAROXETINE and SNRIs (no clear efficacy, worse tolerability). Incremental improvements begin at 1-2 weeks and continue >=24 weeks; titrate towards maximum tolerated dose and allow 12 weeks (3 months) before judging efficacy.",
+      "drug": "Sertraline (>=6y) / Fluvoxamine (>=8y) for OCD; Fluoxetine for BDD",
+      "drug_id": "sertraline",
+      "dose": "Start lowest effective dose; titrate towards maximum tolerated effective dose (higher SSRI doses usually needed in OCD)",
+      "duration": "At least 12 weeks (3 months) at maximum tolerated dose",
+      "if_no_response": "Reassess diagnosis, adherence & comorbidities (ASD, ADHD, tics), then switch to a 2nd SSRI (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "2ND-LINE — SECOND MAX-TOLERATED SSRI TRIAL FOR 12 WEEKS (pp.588-590): ~25% of youth fail an initial 12-week max-tolerated SSRI + CBT/ERP trial. Confirm adherence and missed comorbidities (treating comorbid ADHD dramatically improves CBT engagement, though use stimulants cautiously if youth are not 'fighting back' against compulsions as improved focus can worsen compulsions). Switch to a second SSRI for a full 12-week max-tolerated trial (~40% respond to a second SSRI in both OCD and BDD).",
+      "drug": "Alternative SSRI (Sertraline / Fluoxetine / Fluvoxamine)",
+      "drug_id": "fluoxetine",
+      "dose": "Titrate to maximum tolerated effective dose",
+      "duration": "12 weeks (3 months)",
+      "if_no_response": "Refer to specialist centre for refractory OCD/BDD options (Step 4)."
+    },
+    {
+      "n": 4,
+      "action": "REFRACTORY OCD (AFTER 2 MAX-TOLERATED 3-MONTH SSRIs) — CLOMIPRAMINE OR LOW-DOSE SGA AUGMENTATION (pp.588-590): Refer to a specialist centre. In OCD (NOT BDD), consider: (a) CLOMIPRAMINE (debatably more efficacious than SSRIs, but sedation, dry mouth & mandatory cardiac/ECG monitoring restrict use to after 2 SSRIs); specialist centres occasionally combine FLUVOXAMINE + CLOMIPRAMINE (altered clomipramine metabolism — high serotonin syndrome risk); OR (b) off-label low-dose SGA augmentation of SSRI — ARIPIPRAZOLE <=2.5-5mg/day (stronger youth evidence) or RISPERIDONE <=0.5mg/day (particularly helpful with comorbid tic disorders). Assess augmentation over 6-8 weeks and DISCONTINUE the antipsychotic if no response (antipsychotic monotherapy is ineffective in OCD, and antipsychotic augmentation is NOT recommended in BDD).",
+      "drug": "Clomipramine OR Aripiprazole (<=2.5-5mg/d) / Risperidone (<=0.5mg/d) SSRI augmentation (OCD only)",
+      "drug_id": "aripiprazole",
+      "dose": "Aripiprazole <=2.5-5mg/day OR Risperidone <=0.5mg/day (6-8w trial); or Clomipramine with cardiac monitoring",
+      "duration": "6-8 week augmentation trial (discontinue SGA if no response)",
+      "if_no_response": "See Part 2 Tables 5.8 & 5.9 for experimental / adult-extrapolated refractory options."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Body dysmorphic disorder (BDD) with delusional-intensity appearance beliefs",
+      "action": "Prescribe fluoxetine (NICE SSRI of choice; off-label) + CBT; do NOT prescribe antipsychotics (ineffective and not recommended in BDD; delusional BDD responds equally well to SSRI monotherapy)."
+    },
+    {
+      "condition": "Refractory OCD with comorbid tic disorder",
+      "action": "Low-dose SGA augmentation of SSRI (aripiprazole <=2.5-5mg/day or risperidone <=0.5mg/day for 6-8 weeks) may provide greater benefit."
+    },
+    {
+      "condition": "Refractory OCD with untreated comorbid ADHD",
+      "action": "Treat ADHD to improve CBT focus/engagement, but introduce stimulants cautiously if the young person is not actively resisting compulsions (improved concentration can worsen compulsions)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 5.1 Summary: NICE CG31 Stepped-Care Pathway for Youth OCD & BDD (pp.587-590)",
+      "headers": [
+        "Step / Severity",
+        "Recommended Intervention"
+      ],
+      "rows": [
+        [
+          "Mild functional impairment",
+          "Guided self-help + family/carer information. If ineffective/refused -> CBT (+ ERP)."
+        ],
+        [
+          "Moderate or severe functional impairment",
+          "CBT (+ ERP) involving family/carers (individual or group). If ineffective/refused -> consider SSRI with careful monitoring + multidisciplinary review."
+        ],
+        [
+          "1st SSRI (+ ongoing CBT/ERP)",
+          "Consider in 8-11y; offer in 12-18y. OCD: sertraline (>=6y) or fluvoxamine (>=8y); fluoxetine alternative. BDD: fluoxetine (off-label). Full 12-week trial at max tolerated dose."
+        ],
+        [
+          "Failure of 1st SSRI (~25%)",
+          "Switch to a 2nd SSRI for 12 weeks at max tolerated dose (~40% respond in OCD & BDD)."
+        ],
+        [
+          "Refractory after 2 SSRIs (specialist centre)",
+          "OCD only: trial clomipramine (with cardiac monitoring) OR low-dose SGA augmentation (aripiprazole <=2.5-5mg/d or risperidone <=0.5mg/d for 6-8w; stop if no response). BDD: do NOT augment with antipsychotics."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Suicidal ideation & self-harm (balanced against untreated risk)",
+      "when": "Carefully at initiation and throughout SSRI titration",
+      "action_threshold": "Pooled SSRI suicidality risk in paediatric OCD trials is <1%, whereas untreated OCD carries 10x completed suicide risk and ~1 in 3 BDD patients attempt suicide — monitor closely and discuss openly with family."
+    },
+    {
+      "test": "CY-BOCS / BDD-YBOCS & observer reports",
+      "when": "Baseline, during 12-week SSRI titration (informants often see gains before patient), and at 6-8 weeks of any SGA augmentation",
+      "action_threshold": "Stop antipsychotic augmentation if no clear response at 6-8 weeks."
+    },
+    {
+      "test": "ECG & cardiac monitoring (if clomipramine prescribed)",
+      "when": "Baseline and during clomipramine titration/maintenance",
+      "action_threshold": "Mandatory due to clomipramine cardiac toxicity; watch closely for serotonin syndrome if combined with fluvoxamine in specialist centres."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "UK licensing: sertraline >=6 years, fluvoxamine >=8 years for OCD; no drug licensed in UK for BDD. Liquid formulations have limited licensed availability when children struggle to swallow tablets.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Clomipramine requires cardiac monitoring and is reserved until after 2 adequate SSRI trials.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Antipsychotics are INEFFECTIVE and NOT recommended in BDD (even when appearance beliefs reach delusional intensity), and antipsychotic monotherapy is ineffective in OCD.",
+    "Do NOT use paroxetine or SNRIs in paediatric OCD; reserve clomipramine until after 2 separate 3-month max-tolerated SSRI trials.",
+    "Fluvoxamine + clomipramine carries major serotonin syndrome risk (CYP inhibition) — strictly specialist centres only."
+  ],
+  "notes": [
+    "See Part 2 (pp.591-594) for treatment duration (>=6 months post-remission), slow discontinuation, ASD/developmental disability titration, and Tables 5.8-5.9 refractory/experimental options."
+  ],
+  "verify_flags": [
+    "Duplicate & shifted citations (Book pp.588-589, 592-593 | PDF pp.612-613, 616-617): Reference 14 (p.593) is an exact duplicate of Reference 11 (p.592, Fernández de la Cruz et al. 2017 suicide study) and is erroneously cited on p.588 for CY-BOCS/BDD-YBOCS monitoring tools; similarly on p.589 Ref 16 (Scahill CY-BOCS validation) is cited for early mood response while Ref 17 (BAP guidelines) is cited for observer-rated CY-BOCS/BDD-YBOCS.",
+    "Source typo (Book p.587 | PDF p.611): Prints 'may arise in the autism spectrum disorder' (extraneous 'the')."
+  ],
+  "status": "approved"
+}

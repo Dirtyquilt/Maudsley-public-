@@ -1,0 +1,202 @@
+{
+  "id": "ch03-post-stroke-depression",
+  "title": "Post-Stroke Depression: Treatment Selection, Haemorrhagic Stroke / Anticoagulant Caution & Prophylaxis (Box 3.3)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "post-stroke-depression",
+    "major-depressive-disorder",
+    "antidepressant-adverse-effects-interactions"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "citalopram",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "mianserin",
+    "mirtazapine",
+    "nortriptyline",
+    "paroxetine",
+    "reboxetine",
+    "sertraline",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "RCT support in post-stroke depression; better tolerated than SSRIs/SNRIs and has no effect on clotting parameters",
+    "amitriptyline": "Effective for central post-stroke pain (alongside duloxetine)",
+    "citalopram": "Box 3.3 recommended SSRI; most studied & PK-safe; preferred SSRI (with escitalopram) at lowest effective dose if on warfarin or DOACs (lowest PK interaction potential; neither affects DOAC-metabolising enzymes); add PPI if on anticoagulants/aspirin",
+    "duloxetine": "Pooled prophylaxis signal and effective for central post-stroke pain (alongside amitriptyline)",
+    "escitalopram": "Box 3.3 recommended SSRI; most studied & PK-safe; preferred SSRI (with citalopram) at lowest effective dose if on warfarin or DOACs; pooled prophylaxis signal and ranked 3rd in 2020 Chinese NMA",
+    "fluoxetine": "Box 3.3 recommended SSRI; most studied for treatment; however post-Cochrane routine prophylaxis RCTs (e.g. AFFINITY) found risks of bone fractures, falls, and seizures may outweigh uncertain prevention benefit",
+    "mianserin": "Seems ineffective for post-stroke depression prophylaxis",
+    "mirtazapine": "Box 3.3 recommended first-line option (RCT support; no antiplatelet serotonin-depletion mechanism; ranked 1st in 2020 Chinese NMA); note large cohort study (Coupland 2011) suggested possible ↑new-stroke risk vs SSRIs/TCAs",
+    "nortriptyline": "Box 3.3 recommended option; most studied TCA with RCT efficacy and does NOT appear to increase bleeding risk — good alternative when SSRI bleeding risk is a concern (though TCA contraindications more common than SSRIs)",
+    "paroxetine": "Mixed evidence: 2 network meta-analyses favoured paroxetine (1 trial each), but a 4-trial meta-analysis found NO benefit",
+    "reboxetine": "No effect on platelet activity; may be helpful in post-stroke depression, though overall antidepressant efficacy is doubtful",
+    "sertraline": "Box 3.3 recommended SSRI with RCT support in post-stroke depression and pooled prophylaxis signal",
+    "venlafaxine": "Ranked 2nd in 2020 Chinese NMA (limited generalisability); note large cohort study (Coupland 2011) suggested venlafaxine (like mirtazapine) may increase new-stroke risk vs SSRIs/TCAs",
+    "vortioxetine": "1 pilot study showed cognitive benefits independent of mood with no cardiovascular, warfarin, or aspirin interactions"
+  },
+  "synonyms": [
+    "PSD",
+    "Box 3.3",
+    "stroke depression",
+    "haemorrhagic stroke antidepressant",
+    "post-stroke pain amitriptyline duloxetine",
+    "antidepressant after stroke warfarin DOAC"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Post-stroke depression",
+    "book_pages": "393-396",
+    "pdf_pages": "417-420",
+    "tables_figures": [
+      "Box 3.3 Post-stroke depression – recommended drugs (p.394)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Box 3.3 Recommended Drugs: SSRIs (Prefer Citalopram/Escitalopram on Anticoagulants), Mirtazapine, or Nortriptyline",
+      "drug_id": "citalopram",
+      "dose": "Standard antidepressant doses (use lowest effective dose of citalopram or escitalopram if co-prescribed with warfarin/DOACs; add a PPI if SSRI is combined with anticoagulants or aspirin); nortriptyline or mirtazapine are key non-SSRI options when bleeding risk is high",
+      "evidence": "Maudsley 15e (pp.393–394, Box 3.3): Depression affects ≥30–40% of stroke survivors and slows rehab; antidepressants reduce severity, speed rehabilitation, may improve global cognition/motor recovery, and may reduce mortality — do NOT withhold treatment."
+    },
+    {
+      "drug": "Mirtazapine or Nortriptyline (Non-SSRI Box 3.3 Alternatives When Bleeding Risk / Haemorrhagic Stroke Limits SSRIs)",
+      "drug_id": "nortriptyline",
+      "dose": "Standard titrated doses; nortriptyline does not appear to increase bleeding risk (screen for TCA cardiac/anticholinergic contraindications); mirtazapine also has RCT support",
+      "evidence": "Maudsley 15e (pp.393–394, Box 3.3): Nortriptyline and mirtazapine are explicitly listed in Box 3.3 alongside SSRIs; agomelatine (no clotting effect) and vortioxetine (no CV/warfarin/aspirin interaction) also show promising data."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SCREEN & TREAT ACTIVE POST-STROKE DEPRESSION — DO NOT WITHHOLD ANTIDEPRESSANTS (p.393): Depression is itself an independent stroke risk factor and affects ≥30–40% of stroke survivors, impairing rehabilitation. Antidepressants are clearly effective, reduce depressive severity, speed rehabilitation, may improve global cognition and motor recovery, and may reduce mortality, yet frequently go untreated. Do NOT withhold antidepressants after stroke (untreated depression increases subsequent stroke risk). For CENTRAL POST-STROKE PAIN, AMITRIPTYLINE and DULOXETINE are effective.",
+      "drug": "Initiate an evidence-based Box 3.3 antidepressant promptly when post-stroke depression is diagnosed",
+      "drug_id": "citalopram",
+      "dose": "Most extensively studied & PK-safe: citalopram, escitalopram, fluoxetine, nortriptyline (RCT support also for sertraline, mirtazapine, agomelatine)",
+      "duration": "Continue through rehabilitation and maintenance phase with regular fall/fracture/seizure review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "TAILOR SELECTION TO STROKE SUBTYPE (ISCHAEMIC VS HAEMORRHAGIC) & ANTICOAGULANT / ANTIPLATELET CO-PRESCRIPTION (pp.393–394, Box 3.3): SSRIs increase de novo HAEMORRHAGIC STROKE risk (low absolute risk) and GI/general bleeding risk via platelet serotonin depletion, especially with warfarin or antiplatelets. (1) If patient takes WARFARIN or DOACs and needs an SSRI -> prefer CITALOPRAM or ESCITALOPRAM at the LOWEST EFFECTIVE DOSE (lowest pharmacokinetic interaction potential; neither inhibits DOAC-metabolising enzymes). (2) Pharmacodynamic bleeding risk with anticoagulants/aspirin STILL persists -> consider adding a PROTON PUMP INHIBITOR (PPI) for gastric protection whenever an SSRI is co-prescribed with anticoagulants or aspirin. (3) If index stroke was HAEMORRHAGIC or bleeding risk is high -> consider NORTRIPTYLINE (does not appear to increase bleeding risk; check TCA contraindications), MIRTAZAPINE, AGOMELATINE (no clotting effect, better tolerated than SSRIs/SNRIs), or VORTIOXETINE (pilot cognitive benefit, no CV/warfarin/aspirin interaction).",
+      "drug": "Prefer citalopram/escitalopram (+ PPI) on warfarin/DOACs, or switch to nortriptyline / mirtazapine / agomelatine if haemorrhagic stroke or high bleeding risk",
+      "drug_id": "escitalopram",
+      "dose": "Lowest effective dose of citalopram/escitalopram with anticoagulant + consider PPI gastroprotection",
+      "duration": "Reassess bleeding signs, INR (if warfarin), falls, bone health, and seizure risk",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DO NOT GIVE ROUTINE PROPHYLAXIS AFTER STROKE (p.393): Although pooled data suggest a prophylactic effect for nortriptyline, fluoxetine, escitalopram, duloxetine, mirtazapine, and sertraline (whereas MIANSERIN seems ineffective), ROUTINE PROPHYLAXIS IS NOT RECOMMENDED. A Cochrane review found poor-quality evidence, and large post-Cochrane fluoxetine RCTs (e.g. AFFINITY) showed that harms — specifically BONE FRACTURES, FALLS, and SEIZURES — may outweigh uncertain depression-prevention benefits. Reserve prophylaxis for individualised high-risk decisions only. Note also: PAROXETINE failed in a 4-trial meta-analysis despite 2 NMA rankings (1 trial each); REBOXETINE has no platelet effect but doubtful overall antidepressant efficacy; a large cohort study (Coupland 2011) suggested mirtazapine and venlafaxine may increase new-stroke risk vs SSRIs/TCAs (whereas a 2020 51-trial Chinese NMA ranked mirtazapine > venlafaxine > escitalopram, with limited generalisability).",
+      "drug": "Avoid routine prophylactic antidepressants (e.g. fluoxetine) in non-depressed stroke survivors due to fracture, fall, and seizure risks",
+      "drug_id": "fluoxetine",
+      "dose": "Individualised prophylaxis only; treat established depression promptly",
+      "duration": "Monitor all stroke patients proactively for emerging depressive symptoms",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient is on warfarin or a DOAC (or aspirin) and requires an SSRI after stroke",
+      "action": "Choose citalopram or escitalopram at the lowest effective dose (minimal PK/enzyme interaction with warfarin and DOACs) AND consider a PPI for gastric protection because pharmacodynamic bleeding risk remains."
+    },
+    {
+      "condition": "Index stroke was haemorrhagic or patient has high bleeding risk",
+      "action": "Exercise marked caution with SSRIs; favour non-serotonergic / clotting-neutral alternatives such as nortriptyline (if no TCA contraindications), mirtazapine, or agomelatine."
+    },
+    {
+      "condition": "Patient has central post-stroke pain alongside or independent of mood symptoms",
+      "action": "Consider amitriptyline or duloxetine, both of which are effective for central post-stroke pain."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 3.3 & Evidence Summary — Antidepressants in Post-Stroke Depression (pp.393–394)",
+      "headers": [
+        "Drug / Class",
+        "Role & Evidence in Post-Stroke Depression",
+        "Bleeding, Interaction & Safety Notes"
+      ],
+      "rows": [
+        [
+          "Citalopram / Escitalopram (Box 3.3)",
+          "Recommended first-line SSRIs; among the most studied & PK-safe; escitalopram also pooled prophylaxis signal",
+          "Preferred SSRIs with warfarin or DOACs (lowest PK interaction; no effect on DOAC enzymes) at lowest effective dose; PD bleeding risk persists -> consider PPI with anticoagulants/aspirin; watch falls/fractures/seizures"
+        ],
+        [
+          "Fluoxetine / Sertraline (Box 3.3)",
+          "Recommended SSRIs; fluoxetine extensively studied for treatment; sertraline has RCT support",
+          "Avoid routine fluoxetine prophylaxis (AFFINITY/post-Cochrane RCTs: bone fractures, falls, seizures outweigh uncertain prevention); fluoxetine has stronger CYP interactions than citalopram/escitalopram"
+        ],
+        [
+          "Mirtazapine (Box 3.3)",
+          "Recommended option with RCT support (ranked 1st in 2020 Chinese NMA; limited generalisability)",
+          "No SSRI antiplatelet depletion mechanism; note large cohort study (Coupland 2011) suggested possible ↑new-stroke risk vs SSRIs/TCAs"
+        ],
+        [
+          "Nortriptyline (Box 3.3)",
+          "Recommended option; extensively studied TCA with solid efficacy",
+          "Does NOT appear to increase bleeding risk (good alternative after haemorrhagic stroke), but TCA cardiac/anticholinergic contraindications are more likely than with SSRIs"
+        ],
+        [
+          "Agomelatine",
+          "RCT support; better tolerated than SSRIs/SNRIs",
+          "No effect on clotting parameters (monitor LFTs per standard agomelatine protocol)"
+        ],
+        [
+          "Vortioxetine",
+          "1 pilot study: cognitive benefits independent of mood",
+          "No cardiovascular, warfarin, or aspirin interactions reported"
+        ],
+        [
+          "Amitriptyline / Duloxetine",
+          "Effective for central post-stroke pain; duloxetine also pooled prophylaxis signal",
+          "TCA contraindications (amitriptyline); serotonin-mediated bleeding & BP caution (duloxetine)"
+        ],
+        [
+          "Paroxetine / Reboxetine / Venlafaxine / Mianserin",
+          "Paroxetine: 4-trial MA found NO benefit; Reboxetine: doubtful overall efficacy; Venlafaxine: 2nd in Chinese NMA; Mianserin: ineffective for prophylaxis",
+          "Reboxetine has no platelet effect; Coupland 2011 cohort suggested venlafaxine may increase new-stroke risk vs SSRIs/TCAs"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Bleeding signs & INR (if warfarin), falls/fracture risk, new-onset seizures, cardiac/ECG status (if TCA/citalopram), and mood/rehabilitation progress",
+      "when": "Baseline, early post-initiation, and at regular stroke follow-up reviews",
+      "action_threshold": "Any bleeding complication, falls/fracture, seizure, or INR instability warrants prompt regimen review, PPI addition, or switch to a clotting-neutral alternative (nortriptyline, mirtazapine, agomelatine)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Post-stroke patients are predominantly older adults with elevated risks of falls, bone fractures, seizures (especially on SSRIs), hyponatraemia, and TCA anticholinergic/orthostatic adverse effects; respect elderly citalopram (20 mg/day) and escitalopram (10 mg/day) ceilings.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Screen carefully for cardiac conduction/arrhythmia contraindications before prescribing nortriptyline or amitriptyline; consider vortioxetine (no CV/warfarin/aspirin interaction) or mirtazapine/agomelatine where appropriate.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "HAEMORRHAGIC STROKE & ANTICOAGULANT BLEEDING RISK: SSRIs increase de novo haemorrhagic stroke risk (low absolute risk) and bleeding with warfarin/DOACs/antiplatelets — use citalopram or escitalopram at the lowest effective dose + consider a PPI, or choose nortriptyline / mirtazapine / agomelatine.",
+    "NO ROUTINE PROPHYLAXIS: Routine antidepressant prophylaxis in non-depressed stroke survivors is NOT recommended; post-Cochrane fluoxetine RCTs showed bone fracture, fall, and seizure harms may outweigh uncertain preventive benefit.",
+    "DO NOT WITHHOLD TREATMENT IN ACTIVE DEPRESSION: Untreated post-stroke depression impairs rehabilitation and independently raises recurrent stroke and mortality risk."
+  ],
+  "notes": [
+    "Amitriptyline and duloxetine are specifically noted as effective for central post-stroke pain.",
+    "Cohort data (Coupland 2011) raised a possible signal of higher new-stroke risk with mirtazapine and venlafaxine compared with SSRIs/TCAs, though a 2020 Chinese NMA ranked mirtazapine > venlafaxine > escitalopram."
+  ],
+  "verify_flags": [
+    "PHARMACOLOGICAL MECHANISM TYPO (Book p.393 | PDF p.417): Text states 'Antidepressants that enhance serotonin release can be expected to reduce platelet adhesion' — SSRIs inhibit platelet serotonin REUPTAKE (uptake via SERT), depleting intraplatelet 5-HT stores rather than enhancing serotonin release.",
+    "STRAY FOOTNOTE MARKER IN BOX 3.3 (Book p.394 | PDF p.418): Box 3.3 prints a footnote asterisk/marker on both 'SSRIs*' and 'Nortriptyline*', whereas the single footnote '*' addresses SSRI-associated haemorrhagic stroke and warfarin/DOAC bleeding risk — and the main text explicitly states that nortriptyline does NOT affect platelet activity or increase bleeding risk."
+  ],
+  "status": "approved"
+}

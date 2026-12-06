@@ -1,0 +1,233 @@
+{
+  "id": "ch10-huntingtons-disease",
+  "title": "Huntington's Disease: Chorea, Rigidity, Myoclonus, Neuropsychiatric Management (Tables 10.9–10.11) & Cognitive Decline",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "neurological-conditions-psychiatry",
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "amisulpride",
+    "aripiprazole",
+    "atomoxetine",
+    "baclofen",
+    "bromocriptine",
+    "bupropion",
+    "buspirone",
+    "carbamazepine",
+    "cariprazine",
+    "citalopram",
+    "clomipramine",
+    "clonazepam",
+    "clozapine",
+    "deutetrabenazine",
+    "fluoxetine",
+    "haloperidol",
+    "lamotrigine",
+    "lithium",
+    "methylphenidate",
+    "mianserin",
+    "mirtazapine",
+    "modafinil",
+    "olanzapine",
+    "paroxetine",
+    "pregabalin",
+    "propranolol",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "sulpiride",
+    "tetrabenazine",
+    "valbenazine",
+    "valproate",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "amantadine": "Table 10.9: Positive case reports for hypokinetic rigidity (not guideline-recommended); Table 10.10: little success in apathy",
+    "amisulpride": "Table 10.10 Psychosis: Case reports support efficacy",
+    "aripiprazole": "Table 10.9 Chorea: Most commonly used SGA alongside risperidone/olanzapine; Table 10.10 Psychosis: case report support",
+    "atomoxetine": "Table 10.10 Apathy: Trialled with little success",
+    "baclofen": "Table 10.9 Dystonia: Suggested for non-focal dystonia",
+    "bromocriptine": "Table 10.10 Apathy: Trialled with little success",
+    "bupropion": "Table 10.10–10.11 Depression: Commonly prescribed (observational superiority with SSRIs over SNRIs); Table 10.10 Apathy: multicentre RCT found INEFFECTIVE",
+    "buspirone": "Table 10.10–10.11: Alternative for anxiety, perseveration/aggression & irritability",
+    "carbamazepine": "Table 10.11 Irritability/agitation: Alternative anticonvulsant",
+    "cariprazine": "Table 10.10 Apathy: Small open study (n=16) improved apathy, depressive symptoms & cognitive scores",
+    "citalopram": "Table 10.10 Depression: Controlled trial in non-depressed HD showed near-significant depressive symptom improvement",
+    "clomipramine": "Table 10.10–10.11 OCD/perseveration: Alternative to SSRIs, though tolerability may be poor",
+    "clonazepam": "Table 10.9: Suggested for myoclonus (alone or with valproate) and non-focal dystonia",
+    "clozapine": "Table 10.10–10.11 Psychosis: Alternative for refractory psychosis or akinetic HD with debilitating parkinsonism",
+    "deutetrabenazine": "Table 10.9: US-licensed VMAT2 inhibitor for HD chorea (improved PK/AE profile vs tetrabenazine) & likely effective for dystonia; QT & CYP2D6 interaction risks",
+    "fluoxetine": "Table 10.10: Near-significant depression trial & OCD case studies; POTENT CYP2D6 inhibitor increases VMAT2 inhibitor active metabolite exposure!",
+    "haloperidol": "Table 10.10–10.11 Psychosis: Used when chorea is also problematic, though FGAs carry dystonia/parkinsonism risk",
+    "lamotrigine": "Table 10.11 Irritability/agitation: Alternative anticonvulsant",
+    "lithium": "Table 10.10: Small case series improved suicidality (limited experience, poor tolerability); also reported in aggression",
+    "methylphenidate": "Table 10.10 Apathy: Trialled with little success",
+    "mianserin": "Table 10.10 Irritability/agitation: Recommended if max-dose SSRIs fail, esp. with comorbid sleep disorder",
+    "mirtazapine": "Table 10.10–10.11: Commonly prescribed for depression & anxiety; recommended for SSRI-refractory irritability with sleep disorder",
+    "modafinil": "Table 10.10 Apathy: Trialled with little success",
+    "olanzapine": "Table 10.9–10.11: First-line SGA for chorea, psychosis, irritability/agitation & ideational perseveration; open-label anxiety efficacy at 5 mg/day",
+    "paroxetine": "Table 10.10: OCD case studies; POTENT CYP2D6 inhibitor increases VMAT2 inhibitor active metabolite exposure!",
+    "pregabalin": "Table 10.11 Anxiety: Commonly prescribed option",
+    "propranolol": "Table 10.10–10.11: Alternative for anxiety & irritability/aggression",
+    "quetiapine": "Table 10.10–10.11: Alternative for anxiety, irritability/agitation & psychosis",
+    "risperidone": "Table 10.9–10.11: First-line SGA for chorea, psychosis, irritability/agitation & ideational perseveration; alternative for anxiety",
+    "sertraline": "Table 10.10 OCD/perseveration: Case study support",
+    "sulpiride": "Table 10.11: Commonly prescribed for irritability/agitation & psychosis",
+    "tetrabenazine": "Table 10.9: Licensed first-line VMAT2 inhibitor for chorea in patients WITHOUT depression/suicidality (TID dosing; causes depression/sedation/parkinsonism/QT); low-dose for dystonia; worsens rigidity & apathy",
+    "valbenazine": "Table 10.9: US-licensed VMAT2 inhibitor for HD chorea (improved PK/AE profile vs tetrabenazine); QT & CYP2D6 interaction risks",
+    "valproate": "Table 10.9 Myoclonus: Suggested alone or with clonazepam; Table 10.10–10.11: alternative for irritability/aggression",
+    "venlafaxine": "Table 10.10–10.11: Commonly prescribed for depression & anxiety (uncontrolled depression benefit, but 1 in 5 develop nausea/irritability)"
+  },
+  "synonyms": [
+    "Huntington's disease",
+    "chorea",
+    "VMAT2 inhibitors",
+    "tetrabenazine",
+    "deutetrabenazine",
+    "valbenazine",
+    "Box 10.3",
+    "Table 10.9",
+    "Table 10.10",
+    "Table 10.11"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Huntington's disease",
+    "book_pages": "830-834",
+    "pdf_pages": "854-858",
+    "tables_figures": [
+      "Box 10.3 General principles of pharmacological symptom management in Huntington's disease (p.830)",
+      "Table 10.9 Evidence and experience regarding the pharmacological treatment of motor symptoms in Huntington's disease (p.831)",
+      "Table 10.10 Pharmacological treatment of mental and behavioural symptoms in Huntington's disease (pp.832-833)",
+      "Table 10.11 Summary of treatments for mental state and behavioural changes in Huntington's disease (p.833)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Symptomatic Monotherapy Tailored to Motor + Psychiatric Comorbidity: VMAT2 Inhibitors (If No Depression/Suicidality) OR SGAs for Chorea; SSRIs First-Line for Depression, Anxiety, OCD & Irritability",
+      "drug_id": "tetrabenazine",
+      "dose": "Start low & titrate slowly (high motor/cognitive AE sensitivity); do NOT aim to obliterate chorea — target tolerability. Avoid TCAs/MAOIs & watch CYP2D6 (fluoxetine/paroxetine) + VMAT2 inhibitor + QT interactions",
+      "evidence": "Maudsley 15e (pp.830–834, Box 10.3 & Tables 10.9–10.11): No disease-modifying treatments exist; psychiatric symptoms are often the most pharmacotherapy-responsive feature, while no medications are proven for HD dementia or apathy."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "GENERAL PRINCIPLES & MOTOR SYMPTOMS (pp.830–831, Box 10.3 & Table 10.9): Prevalence 4.88/100,000 (higher in Europe/North America); triad of motor, cognitive and neuropsychiatric symptoms with NO disease-modifying treatment. Treat only bothersome/interfering symptoms, review iatrogenic triggers first, prefer monotherapy, start low/titrate slowly and reassess regularly as HD shifts from hyperkinetic (chorea) to hypokinetic (rigidity/bradykinesia/dystonia). (1) CHOREA: goal is reducing severity, NOT obliterating movements. First-line = TETRABENAZINE (licensed; TID dosing; preferred in patients WITHOUT depression/suicidality due to sedation/depression/parkinsonism risk; US-licensed deutetrabenazine & valbenazine have improved PK/AE profiles) OR SGAs (aripiprazole, risperidone, olanzapine — preferred first-line when depression, aggression, psychosis or poor adherence coexist; LAIs used in non-adherence; avoid FGAs due to EPS; severe chorea may combine SGA + VMAT2 inhibitor — BOTH prolong QTc!). (2) HYPOKINETIC RIGIDITY: reduce/stop antipsychotics or tetrabenazine first; levodopa gives partial temporary relief (may worsen behaviour); amantadine/dopamine agonists have case reports only. (3) MYOCLONUS: valproate and/or clonazepam (alternative: levetiracetam). (4) DYSTONIA: low-dose tetrabenazine or deutetrabenazine; botulinum toxin (focal); clonazepam or baclofen (non-focal).",
+      "drug": "Choose tetrabenazine/deutetrabenazine/valbenazine (non-depressed chorea) OR SGA (aripiprazole, risperidone, olanzapine when mood/psychosis/aggression coexists)",
+      "drug_id": "tetrabenazine",
+      "dose": "Monitor QTc closely if combining VMAT2 inhibitors with antipsychotics; reduce/stop both if hypokinetic rigidity emerges",
+      "duration": "Reassess motor phenotype regularly as hyperkinetic chorea evolves into hypokinetic rigidity",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "DEPRESSION, ANXIETY, OCD/PERSEVERATION & IRRITABILITY (pp.831–833, Tables 10.10–10.11): (1) DEPRESSION (30–70% prevalence; high suicide risk): SSRIs first-line (fluoxetine/citalopram trials near-significant; CAUTION: CYP2D6 inhibitors fluoxetine & paroxetine increase exposure to active VMAT2 inhibitor metabolites!). Other common choices: bupropion, mirtazapine, venlafaxine (1 in 5 nausea/irritability). AVOID/LIMIT TCAs (anticholinergic worsening of hyperkinesias/cognition + overdose toxicity in suicidal HD) and MAOIs (VMAT2 interactions); ECT is safe & effective in life-threatening/refractory cases. (2) ANXIETY (16.7–24%): SSRIs, mirtazapine, pregabalin, venlafaxine (olanzapine 5 mg/day helped in small pilot); alternatives SGAs (olanzapine/risperidone/quetiapine), benzos, propranolol, buspirone. (3) OCD / PERSEVERATION: SSRIs first-line (fluoxetine, paroxetine, sertraline); alternatives clomipramine (poorly tolerated), buspirone, or olanzapine/risperidone (ideational perseveration with irritability). (4) IRRITABILITY / AGITATION (38–73%): non-pharmacological triggers (pain, akathisia) first; SSRIs preferred first-line, with SGAs (olanzapine, risperidone, sulpiride, tiapride; quetiapine) preferred if chorea/acute aggression/impulsivity coexist; benzos widely used adjunctively; mirtazapine/mianserin if SSRIs fail with insomnia; alternatives = anticonvulsants (lamotrigine, carbamazepine, valproate), buspirone, propranolol, analgesic trial, or ECT in refractory agitation.",
+      "drug": "Use SSRIs first-line for depression, anxiety, OCD & irritability (avoiding fluoxetine/paroxetine CYP2D6 clash with VMAT2 inhibitors); avoid TCAs & MAOIs",
+      "drug_id": "olanzapine",
+      "dose": "Olanzapine 5 mg/day (pilot anxiety); mirtazapine/bupropion/venlafaxine for depression; ECT in severe suicidal depression/refractory agitation",
+      "duration": "Review pain, akathisia & sedative polypharmacy before escalating agitation drugs",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "APATHY, PSYCHOSIS & COGNITIVE IMPAIRMENT (pp.833–834, Tables 10.10–10.11): (1) APATHY: common and progressive; NO established pharmacotherapy (Table 10.11: 'None'). First step = reduce or withdraw sedating/culprit medications (antipsychotics, benzodiazepines, tetrabenazine). Bupropion failed in a multicentre RCT; methylphenidate, atomoxetine, modafinil, amantadine & bromocriptine had little success (1 small open study n=16 suggested cariprazine improved apathy/depression/cognition). (2) PSYCHOSIS (rare): empirical SGAs at low starting doses — olanzapine and risperidone most common (also sulpiride, tiapride, LAI antipsychotics; case reports for quetiapine, aripiprazole, amisulpride); haloperidol when chorea is also problematic; CLOZAPINE for refractory psychosis or akinetic HD with severe parkinsonism (VMAT2 inhibitors are NOT drugs of choice for psychosis). (3) COGNITIVE DECLINE / DEMENTIA: begins years before motor signs and progresses inevitably — insufficient evidence for cholinesterase inhibitors and NO evidence supporting any anti-dementia medication in HD.",
+      "drug": "For apathy: deprescribe sedating drugs/tetrabenazine first (no proven drug). For psychosis: low-dose olanzapine/risperidone (clozapine if akinetic/refractory)",
+      "drug_id": "clozapine",
+      "dose": "Do NOT prescribe cholinesterase inhibitors or other dementia drugs for HD cognitive decline (lack of efficacy)",
+      "duration": "Ongoing MDT review as motor and cognitive disability progresses",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with HD has chorea PLUS comorbid depression or suicidality",
+      "action": "Prefer an SGA (aripiprazole, risperidone or olanzapine) over tetrabenazine (tetrabenazine can worsen depression and suicidality); if combining an SSRI with any VMAT2 inhibitor, avoid CYP2D6 inhibitors (fluoxetine, paroxetine) and MAOIs."
+    },
+    {
+      "condition": "Patient with HD develops worsening apathy or hypokinetic rigidity",
+      "action": "Audit and reduce/withdraw culprit sedating or antidopaminergic drugs (antipsychotics, tetrabenazine, benzodiazepines) first before adding new agents."
+    },
+    {
+      "condition": "Patient with akinetic HD and debilitating parkinsonism develops psychosis",
+      "action": "Consider clozapine (or quetiapine) rather than high-D2 antipsychotics to avoid worsening parkinsonism."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Tables 10.9 & 10.11: Summary of Motor & Neuropsychiatric Treatments in Huntington's Disease (pp.831, 833)",
+      "headers": [
+        "Symptom Domain",
+        "First-Line / Most Commonly Prescribed",
+        "Alternatives & Key Caveats"
+      ],
+      "rows": [
+        [
+          "Chorea",
+          "Tetrabenazine (if NO depression/suicidality) or deutetrabenazine/valbenazine (US); OR SGAs (aripiprazole, risperidone, olanzapine) if depression/psychosis/aggression/poor compliance",
+          "LAIs if non-adherent; severe chorea: SGA + VMAT2 inhibitor (monitor QTc!). Avoid FGAs (EPS)"
+        ],
+        [
+          "Hypokinetic rigidity / Myoclonus / Dystonia",
+          "Rigidity: reduce/stop antipsychotics or tetrabenazine (levodopa partial/temporary) | Myoclonus: valproate ± clonazepam | Dystonia: low-dose tetrabenazine/deutetrabenazine",
+          "Myoclonus alt: levetiracetam | Focal dystonia: botulinum toxin | Non-focal dystonia: clonazepam or baclofen"
+        ],
+        [
+          "Depression / Suicidality (30–70%)",
+          "SSRIs, bupropion, mirtazapine, venlafaxine",
+          "Avoid TCAs (hyperkinesia/cognition/overdose) & MAOIs (VMAT2 interaction); watch fluoxetine/paroxetine CYP2D6 + VMAT2; ECT in severe/refractory cases"
+        ],
+        [
+          "Anxiety (16.7–24%) & OCD / Perseveration",
+          "Anxiety: SSRIs, mirtazapine, pregabalin, venlafaxine | OCD: SSRIs",
+          "Anxiety alt: olanzapine (5 mg pilot), risperidone, quetiapine, benzos, propranolol, buspirone | OCD alt: clomipramine, buspirone, olanzapine/risperidone (ideational perseveration)"
+        ],
+        [
+          "Irritability / Agitation (38–73%)",
+          "Non-drug first (pain/akathisia); SSRIs, SGAs (olanzapine, risperidone, sulpiride), tiapride, benzodiazepines",
+          "Mirtazapine/mianserin (with insomnia), lamotrigine, carbamazepine, valproate, buspirone, propranolol, analgesic trial; ECT if refractory"
+        ],
+        [
+          "Psychosis / Apathy / Dementia",
+          "Psychosis: low-dose olanzapine, risperidone, haloperidol (if chorea), sulpiride, tiapride, LAIs | Apathy & Dementia: NONE established",
+          "Psychosis alt: clozapine (refractory/akinetic), quetiapine | Apathy: reduce antipsychotics/benzos/tetrabenazine (bupropion RCT negative; cariprazine small open study)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Suicidality & depression screening (esp. on tetrabenazine), QTc (VMAT2 + antipsychotics), motor progression (chorea vs rigidity) & cognitive/sedation review",
+      "when": "At baseline and regularly throughout disease progression",
+      "action_threshold": "Emergent depression/suicidality on tetrabenazine -> switch to SGA; worsening rigidity or apathy -> reduce/withdraw antidopaminergic/sedating drugs."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "VMAT2 inhibitors (tetrabenazine, deutetrabenazine, valbenazine) are metabolised by CYP2D6 — strong CYP2D6 inhibitors (fluoxetine, paroxetine) increase exposure to active metabolites.",
+    "cardiac": "BOTH VMAT2 inhibitors and most antipsychotics can prolong the QTc interval — monitor ECG closely if co-prescribed for severe chorea.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "TETRABENAZINE DEPRESSION & SUICIDALITY RISK: Avoid tetrabenazine in depressed or suicidal HD patients; prefer an SGA (aripiprazole, risperidone, olanzapine) for chorea when depression coexists.",
+    "CYP2D6 & MAOI INTERACTIONS WITH VMAT2 INHIBITORS: Fluoxetine and paroxetine raise active VMAT2-inhibitor metabolite levels; MAOIs carry major interactions with VMAT2 inhibitors.",
+    "QT PROLONGATION: Combining VMAT2 inhibitors with antipsychotics for severe chorea compounds QTc prolongation risk.",
+    "AVOID TCAs & ANTI-DEMENTIA DRUGS: TCAs worsen hyperkinesias/cognition and carry high overdose lethality in suicidal HD; cholinesterase inhibitors lack efficacy for HD dementia."
+  ],
+  "notes": [
+    "Dextromethorphan/quinidine was in a phase III RCT for irritability in HD at the time of writing (p.832)."
+  ],
+  "verify_flags": [
+    "Clinical terminology typo (Book pp.830–831 | PDF pp.854–855): Under 'Mental and behavioural symptoms' (p.831), the text prints 'preservation' instead of 'perseveration' (Table 10.10 on p.832 prints 'perseveration' correctly); Box 10.3 (p.830) also prints 'symptomology' instead of 'symptomatology'."
+  ],
+  "status": "approved"
+}

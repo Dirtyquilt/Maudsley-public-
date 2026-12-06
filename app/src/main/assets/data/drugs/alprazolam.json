@@ -1,0 +1,20 @@
+{
+  "id": "alprazolam",
+  "generic_name": "Alprazolam",
+  "drug_class": "Benzodiazepine",
+  "brands": [
+    "Xanax"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-anxiety-spectrum-disorders-p1",
+    "ch03-anxiety-spectrum-disorders-p3",
+    "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+    "ch07-drug-choice-in-breastfeeding-p3",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch11-drug-interactions-with-alcohol",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p2"
+  ],
+  "is_example": false
+}

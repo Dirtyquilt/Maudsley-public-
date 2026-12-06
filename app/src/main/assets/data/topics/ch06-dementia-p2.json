@@ -1,0 +1,202 @@
+{
+  "id": "ch06-dementia-p2",
+  "title": "Dementia (Part 2 of 5): rivastigmine patch safety, AChE-I tolerability rankings, cardiac bradycardia/syncope algorithm (Figure 6.1), memantine ADRs & drug interactions (Table 6.2)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "amitriptyline",
+    "carbamazepine",
+    "donepezil",
+    "fluoxetine",
+    "fluvoxamine",
+    "galantamine",
+    "memantine",
+    "paroxetine",
+    "rivastigmine"
+  ],
+  "drug_roles": {
+    "amitriptyline": "Table 6.2: increases galantamine plasma levels (CYP2D6) and antagonises all AChE-Is via anticholinergic action",
+    "carbamazepine": "Table 6.2: CYP inducer that decreases donepezil plasma levels",
+    "donepezil": "Best overall AE withdrawal tolerability on network MA (donepezil > galantamine > rivastigmine patch > oral rivastigmine), but worst for diarrhoea; bradycardia (10%) & seizures (4%) in French pharmacovigilance; CYP3A4/2D6 substrate (Table 6.2)",
+    "fluoxetine": "Table 6.2: CYP2D6 inhibitor increasing donepezil and galantamine plasma levels",
+    "fluvoxamine": "Table 6.2: increases galantamine plasma levels",
+    "galantamine": "FDA MCI warning (1.5% vs 0.5% mortality, half cardiovascular); best for diarrhoea on network MA; CYP3A4/2D6 substrate; manufacturer recommends ECG with concurrent QT-prolonging drugs (Table 6.2)",
+    "memantine": "Well tolerated; warnings only in severe hepatic impairment, epilepsy/seizures & renal impairment (adjust dose); isolated INR increases with warfarin; pharmacovigilance shows bradycardia (7%) & convulsions (3%); see Part 3 Table 6.2 for full memantine DDIs",
+    "paroxetine": "Table 6.2: CYP2D6 inhibitor increasing donepezil and galantamine plasma levels (plus anticholinergic antagonism)",
+    "rivastigmine": "Non-hepatic metabolism -> least likely to cause CYP drug interactions (smoking increases clearance); patch ranks best for nausea & dizziness but FATAL OVERDOSE risk with patch errors (only 1 patch at a time; remove old patch daily; 14-day site rotation; 13.3mg/24h after 6m improves IADL)"
+  },
+  "synonyms": [
+    "Figure 6.1",
+    "Table 6.2",
+    "AChE-I bradycardia",
+    "pulse check",
+    "rivastigmine patch rules",
+    "AChE-I interactions",
+    "galantamine MCI mortality"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Dementia",
+    "book_pages": "635-639",
+    "pdf_pages": "659-663",
+    "tables_figures": [
+      "Figure 6.1 Suggested guidelines for managing cardiovascular risk prior to and during treatment with AChE-Is in Alzheimer's disease (p.637)",
+      "Table 6.2 Drug-drug interactions — Donepezil, Rivastigmine, Galantamine (pp.638-639)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Routine pulse-check monitoring (Figure 6.1) + Rivastigmine patch safety education",
+      "drug_id": "rivastigmine",
+      "dose": "Pulse check at baseline, monthly during titration & 6-monthly thereafter; ECG advised if CVD history or concurrent negative chronotropes",
+      "evidence": "Cardiovascular ADRs = 11.7% of AChE-I VigiBase reports (bradycardia, syncope, AV block, pacemaker risk; DLB extra vulnerable due to autonomic insufficiency)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "RIVASTIGMINE PATCH ADMINISTRATION RULES & AChE-I CAUTIONS (p.635): When switching from another oral AChE-I to rivastigmine patch, consider a 1-week washout in patients sensitive to AEs, with very low body weight, or with bradycardia. Escalation to 13.3mg/24h after 6 months on 9.5mg/24h reduced IADL decline in a 48w RCT. MANDATORY PATCH SAFETY (risk of FATAL OVERDOSE from patch errors): (1) never apply to red/irritated/cut skin; (2) do NOT reapply to same skin site within 14 days; (3) ALWAYS remove previous day's patch before applying a new one; (4) wear ONLY ONE patch at a time; (5) NEVER cut patches. General AChE-I cautions: asthma/COPD, sick sinus syndrome, supraventricular conduction defects, peptic ulcer risk, seizures, bladder/GI outflow obstruction, cardiac disease, CHF, unstable angina, electrolyte disturbance. Memantine cautions: severe hepatic impairment, epilepsy/seizures, renal dose adjustment (BNF), and warfarin INR rises.",
+      "drug": "Rivastigmine patch safety & class contraindication screen",
+      "drug_id": "rivastigmine",
+      "dose": "1 patch daily ONLY (4.6 -> 9.5 -> optional 13.3mg/24h after 6m); rotate site >=14 days",
+      "duration": "Every application & caregiver review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CHOOSE AGENT BY TOLERABILITY HIERARCHY & CARDIOVASCULAR RISK (pp.635-637, Figure 6.1): Network MA tolerability rankings (best -> worst): AE withdrawals: donepezil > galantamine > rivastigmine patch > oral rivastigmine; Nausea: rivastigmine patch > donepezil > galantamine > oral rivastigmine; Vomiting: donepezil > rivastigmine patch > galantamine > oral rivastigmine; Diarrhoea: galantamine > oral rivastigmine > rivastigmine patch > donepezil; Dizziness: rivastigmine patch > galantamine > donepezil > oral rivastigmine. VigiBase: neuropsychiatric 31.4%, GI 15.9%, CV 11.7%. Routine pre-treatment ECG is NOT recommended by NICE, BUT an ECG IS advised in patients with CVD history or on concurrent negative chronotropes (beta-blockers, digoxin, amiodarone, CCBs). DLB patients are extra vulnerable to bradyarrhythmias (autonomic insufficiency). Apply Figure 6.1 pulse check at baseline, monthly during titration, and 6-monthly thereafter: <50 bpm OR symptomatic (syncope/'funny turns') at any rate -> WITHHOLD/STOP & seek GP/specialist review (retrial only if unrelated or pacemaker fitted); 50-60 bpm asymptomatic -> start/continue & recheck pulse/symptoms at 1 week (and 1 week after any dose increase); >60 bpm asymptomatic -> start/continue with routine checks. Note rare QT/TdP reports with AChE-Is, FDA MCI mortality warning for galantamine (1.5% vs 0.5%), and pharmacovigilance bradycardia (7%) & seizures (3%) even with memantine.",
+      "drug": "Figure 6.1 Pulse-Check Protocol (Donepezil / Rivastigmine / Galantamine)",
+      "drug_id": "donepezil",
+      "dose": "Hold/stop if pulse <50 bpm or symptomatic bradycardia/syncope",
+      "duration": "Baseline, monthly during titration, 1w post-dose-increase (if 50-60 bpm), then 6-monthly",
+      "if_no_response": "Review negative chronotropes, lower/stop AChE-I, or arrange cardiology/pacemaker assessment."
+    },
+    {
+      "n": 3,
+      "action": "SCREEN PHARMACOKINETIC & PHARMACODYNAMIC INTERACTIONS (pp.637-639, Table 6.2): Most real-world AChE-I interactions are PHARMACODYNAMIC — #1 bradycardic drugs (beta-blockers, digoxin, amiodarone, CCBs -> ~1/3 cause bradycardia/AV block/hypotension); #2 anticholinergics (pharmacological antagonism). All AChE-Is also interact with neuromuscular blockers (antagonise competitive e.g. tubocurarine; potentiate depolarising e.g. succinylcholine), QT-prolonging drugs (galantamine manufacturer advises ECG), and antipsychotics (movement disorders & NMS reported; metoclopramide + rivastigmine increases EPS). CYP PK interactions: RIVASTIGMINE is non-hepatic -> least DDI risk in polypharmacy (smoking increases clearance); DONEPEZIL & GALANTAMINE are CYP3A4/2D6 substrates (increased by ketoconazole, erythromycin, quinidine, fluoxetine, paroxetine; galantamine also ritonavir, fluvoxamine, amitriptyline; donepezil also itraconazole and decreased by rifampicin, phenytoin, carbamazepine, alcohol).",
+      "drug": "Rivastigmine (lowest CYP DDI risk) / Table 6.2 Interaction Check",
+      "drug_id": "rivastigmine",
+      "dose": "Review negative chronotropes, anticholinergics, CYP3A4/2D6 inhibitors & QT drugs",
+      "duration": "Baseline & every medication review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Resting pulse <50 bpm OR symptomatic (syncope / 'funny turns') on an AChE-I",
+      "action": "Withhold/stop the AChE-I immediately and seek GP or specialist cardiology evaluation (consider retrial only if cause is unrelated or a pacemaker is fitted)."
+    },
+    {
+      "condition": "Asymptomatic resting pulse 50-60 bpm",
+      "action": "May start or continue AChE-I, but review pulse and symptoms after 1 week — if still asymptomatic, continue and recheck pulse 1 week after every subsequent dose increase."
+    },
+    {
+      "condition": "Older adult with heavy polypharmacy / CYP2D6 or CYP3A4 inhibitors",
+      "action": "Prefer rivastigmine (non-hepatic metabolism; negligible CYP interaction risk; note tobacco smoking increases clearance)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Figure 6.1: Cardiovascular Pulse-Check Protocol for AChE Inhibitors (p.637)",
+      "headers": [
+        "Resting Pulse & Symptoms",
+        "Recommended Clinical Action"
+      ],
+      "rows": [
+        [
+          "Under 50 bpm (any symptoms or asymptomatic)",
+          "Withhold/stop drug & seek GP/specialist review. If unrelated or pacemaker fitted, consider retrial."
+        ],
+        [
+          "50-60 bpm — Symptomatic (syncope, 'funny turns')",
+          "Withhold/stop drug & seek GP/specialist review. If unrelated or pacemaker fitted, consider retrial."
+        ],
+        [
+          "50-60 bpm — Asymptomatic",
+          "Start/continue drug -> review pulse & symptoms at 1 week -> if still asymptomatic, continue & recheck pulse 1 week after any dose increase."
+        ],
+        [
+          "Over 60 bpm — Symptomatic (syncope, 'funny turns')",
+          "Withhold/stop drug & seek GP/specialist review."
+        ],
+        [
+          "Over 60 bpm — Asymptomatic",
+          "Start/continue drug; carry out routine pulse checks (baseline, monthly during titration, 6-monthly thereafter)."
+        ]
+      ]
+    },
+    {
+      "title": "Table 6.2 (Part 1): Drug-Drug Interactions of AChE Inhibitors (pp.638-639)",
+      "headers": [
+        "Drug (Metabolism)",
+        "Levels Increased By",
+        "Levels Decreased By",
+        "Key Pharmacodynamic Interactions"
+      ],
+      "rows": [
+        [
+          "Donepezil (CYP3A4 & 2D6)",
+          "Ketoconazole, itraconazole, erythromycin, quinidine, fluoxetine, paroxetine",
+          "Rifampicin, phenytoin, carbamazepine, alcohol",
+          "Antagonises anticholinergics & competitive NMBs; potentiates succinylcholine/cholinomimetics; additive bradycardia/conduction block (beta-blockers, amiodarone, CCBs); QT/TdP caution; EPS/NMS with antipsychotics; lowered seizure threshold."
+        ],
+        [
+          "Rivastigmine (Non-hepatic)",
+          "Metabolic interactions unlikely",
+          "Smoking tobacco increases clearance",
+          "Same anticholinergic/NMB/cholinomimetic/cardiac conduction/QT/antipsychotic EPS-NMS cautions; concurrent metoclopramide increases EPS risk."
+        ],
+        [
+          "Galantamine (CYP3A4 & 2D6)",
+          "Ketoconazole, erythromycin, ritonavir, quinidine, paroxetine, fluoxetine, fluvoxamine, amitriptyline",
+          "None known",
+          "Same anticholinergic/NMB/cholinomimetic/HR-lowering (digoxin, beta-blockers, CCBs, amiodarone)/antipsychotic EPS-NMS cautions; manufacturer recommends ECG with QT-prolonging drugs."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Pulse check (Figure 6.1) & syncope/falls enquiry",
+      "when": "Baseline, monthly during titration, 1 week after dose rises if 50-60 bpm, then 6-monthly",
+      "action_threshold": "Withhold/stop AChE-I if pulse <50 bpm or symptomatic syncope/'funny turns'."
+    },
+    {
+      "test": "ECG",
+      "when": "NOT routine per NICE, but ADVISED before AChE-I if history of CVD or concurrent negative chronotropes (and recommended by galantamine manufacturer with QT drugs)",
+      "action_threshold": "Assess for sick sinus syndrome, SA/AV block or QTc prolongation."
+    },
+    {
+      "test": "INR (if memantine + warfarin)",
+      "when": "Close monitoring after starting or adjusting memantine",
+      "action_threshold": "Isolated INR elevations reported with co-administered warfarin."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Rivastigmine has the lowest pharmacokinetic DDI burden in elderly polypharmacy; check patch removal daily to prevent fatal accidental overdose in cognitively impaired patients.",
+    "children": "",
+    "renal": "Adjust memantine dose in renal impairment (see BNF / Chapter 8).",
+    "hepatic": "Memantine carries a warning in severe hepatic impairment.",
+    "cardiac": "DLB patients have heightened bradyarrhythmia risk due to autonomic insufficiency; ECG advised if CVD history or negative chronotropes; FDA warned of excess mortality (1.5% vs 0.5%) with galantamine in MCI.",
+    "substance_use": "Tobacco smoking increases rivastigmine clearance; alcohol may decrease donepezil plasma levels."
+  },
+  "warnings": [
+    "FATAL OVERDOSE risk with rivastigmine patch errors — ALWAYS remove the previous day's patch before applying a new one, wear ONLY ONE patch at a time, never cut patches, and rotate skin sites for 14 days.",
+    "Withhold/stop AChE-Is if resting pulse <50 bpm or if syncope / 'funny turns' occur (Figure 6.1).",
+    "Avoid co-prescribing anticholinergics with AChE-Is (pharmacological antagonism) and monitor closely when combining with bradycardic agents or antipsychotics (EPS/NMS)."
+  ],
+  "notes": [
+    "See Part 3 (p.640) for Table 6.2 continued (Memantine drug-drug interactions) and NICE NG97 Box 6.2."
+  ],
+  "verify_flags": [
+    "Source typos (Book pp.638-639 | PDF pp.662-663): Table 6.2 Rivastigmine row prints 'bethanecol' (correct spelling: 'bethanechol'); p.638 prints 'The pharmacodynamics, pharmacokinetic and pharmacogenetic aspects'."
+  ],
+  "status": "approved"
+}

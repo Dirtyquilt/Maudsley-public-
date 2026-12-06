@@ -1,0 +1,112 @@
+{
+  "id": "ch01-omega-3-fatty-acid-fish-oils-in-schizophrenia",
+  "title": "Omega-3 Fatty Acids (Fish Oils / PUFAs) in Schizophrenia: Treatment & Prevention Evidence and WFSBP Verdict",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "second_line",
+  "condition_tags": [
+    "schizophrenia"
+  ],
+  "drug_tags": [],
+  "drug_roles": {},
+  "synonyms": [
+    "fish oils schizophrenia",
+    "EPA DHA psychosis",
+    "PUFAs schizophrenia",
+    "NEURAPRO trial",
+    "Vienna High Risk study"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Omega-3 fatty acid (fish oils) in schizophrenia",
+    "book_pages": "111-114",
+    "pdf_pages": "135-138",
+    "tables_figures": [
+      "Summary recommendations – fish oils (PUFAs) (p.112)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Do NOT Routinely Recommend Omega-3 Fatty Acids (PUFAs) for Residual Schizophrenia Symptoms or Psychosis Prevention",
+      "drug_id": "",
+      "dose": "Not recommended; if a patient/clinician still elects a trial: EPA 700 mg/day (high-risk FEP) or EPA 2 g/day (adjunctive in residual multi-episode schizophrenia) — withdraw after 3 months if no effect (unless continued for cardiometabolic benefits)",
+      "evidence": "Maudsley 15e (pp.111–112, Summary): 2019 meta-review found no evidence for PUFAs in treating schizophrenia, WFSBP recommends against them, and the large multi-site NEURAPRO trial failed to prevent transition to psychosis."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TREATMENT OF ESTABLISHED & FIRST-EPISODE SCHIZOPHRENIA (p.111): Fish oils supply omega-3 PUFAs — eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) — involved in neuronal membrane integrity and eicosanoid synthesis. Despite early positive pilot/case data and one 6-month FEP RCT (n=71; 2.2 g EPA+DHA -> NNT 4 for 50% PANSS drop), a 2012 RCT meta-analysis found NO benefit in established schizophrenia, an acute-psychosis RCT (n=97, EPA 2 g/day) failed, a relapse-prevention trial (EPA 2 g + DHA 1 g/day) failed (90% relapse on PUFAs vs 75% placebo!), and a 2019 meta-review found NO evidence for PUFAs in schizophrenia. WFSBP guidelines do NOT recommend omega-3 fatty acids for schizophrenia. Small RCTs hint at possible neurocognitive/social-cognition/working-memory gains in recent-onset/UHR youth, with no benefit for aggression. Fish oils are cheap, well tolerated (mild GI upset), and may benefit physical/cardiometabolic health.",
+      "drug": "Do not prescribe omega-3 PUFAs routinely for psychotic symptoms; if trialled as an adjunct in residual multi-episode schizophrenia, use EPA 2 g/day and stop at 3 months if ineffective",
+      "drug_id": "",
+      "dose": "If used despite non-recommendation: EPA 2 g/day (typical studied range 2–3 g/day)",
+      "duration": "Withdraw after 3 months if no psychiatric benefit (unless retained for cardiometabolic/triglyceride benefits)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PREVENTION OF TRANSITION TO PSYCHOSIS IN ULTRA-HIGH-RISK (UHR) YOUTH (pp.111–112): The single-site Vienna High Risk (VHR) study (EPA 700 mg + DHA 480 mg/day) reported marked reduction in transition to psychosis (rated 'very low quality evidence'), BUT the large multi-site NEURAPRO RCT (EPA 840 mg + DHA 560 mg/day ×6 months) FAILED to reduce transition or improve symptoms. Cochrane rated preventive evidence low-quality/unconfirmed; although observational studies (NAPLS, PORT) linked higher dietary omega-3 intake to better functioning and a 2024 NMA favoured omega-3 (based on only 2 studies, VHR + NEURAPRO, n=194), PUFAs are NO LONGER RECOMMENDED for preventing psychosis transition. If still tried in high-risk patients, suggest EPA 700 mg/day and withdraw at 3 months if ineffective.",
+      "drug": "Do not rely on omega-3 PUFAs to prevent transition to psychosis in high-risk youth; if used anyway, suggest EPA 700 mg/day with 3-month stop review",
+      "drug_id": "",
+      "dose": "If used despite non-recommendation: EPA 700 mg/day",
+      "duration": "Assess response carefully and stop after 3 months if no observed effect",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with schizophrenia requests fish oil supplements or has concurrent hypertriglyceridaemia",
+      "action": "Explain that omega-3 PUFAs are no longer recommended for psychotic symptom control or relapse prevention; if continued for cardiometabolic/triglyceride benefits, they are cheap and well tolerated (mild GI symptoms)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Summary Recommendations — Omega-3 Fatty Acids (PUFAs) in Schizophrenia (p.112)",
+      "headers": [
+        "Clinical Scenario",
+        "Maudsley 15e Verdict",
+        "Suggested Dose If Trialled Anyway"
+      ],
+      "rows": [
+        [
+          "High risk of first-episode psychosis (UHR/prodrome)",
+          "NOT recommended (large NEURAPRO RCT failed; Cochrane evidence low-quality/unconfirmed)",
+          "EPA 700 mg/day (withdraw at 3 months if no benefit)"
+        ],
+        [
+          "Residual symptoms of multi-episode schizophrenia (add-on)",
+          "NOT recommended (2019 meta-review negative; WFSBP against; relapse-prevention RCT failed: 90% vs 75% relapse)",
+          "EPA 2 g/day (withdraw at 3 months unless continued for metabolic benefits)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Target psychiatric symptoms (at 3 months) and mild GI tolerability",
+      "when": "After 3 months if a patient elects to trial fish oils",
+      "action_threshold": "No psychiatric improvement by 3 months -> withdraw (unless retained specifically for beneficial cardiometabolic/lipid effects)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Studied in adolescents/young adults at ultra-high risk of psychosis (VHR positive, NEURAPRO negative); no longer recommended for psychosis prevention.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Cheap, well tolerated, and may confer independent cardiovascular/metabolic benefits (e.g. triglyceride reduction) even though psychiatric efficacy is unproven.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "NO LONGER RECOMMENDED FOR PSYCHOSIS TREATMENT OR PREVENTION: Do not substitute or delay evidence-based antipsychotics or psychosocial care with fish oils.",
+    "FAILED RELAPSE PREVENTION: In a relapse-prevention trial after stopping antipsychotics, PUFA relapse rate was 90% vs 75% on placebo."
+  ],
+  "notes": [
+    "Mild gastrointestinal adverse effects may occur with omega-3 supplements.",
+    "World Federation of Societies of Biological Psychiatry (WFSBP) guidelines do not recommend omega-3 fatty acids in schizophrenia."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

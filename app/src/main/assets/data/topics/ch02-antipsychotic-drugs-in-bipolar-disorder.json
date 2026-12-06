@@ -1,0 +1,243 @@
+{
+  "id": "ch02-antipsychotic-drugs-in-bipolar-disorder",
+  "title": "Antipsychotic drugs in bipolar disorder: mania, bipolar depression, maintenance & agent-specific profiles",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "acute-mania-hypomania",
+    "bipolar-depression",
+    "rapid-cycling-bipolar",
+    "bipolar-prophylaxis-monitoring"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "asenapine",
+    "cariprazine",
+    "clozapine",
+    "lumateperone",
+    "lurasidone",
+    "olanzapine",
+    "fluoxetine",
+    "quetiapine",
+    "risperidone",
+    "paliperidone",
+    "ziprasidone",
+    "amisulpride",
+    "iloperidone",
+    "haloperidol",
+    "lithium",
+    "valproate",
+    "carbamazepine"
+  ],
+  "drug_roles": {
+    "aripiprazole": "effective in acute mania (monotherapy & adjunct) and long-term prophylaxis (oral & LAI, mainly mania prevention); NO efficacy in acute bipolar depression; watch nausea & akathisia",
+    "asenapine": "sublingual; effective in acute mania and maintenance (prevents both depression & mania in bipolar I); lower weight/metabolic risk than some SGAs",
+    "cariprazine": "FDA-licensed for bipolar depression; effective in mania & mixed-feature mania depression; low weight-gain propensity; may NOT be effective as maintenance",
+    "clozapine": "effective in treatment-resistant bipolar disorder (TRBD, >=2 failed adequate trials), depression, mania, rapid cycling & psychotic features (>=15 trials)",
+    "lumateperone": "FDA-licensed and effective in acute bipolar depression (bipolar I & II)",
+    "lurasidone": "FDA-licensed for acute bipolar depression (monotherapy & adjunct to lithium/divalproex); may be superior to cariprazine; minimal weight/metabolic impact; main AE nausea & akathisia",
+    "olanzapine": "broad activity (mania, mixed episodes, maintenance; bipolar depression +/- fluoxetine); most effective with mood stabiliser (except carbamazepine); high weight/metabolic risk (mitigated by olanzapine/samidorphan where available)",
+    "fluoxetine": "olanzapine/fluoxetine combination FDA-licensed for bipolar depression (NOT licensed in EU for any indication)",
+    "quetiapine": "robust efficacy across ALL phases of bipolar disorder (mania, bipolar depression, prevention of mania & depression); low EPS, significant weight/metabolic impact",
+    "risperidone": "effective in acute mania (2023 NMA suggested possible superiority; strong with mood stabiliser) & RLAI effective for mania prophylaxis (FDA-approved; unlicensed in most countries; RLAI PK unsuitable for acute mania)",
+    "paliperidone": "assumed to have similar bipolar effects to risperidone, though prospective controlled data are lacking",
+    "ziprasidone": "FDA-licensed for mania and maintenance; sometimes used for mania in USA",
+    "amisulpride": "few data in bipolar disorder",
+    "iloperidone": "may be effective in mixed episodes, but data are insufficient to support routine use",
+    "haloperidol": "FGA effective in acute mania (enhanced with lithium; similar acute efficacy to aripiprazole), but FGAs carry higher TD and depression risk in bipolar maintenance",
+    "lithium": "combination with antipsychotics improves acute mania efficacy (with more adverse effects, especially somnolence); adjunctive partner for lurasidone, olanzapine, risperidone, aripiprazole",
+    "valproate": "combination with antipsychotics improves acute mania efficacy; adjunctive partner for lurasidone (divalproex), olanzapine, aripiprazole",
+    "carbamazepine": "in one study olanzapine + carbamazepine was no better than carbamazepine alone in acute mania"
+  },
+  "synonyms": [
+    "SGAs in bipolar",
+    "FGAs in bipolar",
+    "bipolar licensing",
+    "FDA bipolar",
+    "EU bipolar",
+    "TRBD",
+    "olanzapine/fluoxetine",
+    "olanzapine/samidorphan",
+    "Risperdal Consta"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Antipsychotic drugs in bipolar disorder",
+    "book_pages": "300-304",
+    "pdf_pages": "324-328",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Quetiapine",
+      "drug_id": "quetiapine",
+      "start_dose": "See phase-specific bipolar algorithms",
+      "usual_dose": "Robust efficacy across ALL phases (acute mania, bipolar depression, prevention of mania & depression)",
+      "max_dose": "See licensed maximums",
+      "route": "PO",
+      "frequency": "Daily / BD (IR) or OD (XL)",
+      "notes": "Low EPS propensity; significant weight and metabolic adverse effects."
+    },
+    {
+      "drug": "Olanzapine",
+      "drug_id": "olanzapine",
+      "start_dose": "See phase-specific bipolar algorithms",
+      "usual_dose": "Effective in acute mania, mixed episodes, bipolar depression (+/- fluoxetine) & maintenance",
+      "max_dose": "See licensed maximums",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Most effective combined with a mood stabiliser in acute mania (except carbamazepine). High weight/metabolic risk (reduced with olanzapine/samidorphan where available)."
+    },
+    {
+      "drug": "Aripiprazole",
+      "drug_id": "aripiprazole",
+      "start_dose": "See phase-specific bipolar algorithms",
+      "usual_dose": "Effective in acute mania (monotherapy or adjunct) & long-term mania prophylaxis (oral & LAI)",
+      "max_dose": "See licensed maximums",
+      "route": "PO / IM LAI",
+      "frequency": "Once daily (oral) / Monthly (LAI)",
+      "notes": "NOT effective in acute bipolar depression. Watch for nausea and akathisia in mania trials."
+    },
+    {
+      "drug": "Risperidone",
+      "drug_id": "risperidone",
+      "start_dose": "See phase-specific bipolar algorithms",
+      "usual_dose": "Effective in acute mania (2023 NMA suggested possible superiority), especially with a mood stabiliser",
+      "max_dose": "See licensed maximums",
+      "route": "PO (avoid RLAI in acute mania)",
+      "frequency": "Daily",
+      "notes": "Risperidone LAI (Risperdal Consta) is effective for long-term mania prophylaxis (FDA-approved; unlicensed in EU/most countries) but PK renders it unsuitable for acute mania."
+    },
+    {
+      "drug": "Lurasidone (for acute bipolar depression)",
+      "drug_id": "lurasidone",
+      "start_dose": "See bipolar depression algorithm",
+      "usual_dose": "Monotherapy or adjunct to lithium/valproate for acute bipolar depression",
+      "max_dose": "See licensed maximums",
+      "route": "PO (with food)",
+      "frequency": "Once daily",
+      "notes": "Minimal weight/metabolic impact; main adverse effects nausea & akathisia; may be superior to cariprazine."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MATCH ANTIPSYCHOTIC TO BIPOLAR PHASE (NOT ALL AGENTS COVER BOTH POLES): Individual antipsychotics differ markedly in sedative, anxiolytic, antimanic, mood-stabilising, and antidepressant properties (quetiapine and olanzapine show all of these). Avoid FGAs for long-term maintenance where possible — although effective in acute mania (enhanced with lithium), FGAs lack modern maintenance RCT support and carry higher rates of tardive dyskinesia and likely greater depression risk in bipolar disorder.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "At treatment selection",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ACUTE MANIA: Antipsychotics are superior to placebo with similar efficacy to mood stabilisers (antimanic activity appears dopamine-mediated). A 2023 NMA found broadly similar efficacy across individual antipsychotics with a suggestion of superiority for risperidone. Effective agents include aripiprazole, asenapine (sublingual), cariprazine (including mania with mixed features), olanzapine, quetiapine, risperidone, and ziprasidone (USA). Combination with a mood stabiliser (lithium/valproate) is more effective than either alone, though causes more adverse effects (especially somnolence). Note: olanzapine + carbamazepine was no better than carbamazepine alone.",
+      "drug": "SGA (e.g. Risperidone, Olanzapine, Quetiapine, Aripiprazole, Asenapine, Cariprazine)",
+      "drug_id": "risperidone",
+      "dose": "Monotherapy or combined with lithium/valproate",
+      "duration": "Acute manic phase",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ACUTE BIPOLAR DEPRESSION: Efficacy does NOT appear dopamine-mediated — aripiprazole and most D2-blocking antipsychotics are INEFFECTIVE in acute bipolar depression. Proven effective agents: quetiapine, lurasidone (monotherapy or adjunct to lithium/valproate; may be superior to cariprazine), olanzapine (+/- fluoxetine; combo FDA-licensed only, not EU), cariprazine, and lumateperone.",
+      "drug": "Quetiapine / Lurasidone / Cariprazine / Lumateperone / Olanzapine (+/- Fluoxetine)",
+      "drug_id": "quetiapine",
+      "dose": "Phase-specific bipolar depression dosing",
+      "duration": "Acute depressive episode",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MAINTENANCE & RELAPSE PREVENTION: Agents effective acutely generally retain efficacy in maintenance (exception: cariprazine may NOT be effective for maintenance). Network meta-analysis & RCTs support quetiapine (prevents mania & depression), olanzapine (may outperform lithium, high metabolic burden), asenapine (prevents mania & depression in bipolar I), aripiprazole oral & LAI (predominantly mania prevention), and risperidone LAI (mania prevention). Note EU licensing: NO SGA LAI currently holds an EU licence for bipolar maintenance (unlike FDA approvals for risperidone LAI and aripiprazole LAI).",
+      "drug": "Quetiapine / Olanzapine / Asenapine / Aripiprazole / Risperidone LAI",
+      "drug_id": "quetiapine",
+      "dose": "Long-term relapse prevention",
+      "duration": "Maintenance",
+      "if_no_response": "If >=2 adequate treatments fail (treatment-resistant bipolar disorder, TRBD), consider clozapine (Step 5)."
+    },
+    {
+      "n": 5,
+      "action": "TREATMENT-RESISTANT BIPOLAR DISORDER (TRBD): Where two treatments have failed despite adequate dose and duration, clozapine has evidence from >=15 trials showing benefit across TRBD, depression, mania, rapid-cycling states, and psychotic symptoms (widely used in South-East Asia).",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Standard clozapine titration & mandatory monitoring",
+      "duration": "TRBD",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient requires low weight/metabolic liability in bipolar disorder",
+      "action": "Prefer lurasidone (bipolar depression — minimal metabolic effect; watch nausea/akathisia), cariprazine (mania/mixed/bipolar depression — low weight gain), asenapine (mania/maintenance — lower metabolic risk than some SGAs), or aripiprazole (mania/maintenance — watch nausea/akathisia). For olanzapine, olanzapine/samidorphan reduces weight gain where available."
+    },
+    {
+      "condition": "Considering Risperidone LAI (Risperdal Consta) in acute mania",
+      "action": "Do NOT rely on Risperdal Consta for acute mania — its delayed-release pharmacokinetics render it generally unsuitable for acute mania; reserve for long-term mania prophylaxis (unlicensed in EU/most countries)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antipsychotic profiles & FDA/EU licensing in bipolar disorder (pp.300-302)",
+      "headers": [
+        "Drug",
+        "FDA / EU bipolar licensing",
+        "Acute mania / depression / maintenance evidence",
+        "Key tolerability & practical notes"
+      ],
+      "rows": [
+        ["Aripiprazole", "FDA: mania, mixed episodes, maintenance (oral) & monotherapy maintenance (LAI). EU: no SGA LAI maintenance licence.", "Mania: effective (monotherapy & adjunct; similar to lithium/haloperidol). Bipolar depression: NOT effective. Maintenance: oral & LAI effective (predominantly mania prevention).", "In mania trials: nausea and movement disorder (mainly akathisia)."],
+        ["Asenapine", "FDA: mania, mixed states.", "Mania: effective (sublingual). Maintenance: RCT evidence for preventing BOTH depression and manic episodes in bipolar I.", "Sublingual administration; less likely to cause weight gain & metabolic disturbance than some SGAs."],
+        ["Cariprazine", "FDA: bipolar depression.", "Mania: effective in mania & depressive symptoms in mania with mixed features. Bipolar depression: effective (lurasidone may be superior). Maintenance: may NOT be effective.", "Low propensity for weight gain."],
+        ["Clozapine", "Unlicensed for bipolar disorder.", "Evidence from >=15 trials in treatment-resistant bipolar disorder (>=2 failed adequate trials): effective in depression, mania, rapid-cycling & psychotic symptoms.", "Widely used in bipolar disorder in South-East Asia; requires standard clozapine safety monitoring."],
+        ["Lumateperone", "FDA: bipolar depression.", "Bipolar depression: effective (bipolar I and II).", "Not established as antimanic/maintenance agent here."],
+        ["Lurasidone", "FDA: acute bipolar depression (monotherapy & adjunct to lithium or divalproex).", "Bipolar depression: effective vs placebo as monotherapy & adjunct to lithium/valproate; may be superior to cariprazine.", "Minimal weight & metabolic effects; main AEs are nausea and akathisia."],
+        ["Olanzapine", "FDA: mania, mixed episodes, maintenance; olanzapine + fluoxetine for bipolar depression (EU: olanzapine/fluoxetine NOT licensed for any indication).", "Mania: effective (most effective with mood stabiliser, EXCEPT olanzapine + carbamazepine no better than carbamazepine alone). Bipolar depression: effective (+/- fluoxetine). Maintenance: symptomatic relapse prevention with mood stabiliser; may outperform lithium.", "Significant weight gain & metabolic effects (minimised by olanzapine/samidorphan where available)."],
+        ["Quetiapine", "FDA: mania, bipolar depression, maintenance.", "Robust efficacy in ALL aspects of bipolar disorder: acute mania, acute bipolar depression, and prevention of BOTH mania and bipolar depression.", "Low EPS propensity; significant weight and metabolic effects."],
+        ["Risperidone", "FDA: mania, mixed episodes (oral); monotherapy or adjunctive maintenance (LAI). EU: no SGA LAI maintenance licence.", "Mania: effective (2023 NMA suggested possible superiority), especially with mood stabiliser. Maintenance: RLAI effective for long-term mania prophylaxis (unlicensed in most countries).", "Risperdal Consta PK makes it generally unsuitable for acute mania."],
+        ["Paliperidone", "Unlicensed for bipolar maintenance in EU.", "Assumed to have similar effects to risperidone, though prospective controlled data are lacking.", "Extrapolated from risperidone data."],
+        ["Ziprasidone", "FDA: mania, maintenance.", "More data than amisulpride; sometimes used for mania in USA.", "Check cardiac/QT profile per Chapter 1."],
+        ["Amisulpride", "Unlicensed for bipolar disorder.", "Few data in bipolar disorder.", "Limited evidence base."],
+        ["Iloperidone", "Not established.", "May be effective in mixed episodes, but data are insufficient to support use.", "Insufficient evidence."],
+        ["Haloperidol (and FGAs)", "Historical acute mania use.", "Acute mania: superior to placebo, comparable to lithium, enhanced with lithium. Maintenance: widely used but modern robust RCT data absent.", "Higher risk of tardive dyskinesia and likely higher risk of depression in bipolar disorder — use declining."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Standard antipsychotic physical health monitoring (weight, BMI, lipids, glucose, BP, EPS/TD)",
+      "when": "Baseline and regularly during acute and maintenance bipolar treatment",
+      "action_threshold": "Closely track metabolic parameters with olanzapine and quetiapine; screen for akathisia with aripiprazole and lurasidone; monitor for TD and depressive switch with FGAs."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Aripiprazole and most D2-blocking antipsychotics do NOT show efficacy in acute bipolar depression — select quetiapine, lurasidone, olanzapine (+/- fluoxetine), cariprazine, or lumateperone.",
+    "Cariprazine may NOT be effective as long-term maintenance treatment despite acute efficacy.",
+    "Risperidone LAI (Risperdal Consta) has pharmacokinetics unsuitable for acute mania.",
+    "FGAs carry significantly higher risk of tardive dyskinesia and likely greater depression risk in bipolar disorder compared with SGAs.",
+    "Combination antipsychotic + mood stabiliser improves acute mania efficacy but increases adverse effects, especially somnolence (note: olanzapine + carbamazepine showed no advantage over carbamazepine alone).",
+    "Licensing varies by jurisdiction: EU does NOT license olanzapine/fluoxetine for any indication and grants NO SGA LAI a licence for bipolar maintenance."
+  ],
+  "notes": [
+    "Antimanic effects of antipsychotics appear linked to dopamine modulation, whereas acute bipolar antidepressant effects do not appear dopamine-mediated.",
+    "In combination-therapy mania trials, many participants entered after failing mood-stabiliser monotherapy, inflating apparent superiority of adding an antipsychotic over continuing the failed mood stabiliser.",
+    "Book pp.303-304 contain References."
+  ],
+  "verify_flags": [
+    "Clear source typo on Book p.302 (PDF p.326), Olanzapine section: printed as 'As with other FGAs, olanzapine is most effective when used in combination with a mood stabiliser in acute mania...' — olanzapine is a second-generation antipsychotic (SGA), not an FGA (should read 'other SGAs' or 'other antipsychotics').",
+    "Phrasing ambiguity on Book p.301 (PDF p.325), Maintenance section: 'olanzapine, quetiapine and risperidone LAIs showed effects against relapse' refers to oral olanzapine, oral quetiapine, and risperidone LAI (quetiapine has no LAI formulation)."
+  ],
+  "status": "approved"
+}

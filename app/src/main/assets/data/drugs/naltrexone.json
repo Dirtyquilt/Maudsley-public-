@@ -1,0 +1,35 @@
+{
+  "id": "naltrexone",
+  "generic_name": "Naltrexone",
+  "drug_class": "Opioid / Alcohol Antagonist",
+  "brands": [
+    "Adepend",
+    "Vivitrol"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-antipsychotic-associated-hyponatraemia",
+    "ch01-treatment-of-antipsychotic-induced-weight-gain",
+    "ch01-treatment-of-tardive-dyskinesia",
+    "ch03-treatment-resistant-depression-other-reported-treatments",
+    "ch04-alcohol-dependence-p3",
+    "ch04-alcohol-dependence-p4",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch04-gambling-disorder",
+    "ch04-opioid-dependence-p1",
+    "ch04-opioid-dependence-p4",
+    "ch04-opioid-dependence-p5",
+    "ch04-substance-misuse-in-pregnancy",
+    "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p2",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch09-eating-disorders",
+    "ch10-learning-disabilities",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p2",
+    "ch14-prescribing-drugs-outside-their-licensed-indications-off-label-p",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,164 @@
+{
+  "id": "ch03-ketamine",
+  "title": "Ketamine & intranasal esketamine: routes, dosing schedules (Table 3.6), safety monitoring & cystitis risk",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-depression",
+    "bipolar-depression",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "ketamine",
+    "esketamine",
+    "quetiapine"
+  ],
+  "drug_roles": {
+    "ketamine": "off-label NMDA antagonist for TRD & bipolar depression (broadly as effective as ECT; IV 0.5mg/kg over 40 min is gold standard and may outperform intranasal; perinatal use cuts postnatal depression risk ~50-75%)",
+    "esketamine": "S-enantiomer nasal spray (Spravato) licensed in Europe & USA for TRD with an oral antidepressant (56-84mg; 28mg in older adults; outperformed quetiapine in 2023 RCT with benefits building over 32 weeks)",
+    "quetiapine": "2023 RCT showed intranasal esketamine augmentation outperformed quetiapine augmentation in TRD (benefits for both continued building over 32 weeks)"
+  },
+  "synonyms": [
+    "Spravato",
+    "racemic ketamine",
+    "(S)-ketamine",
+    "(R)-ketamine",
+    "arketamine",
+    "Table 3.6",
+    "ketamine cystitis",
+    "laryngospasm",
+    "NMDA antagonist"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Ketamine",
+    "book_pages": "357-361",
+    "pdf_pages": "381-385",
+    "tables_figures": [
+      "Table 3.6 (pp.358-359)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "IV Ketamine (off-label gold standard)",
+      "drug_id": "ketamine",
+      "start_dose": "0.5mg/kg IV over 40 minutes (titrate from 0.25mg/kg in older adults)",
+      "usual_dose": "0.5mg/kg IV over 40 minutes (induction: once or twice weekly; maintenance: weekly -> every 2 weeks -> monthly)",
+      "max_dose": "Up to 1.0mg/kg if no response (limited evidence supporting >0.5mg/kg)",
+      "route": "IV (clinical setting ONLY)",
+      "frequency": "Induction 1-2x/week; Maintenance q1-4 weeks (optional oral/SL bridge)",
+      "notes": "Best supporting efficacy evidence and may outperform intranasal administration; broadly as effective as ECT. Requires pre-treatment work-up (ECG, BP, FBC, LFTs, TFTs) and clinician observation (ILS/ALS trained) during & for 1 hour post-infusion."
+    },
+    {
+      "drug": "Intranasal Esketamine (Spravato — licensed in Europe & USA)",
+      "drug_id": "esketamine",
+      "start_dose": "56mg (28mg in older people); 28mg = 2 sprays (1 per nostril), repeat after 5 minutes for total dose",
+      "usual_dose": "56-84mg (28mg in older people) alongside an oral antidepressant",
+      "max_dose": "84mg",
+      "route": "Intranasal (clinical setting ONLY)",
+      "frequency": "Twice weekly -> then weekly -> then every 2 weeks",
+      "notes": "Must be administered in a clinical setting with pre-treatment ECG recommended, pre/post BP monitoring, and observation for ~2 hours post-dose."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PRE-TREATMENT PHYSICAL WORK-UP & CLINICAL SETTING: Before administering ketamine/esketamine, perform physical exam including baseline BP, FBC, LFTs, TFTs, and ECG (pre-treatment ECG REQUIRED for IV/SC/IM and recommended for intranasal esketamine). IV, SC, IM ketamine and intranasal esketamine MUST be administered in a clinical setting observed by a trained clinician (trained in Intermediate or Advanced Life Support because ketamine can rarely induce LARYNGOSPASM).",
+      "drug": "Ketamine / Esketamine",
+      "drug_id": "ketamine",
+      "dose": "Baseline BP, HR, ECG, FBC, LFTs, TFTs",
+      "duration": "Pre-treatment mandatory gate",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ADMINISTER BY CHOSEN ROUTE & OBSERVE (Table 3.6): (1) IV (gold standard): 0.5mg/kg over 40 min (start 0.25mg/kg in older adults; up to 1.0mg/kg if no response, though limited data >0.5mg/kg), 1-2x/week induction -> weekly/q2w/monthly maintenance; observe during & for 1 hour after infusion. (2) SC (bolus — may be better tolerated than IV/IM) & IM (bolus): same dosing, schedule & 1-hour observation as IV. (3) Intranasal esketamine (licensed): 56-84mg (28mg older adults; 28mg = 1 spray/nostril, repeat after 5 min), twice weekly -> weekly -> q2w; observe ~2 hours post-dose. Monitor BP & HR before, during, and after administration.",
+      "drug": "Ketamine (IV / SC / IM) or Intranasal Esketamine",
+      "drug_id": "esketamine",
+      "dose": "See Table 3.6 exact route schedules",
+      "duration": "Induction & maintenance",
+      "if_no_response": "Benefits of esketamine (and quetiapine) continued building over 32 weeks in the 2023 head-to-head trial."
+    },
+    {
+      "n": 3,
+      "action": "HOME ORAL OR SUBLINGUAL MAINTENANCE / SUPPLEMENTATION (Table 3.6): Lower oral/SL doses cause less intense dissociation; ONLY after an initial clinically supervised TEST DOSE may administration take place at home (assess diversion & illicit-use risk carefully). Oral capsules: 0.5-2.0mg/kg every 1-3 days (regular lower) OR 2.0-5.0mg/kg 1-2x/week (higher intermittent to maintain IV/SC/IM response). Sublingual solution (hold under tongue 5 min then swallow) or lozenges: 0.5-1.5mg/kg every 1-3 days (limited data for 10mg every 2-3 days or weekly) OR 1.5-3.0mg/kg 1-2x/week. Advise patients NOT to drive, operate heavy machinery, or do high-risk activities for at least 1 hour post-dose.",
+      "drug": "Ketamine (Oral / Sublingual)",
+      "drug_id": "ketamine",
+      "dose": "Oral 0.5-5.0mg/kg; SL 0.5-3.0mg/kg",
+      "duration": "Home maintenance after supervised test dose",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MONITOR FOR UROLOGICAL & CARDIOVASCULAR COMPLICATIONS: Screen long-term/repeated recipients for urinary pain, frequency, or haematuria (ketamine-induced ulcerative cystitis, reduced bladder capacity, ureteric stenosis, renal failure — recognised in recreational use and a case-reported concern in therapeutic TRD). Continue pre/post BP and HR checks at every clinical session.",
+      "drug": "Ketamine / Esketamine",
+      "drug_id": "ketamine",
+      "dose": "",
+      "duration": "Ongoing safety surveillance",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Older adults receiving ketamine or esketamine",
+      "action": "Use lower starting doses: titrate IV/SC/IM ketamine from 0.25mg/kg (instead of 0.5mg/kg), and use 28mg intranasal esketamine (instead of 56-84mg)."
+    },
+    {
+      "condition": "Perinatal / prenatal depression prevention & ECT anaesthesia",
+      "action": "Perinatal/prenatal ketamine and esketamine reduce postnatal depression risk by ~50-75%; ketamine used as ECT anaesthesia may enhance ECT efficacy. Overall, ketamine appears broadly as effective as ECT."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.6 Dosing recommendations for routes of ketamine & intranasal esketamine in TRD (pp.358-359)",
+      "headers": [
+        "Route",
+        "Dose",
+        "Administration details",
+        "Frequency",
+        "Setting & key safety comments"
+      ],
+      "rows": [
+        ["IV ketamine", "0.5mg/kg (up to 1.0mg/kg if no response; limited support >0.5mg/kg). Older people: titrate from 0.25mg/kg", "Infuse over 40 minutes", "Induction: 1-2x/week. Maintenance: weekly -> q2w -> monthly (optional oral/SL bridge)", "Clinical setting ONLY. Pre-treatment ECG required; monitor BP pre/post. Observe during & 1h post-infusion. Watch BP surge, tachycardia, arrhythmias, dissociation/confusion."],
+        ["SC ketamine", "0.5mg/kg (up to 1.0mg/kg if no response). Older people: from 0.25mg/kg", "SC bolus injection", "As per IV above", "Clinical setting ONLY; same safety/1h observation as IV. May be better tolerated than IV or IM routes."],
+        ["IM ketamine", "0.5mg/kg (up to 1.0mg/kg if no response). Older people: from 0.25mg/kg", "IM bolus injection", "As per IV above", "Clinical setting ONLY; same safety/1h observation as IV."],
+        ["Oral ketamine", "0.5-5.0mg/kg depending on strategy", "Oral capsules", "Regular lower: 0.5-2.0mg/kg q1-3 days. Intermittent higher (to supplement/maintain IV/SC/IM): 2.0-5.0mg/kg 1-2x/week", "Can be taken at home AFTER supervised test dose. Good tolerability at lower doses but slower onset than IV/SC/IM. Titrate to response/AEs; assess diversion risk."],
+        ["Sublingual ketamine", "0.5-3.0mg/kg depending on strategy", "Solution (hold under tongue 5 min & swallow) or SL lozenges", "Regular lower: 0.5-1.5mg/kg q1-3 days (limited data for 10mg q2-3d or weekly). Intermittent higher: 1.5-3.0mg/kg 1-2x/week", "Can be taken at home AFTER supervised test dose. Good tolerability at lower doses; slower onset than IV/SC/IM; practical maintenance option."],
+        ["Intranasal esketamine (Spravato)", "56-84mg (28mg in older people)", "28mg in 2 sprays (1/nostril); repeat after 5 min for total dose", "Twice weekly -> weekly -> every 2 weeks", "Clinical setting ONLY. Pre-treatment ECG recommended; monitor BP pre/post. Observe for ~2 hours after dose. Watch BP rise, tachycardia, arrhythmias, dissociation/confusion."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Baseline physical exam, BP, HR, ECG, FBC, LFTs, TFTs + intra-/post-session BP, HR & dissociation",
+      "when": "Pre-treatment; BP/HR during & after every dose; observe 1h post-ketamine (IV/SC/IM) and ~2h post-intranasal esketamine",
+      "action_threshold": "Monitor for hypertensive surges, tachycardia, arrhythmias, severe anxiety/dissociation, rare laryngospasm (ILS/ALS trained staff), and urinary cystitis symptoms with repeated therapy."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Perinatal/prenatal ketamine and esketamine reduce postnatal depression risk by ~50-75% (caesarean/childbirth trials).",
+    "breastfeeding": "",
+    "elderly": "Start IV/SC/IM ketamine at 0.25mg/kg and intranasal esketamine at 28mg.",
+    "children": "",
+    "renal": "Chronic illicit ketamine causes ulcerative cystitis, ureteric stenosis, and kidney failure — remain vigilant during repeated therapeutic use.",
+    "hepatic": "Check baseline LFTs before initiating ketamine.",
+    "cardiac": "Pre-treatment ECG is REQUIRED for IV/SC/IM ketamine and recommended for intranasal esketamine; transient increases in BP, tachycardia, and arrhythmias occur.",
+    "substance_use": "Evaluate risks of diversion and illicit use before prescribing home oral or sublingual ketamine."
+  },
+  "warnings": [
+    "Observing clinician MUST be trained in Intermediate or Advanced Life Support (ILS/ALS) because ketamine can rarely cause LARYNGOSPASM.",
+    "Administer IV, SC, IM ketamine and intranasal esketamine ONLY in a clinical setting; observe for 1 hour after IV/SC/IM ketamine and ~2 hours after intranasal esketamine.",
+    "Do NOT drive, operate heavy machinery, or engage in high-risk activities for at least 1 hour after home oral/sublingual dosing (and per clinic discharge rules after parenteral/intranasal dosing).",
+    "Pre-treatment ECG is required for IV ketamine (recommended for intranasal esketamine) and BP/HR must be monitored before and after dosing.",
+    "Remain vigilant for ketamine-induced cystitis/urinary symptoms and diversion/misuse risk during repeated treatment."
+  ],
+  "notes": [
+    "Proposed mechanism: NMDA receptor blockade on GABAergic interneurons -> disinhibition -> acute cortical glutamate surge -> post-synaptic AMPA activation -> downstream synaptogenesis and neuroplasticity.",
+    "Ketamine is a 50:50 racemic mix of (S)-ketamine (esketamine, higher NMDA affinity) and (R)-ketamine (arketamine). Antidepressant effects after a single IV 0.5mg/kg infusion appear within hours and increase up to day 3.",
+    "Book pp.360-361 contain References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

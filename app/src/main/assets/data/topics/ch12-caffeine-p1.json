@@ -1,0 +1,246 @@
+{
+  "id": "ch12-caffeine-p1",
+  "title": "Caffeine (Part 1 of 2): Intake, Pharmacokinetics, CYP1A2 Interactions, Intoxication, Energy Drinks & Schizophrenia",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "caffeine-and-nicotine",
+    "cyp-smoking-alcohol-interactions",
+    "schizophrenia",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clomipramine",
+    "clozapine",
+    "disulfiram",
+    "fluvoxamine",
+    "imipramine",
+    "lithium",
+    "olanzapine"
+  ],
+  "drug_roles": {
+    "clomipramine": "Table 12.3: CYP1A2 substrate whose plasma concentration may increase with caffeine (competitive CYP1A2 inhibition) or fall on caffeine withdrawal",
+    "clozapine": "Table 12.3: Caffeine may increase clozapine plasma concentrations by up to 60% via competitive CYP1A2 inhibition; caffeine cessation may benefit clozapine-resistant schizophrenia",
+    "disulfiram": "Table 12.3: CYP1A2 inhibitor that reduces caffeine clearance, prolonging effects and risking caffeine toxicity",
+    "fluvoxamine": "Table 12.3: Potent CYP1A2 inhibitor; may decrease caffeine clearance by 80% and precipitate caffeine toxicity",
+    "imipramine": "Table 12.3: CYP1A2 substrate whose plasma concentration may increase with caffeine (competitive CYP1A2 inhibition) or fall on caffeine withdrawal",
+    "lithium": "Table 12.3: High doses of caffeine may reduce lithium levels; caffeine withdrawal may cause a lithium level rise",
+    "olanzapine": "Table 12.3: CYP1A2 substrate whose plasma concentration may increase with caffeine (competitive CYP1A2 inhibition) or fall on caffeine withdrawal"
+  },
+  "synonyms": [
+    "caffeine",
+    "coffee",
+    "energy drinks",
+    "caffeine intoxication",
+    "caffeine withdrawal",
+    "CYP1A2 caffeine clozapine",
+    "Table 12.1",
+    "Table 12.2",
+    "Table 12.3",
+    "Box 12.1"
+  ],
+  "source": {
+    "chapter": 12,
+    "section": "Caffeine",
+    "book_pages": "901-904",
+    "pdf_pages": "925-928",
+    "tables_figures": [
+      "Table 12.1 Typical caffeine content of drinks (p.901)",
+      "Table 12.2 Dose and psychotropic effects of caffeine (p.902)",
+      "Table 12.3 Interactions with caffeine (p.903)",
+      "Box 12.1 Symptoms of caffeine intoxication (p.904)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Routinely Assess Daily Caffeine Intake & Anticipate CYP1A2 / Lithium Shifts Before Substituting Decaf",
+      "drug_id": "clozapine",
+      "dose": "UK mean intake 350–620 mg/day; 50% of psychiatric patients consume >500 mg/day. Caffeine raises clozapine levels up to 60%; abrupt cessation can drop clozapine/olanzapine or RAISE lithium levels",
+      "evidence": "Maudsley 15e (pp.901–904, Tables 12.1–12.3 & Box 12.1): Caffeine competitively inhibits CYP1A2 (half-life 2.5–4.5 h; saturable at high doses) and antagonises adenosine A1/A2A receptors."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EPIDEMIOLOGY, SOURCES & PHARMACOLOGY (pp.901–902, Tables 12.1–12.2): Caffeine is probably the most widely used psychoactive substance worldwide. UK mean intake is 350–620 mg/day; 25% of the general population and 50% of people with psychiatric illness regularly consume >500 mg/day. Routine clinical review must cover coffee, tea, energy drinks (often high volume/content), chocolate and OTC co-analgesics. Pharmacology: antagonist at adenosine A1 and A2A receptors -> stimulates CNS and catecholamine (especially dopamine) release. Acute use raises systolic and diastolic BP by up to 10 mmHg for up to 4 hours (chronic moderate use has little BP effect). May enhance reinforcing effects of nicotine and possibly other drugs of misuse. Low–moderate doses cause elation, impulsivity and peacefulness; large doses (>600 mg/day, or lower in non-tolerant individuals) cause anxiety, insomnia, psychomotor agitation, excitement, rambling speech, delirium and psychosis.",
+      "drug": "Quantify caffeine intake from coffee, tea, energy drinks, sodas, chocolate & OTC analgesics",
+      "drug_id": "",
+      "dose": "Brewed coffee ~100 mg/cup (or espresso shot); Red Bull 80 mg/can; instant coffee 60 mg; black tea 45 mg; sodas 25–50 mg; green tea 20–30 mg; decaf coffee 3–16 mg",
+      "duration": "Check intake whenever anxiety, insomnia, agitation, psychosis or unexpected drug levels occur",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PHARMACOKINETICS, WITHDRAWAL & CYP1A2 INTERACTIONS (pp.902–903, Table 12.3): Rapid oral absorption (especially liquids); half-life 2.5–4.5 hours. Metabolised by genetically polymorphic CYP1A2 (explains wide interindividual tolerance); metabolic pathway may saturate at higher doses. CYP1A2 is induced by cigarette smoke (smokers need more caffeine for effect; VAPING has NO effect on CYP1A2) and inhibited by fluvoxamine (reduces caffeine clearance by 80% -> toxicity!), cimetidine, oestrogens and disulfiram. Caffeine competitively inhibits CYP1A2 -> chronic use raises plasma levels of clozapine (by up to 60%), olanzapine, imipramine and clomipramine; stopping caffeine reduces their plasma levels. High caffeine reduces lithium levels (withdrawal may RAISE lithium levels!). Large caffeine doses with SSRIs may increase serotonin syndrome risk; enhances CNS stimulation with MAOIs; antagonises and reduces efficacy of benzodiazepines. Always consider both drug-level shifts and caffeine withdrawal syndrome (headache, depressed mood, anxiety, fatigue, irritability, nausea, dysphoria, craving) before switching to caffeine-free drinks.",
+      "drug": "Adjust & monitor CYP1A2 substrates (clozapine, olanzapine, imipramine, clomipramine) and lithium whenever caffeine intake changes",
+      "drug_id": "fluvoxamine",
+      "dose": "Avoid high caffeine with fluvoxamine (80% clearance drop); monitor clozapine/lithium levels before & after ward decaf switches",
+      "duration": "Taper caffeine gradually rather than abrupt hospital cessation when feasible",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CAFFEINE INTOXICATION, ENERGY DRINKS & SCHIZOPHRENIA (pp.903–904, Box 12.1): DSM-5 defines caffeine intoxication as recent intake (usually >250 mg) plus >=5 symptoms from Box 12.1 causing significant distress/impairment (not better explained by another disorder); caffeine use disorder and withdrawal are DSM-5 diagnoses. Energy drinks combine high caffeine with sugar, vitamins, guarana and taurine — marketed to adolescents/young adults, linked with intoxication, anxiety, depression, frank suicidal behaviour, seizures, aggressive behaviour (when mixed with alcohol), acute psychosis and mania. Schizophrenia: patients are 2× as likely as controls to consume >200 mg/day (used for antipsychotic-induced dry mouth, sedation/dysphoria/negative symptoms, or boredom). Moderate intake may improve cognitive and negative symptoms, whereas large doses worsen psychosis (especially elation & conceptual disorganisation) and increase antipsychotic dosing. Removing caffeine from diets of chronically disturbed patients may reduce hostility, irritability and suspiciousness (less clear in less disturbed populations) and may benefit clozapine-resistant schizophrenia.",
+      "drug": "Screen adolescents/young adults for energy drink use and consider controlled caffeine reduction in disturbed or clozapine-resistant schizophrenia",
+      "drug_id": "clozapine",
+      "dose": "Watch for DSM-5 intoxication (>250 mg + >=5 symptoms); check clozapine plasma level if caffeine is cut",
+      "duration": "See Part 2 (pp.905–907) for mood disorders, anxiety disorders, ADHD and clinical summary",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient taking clozapine, olanzapine, imipramine or clomipramine abruptly stops caffeine (e.g. inpatient admission to decaf ward)",
+      "action": "Expect plasma concentrations of CYP1A2 substrates to FALL (clozapine may drop substantially after previously being elevated up to 60%); check plasma levels and monitor for relapse."
+    },
+    {
+      "condition": "Patient taking lithium abruptly stops heavy caffeine consumption",
+      "action": "Expect serum LITHIUM concentration to RISE (high caffeine promotes lithium clearance; withdrawal reverses this) — check serum lithium and screen for toxicity."
+    },
+    {
+      "condition": "Patient on fluvoxamine (or oestrogens, cimetidine, disulfiram) consumes moderate-to-high caffeine",
+      "action": "High risk of CAFFEINE TOXICITY (fluvoxamine cuts caffeine clearance by ~80%) — advise strict caffeine reduction or decaffeinated alternatives."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 12.1 Typical Caffeine Content of Drinks (p.901)",
+      "headers": [
+        "Drink",
+        "Caffeine Content"
+      ],
+      "rows": [
+        [
+          "Brewed coffee",
+          "100 mg/cup (~100 mg per espresso shot)"
+        ],
+        [
+          "Red Bull",
+          "80 mg/can (other energy drinks may contain substantially more; can volumes vary substantially)"
+        ],
+        [
+          "Instant coffee",
+          "60 mg/cup"
+        ],
+        [
+          "Black tea",
+          "45 mg/cup"
+        ],
+        [
+          "Soft drinks (sodas)",
+          "25–50 mg/can"
+        ],
+        [
+          "Green tea",
+          "20–30 mg/cup"
+        ],
+        [
+          "Decaffeinated coffee",
+          "3–16 mg"
+        ]
+      ]
+    },
+    {
+      "title": "Table 12.2 Dose and Psychotropic Effects of Caffeine & Box 12.1 Intoxication Symptoms (pp.902, 904)",
+      "headers": [
+        "Dose / Syndrome",
+        "Psychotropic & Clinical Effects"
+      ],
+      "rows": [
+        [
+          "General pharmacological effect",
+          "CNS stimulation; increased catecholamine release (particularly dopamine) via adenosine A1/A2A antagonism"
+        ],
+        [
+          "Low to moderate dose",
+          "Elation, impulsivity, peacefulness"
+        ],
+        [
+          "Large doses (>600 mg/day; lower in non-tolerant; tolerance develops chronically)",
+          "Anxiety, insomnia, psychomotor agitation, excitement, rambling speech, delirium, psychosis"
+        ],
+        [
+          "DSM-5 Caffeine Intoxication (Box 12.1: usually >250 mg + >=5 symptoms)",
+          "Restlessness, nervousness, excitement, insomnia, flushed face, diuresis, GI disturbance, muscle twitching, rambling flow of thought & speech, tachycardia or cardiac arrhythmia, periods of inexhaustibility, psychomotor agitation"
+        ]
+      ]
+    },
+    {
+      "title": "Table 12.3 Pharmacokinetic & Pharmacodynamic Interactions with Caffeine (p.903)",
+      "headers": [
+        "Interacting Substance",
+        "Effect",
+        "Clinical Comments"
+      ],
+      "rows": [
+        [
+          "CYP1A2 inhibitors: fluvoxamine (~80% clearance drop), oestrogens, cimetidine, disulfiram",
+          "Reduce caffeine clearance",
+          "Prolonged/increased caffeine effects & adverse effects; may precipitate caffeine toxicity"
+        ],
+        [
+          "Cigarette smoke (vaping has NO effect on CYP1A2)",
+          "CYP1A2 inducer -> increased caffeine metabolism",
+          "Smokers may require higher caffeine doses to gain desired effects"
+        ],
+        [
+          "Lithium",
+          "High doses of caffeine may reduce lithium levels",
+          "Caffeine withdrawal may cause a lithium level rise"
+        ],
+        [
+          "MAOIs",
+          "May enhance stimulant CNS effects",
+          "Avoid excessive caffeine intake"
+        ],
+        [
+          "Clozapine (also olanzapine, imipramine, clomipramine)",
+          "Caffeine may increase clozapine plasma levels by up to 60%",
+          "Competitive inhibition of CYP1A2; stopping caffeine may reduce plasma levels"
+        ],
+        [
+          "SSRIs",
+          "Large doses of caffeine may increase risk of serotonin syndrome",
+          "Caution with heavy caffeine / energy drink intake"
+        ],
+        [
+          "Benzodiazepines",
+          "Caffeine may act as an antagonist",
+          "Caffeine reduces the efficacy of benzodiazepines"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Caffeine intake history + clozapine/olanzapine or lithium plasma levels when intake changes markedly",
+      "when": "At initial psychiatric assessment, hospital admission (e.g. decaf ward policies), smoking cessation, or when starting fluvoxamine",
+      "action_threshold": "Clozapine can rise up to 60% with heavy caffeine (or fall on withdrawal); lithium may rise on caffeine withdrawal; fluvoxamine cuts caffeine clearance by 80%."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Adolescents and young adults targeted by energy drink marketing are particularly vulnerable to caffeine intoxication, anxiety, depression, suicidal behaviour, seizures, mania and acute psychosis.",
+    "renal": "",
+    "hepatic": "Caffeine is metabolised hepatically by polymorphic CYP1A2; metabolism can saturate at high doses.",
+    "cardiac": "Acute caffeine raises systolic and diastolic BP by up to 10 mmHg for up to 4 hours (minimal chronic effect); intoxication causes tachycardia or cardiac arrhythmia.",
+    "substance_use": "Cigarette smoke induces CYP1A2 (increasing caffeine clearance; vaping has no CYP1A2 effect); caffeine may enhance reinforcing effects of nicotine and other drugs of misuse; energy drinks plus alcohol increase aggressive behaviour."
+  },
+  "warnings": [
+    "FLUVOXAMINE + CAFFEINE TOXICITY: Fluvoxamine reduces caffeine clearance by up to 80% via CYP1A2 inhibition and can precipitate severe caffeine toxicity.",
+    "CLOZAPINE & LITHIUM LEVEL SWINGS: Caffeine raises clozapine levels by up to 60% (competitive CYP1A2 inhibition) and lowers lithium levels; sudden caffeine withdrawal (e.g. switching a ward to decaf) can drop clozapine levels and RAISE lithium levels.",
+    "ENERGY DRINKS IN YOUNG PEOPLE: Associated with caffeine intoxication, anxiety, depression, frank suicidal behaviour, seizures, aggression (with alcohol), acute psychosis and mania.",
+    "CAFFEINE WITHDRAWAL SYNDROME: Always anticipate headache, depressed mood, anxiety, fatigue, irritability, nausea, dysphoria and craving before substituting caffeine-free drinks."
+  ],
+  "notes": [
+    "See Part 2 (pp.905–907) for caffeine effects in mood disorders, anxiety disorders, ADHD, late-life cognition and the chapter summary."
+  ],
+  "verify_flags": [
+    "Citation mismatch (Book p.903 | PDF p.927, Table 12.3): Under 'Lithium', the statement 'Caffeine withdrawal may cause a lithium level rise' cites Ref 16 (Baethge et al. 2009 on coffee/cigarette use and suicidal acts in bipolar disorder, p.906) instead of Ref 42 (Mester et al. 1995, 'Caffeine withdrawal increases lithium blood levels', p.907)."
+  ],
+  "status": "approved"
+}

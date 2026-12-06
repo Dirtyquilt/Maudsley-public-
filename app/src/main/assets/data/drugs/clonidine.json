@@ -1,0 +1,26 @@
+{
+  "id": "clonidine",
+  "generic_name": "Clonidine",
+  "drug_class": "Alpha-2 Adrenergic Agonist",
+  "brands": [
+    "Catapres",
+    "Kapvay"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch01-antipsychotic-associated-hyponatraemia",
+    "ch01-clozapine-induced-hypersalivation",
+    "ch01-negative-symptoms",
+    "ch02-treatment-of-acute-mania-or-hypomania",
+    "ch05-adhd-in-children-and-adolescents-p1",
+    "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p1",
+    "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p2",
+    "ch05-principles-of-prescribing-practice-in-childhood-and-adolescence",
+    "ch05-tics-and-tourettes-syndrome-in-children-and-adolescents",
+    "ch10-learning-disabilities",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,186 @@
+{
+  "id": "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p1",
+  "title": "Benzodiazepines, z-drugs & gabapentinoids (Part 1): dependence, withdrawal (Boxes 3.11–3.12), diazepam equivalents (Table 3.24) & hyperbolic tapering (Figure 3.5)",
+  "is_example": false,
+  "type": "discontinuation",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "benzodiazepines-z-drugs-gabapentinoids",
+    "anxiety-spectrum-disorders"
+  ],
+  "drug_tags": [
+    "chlordiazepoxide",
+    "clonazepam",
+    "diazepam",
+    "gabapentin",
+    "lorazepam",
+    "nitrazepam",
+    "oxazepam",
+    "pregabalin",
+    "temazepam",
+    "zaleplon",
+    "zolpidem",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "chlordiazepoxide": "Table 3.24 approximate diazepam equivalent: 25mg ≈ diazepam 10mg",
+    "clonazepam": "Table 3.24 approximate diazepam equivalent: 0.5mg ≈ diazepam 10mg",
+    "diazepam": "reference long-t1/2 benzodiazepine (10mg) in Table 3.24 & Figure 3.5 hyperbolic GABA-A occupancy curve (5mg drop from 50mg = 2.3% occupancy drop vs 5mg drop from 5mg = 18.3% drop; final dose <1mg); accumulates to toxic levels in hepatic dysfunction",
+    "gabapentin": "gabapentinoid (GABA analogue) causing physical dependence, addiction, withdrawal, and linked to suicide, unintentional OD, RTAs & injuries (1.5M people in England prescribed gabapentinoids; 7-fold rise 2010-2020)",
+    "lorazepam": "short-acting BZD associated with MORE severe withdrawal than diazepam (Table 3.24: 1mg ≈ diazepam 10mg)",
+    "nitrazepam": "Table 3.24 approximate diazepam equivalent: 10mg ≈ diazepam 10mg",
+    "oxazepam": "Table 3.24 approximate diazepam equivalent: 20mg ≈ diazepam 10mg",
+    "pregabalin": "gabapentinoid causing physical dependence, addiction, withdrawal, and linked to suicide, unintentional OD, RTAs & injuries",
+    "temazepam": "Table 3.24 approximate diazepam equivalent: 20mg ≈ diazepam 10mg",
+    "zaleplon": "Z-drug restricted to max 2-4 weeks; long-term use carries similar risks to BZDs",
+    "zolpidem": "Z-drug restricted to max 2-4 weeks; long-term use carries similar risks to BZDs",
+    "zopiclone": "Z-drug restricted to max 2-4 weeks; long-term use carries similar risks to BZDs"
+  },
+  "synonyms": [
+    "Box 3.11",
+    "Box 3.12",
+    "Table 3.24",
+    "Figure 3.5",
+    "diazepam equivalent",
+    "iatrogenic dependence",
+    "protracted withdrawal syndrome",
+    "benzodiazepine-induced neural dysfunction",
+    "GABA-A occupancy"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Benzodiazepines, z-drugs and gabapentinoids: dependence, withdrawal effects and discontinuation",
+    "book_pages": "464-467",
+    "pdf_pages": "488-491",
+    "tables_figures": [
+      "Box 3.11 Adverse effects of benzodiazepines (p.464)",
+      "Box 3.12 Withdrawal effects from benzodiazepines (p.465)",
+      "Table 3.24 Approximate 'diazepam equivalent' doses (p.466)",
+      "Figure 3.5 Linear vs hyperbolic diazepam GABA-A occupancy tapering (p.467)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DISTINGUISH IATROGENIC PHYSICAL DEPENDENCE FROM ADDICTION (p.464): Tolerance and physical dependence develop after 2-4 weeks of BZD or Z-drug use (300,000 UK adults on >12 months; 1.5M in England on gabapentinoids). Physical dependence requires only repeated prescribed exposure ('iatrogenic dependence') and is DISTINCT from addiction (craving/compulsion/misuse, occurring in only ~2% of patients). Long-term Z-drugs share BZD risks; gabapentinoids are linked to suicide, unintentional OD, RTAs, and head/body injuries.",
+      "drug": "Shared agreement to deprescribe (NEVER impose against patient's will)",
+      "drug_id": "diazepam",
+      "dose": "Use face-to-face educational intervention (cluster RCT evidence) + ongoing support",
+      "duration": "Most studies: gradual withdrawal >=10 weeks (many need considerably longer, up to several years)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "RECOGNISE WITHDRAWAL SYNDROME & PROTRACTED EFFECTS (Box 3.12, p.465): Up to 90% experience withdrawal symptoms on stopping BZDs (32% on long-t1/2 and 42% on short-t1/2 unable to cease due to withdrawal). Short-acting BZDs (e.g. lorazepam) cause more severe withdrawal than diazepam. CRITICAL DANGERS: sudden withdrawal can be FATAL (convulsions, delirium, psychosis — usually from very rapid withdrawal); AKATHISIA and NEW-ONSET SUICIDALITY are among the worst and most misdiagnosed consequences. Symptoms can last >1 year ('protracted withdrawal syndrome', FDA black-box warning; long-lasting nervous system effects termed 'benzodiazepine-induced neural dysfunction'). Mental state often improves once withdrawal abates.",
+      "drug": "Recognise withdrawal vs relapse (Box 3.12)",
+      "drug_id": "lorazepam",
+      "dose": "NEVER stop abruptly (fatal seizure/delirium risk)",
+      "duration": "Days/weeks to >1 year (protracted withdrawal)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CHOOSE DIRECT TAPER VS STEPWISE SWITCH TO DIAZEPAM (Table 3.24, pp.466-467): Short/intermediate-acting BZDs can be tapered directly (may need >once-daily dosing) OR switched STEPWISE to an equivalent dose of long-t1/2 DIAZEPAM (abrupt switch to diazepam can itself provoke withdrawal; Cochrane is lukewarm on switching). Table 3.24 equivalents are APPROXIMATE ONLY — adjust to individual withdrawal control. CAUTION in HEPATIC DYSFUNCTION: diazepam and long-acting BZDs can accumulate to toxic levels.",
+      "drug": "Direct taper OR stepwise switch to Diazepam (Table 3.24)",
+      "drug_id": "diazepam",
+      "dose": "Diazepam 10mg ≈ Lorazepam 1mg ≈ Clonazepam 0.5mg ≈ Chlordiazepoxide 25mg ≈ Oxazepam 20mg ≈ Temazepam 20mg ≈ Nitrazepam 10mg ≈ Lormetazepam 1-2mg",
+      "duration": "Stepwise switch before starting gradual taper",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "HYPERBOLIC / EXPONENTIAL TAPERING PATTERN (Figure 3.5, p.467): Dose vs GABA-A receptor occupancy is hyperbolic (law of mass action). Fixed linear drops cause steeper receptor drops at low doses: reducing diazepam by 5mg from 50mg lowers GABA-A occupancy by 2.3 percentage points, whereas reducing 5mg from 5mg lowers occupancy by 18.3 percentage points (a 1mg drop is tolerable from 20mg but intolerable from 5mg). Therefore taper EXPONENTIALLY by a proportion of the MOST RECENT dose (e.g. 10% of last dose per month), down to very small final doses (<1mg diazepam equivalent) before stopping.",
+      "drug": "Hyperbolic / exponential Diazepam taper",
+      "drug_id": "diazepam",
+      "dose": "Example: reduce by 10% of MOST RECENT dose per month; final dose <1mg diazepam equivalent",
+      "duration": "At least 10 weeks; often months to several years",
+      "if_no_response": "See Part 2 (pp.468-470) for risk stratification, troubleshooting & exact diazepam reduction schedule."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with hepatic dysfunction tapering benzodiazepines",
+      "action": "Exercise extra caution — avoid switching to diazepam or other long-acting BZDs which may accumulate to toxic levels (prefer direct cautious taper of shorter-acting agent such as lorazepam/oxazepam)."
+    },
+    {
+      "condition": "Patient not yet consenting to stop",
+      "action": "Tapering MUST NOT be imposed against a patient's will; offer face-to-face educational intervention and supportive preparation (psychological therapies / self-help groups)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.24: Approximate 'Diazepam Equivalent' Doses (p.466 — guide only; adjust individually)",
+      "headers": [
+        "Benzodiazepine",
+        "Approximate dose equivalent to Diazepam 10mg"
+      ],
+      "rows": [
+        ["Chlordiazepoxide", "25mg"],
+        ["Clonazepam", "0.5mg"],
+        ["Diazepam", "10mg"],
+        ["Lorazepam", "1mg"],
+        ["Lormetazepam", "1-2mg"],
+        ["Nitrazepam", "10mg"],
+        ["Oxazepam", "20mg"],
+        ["Temazepam", "20mg"]
+      ]
+    },
+    {
+      "title": "Box 3.11: Adverse Effects of Long-Term Benzodiazepines (p.464)",
+      "headers": [
+        "Domain",
+        "Adverse effects"
+      ],
+      "rows": [
+        ["Emotional", "Depression/dysphoria, numbness/emotional anaesthesia, anxiety/phobias/panic, anger/irritability/mood lability, excitement/euphoria"],
+        ["Mistaken for psychiatric disorder", "Agitation, emotional lability, restlessness, inter-dose withdrawal"],
+        ["Physical", "Motor incoordination/ataxia, dizziness, slurred speech, sensory alterations (tinnitus, strange tastes, paraesthesia, numbness, burning), rash, autonomic dysfunction (tachy/bradycardia, diaphoresis, hypo/hypertension)"],
+        ["Cognitive* (*may persist post-stop)", "Memory deficits, attention deficits, increased reaction time, motor incoordination, drowsiness, nightmares/intrusive thoughts, impaired judgement, perceptual illusions/hallucinations"],
+        ["Increased morbidity", "Motor vehicle accidents, falls (elderly), delirium (elderly), ?dementia, ?cancer, ?infections"],
+        ["Behavioural", "Insomnia, avoidance/agoraphobia, appetite/weight changes (anorexia, weight gain), impulsivity/disinhibition, suicidality, aggression"]
+      ]
+    },
+    {
+      "title": "Box 3.12: Benzodiazepine Withdrawal Effects (p.465; *usually only from very rapid withdrawal)",
+      "headers": [
+        "Category",
+        "Reported withdrawal symptoms"
+      ],
+      "rows": [
+        ["Physical", "Stiffness, fatigue/weakness, GI disturbance, paraesthesia, flu-like symptoms, visual disturbances, sensory hypersensitivity, CONVULSIONS*, cognitive impairment, impaired memory, tremor, dizziness, muscle spasms/cramps, chest pain, hypertension, tachycardia, photophobia, CONFUSION/DELIRIUM*, AKATHISIA"],
+        ["Psychological", "Anxiety/insomnia, terror/panic attacks, nightmares, depersonalisation/derealisation, delusions & hallucinations, depression, PSYCHOSIS*, mood instability, paranoia, obsessive-compulsive symptoms, SUICIDAL IDEATION, mania"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Withdrawal symptoms (including akathisia, suicidality & seizure/delirium red flags)",
+      "when": "Throughout stepwise switch and gradual taper",
+      "action_threshold": "Never impose abrupt withdrawal; adjust diazepam equivalence individually and slow taper if distressing withdrawal arises."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Higher risk of falls and delirium with long-term benzodiazepines (Box 3.11).",
+    "children": "",
+    "renal": "",
+    "hepatic": "Extra precautions required in hepatic dysfunction: diazepam and other long-acting BZDs may accumulate to toxic levels.",
+    "cardiac": "",
+    "substance_use": "Distinguish iatrogenic physical dependence from addiction (~2%); gabapentinoids carry risks of addiction, suicide, unintentional OD, RTAs & injuries."
+  },
+  "warnings": [
+    "Sudden benzodiazepine withdrawal has POTENTIALLY FATAL consequences (convulsions, delirium, psychosis) — gradual tapering is ALWAYS advisable and must NEVER be imposed against the patient's will.",
+    "Akathisia and new-onset suicidality are among the worst and most frequently misdiagnosed consequences of benzodiazepine withdrawal.",
+    "Abrupt switching to diazepam can itself provoke withdrawal — switch STEPWISE, treat Table 3.24 as approximate only, and beware toxic diazepam accumulation in hepatic dysfunction."
+  ],
+  "notes": [
+    "See ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p2 (pp.468-470) for practical risk-stratified tapering, troubleshooting, the diazepam reduction box, and z-drug/gabapentinoid tapering."
+  ],
+  "verify_flags": [
+    "Wrong box cross-reference (Book p.465 | PDF p.489, line 1): states 'Long-term use of benzodiazepines is associated with a number of problems (Box 3.10)' — Box 3.10 (p.454) is Social phobia, whereas adverse effects of benzodiazepines is actually Box 3.11 (p.464)."
+  ],
+  "status": "approved"
+}

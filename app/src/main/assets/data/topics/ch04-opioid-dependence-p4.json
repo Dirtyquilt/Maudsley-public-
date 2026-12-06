@@ -1,0 +1,180 @@
+{
+  "id": "ch04-opioid-dependence-p4",
+  "title": "Opioid dependence (Part 4): buprenorphine cautions & Suboxone, diamorphine, withdrawal symptoms (Table 4.18), psychotropic comorbidity, detoxification tapers (Table 4.19) & naltrexone risks",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "opioid-dependence",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "buprenorphine",
+    "diamorphine",
+    "diazepam",
+    "lofepramine",
+    "methadone",
+    "naloxone",
+    "naltrexone",
+    "olanzapine",
+    "pregabalin",
+    "sertraline",
+    "zopiclone"
+  ],
+  "drug_roles": {
+    "buprenorphine": "Switching to methadone: start methadone 24h post-buprenorphine with caution (multi-day residual blockade -> delayed methadone toxicity); preferred over methadone if sedatives present; baseline + 6-12w LFTs in liver disease; overdose alone safer <=8mg but polydrug OD needs naloxone 2-4mg + ventilation; Suboxone deters injection; detox over 14d-few weeks community (Table 4.19) or 7-14d inpatient",
+    "diamorphine": "Supervised injectable maintenance for patients failing first-line oral OST: requires UK Home Office licence, daily/BD directly supervised injection, NO take-away, oral OST on non-supervised days, alongside psychosocial care",
+    "diazepam": "Table 4.18 symptomatic opioid withdrawal: up to 5-10mg TDS PRN for agitation/anxiety/insomnia in patients with a history of benzodiazepine dependence",
+    "lofepramine": "TCAs generally NOT recommended for depression in opioid dependence (cardiotoxicity), although lofepramine can probably be used if available",
+    "methadone": "Depressed opioid-dependent patients may need 20-50% higher methadone doses to stabilise; community detox typically up to 3 months (reduce 5-10mg q1-2w -> 1-2mg/wk near end; up to 1 year improves abstinence); inpatient detox 14-21d (or 48h assessment -> linear taper <=4w)",
+    "naloxone": "Buprenorphine overdose requires HIGHER naloxone doses: optimal 2-4mg (possible diminishing effect >5mg) + often ventilator support; in Suboxone, negligible effect sublingually but precipitates withdrawal if injected; supply take-home naloxone for all detox patients",
+    "naltrexone": "NICE cost-effective for highly motivated, partner-supported abstinence-focused patients, BUT Australian data show THREEFOLD excess mortality vs methadone after cessation (only 15.8% postmortem had naltrexone detected); severe precipitated withdrawal without adequate washout (see Part 5)",
+    "olanzapine": "Appears to have an ABUSE LIABILITY in the opioid-dependent population (use caution alongside respiratory depressant risk)",
+    "pregabalin": "GREATLY increases risk of fatal opioid overdose death and has ABUSE LIABILITY in the opioid-dependent population",
+    "sertraline": "Probably the antidepressant of choice for persistent depression in OST-treated patients (limited interaction potential; stabilise on OST first)",
+    "zopiclone": "Table 4.18 symptomatic opioid withdrawal: 7.5mg nocte for agitation/anxiety/insomnia in patients with a history of benzodiazepine dependence"
+  },
+  "synonyms": [
+    "Table 4.18",
+    "Table 4.19",
+    "Suboxone",
+    "SROM",
+    "slow-release oral morphine",
+    "injectable diamorphine",
+    "opioid detoxification",
+    "buprenorphine overdose"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Opioid dependence",
+    "book_pages": "513-517",
+    "pdf_pages": "537-541",
+    "tables_figures": [
+      "Table 4.18 Treatment of withdrawal symptoms in people taking opioids (p.515)",
+      "Table 4.19 A suggested reduction regimen for buprenorphine (p.517)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Sertraline (for persistent depression after OST stabilisation)",
+      "drug_id": "sertraline",
+      "dose": "Stabilise on OST first (depressed patients may need 20-50% higher methadone); if depression persists, start SSRI (sertraline preferred — minimal interactions) -> mixed-pharmacology antidepressant 2nd-line",
+      "evidence": "BAP substance misuse guidance: ~50% entering OST meet depression criteria, and OST stabilisation alone resolves a majority (p.515)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BUPRENORPHINE CAUTIONS, OVERDOSE, SUBOXONE & SWITCHING BACK TO METHADONE (p.513): Transferring buprenorphine -> methadone: start methadone 24h after last buprenorphine and titrate CAUTIOUSLY (residual buprenorphine blockade lasts several days -> DELAYED methadone toxicity!). Intoxication: avoid giving buprenorphine if intoxicated (alcohol, BZDs, sedating antipsychotics, pregabalin -> respiratory depression/coma), though buprenorphine is usually preferred over methadone in these settings. Liver: high-dose buprenorphine can alter LFTs / rarely cause hepatitis -> check baseline & 6-12 week LFTs in patients with liver disease (more often if severe; isolated mild enzyme rise does not necessarily contraindicate). Overdose: safer alone (no respiratory depression <=8mg), BUT polydrug OD is harder to reverse -> higher naloxone optimal 2-4mg (diminishing effect >5mg) + often ventilator support. Suboxone (buprenorphine/naloxone): SL naloxone absorption negligible, but injecting precipitates withdrawal -> deters diversion.",
+      "drug": "Buprenorphine / Suboxone & Naloxone 2-4mg (overdose)",
+      "drug_id": "buprenorphine",
+      "dose": "Buprenorphine OD naloxone: optimal 2-4mg (diminishing >5mg) + ventilatory support if polydrug",
+      "duration": "Baseline & 6-12 week LFTs if liver disease history",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ALTERNATIVE ORAL OST, INJECTABLE DIAMORPHINE & SYMPTOMATIC WITHDRAWAL (pp.514-515, Table 4.18): Unlicensed UK alternatives (slow-release oral morphine [SROM], dihydrocodeine) are restricted to exceptional specialist cases intolerant of methadone & buprenorphine (short t1/2, diversion risk; insufficient SROM evidence). Supervised INJECTABLE DIAMORPHINE has compelling evidence for refractory oral OST non-responders: requires UK Home Office licence, in-person daily/BD injection under direct staff supervision, NO take-away injectable, oral OST on non-supervised days, and psychosocial care (in acute hospital, documented discussion with community addiction psychiatrist ordinarily suffices to continue). Treat withdrawal symptoms per Table 4.18 (loperamide, metoclopramide/prochlorperazine, mebeverine, analgesia/rubefacients, and diazepam/zopiclone where indicated).",
+      "drug": "Supervised Injectable Diamorphine (refractory OST) / Table 4.18 symptomatic relief",
+      "drug_id": "diamorphine",
+      "dose": "Diamorphine: supervised BD in specialist clinic, zero take-away; Table 4.18 symptom doses",
+      "duration": "Ongoing specialist care / short-term <=5d for loperamide & metoclopramide",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "PRESCRIBING PSYCHOTROPICS IN COMORBID OPIOID DEPENDENCE (p.515): Exercise extreme caution with sedating drugs (respiratory depression): PREGABALIN greatly increases fatal overdose risk, and both PREGABALIN and OLANZAPINE carry abuse liability in opioid-dependent patients. Depression affects ~50% entering OST; depressed patients may require 20-50% HIGHER methadone doses to stabilise, and OST stabilisation alone produces remission in a majority. If depression persists: try an SSRI first for safety (SERTRALINE is probably drug of choice — limited interaction potential) -> consider mixed-pharmacology antidepressant 2nd-line if unresponsive. Avoid TCAs due to cardiotoxicity (although LOFEPRAMINE can probably be used if available).",
+      "drug": "Sertraline (after OST stabilisation); avoid Pregabalin / TCAs",
+      "drug_id": "sertraline",
+      "dose": "Optimise OST first (+20-50% methadone may be needed) -> Sertraline 1st-line -> mixed-pharmacology 2nd-line (or lofepramine)",
+      "duration": "Ongoing psychiatric & addictions follow-up",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "PLAN SAFE OPIOID DETOXIFICATION & RECOGNISE NALTREXONE MORTALITY RISKS (pp.516-517, Table 4.19): Detoxification carries a major risk of relapse and FATAL OVERDOSE -> ALWAYS supply take-home naloxone, overdose training, and structured aftercare (do NOT routinely detox during emergency psychiatric/medical admissions without specialist support & aftercare). Community tapers (NICE): methadone typically up to 3 months (reduce 5-10mg every 1-2 weeks, slowing to 1-2mg/week near end; prolonged tapers up to 1 year substantially improve abstinence); buprenorphine 14 days to few weeks per Table 4.19 (>16mg: -4mg q1-2w; 8-16mg: -2-4mg q1-2w; 2-8mg: -2mg q1-2w; <2mg: -0.4-0.8mg/wk). Specialist in-patient detox: faster due to support (methadone 14-21d or 48h dose assessment -> linear taper <=4 weeks; buprenorphine 7-14d). Naltrexone relapse prevention: NICE cost-effective only for fully informed, highly motivated, partner-supported abstinence-focused patients — Australian data show 3-FOLD higher mortality vs methadone after stopping naltrexone (only 15.8% postmortem had naltrexone detected); supervise administration and ensure full opioid washout (see Part 5).",
+      "drug": "Gradual Methadone / Buprenorphine taper (Table 4.19) + Take-home Naloxone",
+      "drug_id": "methadone",
+      "dose": "Methadone -5 to -10mg q1-2w (then -1 to -2mg/wk) | Buprenorphine per Table 4.19",
+      "duration": "Community: <=3m-1y (methadone), 14d-weeks (buprenorphine) | Inpatient: 14-21d (methadone), 7-14d (buprenorphine)",
+      "if_no_response": "If illicit use increases or wellbeing worsens during community detox, temporarily increase/stabilise dose or slow the reduction rate."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient unable to stabilise comfortably on buprenorphine (e.g. post-methadone switch)",
+      "action": "Transfer back to methadone starting 24 hours after the last buprenorphine dose — titrate CAUTIOUSLY as residual buprenorphine receptor blockade lasts several days and can cause DELAYED methadone toxicity."
+    },
+    {
+      "condition": "Emergency psychiatric or medical admission of patient on OST",
+      "action": "Detoxification is NOT usually indicated during emergency admissions unless supported by specialist services with formal aftercare arrangements in place — maintain OST to prevent self-discharge and overdose."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.18: Symptomatic Treatment of Opioid Withdrawal (DHSC 2017, p.515)",
+      "headers": [
+        "Symptom",
+        "Recommended treatment"
+      ],
+      "rows": [
+        ["Diarrhoea", "Loperamide 4mg then 2mg after each loose stool; max 16mg daily for up to 5 days"],
+        ["Nausea, vomiting", "Metoclopramide 10mg TDS for max 5 days OR prochlorperazine 5mg TDS or 12.5mg IM BD"],
+        ["Abdominal cramps", "Mebeverine 135mg TDS"],
+        ["Agitation, anxiety & insomnia", "Diazepam up to 5-10mg TDS PRN OR zopiclone 7.5mg nocte for patients with a history of benzodiazepine dependence"],
+        ["Muscular pains & headaches", "Paracetamol, aspirin or NSAIDs; topical rubefacients helpful for methadone withdrawal muscle aches"]
+      ]
+    },
+    {
+      "title": "Table 4.19: Suggested Community Reduction Regimen for Buprenorphine (p.517)",
+      "headers": [
+        "Daily buprenorphine dose",
+        "Reduction rate"
+      ],
+      "rows": [
+        ["Above 16mg", "4mg every 1-2 weeks"],
+        ["8-16mg", "2-4mg every 1-2 weeks"],
+        ["2-8mg", "2mg per week or fortnight"],
+        ["Below 2mg", "0.4-0.8mg per week"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Liver function tests (LFTs) on buprenorphine",
+      "when": "Baseline and 6-12 weeks after starting in patients with liver disease history (more frequently in severe liver disease)",
+      "action_threshold": "Watch for rare hepatitis; isolated mild enzyme elevation does not necessarily contraindicate buprenorphine (weigh risk of withholding OST)."
+    },
+    {
+      "test": "Detoxification stability & naltrexone adherence",
+      "when": "Regularly during dose reductions and closely on naltrexone initiation/cessation",
+      "action_threshold": "Pause/slow taper or temporarily raise dose if illicit use resumes or wellbeing deteriorates; supervise naltrexone to mitigate 3-fold post-cessation overdose mortality."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Check baseline & 6-12 week LFTs on buprenorphine in patients with liver disease history (more often if severe).",
+    "cardiac": "Avoid TCAs (cardiotoxicity) in depressed opioid-dependent patients; lofepramine can probably be used if needed.",
+    "substance_use": "Pregabalin greatly increases fatal overdose death; both pregabalin and olanzapine carry abuse liability in opioid dependence."
+  },
+  "warnings": [
+    "Switching buprenorphine -> methadone: residual buprenorphine blockade persists for SEVERAL DAYS — titrate methadone cautiously to avoid DELAYED methadone overdose.",
+    "Buprenorphine polydrug overdose requires higher naloxone doses (optimal 2-4mg; possible diminishing effect >5mg) and often ventilator support.",
+    "Pregabalin GREATLY increases fatal overdose risk in opioid-dependent patients, and both pregabalin and olanzapine carry abuse liability.",
+    "Stopping naltrexone carries a THREEFOLD excess mortality risk vs methadone due to inadvertent opioid overdose — strictly select motivated patients, supervise dosing, and supply take-home naloxone.",
+    "All detoxification programmes must provide overdose education, take-home naloxone, and structured aftercare."
+  ],
+  "notes": [
+    "Real-world evidence on naltrexone-induced dysphoria/depression/insomnia is mixed (two studies showed no effect on mood/sleep; one showed higher insomnia/distress in those who discontinued).",
+    "Injectable diamorphine differs from 'injecting rooms' by being part of a holistic treatment package with psychosocial interventions."
+  ],
+  "verify_flags": [
+    "Minor boundary overlap (Book p.517 | PDF p.541, Table 4.19): exact daily buprenorphine dose of 8mg appears in both '8-16mg' (2-4mg q1-2w) and '2-8mg' (2mg per week/fortnight)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "ch03-introduction-to-depression",
+  "title": "Introduction to Depression: Basic Prescribing Principles (Table 3.1) & NICE NG222 Guidance Summary",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "first_line",
+  "condition_tags": [
+    "major-depressive-disorder",
+    "treatment-resistant-depression"
+  ],
+  "drug_tags": [
+    "esketamine",
+    "lithium"
+  ],
+  "drug_roles": {
+    "esketamine": "p.336: Nasal esketamine is licensed for treatment-resistant MDD and widely used internationally, though not yet NICE-approved in the UK",
+    "lithium": "p.336 NICE NG222 TRD summary: Recommended augmentation option for treatment-resistant depression (alongside antipsychotics, second antidepressant, or implanted VNS)"
+  },
+  "synonyms": [
+    "introduction to depression",
+    "MDD",
+    "major depressive disorder",
+    "Table 3.1",
+    "NICE NG222",
+    "dysthymia"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Introduction to depression",
+    "book_pages": "335-336",
+    "pdf_pages": "359-360",
+    "tables_figures": [
+      "Table 3.1 Basic principles of prescribing in depression (p.335)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Generic SSRI First-Line for More Severe (Moderate–Severe) Depression & Dysthymia; Psychological Therapies First-Line for Less Severe (Subthreshold/Mild) Depression",
+      "drug_id": "",
+      "dose": "Prescribe an effective dose (after titration), review efficacy at 2–4 weeks (sooner in young people), continue ≥6 months after single-episode remission (≥2 years if recurrent/high risk), review every 6 months, and withdraw very gradually",
+      "evidence": "Maudsley 15e (pp.335–336, Table 3.1): Summarises UK NICE Guideline NG222 (2022, updated May 2024) and core antidepressant prescribing principles."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TABLE 3.1 BASIC PRINCIPLES OF PRESCRIBING IN DEPRESSION (p.335): (1) Discuss choice of drug and availability/utility of non-pharmacological treatments; (2) Explain likely gradual symptom relief over several weeks; (3) Prescribe a dose likely to be effective (after titration if required); (4) Assess efficacy within 2–4 WEEKS of initiation (SOONER in young people); (5) Monitor adherence and explicitly counsel on withdrawal symptoms; (6) Monitor adverse effects; (7) Single episode -> continue ≥6 MONTHS after symptom resolution (multiple episodes or high risk -> longer to reduce relapse); (8) Ongoing treatment -> review every 6 MONTHS; (9) Withdraw antidepressants VERY GRADUALLY and inform patients of the risk, duration, and nature of discontinuation symptoms.",
+      "drug": "Apply all 9 Table 3.1 prescribing, monitoring, continuation & gradual-withdrawal principles",
+      "drug_id": "",
+      "dose": "Review at 2–4 weeks (sooner in youth); maintain ≥6 months post-remission (single episode) or ≥2 years (recurrent/high risk)",
+      "duration": "Review continuing treatment every 6 months",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "NICE NG222 CLINICAL GUIDANCE SUMMARY (p.336): NICE categorises severity into LESS SEVERE (subthreshold and mild) and MORE SEVERE (moderate to severe) based on symptom severity, duration, and functional impact. (1) LESS SEVERE: Antidepressants are NOT recommended first-line — prefer counselling, guided self-help, CBT, behavioural activation, mindfulness/meditation, short-term psychodynamic psychotherapy, interpersonal psychotherapy (IPT), or exercise. (2) MORE SEVERE & DYSTHYMIA: Antidepressants recommended — choose a GENERIC SSRI first-line and counsel all patients on minimising/avoiding withdrawal symptoms. (3) TREATMENT-RESISTANT DEPRESSION (TRD): Recommended strategies include LITHIUM or antipsychotic augmentation, adding a second antidepressant, or implanted VNS; ECT is supported for severe/TRD when preferred with prior response or when rapid response is required. Other neuromodulation (rTMS, tDCS) is used where available. NASAL ESKETAMINE is licensed for treatment-resistant MDD and widely used outside the UK, but is not yet NICE-approved in the UK.",
+      "drug": "Match modality to severity (NICE NG222): psychological therapy for less severe, generic SSRI for moderate–severe/dysthymia, lithium/antipsychotic/2nd antidepressant/ECT/VNS for TRD",
+      "drug_id": "lithium",
+      "dose": "Recurrent or high-risk depression: maintain treatment for at least 2 years",
+      "duration": "≥2 years for recurrent/high-risk episodes; taper very gradually when stopping",
+      "if_no_response": "Escalate to TRD augmentation (lithium, antipsychotic, second antidepressant), ECT, VNS, or licensed nasal esketamine where funded"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient presents with subthreshold or mild ('less severe') depression",
+      "action": "Do NOT prescribe an antidepressant first-line — offer guided self-help, CBT, behavioural activation, counselling, mindfulness, IPT, short-term psychodynamic therapy, or structured exercise."
+    },
+    {
+      "condition": "Patient has recurrent depressive episodes or remains at high risk of relapse",
+      "action": "Continue maintenance antidepressant treatment for at least 2 years with 6-monthly clinical reviews."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.1 Basic Principles of Prescribing & NICE NG222 Severity Tiers (pp.335–336)",
+      "headers": [
+        "Stage / Category",
+        "Recommended Action"
+      ],
+      "rows": [
+        [
+          "Less severe (subthreshold / mild)",
+          "Antidepressants NOT first-line; offer CBT, behavioural activation, guided self-help, counselling, mindfulness, IPT, short-term psychodynamic therapy, or exercise"
+        ],
+        [
+          "More severe (moderate / severe) & dysthymia",
+          "Generic SSRI first-line at an effective dose; counsel on gradual onset, adverse effects & withdrawal symptoms"
+        ],
+        [
+          "Initial efficacy review",
+          "Assess within 2–4 weeks of initiation (sooner in young people)"
+        ],
+        [
+          "Continuation & maintenance",
+          "Single episode: ≥6 months after symptom resolution. Recurrent / high risk: ≥2 years. Review every 6 months"
+        ],
+        [
+          "Treatment-resistant depression (TRD)",
+          "Lithium or antipsychotic augmentation, second antidepressant, implanted VNS, ECT (rapid response / prior response / preference); nasal esketamine licensed (not yet UK NICE-approved)"
+        ],
+        [
+          "Discontinuation",
+          "Withdraw very gradually; counsel on risk, duration & nature of discontinuation symptoms"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Efficacy, adherence, adverse effects & discontinuation-symptom counselling",
+      "when": "Within 2–4 weeks of initiation (sooner in young people), every 6 months during continuation, and throughout gradual tapering",
+      "action_threshold": "Lack of response or intolerable adverse effects at early review warrants dose/regimen reassessment; abrupt stopping risks discontinuation syndrome."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Assess antidepressant efficacy and safety SOONER than 2–4 weeks after initiation in young people (Table 3.1).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "DISCONTINUATION SYMPTOMS: Always inform patients before starting and when stopping antidepressants about withdrawal effects, and withdraw very gradually.",
+    "EARLY REVIEW IN YOUNG PEOPLE: Assess efficacy and safety sooner than the standard 2–4 week window in young people."
+  ],
+  "notes": [
+    "Non-pharmacological therapies (CBT, behavioural activation, IPT, VNS, rTMS, tDCS, ECT) remain integral alongside the prescribing protocols detailed in Chapter 3."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

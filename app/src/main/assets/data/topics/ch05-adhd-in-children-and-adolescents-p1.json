@@ -1,0 +1,190 @@
+{
+  "id": "ch05-adhd-in-children-and-adolescents-p1",
+  "title": "ADHD in children and adolescents (Part 1 of 2): NICE NG87 sequence (Box 5.1), cardiac ECG red flags, methylphenidate IR & MR formulations (Table 5.10) & alternative/emerging agents",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-adhd"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "atomoxetine",
+    "bupropion",
+    "clonidine",
+    "dexamfetamine",
+    "duloxetine",
+    "guanfacine",
+    "lisdexamfetamine",
+    "methylphenidate",
+    "modafinil",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Emerging ADHD pharmacotherapy (limited evidence; not routine clinical practice)",
+    "atomoxetine": "Non-stimulant 3rd-line option (NICE NG87: after 6-week trials of both methylphenidate & lisdexamfetamine, or stimulant intolerance/diversion/dopaminergic AEs such as tics/anxiety/stereotypies); less effective than stimulants; warn parents of suicidal thinking & liver disease",
+    "bupropion": "Off-label alternative — appears efficacious and well tolerated, though limited evidence compared with standard treatments",
+    "clonidine": "Non-stimulant alpha-2 agonist with evidence of efficacy; ER clonidine widely used in USA but unlicensed in most countries",
+    "dexamfetamine": "NICE NG87: consider in >=5y responding to lisdexamfetamine who cannot tolerate its longer duration; less evidence & higher diversion/misuse risk than methylphenidate; Controlled Drug",
+    "duloxetine": "Emerging ADHD pharmacotherapy (SNRI; not routine clinical practice)",
+    "guanfacine": "UK-licensed MR alpha-2A agonist (non-stimulant alternative broadly as effective as atomoxetine; NICE NG87 after methylphenidate & lisdexamfetamine); stimulant + guanfacine combination approved in some countries with additive benefit; children started on guanfacine should probably continue as adults",
+    "lisdexamfetamine": "Pro-drug hydrolysed in RBCs to dexamfetamine (low abuse/diversion potential); NICE NG87 2nd-line in >=5y after 6-week adequate methylphenidate trial (network MAs found lisdexamfetamine > methylphenidate; also effective off-label in pre-schoolers)",
+    "methylphenidate": "NICE NG87 1st-line medication (>=5y; IR or MR); Table 5.10: IR start 5-10mg/d -> max 2.1mg/kg/d (licensed max 60mg/d; specialist max 90mg/d); Concerta XL 18-54mg/d (specialist unlicensed 108mg/d; 18mg = 15mg IR); Equasym XL (30:70) & Medikinet XL (50:50) 10-60mg/d; Controlled Drug",
+    "modafinil": "Off-label alternative — appears active in children (not adults) with ADHD, though limited evidence vs standard treatments",
+    "venlafaxine": "Emerging ADHD pharmacotherapy (SNRI; not routine clinical practice)"
+  },
+  "synonyms": [
+    "Box 5.1",
+    "Table 5.10",
+    "NICE NG87",
+    "Concerta XL",
+    "Equasym XL",
+    "Medikinet XL",
+    "OROS methylphenidate",
+    "viloxazine",
+    "paediatric ADHD"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Attention deficit hyperactivity disorder (ADHD) in children and adolescents",
+    "book_pages": "597-600",
+    "pdf_pages": "621-624",
+    "tables_figures": [
+      "Box 5.1 Summary of UK NICE guidance for ADHD in children (p.599)",
+      "Table 5.10 Prescribing in attention deficit hyperactivity disorder (ADHD) — Methylphenidate IR & MR (p.600)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Methylphenidate (IR or MR) — NICE NG87 1st-line (>=5 years)",
+      "drug_id": "methylphenidate",
+      "dose": "IR: start 5-10mg/d, +5-10mg weekly to max 2.1mg/kg/d (licensed max 60mg/d; specialist 90mg/d). Concerta XL: 18->54mg/d (specialist 108mg). Equasym/Medikinet XL: 10->60mg/d",
+      "evidence": "NICE NG87 1st-choice medication after environmental modifications & parent training; largest paediatric trial evidence base"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SPECIALIST ASSESSMENT, ENVIRONMENTAL MODIFICATIONS & CARDIAC SCREENING (pp.597, 599, Box 5.1): Only initiate ADHD medication via a specialist after comprehensive mental, physical and social assessment (for children <5 years: offer ADHD-focused group parent training first; medication requires a second specialist opinion from a tertiary under-5 ADHD service). Medication is indicated when persistent significant impairment remains in >=1 domain despite environmental modifications, parent training and school liaison. Record baseline height, weight (growth charts), BP and HR. A baseline ECG is NOT routinely needed before stimulants, atomoxetine or guanfacine UNLESS a cardiac red flag is present (congenital heart disease/cardiac surgery; sudden death in 1st-degree relative <40y; exertional dyspnoea vs peers; fainting on exertion/fright/noise; rapid regular abrupt-onset/offset palpitations; cardiac chest pain; heart failure signs; cardiac murmur; adult-threshold hypertension; or coexisting cardiac-risk drug) -> seek cardiology opinion.",
+      "drug": "Specialist assessment, baseline growth/BP/HR & cardiac screen",
+      "drug_id": "",
+      "dose": "Height, weight, BP, HR (ECG/cardiology ONLY if red flags present)",
+      "duration": "Prior to initiation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "1ST-LINE (>=5 YEARS) — METHYLPHENIDATE IR OR MR (pp.597, 599-600, Box 5.1 & Table 5.10): Offer METHYLPHENIDATE (short- or long-acting) first-line. IR: onset 20-60min, duration 2-4h; start 5-10mg/d, increase 5-10mg weekly to max 2.1mg/kg/d in divided doses (licensed max 60mg/d; specialist max 90mg/d). MR options (afternoon IR top-up sometimes needed): Concerta XL / bioequivalents (22% IR / 78% MR; 12h; 18mg = 15mg IR; start 18mg OD -> licensed max 54mg/d, specialist unlicensed max 108mg/d); Equasym XL (30% IR / 70% MR; 8h; 10->60mg/d; open/sprinkle); Medikinet XL (50% IR / 50% MR; up to 8h; 10->60mg/d; open/sprinkle). Manage insomnia, appetite loss, raised BP/HR or growth deceleration via dose reduction or treatment breaks (long-term use associated with lower height/weight).",
+      "drug": "Methylphenidate (IR or MR)",
+      "drug_id": "methylphenidate",
+      "dose": "IR 5-60mg/d (specialist 90mg); Concerta XL 18-54mg/d (specialist 108mg); Equasym/Medikinet XL 10-60mg/d",
+      "duration": "6-week adequate trial (NICE Box 5.1; note Table 5.10 says stop if no benefit in 1 month)",
+      "if_no_response": "Switch to lisdexamfetamine (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "2ND-LINE — LISDEXAMFETAMINE (OR DEXAMFETAMINE IF DURATION TOO LONG) (pp.597, 599, Box 5.1): Switch to LISDEXAMFETAMINE (lysine pro-drug cleaved in RBCs -> low abuse/diversion risk; network MAs show efficacy >= methylphenidate; also effective off-label in pre-schoolers) for >=5y with inadequate benefit after a 6-week adequate methylphenidate trial. Consider DEXAMFETAMINE (higher diversion/misuse risk) if symptoms respond to lisdexamfetamine but the longer duration is not tolerated. See Part 2 for full Table 5.10 dosing.",
+      "drug": "Lisdexamfetamine (or Dexamfetamine if duration poorly tolerated)",
+      "drug_id": "lisdexamfetamine",
+      "dose": "Lisdexamfetamine 20-30mg -> max 70mg/d; Dexamfetamine 2.5-10mg -> max 20mg/d (occasionally 40mg) — see Part 2",
+      "duration": "6-week adequate trial",
+      "if_no_response": "Offer non-stimulant atomoxetine or guanfacine (Step 4)."
+    },
+    {
+      "n": 4,
+      "action": "3RD-LINE NON-STIMULANTS, COMBINATIONS & AGENTS TO AVOID (pp.597-599, Box 5.1): Offer ATOMOXETINE or GUANFACINE MR to >=5y who cannot tolerate stimulants OR failed separate 6-week trials of methylphenidate and lisdexamfetamine (also useful where stimulant diversion or tics/anxiety/stereotypies limit stimulants; warn parents about suicidal thinking & liver injury on atomoxetine). Stimulant + guanfacine has some additive efficacy (approved in some countries); stimulant + atomoxetine lacks clear evidence of added benefit. Off-label/regional alternatives: clonidine ER (USA), viloxazine (USA), bupropion, modafinil (children only). AVOID TCAs and second-generation antipsychotics for ADHD (SGAs may reduce hyperactivity in ASD but must NOT be prescribed for ADHD). Avoid stimulants in psychotic illness; manage comorbid substance misuse alongside careful drug choice. Once stable, GP repeat prescribing is appropriate with >=annual specialist review.",
+      "drug": "Atomoxetine or Guanfacine MR (see Part 2 for full dosing)",
+      "drug_id": "atomoxetine",
+      "dose": "See Part 2 Table 5.10 (Atomoxetine weight-based; Guanfacine MR 1-7mg weight-banded)",
+      "duration": "4-6 weeks (atomoxetine) / 1-5 weeks (guanfacine)",
+      "if_no_response": "Specialist review of comorbidities, formulation and psychosocial supports."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Child aged <5 years with ADHD",
+      "action": "Offer ADHD-focused group parent training and environmental modifications first; medication requires a second specialist opinion from a tertiary under-5 ADHD service."
+    },
+    {
+      "condition": "Cardiac red flag on history/examination (Box 5.1)",
+      "action": "Obtain ECG and cardiology opinion before starting stimulants, atomoxetine, or guanfacine."
+    },
+    {
+      "condition": "Comorbid psychosis or substance misuse",
+      "action": "Stimulants are unlikely to be appropriate in psychosis; treat comorbid substance misuse in its own right and consider low-diversion options (lisdexamfetamine, OROS-methylphenidate, atomoxetine, guanfacine)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.10 (Part 1): Methylphenidate IR & MR Formulations in Paediatric ADHD (p.600)",
+      "headers": [
+        "Preparation",
+        "IR : MR Split & Duration",
+        "Starting & Max Daily Dose",
+        "Practical Notes"
+      ],
+      "rows": [
+        [
+          "Methylphenidate IR (Ritalin, Medikinet, Tranquilyn, generics)",
+          "100% IR; onset 20-60 min; duration 2-4 h",
+          "Start 5-10mg/d; +5-10mg weekly to max 2.1mg/kg/d divided (licensed max 60mg/d; specialist max 90mg/d)",
+          "Controlled Drug; generally well tolerated; 1st-line option."
+        ],
+        [
+          "Concerta XL (bioequivalents: Affenid XL, Xaggitin XL, Matoride XL, Xenidate XL, Delmosart MR)",
+          "22% IR : 78% MR; onset 0.5-2 h; duration 12 h",
+          "Start 18mg AM; licensed max 54mg/d (specialist unlicensed max 108mg/d). 18mg = 15mg IR",
+          "Controlled Drug; afternoon IR top-up occasionally needed."
+        ],
+        [
+          "Equasym XL",
+          "30% IR : 70% MR; onset 20-60 min; duration 8 h",
+          "Start 10mg AM; licensed max 60mg/d",
+          "Controlled Drug; capsules can be opened and sprinkled."
+        ],
+        [
+          "Medikinet XL (bioequivalents: Metyrol XL, Meflynate)",
+          "50% IR : 50% MR; onset 20-60 min; duration up to 8 h",
+          "Start 10mg AM; licensed max 60mg/d (same as Equasym XL)",
+          "Controlled Drug; capsules can be opened and sprinkled."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Height, weight (growth charts), BP & heart rate",
+      "when": "Baseline, during titration, and regularly throughout treatment (with >=annual specialist review once on GP shared care)",
+      "action_threshold": "Manage growth deceleration, appetite suppression, insomnia or BP/HR rises via dose reduction or treatment breaks; seek cardiology opinion for Box 5.1 red flags."
+    },
+    {
+      "test": "Insomnia, mood, appetite & tics (stimulants); suicidal thinking & liver disease symptoms (atomoxetine)",
+      "when": "At every review (note evidence suggests stimulants may not actually cause tics, though still monitor)",
+      "action_threshold": "Parents must be explicitly counselled to report emergent suicidal thinking or jaundice/hepatic symptoms on atomoxetine immediately."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Under-5s require parent training first and tertiary second opinion before medication. Long-term methylphenidate is associated with lower height and weight; monitor growth charts.",
+    "renal": "",
+    "hepatic": "Warn parents of emerging liver disease risk with atomoxetine and red-flag symptoms to watch for.",
+    "cardiac": "Baseline ECG NOT required routinely unless Box 5.1 cardiac red flags apply (cardiovascular stimulant risk remains debated — population studies suggest increased long-term hypertension/CVD risk).",
+    "substance_use": "Dexamfetamine carries higher diversion/misuse risk; prefer OROS-methylphenidate, lisdexamfetamine, atomoxetine or guanfacine if diversion is a concern."
+  },
+  "warnings": [
+    "Do NOT prescribe second-generation antipsychotics or tricyclic antidepressants for ADHD.",
+    "Warn parents starting atomoxetine about suicidal thinking and emerging liver disease.",
+    "Methylphenidate and dexamfetamine are Controlled Drugs; obtain cardiology review before prescribing if any Box 5.1 cardiac red flag is present."
+  ],
+  "notes": [
+    "See Part 2 (pp.601-604) for Ritalin XL, Dexamfetamine, Lisdexamfetamine, Atomoxetine and weight-banded Guanfacine MR dosing (Table 5.10 continued) plus References 1-59."
+  ],
+  "verify_flags": [
+    "Formatting & punctuation error (Book p.599 | PDF p.623, Box 5.1): Missing comma in 'stimulants* atomoxetine or guanfacine', and the first cardiac red flag ('History of congenital heart disease or previous cardiac surgery') is indented as a parent bullet with the remaining 8 independent NICE NG87 cardiac criteria wrongly nested as sub-bullets underneath it.",
+    "Trial-duration discrepancy (Book p.599 vs p.600 | PDF p.623 vs p.624): Box 5.1 (NICE NG87) specifies a 6-week adequate trial of methylphenidate before switching, whereas Table 5.10 right-hand column states 'Discontinue if no benefits seen in 1 month'."
+  ],
+  "status": "approved"
+}

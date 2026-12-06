@@ -1,0 +1,166 @@
+{
+  "id": "ch06-covert-administration-of-medicines-within-food-and-drink",
+  "title": "Covert Administration of Medicines Within Food and Drink (UK Law): MCA/MHA/DoLS Governance, Pharmacy Checks & Figure 6.2 Algorithm",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "dementia-cognitive-decline",
+    "adherence-restarting-off-label-mha-im"
+  ],
+  "drug_tags": [],
+  "drug_roles": {},
+  "synonyms": [
+    "covert medication",
+    "covert administration",
+    "medicines in food and drink",
+    "Best Interests meeting",
+    "MCA",
+    "DoLS",
+    "Figure 6.2",
+    "ADRT",
+    "LPA"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Covert administration of medicines within food and drink",
+    "book_pages": "694-699",
+    "pdf_pages": "718-723",
+    "tables_figures": [
+      "Figure 6.2 Flow chart for the use of covert medication (p.698)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Exhaust Open Administration -> Verify Incapacity, No Conflicting LPA/ADRT, MDT Best Interests Agreement, Legal Framework (MHA/MCA/DoLS) & Pharmacist Formulation Check",
+      "drug_id": "",
+      "dose": "NEVER administer covertly to a patient who has capacity (respect refusal unless MHA applies). If lacking capacity, covert dosing must be essential, proportionate, least restrictive, authorised at a documented Best Interests meeting, pharmacist-verified for crushing/mixing, recorded on the drug chart/ePMA, observed on intake, and regularly reviewed",
+      "evidence": "Maudsley 15e (pp.694–698, Figure 6.2): UK legal framework only (Mental Capacity Act 2005 s.5, Mental Health Act 1983/2007, DoLS case law, RPS/RCN, RCPsych, CQC, NICE SC1 & SPS guidance)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEP 1 — EXHAUST OPEN ADMINISTRATION & ASSESS CAPACITY (pp.694–696, Figure 6.2): Establish WHY the patient refuses medication and exhaust every open alternative first (liquid formulations, clear explanation at dosing time, administering when alert/less distressed). Confirm the medication is ESSENTIAL and no viable open alternative exists. Assess decision-specific, time-specific MENTAL CAPACITY (primarily by the prescriber — doctor, or less commonly pharmacist/nurse; non-prescribing nurses/AHPs must confirm the assessment is reasonable under their codes). Document examination and evidence of incapacity in clinical notes and care plan. If the patient HAS CAPACITY and is NOT detainable under the MHA -> RESPECT REFUSAL and DO NOT GIVE COVERTLY. (Unconscious patients who cannot appreciate taking medication do not require covert deception.)",
+      "drug": "Resolve refusal reasons openly; verify medication is essential; perform & document decision-specific capacity assessment",
+      "drug_id": "",
+      "dose": "Never give covertly if capacitous (outside MHA detention) or if medication is non-essential / open alternatives exist",
+      "duration": "Repeat capacity assessment IMMEDIATELY if any sign of regained capacity emerges",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "STEP 2 — LEGAL AUTHORITY (MHA vs MCA vs DoLS) & CHECK LPA / ADRT (pp.695–698, Figure 6.2): Check for a Health & Welfare Lasting Power of Attorney (LPA) or an Advance Decision to Refuse Treatment (ADRT) — if an attorney or valid ADRT prevents/conflicts with the medication, DO NOT GIVE (note: printed Figure 6.2 accidentally inverts Yes/No labels on this branch — see verify_flags!). Legal hierarchy for psychiatric vs physical drugs: (1) If the patient meets MHA criteria -> USE MHA IN PREFERENCE TO MCA; (2) MCA Section 5 (Best Interests, proportionate to avoid significant mental/physical harm — MCA Code 6.41) may authorise covert PHYSICAL health medication regardless of MHA detention, and covert PSYCHIATRIC medication in non-MHA patients if necessary to save life, prevent deterioration, or improve health; (3) DoLS AUTHORISATION: if covert medication restricts liberty (affects behaviour/mental health or sedates/limits physical mobility), it MUST be explicitly identified in a Deprivation of Liberty Safeguards (DoLS) assessment and authorisation. If capacity is regained, covert authorisation under DoLS becomes invalid and MUST CEASE IMMEDIATELY.",
+      "drug": "Confirm no conflicting LPA/ADRT; apply MHA where eligible, otherwise MCA s.5 + DoLS authorisation if liberty-restricting",
+      "drug_id": "",
+      "dose": "Cease covert medication immediately if patient regains capacity",
+      "duration": "Keep DoLS authorisation and MHA/MCA documentation up to date and easily accessible",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "STEP 3 — BEST INTERESTS MEETING, PHARMACY CHECK, ADMINISTRATION & CARE-HOME SAFEGUARDS (pp.695–698, Figure 6.2): NEVER make a covert-medication decision solo! Hold a BEST INTERESTS MEETING (virtual allowed) with MDT + someone communicating the patient's views (family, friend, IMCA, and Health & Welfare attorney if appointed). Only in urgent situations that cannot wait may an informal carer/prescriber/family discussion bridge until a formal meeting is held ASAP. If disagreement occurs -> seek second opinion, ethics forum, or legal advice. Pre-agree in notes which anticipated future drug changes require a new Best Interests meeting (any significant change risking adverse effects requires a new meeting). MANDATORY PHARMACY CHECK: pharmacist must verify whether crushing or mixing with food/drink alters stability, release, or bioavailability (SPS guidance); if unsuitable -> DO NOT GIVE, seek alternative preparation. Amend the drug chart/ePMA to specify covert administration instructions. The DISPENSING NURSE is responsible for ensuring the dose is taken (direct observation or nominated colleague). Review necessity regularly. In CARE HOMES (NICE SC1): GP/care-home staff/pharmacist manage the process; mental health practitioners MUST notify the care-home manager if procedures are breached (and escalate safeguarding via team leader if ignored). Informal carers/relatives may give covert medication only when advised by a health professional (e.g. GP) and all standards are met.",
+      "drug": "Document MDT Best Interests decision -> mandatory pharmacist stability check -> amend drug chart/ePMA -> observe intake -> schedule regular reviews",
+      "drug_id": "",
+      "dose": "Never crush or mix medicines in food/drink without pharmacy confirmation",
+      "duration": "Regular scheduled reviews of capacity, necessity, and formulation suitability",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient under a covert-medication DoLS/MCA plan shows any evidence of regaining capacity for medication decisions",
+      "action": "Perform an immediate capacity assessment — if capacitous, best-interests/DoLS authority for covert medication becomes invalid and covert administration MUST cease immediately."
+    },
+    {
+      "condition": "Pharmacist confirms a medication cannot safely be crushed or mixed with food/drink (e.g. modified-release, enteric-coated, stability loss)",
+      "action": "DO NOT GIVE covertly — ask pharmacy for an alternative formulation or therapeutic substitute."
+    },
+    {
+      "condition": "No consensus is reached at the Best Interests meeting",
+      "action": "Do NOT proceed covertly — obtain a second opinion, refer to an ethics forum, or seek formal legal advice."
+    },
+    {
+      "condition": "Mental health practitioner suspects a care home is administering medicines covertly without following NICE SC1 / MCA procedures",
+      "action": "Inform the care-home manager immediately and discuss a safeguarding referral with the team leader if the manager fails to act."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Corrected Figure 6.2 Decision Pathway for Covert Medication (UK Law) (pp.696–698)",
+      "headers": [
+        "Decision Gate",
+        "If Condition Met / Answer",
+        "Required Action"
+      ],
+      "rows": [
+        [
+          "1. Why is patient refusing?",
+          "Reason resolved -> Give openly; Unresolved -> proceed",
+          "Try liquid forms, timing changes & nursing communication first"
+        ],
+        [
+          "2. Is medication essential?",
+          "No -> DO NOT GIVE; Yes -> proceed",
+          "Stop non-essential drugs rather than concealing them"
+        ],
+        [
+          "3. Is a viable open alternative available?",
+          "Yes -> USE ALTERNATIVE; No -> proceed",
+          "Choose least restrictive route/preparation"
+        ],
+        [
+          "4. Does patient have mental capacity?",
+          "Yes -> DO NOT GIVE (unless MHA applies); No -> proceed",
+          "Document capacity examination & evidence of incapacity in notes"
+        ],
+        [
+          "5. Valid Health & Welfare LPA or ADRT present?",
+          "If LPA/ADRT prevents or conflicts -> DO NOT GIVE; If none / no conflict -> proceed [printed Fig 6.2 inverts Yes/No labels!]",
+          "Involve Health & Welfare attorney in Best Interests meeting"
+        ],
+        [
+          "6. Agreement at MDT Best Interests meeting (+ MHA/DoLS check)?",
+          "No -> Second opinion / ethics forum / legal advice; Yes -> proceed",
+          "Apply MHA in preference to MCA if criteria met; apply DoLS if covert drug restricts liberty"
+        ],
+        [
+          "7. Has pharmacy confirmed how to give covertly?",
+          "No -> DO NOT GIVE (seek alternative prep); Yes -> Give covertly with care plan",
+          "Amend drug chart/ePMA, observe consumption, document & review regularly"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Repeat mental capacity review, covert care-plan review, observed dose ingestion, adverse effects/sedation (DoLS trigger), and validity of MHA/DoLS authorisation",
+      "when": "At every administration (observed ingestion), regularly per care plan, before any significant medication change, and IMMEDIATELY upon any sign of regained capacity",
+      "action_threshold": "Any regained capacity invalidates MCA/DoLS covert authority -> stop covert dosing immediately; any significant drug change risking AEs requires a new Best Interests meeting."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Commonly required in moderate-to-severe dementia where patients lack insight/capacity yet recognise and refuse visible tablets; strictly governed under UK MCA/DoLS and NICE SC1 care-home standards.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CRITICAL FLOWCHART ERROR IN PRINTED FIGURE 6.2 (p.698): The 'Yes' and 'No' labels exiting 'Does attorney or ADRT prevent or conflict with treatment plan medication?' are INVERTED — if an attorney or valid ADRT DOES prevent/conflict, you MUST NOT GIVE covertly.",
+    "NEVER GIVE COVERTLY TO A CAPACITOUS PATIENT (OUTSIDE MHA): Respect capacitous refusals; immediately re-assess and stop covert dosing if a patient under MCA/DoLS regains capacity.",
+    "NEVER CRUSH OR MIX WITHOUT PHARMACY APPROVAL: Pharmacist confirmation of stability, release profile, and food/drink compatibility is mandatory before covert administration.",
+    "DoLS / DEPRIVATION OF LIBERTY TRIGGER: Covert psychiatric medication that sedates, reduces mobility, or controls behaviour can itself create a deprivation of liberty requiring formal DoLS (or MHA/Court of Protection) authorisation."
+  ],
+  "notes": [
+    "This guidance reflects UK legislation (England & Wales MCA 2005 / MHA 1983/2007 / DoLS); legal frameworks differ in other jurisdictions."
+  ],
+  "verify_flags": [
+    "CRITICAL FLOWCHART LOGIC INVERSION (Book p.698 | PDF p.722, Figure 6.2): Exiting the box 'Does attorney or ADRT prevent or conflict with treatment plan medication?', the printed flowchart puts 'No' leading to 'DO NOT GIVE' and 'Yes' leading to 'Is there agreement at Best Interest discussion?' — these Yes/No labels are inverted (a conflicting attorney or valid ADRT MUST lead to 'DO NOT GIVE', whereas no conflict proceeds to Best Interests discussion)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "ch01-negative-symptoms",
+  "title": "Negative Symptoms of Schizophrenia: Primary vs Secondary Causes, Cariprazine/Amisulpride, Augmentation & BAP Recommendations",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "second_line",
+  "condition_tags": [
+    "negative-symptoms",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "cariprazine",
+    "citalopram",
+    "clonidine",
+    "clozapine",
+    "fluvoxamine",
+    "lamotrigine",
+    "memantine",
+    "mianserin",
+    "mirtazapine",
+    "olanzapine",
+    "pimavanserin",
+    "quetiapine",
+    "reboxetine",
+    "risperidone",
+    "selegiline",
+    "topiramate",
+    "xanomeline-trospium"
+  ],
+  "drug_roles": {
+    "amisulpride": "Among the most promising antipsychotics for primary negative symptoms (2023 review; relatively robust data alongside cariprazine and aripiprazole)",
+    "aripiprazole": "Relatively robust data suggesting benefit for negative symptoms alongside cariprazine and amisulpride",
+    "cariprazine": "Among the most promising antipsychotics for predominant/primary negative symptoms (outperformed risperidone in pivotal RCT); some evidence adding cariprazine to clozapine may help residual negative symptoms",
+    "citalopram": "Review of meta-analyses suggested beneficial effect as adjunctive SSRI for negative symptoms",
+    "clonidine": "Experimental augmentation agent with promising RCT data for negative symptoms",
+    "clozapine": "Only medication with convincing TRS superiority, though short-term superiority specifically for negative symptoms remains uncertain (low bradykinesia/EPS liability confounds overlap with expressive deficits); adding cariprazine may help residual negative symptoms",
+    "fluvoxamine": "Review of meta-analyses suggested beneficial effect as adjunctive SSRI for negative symptoms",
+    "lamotrigine": "Inconsistent meta-analysis findings for lamotrigine augmentation of clozapine",
+    "memantine": "Three meta-analyses suggest a beneficial response with add-on memantine (glutamate modulator) for negative symptoms",
+    "mianserin": "Alpha-2 antagonist with meta-analytic review evidence of benefit as an antidepressant adjunct for negative symptoms",
+    "mirtazapine": "Alpha-2 antagonist with meta-analytic review evidence of benefit as an antidepressant adjunct for negative symptoms",
+    "olanzapine": "Single trials suggest olanzapine may be more effective than risperidone for negative symptoms",
+    "pimavanserin": "Potent 5-HT2A inverse agonist/antagonist with small RCT benefit (ADVANCE) for negative symptoms",
+    "quetiapine": "Single trials suggest quetiapine may be more effective than risperidone for negative symptoms",
+    "reboxetine": "Noradrenaline reuptake inhibitor that may have some adjunctive activity for negative symptoms",
+    "risperidone": "Outperformed by cariprazine (and in single trials by olanzapine/quetiapine) for negative symptoms; tested with adjunctive palmitoylethanolamide",
+    "selegiline": "Small RCTs demonstrated some benefit as an augmentation agent for negative symptoms",
+    "topiramate": "Glutamate antagonist that may have some efficacy for symptom reduction including negative symptoms",
+    "xanomeline-trospium": "Xanomeline (as Cobenfy) listed among experimental/emerging agents with promising data for negative symptoms"
+  },
+  "synonyms": [
+    "primary negative symptoms",
+    "secondary negative symptoms",
+    "avolition",
+    "expressive deficits",
+    "cariprazine negative symptoms",
+    "antidepressant augmentation negative symptoms"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Negative symptoms",
+    "book_pages": "34-39",
+    "pdf_pages": "58-63",
+    "tables_figures": [
+      "Summary and recommendations box (p.36)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Identify & Treat Secondary Causes First (Positive Symptoms, Depression, EPS/Bradykinesia, High Antipsychotic Dose, Substance Use, Under-Stimulation)",
+      "drug_id": "cariprazine",
+      "dose": "Use the lowest effective dose of the antipsychotic with the best efficacy–tolerability balance; if primary negative symptoms persist, consider switching toward cariprazine or amisulpride (or cautious trial of add-on antidepressant / memantine / cariprazine)",
+      "evidence": "Maudsley 15e (pp.34–36, BAP 2020 Summary): No widely accepted, well-replicated proof exists for enduring clinically significant pharmacological benefit in persistent primary negative symptoms; cariprazine and amisulpride hold the most promise."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DISTINGUISH PRIMARY VS SECONDARY NEGATIVE SYMPTOMS & INTERVENE EARLY (pp.34, 36): Negative symptoms span 2 main subdomains — EXPRESSIVE DEFICITS (decreased verbal output, blunted affect, reduced spontaneous movement) and AVOLITION/AMOTIVATION (reduced interests, goals, purposeful/social activity) — and affect ~60% of established schizophrenia patients (up to 20% have persistent PRIMARY negative symptoms, an enduring deficit state). Treat psychosis as EARLY as possible (may protect against negative symptoms, though subtle negative-symptom onset also lengthens DUP). ALWAYS exclude and treat SECONDARY negative symptoms first: (1) unresolved positive symptoms, (2) depression/demoralisation, (3) drug-induced parkinsonism/BRADYKINESIA & dysphoria, (4) high-dose antipsychotic therapy, (5) chronic substance/alcohol misuse, and (6) social deprivation, lack of stimulation, and institutionalisation.",
+      "drug": "Optimise antipsychotic to lowest effective dose, detect/treat EPS (bradykinesia) & depression, and address environmental/psychosocial deprivation",
+      "drug_id": "amisulpride",
+      "dose": "Reduce excessive antipsychotic doses; treat comorbid depression or parkinsonism before adding unproven agents",
+      "duration": "Ongoing assessment beyond the acute psychotic episode",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANTIPSYCHOTIC CHOICE FOR PERSISTENT NEGATIVE SYMPTOMS (pp.35–36): Against expectations, there is NO consistent class superiority of SGAs over FGAs (a 2015 38-RCT meta-analysis showed statistically significant SGA reduction that failed to reach minimal clinically detectable improvement). Among individual antipsychotics: (1) MOST PROMISING FOR PRIMARY NEGATIVE SYMPTOMS -> CARIPRAZINE and AMISULPRIDE (2023 review), with relatively robust support also for ARIPIPRAZOLE; single trials favour olanzapine and quetiapine over risperidone. (2) CLOZAPINE -> Convincingly superior for TRS overall, though specific short-term superiority for negative symptoms is uncertain (partly confounded by low bradykinesia/EPS overlap); adding CARIPRAZINE to clozapine has some evidence for residual negative symptoms.",
+      "drug": "Consider cariprazine or amisulpride (or aripiprazole) when negative symptoms predominate; consider adjunctive cariprazine for residual negative symptoms on clozapine",
+      "drug_id": "cariprazine",
+      "dose": "Standard licensed dosing while minimising EPS/parkinsonism",
+      "duration": "Evaluate expressive deficits and avolition systematically over an adequate trial",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "AUGMENTATION & EXPERIMENTAL OPTIONS (BAP 2020 GUIDANCE, pp.35–36): There is insufficient evidence to recommend any specific drug for persistent primary negative symptoms, though a time-limited trial of an add-on medication with RCT support (minimising PK/PD adverse-effect compounding) may be considered: (1) ANTIDEPRESSANT AUGMENTATION -> Modest/inconsistent efficacy (2006 Cochrane positive for affective flattening, alogia, avolition; one meta-analysis showed benefit only with FGAs; review of meta-analyses favoured FLUVOXAMINE, CITALOPRAM, MIRTAZAPINE, MIANSERIN, plus some activity for REBOXETINE); (2) GLUTAMATE MODULATORS -> Add-on MEMANTINE supported by 3 meta-analyses; TOPIRAMATE may have some efficacy; LAMOTRIGINE augmentation of clozapine inconsistent; MINOCYCLINE FAILED in large RCT and BeneMin early-schizophrenia trial; (3) OTHER / EXPERIMENTAL -> Ginkgo biloba, COX-2 inhibitors (small effect), selegiline, pramipexole, topical testosterone, ondansetron, granisetron, palmitoylethanolamide (+ risperidone), PIMAVANSERIN (5-HT2A inverse agonist), roluperidone, pregnenolone, raloxifene (women), levetiracetam, CLONIDINE, nanocurcumin, XANOMELINE (Cobenfy), berberine, fingolimod; neuromodulation -> rTMS (mixed but promising), tDCS (limited/inconsistent).",
+      "drug": "If trialling augmentation, consider best-supported low-interaction options (antidepressant such as mirtazapine/fluvoxamine/citalopram, or memantine; avoid failed minocycline)",
+      "drug_id": "mirtazapine",
+      "dose": "Choose augmenting agent to minimise PK/PD drug interactions and compounded side effects; stop if no clear objective gain",
+      "duration": "Time-limited specialist trial with objective symptom rating",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient exhibits blunted affect, slowed movement, and reduced spontaneity while on an FGA or high-dose SGA",
+      "action": "Assess closely for secondary negative symptoms caused by drug-induced parkinsonism (bradykinesia), antipsychotic dysphoria, or depression — lower dose or switch to a lower-EPS agent before diagnosing primary negative symptoms."
+    },
+    {
+      "condition": "Patient on clozapine has persistent residual negative symptoms",
+      "action": "Some evidence supports adding cariprazine to clozapine (monitor carefully for tolerability and interactions); lamotrigine augmentation findings are inconsistent."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Summary of Pharmacological Strategies Studied for Negative Symptoms (pp.35–36)",
+      "headers": [
+        "Strategy / Class",
+        "Agents",
+        "Maudsley 15e / BAP 2020 Appraisal"
+      ],
+      "rows": [
+        [
+          "Promising antipsychotics",
+          "Cariprazine, amisulpride (also aripiprazole; single trials: olanzapine, quetiapine > risperidone)",
+          "Cariprazine and amisulpride considered most promising for primary negative symptoms; no consistent class-wide SGA > FGA benefit"
+        ],
+        [
+          "Clozapine & clozapine add-on",
+          "Clozapine; clozapine + cariprazine",
+          "Clozapine negative-symptom specificity uncertain (confounded by low EPS); add-on cariprazine may help residual negative symptoms"
+        ],
+        [
+          "Antidepressant augmentation",
+          "Fluvoxamine, citalopram, mirtazapine, mianserin, reboxetine",
+          "Modest/inconsistent efficacy; benefit may be clearest when added to FGAs; watch PK/PD interactions (e.g. fluvoxamine CYP inhibition!)"
+        ],
+        [
+          "Glutamate / anti-inflammatory",
+          "Memantine, topiramate, lamotrigine, minocycline",
+          "Memantine supported by 3 meta-analyses; topiramate some signal; lamotrigine inconsistent; minocycline FAILED in large RCT & BeneMin"
+        ],
+        [
+          "Experimental / neuromodulation",
+          "Pimavanserin, xanomeline (Cobenfy), selegiline, clonidine, raloxifene, rTMS, tDCS",
+          "Small/promising experimental RCTs (rTMS mixed/promising); insufficient evidence for routine recommendation"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Differentiation of expressive deficits/avolition from parkinsonian bradykinesia, depression, positive symptoms, and environmental deprivation",
+      "when": "At baseline and after resolution of acute psychotic episode, plus before and during any augmentation trial",
+      "action_threshold": "Discontinue off-label augmenting agents if no meaningful functional or negative-symptom improvement occurs."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Chronic alcohol/substance misuse can cause secondary negative symptoms; note paradoxically, cannabis-associated psychosis cohorts sometimes show fewer negative symptoms due to lower neurodevelopmental risk rather than any beneficial drug effect."
+  },
+  "warnings": [
+    "NO PROVEN ROUTINE PHARMACOTHERAPY FOR PRIMARY NEGATIVE SYMPTOMS: Always rule out secondary causes (bradykinesia/EPS, depression, excessive antipsychotic dose, under-stimulation) first.",
+    "AVOID COMPOUNDED PK/PD INTERACTIONS WHEN AUGMENTING: For example, fluvoxamine potently inhibits CYP1A2/2C19 and can dangerously elevate clozapine/olanzapine levels if chosen carelessly.",
+    "MINOCYCLINE INEFFECTIVE: Both a large RCT and the BeneMin early-schizophrenia trial failed to show clinical benefit for negative symptoms."
+  ],
+  "notes": [
+    "Negative symptoms account for much of the long-term morbidity and poor functional outcome in schizophrenia (~60% prominent negative symptoms; up to 20% persistent primary deficit).",
+    "Early identification and effective treatment of first-episode psychosis may reduce subsequent negative-symptom burden."
+  ],
+  "verify_flags": [
+    "TYPO IN MAIN TEXT (Book p.35 | PDF p.59): Prints 'Adding minocycline, an antibiotic and inflammatory drug' instead of 'anti-inflammatory drug'."
+  ],
+  "status": "approved"
+}

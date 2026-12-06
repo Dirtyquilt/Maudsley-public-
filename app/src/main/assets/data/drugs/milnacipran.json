@@ -1,0 +1,18 @@
+{
+  "id": "milnacipran",
+  "generic_name": "Milnacipran",
+  "drug_class": "Antidepressant (SNRI)",
+  "brands": [
+    "Ixel",
+    "Savella"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressant-induced-arrhythmia",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch08-hepatic-impairment-p1",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1"
+  ],
+  "is_example": false
+}

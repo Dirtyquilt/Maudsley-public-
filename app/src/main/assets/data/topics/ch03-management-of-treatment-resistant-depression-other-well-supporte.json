@@ -1,0 +1,141 @@
+{
+  "id": "ch03-management-of-treatment-resistant-depression-other-well-supporte",
+  "title": "Treatment-resistant depression (TRD): other well-supported treatments — ketamine, esketamine, lamotrigine, ECT & T3 (Table 3.4)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-depression",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "ketamine",
+    "esketamine",
+    "lamotrigine",
+    "liothyronine"
+  ],
+  "drug_roles": {
+    "ketamine": "well-supported TRD option — IV 0.5mg/kg over 40 min (hospital; pre-treatment ECG required) or oral 0.5-1.25mg/kg (unlicensed); very rapid onset (hours) including anti-suicidality & high remission rate",
+    "esketamine": "licensed intranasal TRD option in most countries (28-84mg); rapid onset & maintained effect with repeated dosing; watch transient BP rise, dissociation & arrhythmia risk",
+    "lamotrigine": "well-supported TRD adjunct (100mg, 200mg & 400mg/day used) — probably the BEST-TOLERATED augmentation strategy; slow titration & rash risk; optimal dose unclear",
+    "liothyronine": "tri-iodothyronine (T3) augmentation (20-50mcg/day; higher doses safely used); usually well tolerated, may help bipolar depression, requires clinical/biochemical TFT monitoring & specialist referral; NO benefit in non-refractory MDD"
+  },
+  "synonyms": [
+    "Table 3.4",
+    "tri-iodothyronine",
+    "T3 augmentation",
+    "ECT in TRD",
+    "lamotrigine TRD",
+    "ketamine TRD",
+    "esketamine TRD"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Management of treatment-resistant depression – other well-supported treatments",
+    "book_pages": "351-352",
+    "pdf_pages": "375-376",
+    "tables_figures": [
+      "Table 3.4 (p.351)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Add Ketamine (IV/Oral) or Intranasal Esketamine",
+      "drug_id": "ketamine",
+      "start_dose": "IV: 0.5mg/kg over 40 minutes; Intranasal esketamine: 28-84mg; Oral ketamine: 0.5-1.25mg/kg (unlicensed)",
+      "usual_dose": "Repeated dosing required to maintain response (see Ketamine protocol Table 3.6)",
+      "max_dose": "See Table 3.6",
+      "route": "IV / Intranasal / PO",
+      "frequency": "Repeated specialist sessions",
+      "notes": "Very rapid response within hours including anti-suicidal effects; high remission rate; pre-treatment ECG required for IV form; monitor BP, heart rate, arrhythmias, confusion & dissociation."
+    },
+    {
+      "drug": "Add Lamotrigine",
+      "drug_id": "lamotrigine",
+      "start_dose": "Mandatory slow titration (minimise rash risk)",
+      "usual_dose": "100mg, 200mg, or 400mg/day (optimal dosing unclear)",
+      "max_dose": "400mg/day (Table 3.4)",
+      "route": "PO",
+      "frequency": "Once or twice daily",
+      "notes": "Reasonably well researched, quite widely used, and probably the BEST-TOLERATED augmentation strategy."
+    },
+    {
+      "drug": "Add Tri-iodothyronine (Liothyronine / T3)",
+      "drug_id": "liothyronine",
+      "start_dose": "20mcg/day",
+      "usual_dose": "20-50mcg/day (higher doses have been safely used)",
+      "max_dose": "50mcg/day standard (higher doses reported)",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "Usually well tolerated with good literature support; may also work in bipolar depression. Requires specialist referral and clinical + biochemical TFT monitoring. NO advantage over antidepressant alone in non-refractory illness."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CHOOSE AMONG LESS COMMONLY USED, WELL-SUPPORTED SPECIALIST OPTIONS (Table 3.4 — no order preference): (1) Ketamine (0.5mg/kg IV over 40 min in hospital with pre-treatment ECG; or oral 0.5-1.25mg/kg [no licensed products]) OR Intranasal Esketamine (28-84mg, licensed in most countries) — very rapid onset within hours including anti-suicidal effect, high remission rate, repeated treatment required. (2) Lamotrigine (100, 200, or 400mg/day) — probably best-tolerated augmentation, limited by slow titration and rash risk. (3) ECT — well-established and effective, usually combined with other treatments and reserved for last-line or urgent rapid-response situations (requires general anaesthetic & specialist referral). (4) Tri-iodothyronine / T3 (20-50mcg/day; higher doses safely used) — good evidence in refractory depression (and possibly bipolar depression), NO benefit in non-refractory MDD; requires specialist referral & TFT monitoring.",
+      "drug": "Ketamine / Esketamine / Lamotrigine / Liothyronine (T3) / ECT",
+      "drug_id": "ketamine",
+      "dose": "See Table 3.4",
+      "duration": "Specialist TRD management",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Rapid response required (severe suicidality / life-threatening depression)",
+      "action": "Consider IV Ketamine / Intranasal Esketamine (response within hours including anti-suicidality) OR Electroconvulsive Therapy (ECT)."
+    },
+    {
+      "condition": "Non-refractory major depressive disorder",
+      "action": "Do NOT add tri-iodothyronine (T3) routinely — evidence shows no advantage over antidepressant monotherapy in non-refractory illness."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.4 Less commonly used, well-supported treatments for treatment-resistant depression (no order preference, p.351)",
+      "headers": [
+        "Treatment & dose",
+        "Advantages",
+        "Disadvantages"
+      ],
+      "rows": [
+        ["Add Ketamine (0.5mg/kg IV over 40 min; oral 0.5-1.25mg/kg unlicensed) OR Intranasal Esketamine (28-84mg, licensed)", "Very rapid response (within hours) including anti-suicidal effect; high remission rate; maintained response with repeated doses; usually well tolerated at sub-anaesthetic dose", "IV requires hospital administration & pre-treatment ECG; cognitive/dissociative & psychiatric effects; transient BP rise, tachycardia & arrhythmias; AEs may be underestimated; repeated dosing needed"],
+        ["Add Lamotrigine (100mg, 200mg & 400mg/day used)", "Reasonably well researched; quite widely used; probably the best-tolerated augmentation strategy", "Slow titration; risk of rash; optimal dosing unclear"],
+        ["ECT", "Well established; effective; strong literature support", "Requires general anaesthetic & specialist referral; usually last-line or when rapid response needed; usually combined with other treatments"],
+        ["Add Tri-iodothyronine / Liothyronine (20-50mcg/day; higher doses safely used)", "Usually well tolerated; good literature support; may be effective in bipolar depression", "Clinical & biochemical TFT monitoring required; needs specialist referral; some negative studies; NO advantage over antidepressant alone in non-refractory MDD"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Pre-treatment ECG + BP/HR (for IV ketamine/esketamine); clinical & biochemical TFTs (for liothyronine T3); skin rash check (for lamotrigine)",
+      "when": "Baseline and during treatment",
+      "action_threshold": "Do not administer IV ketamine without pre-treatment ECG; monitor for thyrotoxicosis clinically and biochemically on T3."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "For intranasal esketamine, starting dose in older adults is 28mg (see Table 3.6, p.359).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Pre-treatment ECG is REQUIRED for IV ketamine due to transient BP surges, tachycardia, and arrhythmia risk.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "IV ketamine requires hospital administration, pre-treatment ECG, and cardiovascular/psychiatric monitoring; repeated dosing is required to sustain response.",
+    "Ketamine adverse effects may have been underestimated in clinical trials.",
+    "Tri-iodothyronine (T3) requires specialist referral plus clinical and biochemical TFT monitoring, and has NO benefit in non-refractory depression.",
+    "Lamotrigine requires slow titration to minimise serious rash risk."
+  ],
+  "notes": [
+    "Book p.352 contains References."
+  ],
+  "verify_flags": [
+    "Minor oral ketamine dosing difference within Chapter 3: Table 3.4 (Book p.351 | PDF p.375) prints oral ketamine dose as '0.5-1.25mg/kg', whereas Table 3.6 (Book p.359 | PDF p.383) prints oral ketamine as '0.5-5.0mg/kg' (0.5-2.0mg/kg regular lower doses; 2.0-5.0mg/kg intermittent higher doses)."
+  ],
+  "status": "approved"
+}

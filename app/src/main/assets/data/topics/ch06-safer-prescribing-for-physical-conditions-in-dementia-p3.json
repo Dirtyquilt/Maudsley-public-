@@ -1,0 +1,198 @@
+{
+  "id": "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3",
+  "title": "Safer Prescribing for Physical Conditions in Dementia (Part 3 of 3): Complete Quick-Reference Table 6.5 (Recommended vs Avoided Drugs)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "dementia-cognitive-decline",
+    "older-adults-depression-dosing"
+  ],
+  "drug_tags": [
+    "atropine",
+    "buprenorphine",
+    "cyproheptadine",
+    "donepezil",
+    "hydroxyzine",
+    "hyoscine-hydrobromide",
+    "methadone",
+    "pirenzepine",
+    "promethazine"
+  ],
+  "drug_roles": {
+    "atropine": "Table 6.5: AVOID atropine sulphate for GI antispasmodic use; sublingual atropine listed as recommended option for hypersalivation",
+    "buprenorphine": "Table 6.5 Pain row: Listed among recommended analgesics in dementia (alongside paracetamol, oxycodone & topical NSAIDs)",
+    "cyproheptadine": "Table 6.5 Allergic conditions row: 1st-gen antihistamine listed under drugs to AVOID in dementia",
+    "donepezil": "Table 6.5 Myasthenia gravis row: Central AChEI example whose cholinergic AEs (nausea/vomiting) are compounded by peripheral AChEIs (neostigmine, pyridostigmine)",
+    "hydroxyzine": "Table 6.5 Allergic conditions row: 1st-gen antihistamine listed under drugs to AVOID in dementia",
+    "hyoscine-hydrobromide": "Table 6.5 Hypersalivation row: Listed under drugs to AVOID in dementia (prefer pirenzepine or sublingual atropine)",
+    "methadone": "Table 6.5 Pain row: Listed under analgesics to AVOID in dementia (alongside pethidine, pentazocine, dextropropoxyphene, codeine & tramadol)",
+    "pirenzepine": "Table 6.5 Hypersalivation row: Recommended alternative to hyoscine hydrobromide in dementia",
+    "promethazine": "Table 6.5 Allergic conditions row: 1st-gen antihistamine listed under drugs to AVOID in dementia"
+  },
+  "synonyms": [
+    "Table 6.5",
+    "drugs to avoid in dementia",
+    "recommended drugs in dementia",
+    "physical health dementia summary",
+    "safer prescribing dementia"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Safer prescribing for physical conditions in dementia (Part 3 of 3)",
+    "book_pages": "663-666",
+    "pdf_pages": "687-690",
+    "tables_figures": [
+      "Table 6.5 Recommended drugs and drugs to avoid in dementia (pp.663-664)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Use Table 6.5 Quick-Reference Substitutions Across All 14 Common Physical Conditions in Dementia",
+      "drug_id": "",
+      "dose": "Swap high-CNS-burden drugs (1st-gen antihistamines, hyoscine hydrobromide, atropine sulphate, dicycloverine, pethidine/codeine/tramadol/methadone, oxybutynin/tolterodine, cyclizine/metoclopramide/prochlorperazine) for cognitively safer Table 6.5 alternatives",
+      "evidence": "Maudsley 15e (pp.663–664, Table 6.5; adapted from Bishara et al. 2014): Consolidated clinical lookup for physical comorbidities in dementia."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ALLERGY, RESPIRATORY, CARDIOMETABOLIC & INFECTION SUBSTITUTIONS (Table 6.5, p.663): (1) ALLERGIES: Avoid chlorphenamine, PROMETHAZINE, HYDROXYZINE, CYPROHEPTADINE, cyclizine -> use cetirizine, loratadine, fexofenadine. (2) ASTHMA/COPD: β-agonists, inhaled anticholinergics, and theophylline are recommended (inhaled anticholinergics not reported to impair cognition). (3) HYPERLIPIDAEMIA: All statins safe; atorvastatin & pravastatin cross BBB less. (4) HYPERTENSION: Avoid β-blockers where possible -> CCBs, ACEIs & ARBs may improve cognition. (5) INFECTIONS: Delirium reported mostly with quinolones and macrolides, but treating infection is vital -> use the most appropriate antibiotic. (6) MYASTHENIA GRAVIS: Peripheral AChEIs (neostigmine, pyridostigmine) add cholinergic AEs (nausea/vomiting) to central AChEIs (DONEPEZIL).",
+      "drug": "Apply Table 6.5 first-choice substitutions for allergy, respiratory, lipid, BP, infection & myasthenia comorbidities",
+      "drug_id": "donepezil",
+      "dose": "Prefer 2nd-gen antihistamines, CCBs/ACEIs/ARBs, atorvastatin/pravastatin, and targeted antibiotics",
+      "duration": "Verify during every physical-health prescribing episode in dementia",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "GI, HYPERSALIVATION, PAIN & UROLOGICAL SUBSTITUTIONS (Table 6.5, pp.663–664): (1) CONSTIPATION: Laxatives safe; untreated constipation worsens cognition. (2) DIARRHOEA: Loperamide low-potency anticholinergic (may add to total burden). (3) HYPERSALIVATION: Avoid HYOSCINE HYDROBROMIDE -> use PIRENZEPINE or sublingual ATROPINE. (4) NAUSEA/VOMITING: Avoid cyclizine, metoclopramide, prochlorperazine -> use domperidone (observe strict cardiac/1-week limits) or 5HT3 antagonists. (5) GI ANTISPASMODICS: Avoid atropine sulphate & dicycloverine -> use alverine, mebeverine, peppermint oil, hyoscine-n-butylbromide (note: Table 6.5 also prints propantheline bromide, which conflicts with its AEC score 2 in Table 6.4 — see verify_flags!). (6) PAIN: Avoid pethidine, pentazocine, dextropropoxyphene, codeine, tramadol, METHADONE (caution fentanyl patches in opioid-naïve & morphine for palliative/refractory pain) -> use paracetamol, oxycodone, BUPRENORPHINE, topical NSAIDs. (7) URINARY FREQUENCY (OAB): Avoid oxybutynin & tolterodine -> use darifenacin, trospium, fesoterodine (limited data, low theoretical BBB crossing), or solifenacin if others unavailable. (8) URINARY RETENTION: Alpha blockers not known to affect cognition.",
+      "drug": "Use pirenzepine, 5HT3 antagonists, paracetamol/oxycodone/buprenorphine & trospium/darifenacin per Table 6.5",
+      "drug_id": "buprenorphine",
+      "dose": "Avoid propantheline despite its Table 6.5 listing (AEC score = 2 in Table 6.4); avoid oxybutynin, tolterodine, pethidine, codeine, tramadol & methadone",
+      "duration": "Review cumulative anticholinergic burden after every change",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with dementia has severe palliative or treatment-resistant pain not controlled by paracetamol, topical NSAIDs, oxycodone, or buprenorphine",
+      "action": "Morphine may be indicated, used cautiously with proactive monitoring for cognitive and sedative adverse effects; exercise extreme caution with fentanyl patches in opioid-naïve patients."
+    },
+    {
+      "condition": "Patient with dementia develops urinary frequency/OAB requiring antimuscarinic therapy",
+      "action": "Avoid oxybutynin and tolterodine; prefer trospium, darifenacin, or fesoterodine (use solifenacin only if others are unavailable, as some cognitive adverse effects are reported)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.5 Recommended Drugs and Drugs to Avoid in Dementia (pp.663–664)",
+      "headers": [
+        "Condition (Class)",
+        "Drugs to Avoid in Dementia",
+        "Recommended Drugs / Clinical Guidance"
+      ],
+      "rows": [
+        [
+          "Allergic conditions (Antihistamines)",
+          "Chlorphenamine, promethazine, hydroxyzine, cyproheptadine, cyclizine (& other 1st-gen)",
+          "Cetirizine, loratadine, fexofenadine (& other 2nd-gen antihistamines)"
+        ],
+        [
+          "Asthma / COPD (Bronchodilators)",
+          "None listed",
+          "Beta agonists; inhaled anticholinergics (not reported to affect cognition); theophylline"
+        ],
+        [
+          "Constipation (Laxatives)",
+          "None",
+          "No negative cognitive impact; constipation itself may worsen cognition"
+        ],
+        [
+          "Diarrhoea (Loperamide)",
+          "Additive anticholinergic caution",
+          "Low-potency anticholinergic — not known to impair cognition alone, but may add to cumulative anticholinergic burden"
+        ],
+        [
+          "Hyperlipidaemia (Statins)",
+          "None listed",
+          "All are safe; atorvastatin and pravastatin are less likely to cross the BBB"
+        ],
+        [
+          "Hypersalivation (Anticholinergics)",
+          "Hyoscine hydrobromide",
+          "Pirenzepine; atropine (sublingually)"
+        ],
+        [
+          "Hypertension (Antihypertensives)",
+          "Beta blockers (avoidance may not always be possible)",
+          "CCBs, ACE inhibitors & ARBs may all improve cognitive function"
+        ],
+        [
+          "Infections (Antibiotics)",
+          "Delirium reported mostly with quinolones & macrolides",
+          "Treating infection is critical — always use the most appropriate antibiotic"
+        ],
+        [
+          "Myasthenia gravis (Peripheral AChEIs)",
+          "Additive cholinergic risk with central AChEIs",
+          "Neostigmine/pyridostigmine may compound cholinergic AEs (e.g. nausea/vomiting) of donepezil etc."
+        ],
+        [
+          "Nausea / vomiting (Antiemetics)",
+          "Cyclizine, metoclopramide, prochlorperazine",
+          "Domperidone (observe cardiac/QT/1-week restrictions); serotonin 5HT3 receptor antagonists"
+        ],
+        [
+          "Other GI conditions (Antispasmodics)",
+          "Atropine sulphate, dicycloverine hydrochloride",
+          "Alverine, mebeverine, peppermint oil, hyoscine-n-butylbromide [Table 6.5 also prints propantheline bromide — see verify_flags: AEC score = 2!]"
+        ],
+        [
+          "Pain (Analgesics)",
+          "Pethidine, pentazocine, dextropropoxyphene, codeine, tramadol, methadone",
+          "Paracetamol, oxycodone, buprenorphine, topical NSAIDs (where appropriate). Caution: fentanyl patches in opioid-naïve; morphine for resistant/palliative pain only"
+        ],
+        [
+          "Urinary frequency (OAB anticholinergics)",
+          "Oxybutynin, tolterodine",
+          "Fesoterodine (limited data; non-selective, theoretically very low BBB entry), darifenacin, trospium; solifenacin (if others unavailable — some cognitive AE reports)"
+        ],
+        [
+          "Urinary retention (Alpha blockers)",
+          "None listed",
+          "Not known to have effects on cognitive function"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Cognition, delirium, falls, bowel habit & cumulative AEC score whenever adding physical-health drugs in dementia",
+      "when": "At prescribing and follow-up of any comorbid medical therapy",
+      "action_threshold": "Any new confusion or functional drop after starting an analgesic, antibiotic, antiemetic, or urological agent requires immediate medication review against Table 6.5."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Table 6.5 serves as the bedside lookup for safer physical-health substitutions across 14 common comorbidities in older adults with dementia.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Beta blockers should be avoided where possible in dementia hypertension (CCBs, ACEIs, ARBs preferred); domperidone and 5HT3 antagonists carry cardiac/QT precautions.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "INTERNAL TABLE CONFLICT ON PROPANTHELINE BROMIDE: Table 6.5 (p.664) lists propantheline bromide as a recommended GI antispasmodic in dementia, whereas Table 6.4 (p.656) assigns propantheline an AEC score of 2 (stop/switch) — prefer alverine, mebeverine, peppermint oil, or hyoscine butylbromide.",
+    "AVOID HIGH-RISK OPIOIDS & OAB DRUGS: Avoid pethidine, pentazocine, dextropropoxyphene, codeine, tramadol, methadone, oxybutynin, tolterodine, and all 1st-gen antihistamines in dementia."
+  ],
+  "notes": [
+    "Table 6.5 is adapted from Bishara et al. (Int J Geriatr Psychiatry 2014; 29:1230–1241); cross-check individual AEC scores in Part 1 (Table 6.4) and clinical rationales in Part 2 (pp.659–662)."
+  ],
+  "verify_flags": [
+    "INTERNAL CONTRADICTION BETWEEN TABLE 6.4 & TABLE 6.5 (Book pp.656 & 664 | PDF pp.680 & 688): Table 6.5 lists 'Propantheline bromide' under 'Recommended drugs in dementia' for GI antispasmodics, directly contradicting Table 6.4 (p.656) which scores 'Propantheline – 2' (AEC ≥2 requires stopping/switching per p.654)."
+  ],
+  "status": "approved"
+}

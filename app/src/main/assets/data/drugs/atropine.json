@@ -1,0 +1,16 @@
+{
+  "id": "atropine",
+  "generic_name": "Atropine",
+  "drug_class": "Anticholinergic (Hypersalivation)",
+  "brands": [],
+  "synonyms": [
+    "atropine drops"
+  ],
+  "topic_ids": [
+    "ch01-clozapine-induced-hypersalivation",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3"
+  ],
+  "is_example": false
+}

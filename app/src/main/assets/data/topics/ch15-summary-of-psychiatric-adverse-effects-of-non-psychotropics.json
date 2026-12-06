@@ -1,0 +1,267 @@
+{
+  "id": "ch15-summary-of-psychiatric-adverse-effects-of-non-psychotropics",
+  "title": "Summary of Psychiatric Adverse Effects of Non-Psychotropics: Table 15.3 & Naranjo Causality Assessment",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "biochemical-haematological-and-non-psychotropic-ae",
+    "neurological-conditions-psychiatry"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "propranolol",
+    "selegiline"
+  ],
+  "drug_roles": {
+    "amantadine": "Table 15.3 (Antiparkinsonian): Decreased concentration, sleep disturbances, visual hallucinations, irritability, anxiety, depression, euphoria, fatigue, psychosis, delirium",
+    "propranolol": "Table 15.3 (Beta-blockers): Lipophilic beta-blocker most commonly linked to depressive symptoms, nightmares & sedation, though causality not clearly established",
+    "selegiline": "Table 15.3 (Antiparkinsonian MAO-B inhibitor): Sleep disturbances, agitation & psychosis; primary metabolites include levamfetamines"
+  },
+  "synonyms": [
+    "Table 15.3",
+    "Table 15.4",
+    "Box 15.1",
+    "Naranjo scale",
+    "steroid psychosis",
+    "corticosteroids mania",
+    "mefloquine psychosis",
+    "ciprofloxacin delirium",
+    "isotretinoin",
+    "montelukast",
+    "finasteride",
+    "interferon depression"
+  ],
+  "source": {
+    "chapter": 15,
+    "section": "Summary of psychiatric adverse effects of non-psychotropics",
+    "book_pages": "969-974",
+    "pdf_pages": "1020-1025",
+    "tables_figures": [
+      "Table 15.3 Summary of psychiatric adverse drug reactions (ADRs) with non-psychotropics (pp.969-972)",
+      "Box 15.1 Factors determining the probability of a causal relationship between drugs and psychiatric adverse effects (p.973)",
+      "Table 15.4 Adapted Naranjo adverse drug reaction (ADR) probability scale criteria (p.973)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Evaluate Suspected Non-Psychotropic Psychiatric ADRs Case-by-Case Using Box 15.1 & the Adapted Naranjo Scale (Table 15.4)",
+      "drug_id": "",
+      "dose": "Up to two-thirds of all drugs list potential psychiatric ADRs, mostly from post-marketing surveillance; strongest causal links include glucocorticoids, mefloquine, ciprofloxacin/antibiotics, dopamine agonists & interferon-alpha",
+      "evidence": "Maudsley 15e (pp.969–974, Tables 15.3–15.4 & Box 15.1): Naranjo score >=9 = definite, 5–8 = probable, 1–4 = possible, <=0 = doubtful."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "HIGH-CAUSALITY NON-PSYCHOTROPIC CULPRITS (pp.969–972, Table 15.3): (1) GLUCOCORTICOIDS (betamethasone, prednisolone, prednisone): CLEAR causal link — strongest with depression & mania/hypomania (esp. higher doses); also suicidality, agitation, psychosis, delirium, dementia & cognitive impairment. Onset is often sudden within 1–2 weeks; occurs with oral, parenteral & (less often) inhaled routes; usually responds to dose reduction or gradual discontinuation. (2) ANTIMALARIALS (mefloquine > chloroquine): Early-onset psychosis, hallucinations, panic, suicidality, anxiety, depression & nightmares; reactions can occur even AFTER stopping -> MEFLOQUINE IS CONTRAINDICATED in active or past psychiatric history! Stop immediately & seek medical advice if symptoms emerge. (3) ANTIBIOTICS: ALL antibiotics can cause delirium (higher risk with medical comorbidity); CIPROFLOXACIN causes the most psychiatric ADRs among quinolones (mood changes, agitation, confusion, hallucinations, suicidality) — onset can occur AFTER ONE DOSE! Isoniazid rarely triggers mania/psychosis. (4) ANTIPARKINSONIANS: Dopamine agonists cause MORE psychiatric ADRs than levodopa (psychosis, visual hallucinations, agitation, akathisia, delirium); amantadine (hallucinations, psychosis, delirium, mood); selegiline (agitation, psychosis; levamfetamine metabolites); entacapone (hallucinations, delirium). (5) INTERFERON-ALPHA (much higher risk than IFN-beta): Depression, loss of prior antidepressant efficacy, suicidality, delirium, rare mania/psychosis — responds to antidepressants (which can also be given PREVENTATIVELY!).",
+      "drug": "Prioritise steroids, mefloquine, ciprofloxacin/antibiotics, dopaminergic PD drugs & interferon-alpha in drug-induced psychiatric presentations",
+      "drug_id": "amantadine",
+      "dose": "Never prescribe mefloquine with active/past psychiatric diagnosis; consider preventative antidepressants with IFN-alpha",
+      "duration": "Steroid ADRs typically begin within 1–2 weeks; antibiotic ADRs may appear after a single dose",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MODERATE / EQUIVOCAL / NUANCED AGENTS (pp.969–972, Table 15.3): (1) ANALGESICS: Opioids commonly cause sedation, dysphoria, euphoria, confusion, hallucinations, psychosis & delirium (rare psychosis during withdrawal); 5-HT1 agonists (sumatriptan) cause fatigue, anxiety & panic. (2) CARDIOVASCULAR: Lipophilic beta-blockers (propranolol, metoprolol) > hydrophilic (atenolol, sotalol, nadolol) for nightmares/sedation/depressive symptoms (propranolol most linked to depression, but RCT causality remains equivocal); ACE inhibitors limited (captopril most mood-linked); CCBs (diltiazem, amlodipine) causality unclear; STATINS — RCT reviews do NOT prove causality, though simvastatin has highest BBB penetration -> switching to hydrophilic statins (pravastatin, rosuvastatin) is suggested in suspected moderate–severe ADRs. (3) OTHER AGENTS: 5-alpha-reductase inhibitors (finasteride) — pharmacovigilance links suicidality/psychological AEs in younger alopecia patients (not older BPH patients); CHEMOTHERAPY (esp. methotrexate, fludarabine, cytarabine, 5-FU, cisplatin) — dose-dependent executive/memory/attention impairment, delirium & psychosis; CIMETIDINE — cognitive impairment & delirium; ISOTRETINOIN — meta-analysis found NO causal excess of suicide/psychiatric illness (even lower post-treatment suicide attempt risk), not dose/duration related and no higher risk with prior attempts, but rare idiosyncratic reactions require discontinuation; MONTELUKAST — UK MHRA neuropsychiatric warnings (adults, adolescents, children), systematic review supports anxiety & sleep disorders (not suicide/depression).",
+      "drug": "Weigh causality carefully for beta-blockers, statins, finasteride, isotretinoin & montelukast — switch lipophilic to hydrophilic when appropriate",
+      "drug_id": "propranolol",
+      "dose": "Switch simvastatin -> pravastatin/rosuvastatin or propranolol -> atenolol/hydrophilic agent if suspected ADR; stop isotretinoin if rare idiosyncratic reaction occurs",
+      "duration": "Consult specialist prescriber before stopping essential medical therapy",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DIFFERENTIAL DIAGNOSIS & CAUSALITY SCORING (pp.972–973, Box 15.1 & Table 15.4): Confounders include physical illness, co-prescribed drugs, non-prescribed agents and pre-existing psychiatric illness. Assess 6 core WHO-UMC causality factors (Box 15.1): (1) temporal relationship; (2) known evidence for that specific ADR with that drug; (3) plausible pharmacological mechanism (e.g. dopamine agonists -> psychosis); (4) alternative explanations (pre-existing/de novo illness, other drugs); (5) response to drug withdrawal; (6) effect of rechallenge. Apply the 10-item Adapted Naranjo ADR Probability Scale (Table 15.4): score >=9 = DEFINITE; 5–8 = PROBABLE; 1–4 = POSSIBLE; <=0 = DOUBTFUL. Note that psychiatric ADRs of psychotropics, HIV drugs and antiepileptics are covered in their own chapters.",
+      "drug": "Score suspected non-psychotropic psychiatric ADRs with the 10-item Adapted Naranjo Scale (Table 15.4)",
+      "drug_id": "",
+      "dose": ">=9 Definite | 5–8 Probable | 1–4 Possible | <=0 Doubtful",
+      "duration": "Coordinate with medical/surgical team before withdrawing or substituting the implicated drug",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient develops acute mania, depression, psychosis or delirium within 1–2 weeks of starting oral, parenteral or inhaled glucocorticoids",
+      "action": "High likelihood of corticosteroid-induced psychiatric ADR — liaise with medical team to reduce steroid dose or gradually taper/discontinue (symptoms typically respond to dose reduction)."
+    },
+    {
+      "condition": "Patient on mefloquine develops hallucinations, panic, suicidality, psychosis or severe nightmares",
+      "action": "Advise immediate discontinuation of mefloquine and urgent medical review; never prescribe mefloquine to anyone with an active or past psychiatric diagnosis."
+    },
+    {
+      "condition": "Patient on simvastatin or lipophilic beta-blocker (propranolol) develops suspected moderate-to-severe mood, sleep or cognitive ADR",
+      "action": "Consider switching to a hydrophilic alternative with lower BBB penetration (e.g. pravastatin/rosuvastatin for statins; atenolol/sotalol/nadolol for beta-blockers) in collaboration with GP/cardiologist."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 15.3 Summary of Psychiatric ADRs with Non-Psychotropics (pp.969–972)",
+      "headers": [
+        "Drug / Class",
+        "Psychiatric Adverse Effects",
+        "Key Clinical Comment"
+      ],
+      "rows": [
+        [
+          "Opioids & 5-HT1 agonists (sumatriptan)",
+          "Opioids: sedation, dysphoria, euphoria, confusion, sleep disturbance, hallucinations, psychosis, delirium, dependence | Triptans: fatigue, anxiety, panic",
+          "Relatively common with opioids; rare psychosis during opioid withdrawal"
+        ],
+        [
+          "Antibiotics (cephalosporins, penicillins, quinolones, tetracyclines) & Isoniazid",
+          "Sleep disturbance, nightmares, anxiety, delirium, confusion, depression, agitation, psychosis, suicidality | Isoniazid: mania, psychosis",
+          "ALL antibiotics can cause delirium; CIPROFLOXACIN causes most quinolone psychiatric ADRs (onset can be after 1 dose)"
+        ],
+        [
+          "Antimalarials (chloroquine, mefloquine)",
+          "Psychosis, hallucinations, panic, suicidality, anxiety, depression, restlessness, confusion, abnormal dreams/nightmares",
+          "Early onset; more common with mefloquine; can occur AFTER stopping; CONTRAINDICATED in active/past psychiatric diagnosis"
+        ],
+        [
+          "Antiparkinsonians (levodopa, dopamine agonists, amantadine, selegiline, entacapone)",
+          "Visual hallucinations, psychosis, delirium, agitation, sleep disturbances, depression, hypomania, akathisia, cognitive impairment",
+          "Dopamine agonists > levodopa for psychiatric ADRs; selegiline metabolised to levamfetamines"
+        ],
+        [
+          "Cardiovascular (ACEi, beta-blockers, CCBs, statins)",
+          "Fatigue, sedation, nightmares, cognitive/memory impairment, depression, mood changes, hallucinations, psychosis, delirium",
+          "Captopril most ACEi mood-linked; lipophilic beta-blockers (propranolol) > hydrophilic (causality equivocal); simvastatin highest BBB entry -> try hydrophilic statin (pravastatin/rosuvastatin)"
+        ],
+        [
+          "Glucocorticoids (prednisolone, prednisone, betamethasone)",
+          "Depression, mania/hypomania (esp. higher doses), suicidality, euphoria, agitation, sleep disturbance, psychosis, delirium, dementia, cognitive impairment",
+          "CLEAR causal link; sudden onset within 1–2 weeks; oral, parenteral & inhaled; responds to dose reduction / gradual taper"
+        ],
+        [
+          "5-alpha-reductase inhibitors (finasteride) & Cimetidine",
+          "Finasteride: depression, anxiety, suicidality | Cimetidine: cognitive impairment, delirium",
+          "Finasteride signal seen in younger alopecia patients, NOT older BPH patients"
+        ],
+        [
+          "Chemotherapy (5-FU, methotrexate, fludarabine, cytarabine, cisplatin, bortezomib, ifosfamide, vincristine, asparaginase)",
+          "Common: cognitive impairment (executive, multitasking, memory, attention), delirium, psychosis | Less common: depression, anxiety, suicidality",
+          "Multifactorial & dose-dependent; worse cognition with methotrexate, fludarabine, cytarabine, 5-FU & cisplatin"
+        ],
+        [
+          "Interferons-alpha and -beta",
+          "Depression, loss of antidepressant efficacy, suicidality, delirium, rare psychosis/mania (IFN-alpha)",
+          "Unlikely with IFN-beta, widespread with IFN-alpha; responds to antidepressants (can be PREVENTATIVE)"
+        ],
+        [
+          "Isotretinoin & Montelukast",
+          "Isotretinoin: depression, suicidality, psychosis | Montelukast: sleep disorders, hallucinations, anxiety, depression, OCD symptoms",
+          "Isotretinoin: no epidemiological causal excess (stop if rare idiosyncratic reaction) | Montelukast: UK MHRA warnings; review supports anxiety/sleep (not suicide/depression)"
+        ]
+      ]
+    },
+    {
+      "title": "Table 15.4 Adapted Naranjo ADR Probability Scale Criteria (p.973)",
+      "headers": [
+        "Question",
+        "Yes",
+        "No",
+        "NA / Unknown"
+      ],
+      "rows": [
+        [
+          "1. Are there previous conclusive reports on this reaction?",
+          "+1",
+          "0",
+          "0"
+        ],
+        [
+          "2. Did the ADR appear after the suspected drug was administered?",
+          "+2",
+          "-1",
+          "0"
+        ],
+        [
+          "3. Did the ADR improve when the drug was discontinued?",
+          "+1",
+          "0",
+          "0"
+        ],
+        [
+          "4. Did the ADR appear with rechallenge?",
+          "+2",
+          "-1",
+          "0"
+        ],
+        [
+          "5. Are there alternative causes for the ADR?",
+          "-1",
+          "+2",
+          "0"
+        ],
+        [
+          "6. Did the reaction appear when placebo was given?",
+          "-1",
+          "+1",
+          "0"
+        ],
+        [
+          "7. Was the drug detected in the blood at toxic levels?",
+          "+1",
+          "0",
+          "0"
+        ],
+        [
+          "8. Was the ADR more severe when dose increased, or less severe when decreased?",
+          "+1",
+          "0",
+          "0"
+        ],
+        [
+          "9. Did the patient have a similar reaction to the same or similar drugs previously?",
+          "+1",
+          "0",
+          "0"
+        ],
+        [
+          "10. Was the ADR confirmed by any objective evidence?",
+          "+1",
+          "0",
+          "0"
+        ],
+        [
+          "Total Score Interpretation",
+          ">=9 Definite",
+          "5–8 Probable",
+          "1–4 Possible | <=0 Doubtful"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Structured medication reconciliation & Naranjo causality assessment (Box 15.1 / Table 15.4)",
+      "when": "Whenever new or atypical psychiatric symptoms (delirium, mania, visual hallucinations, psychosis, depression) follow initiation or dose change of a non-psychotropic",
+      "action_threshold": "Naranjo score >=5 (probable/definite) or red-flag drug (mefloquine, steroids, ciprofloxacin, IFN-alpha) warrants urgent review of dose reduction, switching or stopping."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Patients with underlying medical conditions are at higher risk of antibiotic-induced delirium; finasteride suicidality signals were seen in younger alopecia patients rather than older BPH patients.",
+    "children": "UK MHRA neuropsychiatric warnings for montelukast apply across children, adolescents and adults.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "For suspected beta-blocker or statin psychiatric ADRs, switching from lipophilic (propranolol, simvastatin) to hydrophilic agents (atenolol/sotalol/nadolol, pravastatin/rosuvastatin) may reduce CNS penetration.",
+    "substance_use": "Opioids carry frequent psychiatric ADRs including dependence, delirium and rare psychosis during opioid withdrawal."
+  },
+  "warnings": [
+    "MEFLOQUINE CONTRAINDICATION: Do NOT prescribe mefloquine to patients with an active or past psychiatric diagnosis; neuropsychiatric reactions begin early and can even emerge AFTER stopping.",
+    "GLUCOCORTICOID PSYCHOSIS / MANIA: Clear causal link with sudden onset within 1–2 weeks (oral, parenteral or inhaled); liaise urgently to reduce dose or taper gradually.",
+    "ANTIBIOTIC DELIRIUM & CIPROFLOXACIN: All antibiotics can cause delirium; ciprofloxacin causes the highest rate of quinolone psychiatric ADRs and onset can occur after a SINGLE dose.",
+    "INTERFERON-ALPHA DEPRESSION: Can cause severe depression, suicidality and loss of prior antidepressant efficacy — responds to antidepressants, which can also be used preventatively."
+  ],
+  "notes": [
+    "Psychiatric adverse effects of psychotropic drugs, HIV antiretrovirals and antiepileptics are summarised in their dedicated Maudsley chapters (see Chapter 10 for HIV and epilepsy)."
+  ],
+  "verify_flags": [
+    "Minor spelling typo (Book p.973 | PDF p.1024, Box 15.1): Second bullet prints 'occuring' instead of 'occurring'."
+  ],
+  "status": "approved"
+}

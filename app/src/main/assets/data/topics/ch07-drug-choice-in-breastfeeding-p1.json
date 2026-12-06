@@ -1,0 +1,245 @@
+{
+  "id": "ch07-drug-choice-in-breastfeeding-p1",
+  "title": "Drug Choice in Breastfeeding (Part 1 of 4): General Principles, RID (<10%) Rule, Summary Recommendations (Table 7.1) & Antidepressants Agomelatine–MAOIs (Table 7.2)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "breastfeeding-prescribing",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "bupropion",
+    "citalopram",
+    "clozapine",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "isocarboxazid",
+    "lithium",
+    "olanzapine",
+    "phenelzine",
+    "quetiapine",
+    "sertraline",
+    "tranylcypromine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 7.2: Infant plasma not assessed; RID not available; no acute or developmental AEs reported (not studied)",
+    "bupropion": "Table 7.2: Infant plasma undetectable/low; RID 0.2-2%; TWO reports of seizure-like activity in 6-month-olds (1 also on escitalopram: sleep disturbance, severe emesis, somnolence despite unquantifiable infant levels); development not studied",
+    "citalopram": "Table 7.2: Infant plasma undetectable to 10% maternal (> fluvoxamine/sertraline/paroxetine/escitalopram, < fluoxetine); RID 3.56-5.37%; sleep disturbance (resolved on halving maternal dose), colic, poor feeding, irritability, restlessness, 1 withdrawal-like case despite continuation; normal weight/1y neurodev",
+    "clozapine": "Table 7.1 MAJOR EXCEPTION: Women taking clozapine should be ADVISED AGAINST BREASTFEEDING and clozapine should be CONTINUED (bottle-feed with formula; see Part 2 Table 7.3)",
+    "duloxetine": "Table 7.2: Infant plasma <1% maternal; RID <1%; dizziness, nausea & fatigue reported; development not assessed",
+    "escitalopram": "Table 7.2: Infant plasma undetectable/low; RID 3-8.3%; 1 NEC in 5-day-old (exposed in utero -> ICU/IV antibiotics); 1 seizure-like/emesis/somnolence case at 6m (co-prescribed bupropion); development not studied",
+    "fluoxetine": "Table 7.2: Variable infant plasma — CAN BE >10% MATERNAL (HIGHEST reported SSRI levels); RID 1.6-14.6%; colic, crying, diarrhoea, vomiting, somnolence, poor feeding, hypotonia, moaning, grunting, hyperactivity; 1 seizure (w/ carbamazepine); 1 neonatal serotonin syndrome (maternal 60mg); 1 study lower growth curves; reduced platelet 5-HT",
+    "fluvoxamine": "Table 7.2: Infant plasma undetectable to up to 50% maternal; RID 1-2%; neonatal jaundice, severe diarrhoea, mild vomiting, decreased sleep & agitation; normal weight at 6m",
+    "isocarboxazid": "Table 7.2 MAOIs: No published breastfeeding data available at time of writing (note source table erroneously prints anti-TB drug 'Isoniazid = 1.2-18%' under MAOIs — see verify_flags!)",
+    "lithium": "Table 7.1 MAJOR EXCEPTION: Women taking lithium should be ADVISED AGAINST BREASTFEEDING and lithium should be CONTINUED (bottle-feed with formula; see Part 3 Table 7.4)",
+    "olanzapine": "Table 7.1: Recommended option (with quetiapine) when initiating an antipsychotic or mood-stabilising antipsychotic postpartum (see Part 2 Table 7.3)",
+    "phenelzine": "Table 7.2 MAOIs: No published breastfeeding data available at time of writing",
+    "quetiapine": "Table 7.1: Recommended option (with olanzapine) when initiating an antipsychotic or mood-stabilising antipsychotic postpartum (see Part 2 Table 7.3)",
+    "sertraline": "Table 7.1: Preferred antidepressant to consider when initiating treatment postpartum (low RID 0.5-3%, undetectable/low infant plasma; see Part 2 Table 7.2)",
+    "tranylcypromine": "Table 7.2 MAOIs: No published breastfeeding data available at time of writing"
+  },
+  "synonyms": [
+    "Table 7.1",
+    "Table 7.2",
+    "RID",
+    "relative infant dose",
+    "breastfeeding antidepressants",
+    "postpartum prescribing",
+    "co-sleeping sedating drugs"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in breastfeeding",
+    "book_pages": "734-738",
+    "pdf_pages": "758-762",
+    "tables_figures": [
+      "Table 7.1 Summary of recommendations (p.736)",
+      "Table 7.2 Antidepressants in breastfeeding — Agomelatine to MAOIs (pp.737-738)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue the psychotropic taken during pregnancy (EXCEPT Clozapine & Lithium -> continue drug, AVOID breastfeeding)",
+      "drug_id": "",
+      "dose": "Use lowest effective dose, avoid polypharmacy, and do NOT switch drugs late in pregnancy or postpartum purely for breastfeeding (high relapse risk)",
+      "evidence": "Breastfeeding confers major physical/cognitive benefits (>=6m encouraged) and continuing pregnancy meds mitigates neonatal withdrawal. RID <10% (and infant plasma <10% maternal) are generally regarded as safe."
+    },
+    {
+      "drug": "Postpartum initiation choices (Table 7.1): Sertraline (antidepressant); Olanzapine or Quetiapine (antipsychotic / mood-stabilising antipsychotic)",
+      "drug_id": "sertraline",
+      "dose": "Factor in prior treatment response, avoid long-t1/2 or high-RID drugs; avoid sedatives (use short t1/2 if essential)",
+      "evidence": "Table 7.1 & primary lactation studies (Tables 7.2-7.6): sertraline, olanzapine & quetiapine have very low RIDs and minimal infant plasma transfer."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "INFANT EXPOSURE METRICS & GENERAL PRINCIPLES (pp.734-735): All psychotropics enter breast milk. Relative infant dose (RID) estimates weight-adjusted infant dose (assuming 150mL/kg/day milk intake) as a % of weight-adjusted maternal dose: RID <10% AND infant plasma levels <10% of average maternal levels are usually regarded as safe (guides only — estimates vary widely). Key principles: (1) Discuss breastfeeding BEFORE conception or early in pregnancy — switching at end of pregnancy or early postpartum risks severe relapse; (2) Scenario 1 (drug taken in pregnancy) -> usually CONTINUE while breastfeeding to reduce neonatal withdrawal, EXCEPT CLOZAPINE & LITHIUM (continue drug for maternal health, advise bottle-feeding with formula); (3) Scenario 2 (initiating postpartum) -> weigh prior response, avoid high-RID / high-infant-level / long-half-life drugs (long t1/2 accumulates in milk & infant); (4) Premature infants and infants with renal, hepatic, cardiac or neurological impairment have reduced clearance and higher toxicity risk; (5) Monitor infant for drug-specific AEs, feeding, growth & development (check infant plasma levels if AEs/toxicity suspected); (6) SAFETY RULE FOR SEDATING DRUGS: Strongly advise mothers NOT to breastfeed in bed (risk of falling asleep and rolling onto baby -> infant hypoxia) and monitor maternal sedation affecting mother-infant interaction.",
+      "drug": "Continue pregnancy regimen (except Clozapine/Lithium); avoid co-sleeping with sedatives",
+      "drug_id": "",
+      "dose": "Lowest effective dose; avoid polypharmacy; RID <10% safety benchmark",
+      "duration": "Encouraged >=6 months if clinically safe",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SUMMARY CLASS RECOMMENDATIONS (p.736, Table 7.1): (1) ANTIDEPRESSANTS — continue pregnancy agent; when initiating postpartum consider SERTRALINE (other agents per Table 7.2); (2) ANTIPSYCHOTICS — women on CLOZAPINE must be ADVISED AGAINST BREASTFEEDING (continue clozapine); when initiating postpartum consider OLANZAPINE or QUETIAPINE (Table 7.3); (3) MOOD STABILISERS — women on LITHIUM must be ADVISED AGAINST BREASTFEEDING (continue lithium); when initiating postpartum consider a mood-stabilising antipsychotic such as OLANZAPINE or QUETIAPINE (Table 7.4); (4) SEDATIVES — best avoided; if necessary, use a drug with a SHORT HALF-LIFE (Table 7.5).",
+      "drug": "Sertraline / Olanzapine / Quetiapine (avoid breastfeeding on Clozapine & Lithium)",
+      "drug_id": "olanzapine",
+      "dose": "Continue maternal Clozapine or Lithium & advise formula feeding — NEVER withhold essential maternal treatment",
+      "duration": "Postpartum & lactation period",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIDEPRESSANTS IN BREASTFEEDING — AGOMELATINE TO MAOIs (pp.737-738, Table 7.2): Note FLUOXETINE has the HIGHEST infant plasma levels among SSRIs (can exceed 10% maternal; RID 1.6-14.6%; GI/irritability, 1 serotonin syndrome on 60mg, 1 retrospective lower growth curve). CITALOPRAM (RID 3.56-5.37%, up to 10% maternal) causes higher infant plasma than sertraline/paroxetine/fluvoxamine/escitalopram (sleep disturbance resolved on halving maternal dose). ESCITALOPRAM (RID 3-8.3%, low/undetectable; 1 NEC case after in utero exposure). DULOXETINE (<1% RID & <1% maternal plasma; dizziness/nausea/fatigue). FLUVOXAMINE (RID 1-2%, up to 50% maternal; jaundice/diarrhoea/agitation). BUPROPION (RID 0.2-2%, undetectable/low; 2 seizure-like reports in 6m infants). BREXANOLONE (RID 1-2%; not studied). AGOMELATINE & MAOIs (no published lactation data). See Part 2 for Mianserin–Vortioxetine (incl. Sertraline & Paroxetine).",
+      "drug": "Antidepressants (Table 7.2, Part A)",
+      "drug_id": "fluoxetine",
+      "dose": "Prefer low-RID agents (e.g. sertraline) when starting de novo postpartum; avoid initiating fluoxetine de novo",
+      "duration": "Monitor infant feeding, sleep, weight & GI symptoms",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Mother is taking Clozapine or Lithium and wants to breastfeed",
+      "action": "Advise AGAINST breastfeeding (bottle-feed with formula) and CONTINUE clozapine or lithium — maternal mental health is the priority; never withhold essential treatment."
+    },
+    {
+      "condition": "Mother taking a sedating psychotropic (e.g. olanzapine, quetiapine, mirtazapine, BZD) is breastfeeding",
+      "action": "STRONGLY advise NOT to breastfeed in bed (risk of falling asleep, rolling onto baby and causing infant hypoxia) and monitor whether sedation impairs mother-infant interaction."
+    },
+    {
+      "condition": "Infant is premature or has renal, hepatic, cardiac or neurological impairment",
+      "action": "Exercise heightened caution — impaired neonatal clearance increases toxicity risk; consult neonatology and monitor infant plasma levels if any symptoms appear."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 7.1: Summary Recommendations for Psychotropics in Breastfeeding (p.736)",
+      "headers": [
+        "Drug Group",
+        "Recommended Action (Continue pregnancy drug unless contraindicated)"
+      ],
+      "rows": [
+        [
+          "Antidepressants",
+          "Continue pregnancy drug; when initiating postpartum consider SERTRALINE (other agents per Table 7.2)"
+        ],
+        [
+          "Antipsychotics",
+          "CLOZAPINE: ADVISE AGAINST BREASTFEEDING & CONTINUE CLOZAPINE. When initiating postpartum consider OLANZAPINE or QUETIAPINE (Table 7.3)"
+        ],
+        [
+          "Mood stabilisers",
+          "LITHIUM: ADVISE AGAINST BREASTFEEDING & CONTINUE LITHIUM. When initiating postpartum consider mood-stabilising antipsychotic (OLANZAPINE or QUETIAPINE) (Table 7.4)"
+        ],
+        [
+          "Sedatives",
+          "Best avoided; if needed use a drug with a SHORT HALF-LIFE (Table 7.5)"
+        ]
+      ]
+    },
+    {
+      "title": "Table 7.2 (Part A): Antidepressants in Breastfeeding — Agomelatine to MAOIs (pp.737-738)",
+      "headers": [
+        "Drug",
+        "Infant Plasma Concentration",
+        "RID (%)",
+        "Reported Acute & Developmental Effects in Infant"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "Not assessed",
+          "Not available",
+          "None reported (not studied)"
+        ],
+        [
+          "Brexanolone",
+          "Not assessed",
+          "1-2%",
+          "None reported (not studied)"
+        ],
+        [
+          "Bupropion",
+          "Undetectable or low",
+          "0.2-2%",
+          "2 reports seizure-like activity in 6m infants (1 w/ escitalopram: sleep disturbance, severe emesis, somnolence despite unquantifiable levels); dev not studied"
+        ],
+        [
+          "Citalopram",
+          "Undetectable to 10% maternal (> fluvoxamine/sertraline/paroxetine/escitalopram, < fluoxetine)",
+          "3.56-5.37%",
+          "Sleep disturbance (resolved halving maternal dose), colic, poor feeding, irritability, restlessness, 1 withdrawal-like case; normal 6m weight & 1y neurodev"
+        ],
+        [
+          "Duloxetine",
+          "<1% maternal",
+          "<1%",
+          "Dizziness, nausea & fatigue; dev not assessed"
+        ],
+        [
+          "Escitalopram",
+          "Undetectable or low",
+          "3-8.3%",
+          "1 NEC in 5d infant (exposed in utero -> ICU/IV abx); 1 seizure-like/emesis/somnolence at 6m (w/ bupropion); dev not studied"
+        ],
+        [
+          "Fluoxetine",
+          "Variable: CAN BE >10% maternal (HIGHEST among SSRIs)",
+          "1.6-14.6%",
+          "Colic, crying, GI upset, somnolence, hypotonia, grunting, hyperactivity; 1 seizure (w/ carbamazepine); 1 serotonin syndrome (maternal 60mg); 1 study lower growth curves; reduced platelet 5-HT"
+        ],
+        [
+          "Fluvoxamine",
+          "Undetectable to up to 50% maternal",
+          "1-2%",
+          "Neonatal jaundice, severe diarrhoea, mild vomiting, decreased sleep, agitation; normal 6m weight"
+        ],
+        [
+          "MAOIs",
+          "No published data available",
+          "No psychiatric MAOI RID (see verify_flags: source prints 'Isoniazid = 1.2-18%')",
+          "None reported (not assessed)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Infant feeding, sleep, growth, neurodevelopment & drug-specific AEs",
+      "when": "Throughout breastfeeding (intensify in premature or medically compromised infants)",
+      "action_threshold": "Measure infant plasma drug levels if adverse effects or toxicity are suspected; halve maternal dose or review feeding if symptoms emerge."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Discuss breastfeeding safety BEFORE conception or early in pregnancy to avoid destabilising late-pregnancy/postpartum switches.",
+    "breastfeeding": "Core framework (RID <10% rule, Table 7.1 summary, Clozapine & Lithium formula-feeding exceptions, and Table 7.2 Agomelatine–MAOIs).",
+    "elderly": "",
+    "children": "Premature neonates and infants with renal, hepatic, cardiac or neurological impairment face heightened drug accumulation risk.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Women taking CLOZAPINE or LITHIUM must be ADVISED AGAINST BREASTFEEDING — continue maternal medication and advise formula bottle-feeding.",
+    "STRONGLY advise women on sedating medications NOT to breastfeed in bed (risk of falling asleep and rolling onto baby -> infant hypoxia).",
+    "Do NOT switch a stable pregnancy medication postpartum purely for breastfeeding unless contraindicated (high risk of severe postpartum relapse).",
+    "Fluoxetine produces the highest infant plasma levels among SSRIs (can exceed 10% maternal; RID up to 14.6%)."
+  ],
+  "notes": [
+    "RID assumes an average infant milk intake of 150mL/kg/day; values vary widely across case reports and serve as a clinical guide rather than an absolute guarantee.",
+    "Table 7.2 continues (Mianserin–Vortioxetine) alongside Table 7.3 (Antipsychotics) in Part 2 (pp.739-743)."
+  ],
+  "verify_flags": [
+    "Major drug-class error in source table (Book p.738 & p.748 | PDF pp.762 & 772, Table 7.2 MAOIs row): Under psychiatric 'MAOIs', the RID column prints 'Isoniazid = 1.2-18%' citing Refs 55-56 (two tuberculosis papers on the anti-TB antibiotic isoniazid!). Isoniazid is NOT a psychiatric MAOI (likely confused with isocarboxazid or pulled from a non-psychiatric MAO-inhibitor list)."
+  ],
+  "status": "approved"
+}

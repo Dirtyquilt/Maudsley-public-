@@ -1,0 +1,156 @@
+{
+  "id": "ch14-the-mental-health-act-in-england-and-wales",
+  "title": "The Mental Health Act in England and Wales: Detention Sections (Box 14.2), T2/T3 Forms, SOAD, Capacity, S62, ECT & CTOs",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "adherence-restarting-off-label-mha-im"
+  ],
+  "drug_tags": [
+    "melperone",
+    "olanzapine"
+  ],
+  "drug_roles": {
+    "melperone": "p.950 T2/T3 example for drugs NOT in the BNF: state drug name, route, maximum daily dose & indication (see verify_flags regarding 25 mg example)",
+    "olanzapine": "p.950 T2 example: when a capacitous consenting patient agrees only to a specific drug, write the exact drug name rather than drug class"
+  },
+  "synonyms": [
+    "Mental Health Act",
+    "MHA",
+    "Section 58",
+    "T2",
+    "T3",
+    "SOAD",
+    "Section 62",
+    "Section 58A",
+    "T4 T5 T6",
+    "CTO11 CTO12",
+    "Mental Capacity Act",
+    "Box 14.2"
+  ],
+  "source": {
+    "chapter": 14,
+    "section": "The Mental Health Act in England and Wales",
+    "book_pages": "949-953",
+    "pdf_pages": "973-977",
+    "tables_figures": [
+      "Box 14.2 Civil and forensic detention sections (p.949)",
+      "ECT authorisation forms T4, T5, T6 (p.952)",
+      "Community Treatment Order forms CTO11, CTO12 (p.953)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Verify Statutory Authority Under MHA 1983 (as Amended 2007): 3-Month Rule, T2/T3 Forms on Drug Chart, S62 Emergencies, S58A ECT & CTO11/12",
+      "drug_id": "olanzapine",
+      "dose": "First 3 months of detention: RC may treat mental disorder with/without consent. After 3 months: MUST hold valid Form T2 (capacitous consent) or Form T3 (SOAD). ECT has NO 3-month rule — T4/T5/T6 ALWAYS required",
+      "evidence": "Maudsley 15e (pp.949–953, Box 14.2 & Code of Practice Ch. 25): Section 58 covers mental disorder treatment ONLY (physical treatment uses normal consent / Mental Capacity Act 2005); RC is legally accountable for S58 operation."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DETENTION SECTIONS, 3-MONTH RULE & COMPLETING FORMS T2 / T3 (pp.949–950, Box 14.2): MHA 1983 (amended 2007, England & Wales) covers civil (S2 up to 28 days; S3 up to 6 months renewable) and forensic sections (S36, S37, Notional 37, S38, S37/41, S47/49, S48/49). Section 58 authorises treatment for MENTAL DISORDER ONLY (physical illness falls under normal consent or MCA 2005). For the first 3 months (countdown starts when medication for mental disorder is first administered while detained, continuous across S2->S3; practically often counted from first detention date), the Responsible Clinician (RC, usually consultant) may give medication with/without consent. After 3 months: capacitous consenting patient -> RC completes FORM T2; non-consenting or lacking capacity -> Second Opinion Appointed Doctor (SOAD) completes FORM T3. Keep copies with the medication chart (Code of Practice 25.75). Each T2/T3 MUST state: (1) drug name OR class; (2) max number of drugs if class stated; (3) route; (4) max dose relative to BNF limits. Write the specific drug name on T2 if a consenting patient agrees ONLY to that drug; include indication for non-BNF psychotropics, non-psychotropics used for mental disorder (e.g. omega-3 in schizophrenia), AND antimuscarinics used for hypersalivation/EPSEs!",
+      "drug": "Ensure T2 or T3 is attached to the drug chart before 3 months elapse — include class/drug, count, route, BNF max & antimuscarinics for EPSEs/sialorrhoea",
+      "drug_id": "olanzapine",
+      "dose": "Consider specialist mental health pharmacist review before a SOAD visit for complex/unusual regimens (Code of Practice 25.51)",
+      "duration": "Countdown runs continuously across unbroken S2 -> S3 detention",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SOAD STATUTORY CONSULTEES, CONSENT & MENTAL CAPACITY ACT 2005 (pp.950–951): Before issuing T3, the SOAD must consult TWO statutory consultees involved in the patient's treatment (one MUST be a nurse; the other must be NEITHER a nurse NOR a doctor — e.g. a mental health pharmacist involved in recent medication review), holding private discussions on consent capacity, past/present wishes, alternatives, progress/carer views and implications of imposing treatment (CoP 25.56). Consent (CoP 24.34): voluntary, continuing permission based on sufficient knowledge of purpose, nature, effects, risks, success likelihood and alternatives (no unfair/undue pressure). Capacity (MCA 2005): presume capacity; take all practicable steps to assist; unwise decisions do NOT equal incapacity. A patient lacks capacity if unable to perform ANY ONE of 4 steps: (1) Understand relevant info; (2) Retain it; (3) Use or weigh it; (4) Communicate decision. Capacity is decision- and time-specific -> reassess over time.",
+      "drug": "Arrange two eligible statutory consultees (1 nurse + 1 non-nurse/non-doctor) and document 4-limb MCA capacity assessment",
+      "drug_id": "",
+      "dose": "Failing ANY 1 of the 4 MCA limbs (understand, retain, use/weigh, communicate) establishes incapacity for that specific decision",
+      "duration": "Reassess capacity whenever mental state or proposed treatment changes",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SECTION 62 URGENT TREATMENT, S132 RIGHTS, S58A ECT & COMMUNITY TREATMENT ORDERS (pp.952–953): (1) SECTION 62 (CoP 25.38): after 3 months, urgent medication not on T2/T3 may be given ONLY if immediately necessary to: (a) save life; (b) prevent serious deterioration (no irreversible unfavourable effects); (c) alleviate serious suffering (no irreversible effects or significant physical hazard); OR (d) prevent violence/danger to self/others (minimum interference, no irreversible effects or significant physical hazard). Clinician records treatment, rationale & duration on Trust form. (2) SECTION 132 (CoP 4.20): hospital managers must inform detained patients of treatment/refusal rules, SOAD role, and ECT rules. (3) SECTION 58A ECT: NO 3-month rule — form ALWAYS required (including for ECT-associated medication) stating max treatments (CoP 25.23): T4 (consenting adult >=18, by RC/AC or SOAD), T5 (consenting <18, SOAD ONLY), T6 (lacking capacity, SOAD ONLY). ALL <18 patients (detained OR informal!) need T5 or T6 for ECT; capacitous patients must NOT receive ECT without consent (see verify_flags on S62 limits!). (4) CTOs: after 1 month on CTO, authorise treatment on CTO11 (SOAD, lacking capacity) or CTO12 (RC, capacitous & consenting). NO legal authority exists to forcibly administer medication in the community if a CTO patient refuses.",
+      "drug": "Always verify T4/T5/T6 before ANY ECT (no 3-month rule; mandatory T5/T6 for all under-18s) and CTO11/CTO12 after 1 month on CTO",
+      "drug_id": "",
+      "dose": "Never forcibly administer medication in the community to a refusing CTO patient (recall to hospital is required if criteria met)",
+      "duration": "Review S62 duration strictly and await SOAD T3 completion",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Detained patient approaches 3 months from first psychotropic administration and lacks capacity or refuses treatment",
+      "action": "Request a SOAD visit promptly (with specialist mental health pharmacist review if regimen is complex) and identify 2 statutory consultees (1 nurse + 1 non-nurse/non-doctor) so Form T3 is in place before the 3-month cutoff."
+    },
+    {
+      "condition": "Patient under age 18 (detained OR informal/voluntary) is proposed for ECT",
+      "action": "A SOAD-completed Form T5 (if capacitous & consenting) or Form T6 (if lacking capacity) is legally MANDATORY before ECT — there is NO 3-month rule."
+    },
+    {
+      "condition": "Patient on a Community Treatment Order (CTO) refuses prescribed medication in the community",
+      "action": "Do NOT attempt forced administration in the community (no legal authority exists regardless of CTO11/CTO12); manage via clinical engagement or statutory recall to hospital if criteria are met."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 14.2 Civil & Forensic Detention Sections and Statutory Treatment Forms (pp.949, 952–953)",
+      "headers": [
+        "Section / Form",
+        "Legal Meaning & Authorisation Rules"
+      ],
+      "rows": [
+        [
+          "S2 / S3 (Civil)",
+          "S2: Admission for assessment (up to 28 days) | S3: Admission for treatment (up to 6 months, renewable)"
+        ],
+        [
+          "S36 / S37 / Notional 37 / S38 / S37/41 / S47/49 / S48/49 (Forensic)",
+          "S36 remand for treatment; S37 court Hospital Order (runs like S3); Notional 37 (e.g. expired S47/49 restriction); S38 Interim Hospital Order; S41/S49 Crown Court restriction orders; S47/S48 prisoner transfers"
+        ],
+        [
+          "S58: Form T2 & Form T3",
+          "Required after 3 months of detained psychotropic treatment (RC accountable). T2 = RC (capacitous & consenting); T3 = SOAD after 2 consultees (lacking capacity or refusing). Keep copies on drug chart"
+        ],
+        [
+          "S58A (ECT): T4, T5, T6",
+          "NO 3-month rule — ALWAYS required (with max treatments). T4: consenting adult >=18 (RC or SOAD) | T5: consenting <18 (SOAD only) | T6: lacking capacity (SOAD only). Mandatory T5/T6 for ALL <18s even if informal"
+        ],
+        [
+          "CTO11 & CTO12 (Community Treatment Order)",
+          "Required after 1 month on CTO. CTO11 = SOAD (lacking capacity) | CTO12 = RC (capacitous & consenting). NO legal power to forcibly medicate in community"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Audit of 3-month S58 deadline, T2/T3/T4–T6/CTO11–12 validity on medication chart & ongoing MCA capacity reviews",
+      "when": "At detention start, prior to 3-month mark (1-month mark for CTO), before any ECT session, and whenever drug class/route/max dose changes",
+      "action_threshold": "Any psychotropic, non-psychotropic for mental disorder, or antimuscarinic for EPSEs/hypersalivation outside T2/T3 scope after 3 months is unlawful without S62 emergency criteria or a new certificate."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "ALL patients under 18 years proposed for ECT — whether detained under the MHA OR informal — MUST have treatment authorised by a SOAD on Form T5 (consenting) or T6 (lacking capacity).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "INCLUDE ANTIMUSCARINICS & NON-PSYCHOTROPICS ON T2/T3: Antimuscarinics used for hypersalivation or antipsychotic EPSEs, and non-psychotropics used for mental disorder (e.g. omega-3), MUST be listed on T2/T3.",
+    "NO 3-MONTH RULE FOR ECT: A valid T4, T5 or T6 (specifying max treatments) MUST always be in place for ECT and ECT-associated medication regardless of detention date.",
+    "NO FORCED MEDICATION IN COMMUNITY: Neither CTO11 nor CTO12 provides legal authority to administer medication in the community if the patient refuses.",
+    "SECTION 58 COVERS MENTAL DISORDER ONLY: Treatment of unrelated physical illness is governed by standard consent law or the Mental Capacity Act 2005 (not S58)."
+  ],
+  "notes": [
+    "Applies exclusively to England and Wales (MHA 1983 as amended by MHA 2007 and statutory Code of Practice 2015/2017, Chapter 25). Other UK nations and international jurisdictions have distinct mental health legislation."
+  ],
+  "verify_flags": [
+    "Statutory S62 ECT safeguard & melperone example dose (Book pp.950, 953 | PDF pp.974, 977): (1) p.953 states 'Patients who have the capacity to consent must not receive ECT unless they do consent (in emergencies this can, however, be over-ridden under S62 of the Act)' — under MHA 1983 s.58A & s.62(1A)–(1B) (as amended by MHA 2007), emergency S62 ECT applies only to the first two criteria (immediately necessary to save life or prevent serious deterioration) and CANNOT override the refusal of a capacitous patient (or a valid and applicable advance decision refusing ECT); (2) p.950 T2/T3 example prints 'Melperone tablets (oral) up to a maximum of 25mg daily for the treatment of schizophrenia' — 25 mg/day is an unrealistically low maximum for schizophrenia (typical daily dose 100–300 mg, max 400 mg; likely a typo for 250 mg or 300 mg)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,208 @@
+{
+  "id": "ch01-relative-adverse-effects-a-rough-guide",
+  "title": "Relative adverse effects of antipsychotics – a rough guide",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "schizophrenia",
+    "extrapyramidal-symptoms",
+    "antipsychotic-metabolic-adverse-effects",
+    "hyperprolactinaemia-sexual-dysfunction",
+    "qt-prolongation-ecg",
+    "antipsychotic-hyponatraemia-bp-vte"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "benperidol",
+    "blonanserin",
+    "brexpiprazole",
+    "cariprazine",
+    "chlorpromazine",
+    "clozapine",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "iloperidone",
+    "levomepromazine",
+    "lumateperone",
+    "loxapine",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "penfluridol",
+    "perphenazine",
+    "pimavanserin",
+    "pimozide",
+    "promazine",
+    "quetiapine",
+    "risperidone",
+    "sertindole",
+    "sulpiride",
+    "thiothixene",
+    "trifluoperazine",
+    "xanomeline-trospium",
+    "ziprasidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "amisulpride": "relative AE profile (Table 1.7: Prolactin +++, QTc ++)",
+    "aripiprazole": "relative AE profile (Table 1.7: generally low; Weight +, Akathisia +)",
+    "asenapine": "relative AE profile (Table 1.7: Sedation +, Weight +, Akathisia +, Parkinsonism +, Prolactin +)",
+    "benperidol": "relative AE profile (Table 1.7: Parkinsonism +++, Prolactin +++)",
+    "blonanserin": "relative AE profile (Table 1.7: Akathisia +, Prolactin +)",
+    "brexpiprazole": "relative AE profile (Table 1.7: Weight +, Akathisia +)",
+    "cariprazine": "relative AE profile (Table 1.7: Weight +, Akathisia +)",
+    "chlorpromazine": "relative AE profile (Table 1.7: Sedation +++, Hypotension +++, Weight/Parkinsonism/Antichol/Prolactin/QTc ++)",
+    "clozapine": "relative AE profile (Table 1.7: Sedation +++, Weight +++, Antichol +++, Hypotension +++, QTc +++; Akathisia/Parkinsonism/Prolactin –)",
+    "flupentixol": "relative AE profile (Table 1.7: Prolactin +++, Weight/Akathisia/Parkinsonism/Antichol ++)",
+    "fluphenazine": "relative AE profile (Table 1.7: Parkinsonism +++, Prolactin +++, Akathisia ++)",
+    "haloperidol": "relative AE profile (Table 1.7: Akathisia +++, Parkinsonism +++, Prolactin +++, QTc ++)",
+    "iloperidone": "relative AE profile (Table 1.7: Weight ++, QTc ++)",
+    "levomepromazine": "relative AE profile (Table 1.7: Sedation +++, Antichol/Hypotension/Prolactin ++)",
+    "lumateperone": "relative AE profile (Table 1.7: Sedation ++; all other listed AEs –)",
+    "loxapine": "relative AE profile (Table 1.7: Prolactin +++, Sedation/Parkinsonism/Hypotension ++)",
+    "lurasidone": "relative AE profile (Table 1.7: Sedation/Weight/Akathisia/Parkinsonism +)",
+    "olanzapine": "relative AE profile (Table 1.7: Sedation +++, Weight +++ )",
+    "paliperidone": "relative AE profile (Table 1.7: Prolactin +++, Weight/Akathisia/Hypotension ++)",
+    "penfluridol": "relative AE profile (Table 1.7: Prolactin +++, Weight/Akathisia/Parkinsonism/Antichol/QTc ++)",
+    "perphenazine": "relative AE profile (Table 1.7: Parkinsonism +++, Prolactin +++, Akathisia ++)",
+    "pimavanserin": "relative AE profile (Table 1.7: QTc ++; all other listed AEs –)",
+    "pimozide": "relative AE profile (Table 1.7: Prolactin +++, QTc +++, Weight/Akathisia/Antichol ++)",
+    "promazine": "relative AE profile (Table 1.7: Sedation +++, Weight/Antichol/Hypotension/QTc ++)",
+    "quetiapine": "relative AE profile (Table 1.7: Sedation +++, Weight/Hypotension/QTc ++)",
+    "risperidone": "relative AE profile (Table 1.7: Prolactin +++, Weight/Akathisia/Hypotension ++)",
+    "sertindole": "relative AE profile (Table 1.7: Hypotension +++, QTc +++)",
+    "sulpiride": "relative AE profile (Table 1.7: Prolactin +++, Weight/Akathisia/Parkinsonism/QTc +)",
+    "thiothixene": "relative AE profile (Table 1.7: Sedation/Weight/Antichol/Hypotension ++)",
+    "trifluoperazine": "relative AE profile (Table 1.7: Parkinsonism +++, Prolactin +++, QTc ?)",
+    "xanomeline-trospium": "relative AE profile (Table 1.7: QTc +; all other listed AEs –; listed as 'Xanomeline')",
+    "ziprasidone": "relative AE profile (Table 1.7: QTc ++, Sedation/Akathisia/Hypotension +)",
+    "zuclopenthixol": "relative AE profile (Table 1.7: Prolactin +++, Sedation/Weight/Akathisia/Parkinsonism/Antichol ++)"
+  },
+  "synonyms": [
+    "side effect comparison",
+    "adverse effect profile",
+    "Table 1.7",
+    "antipsychotic side effects",
+    "weight gain comparison",
+    "QT prolongation comparison",
+    "prolactin comparison",
+    "sedation comparison"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Relative adverse effects – a rough guide",
+    "book_pages": "43-44",
+    "pdf_pages": "67-68",
+    "tables_figures": [
+      "Table 1.7"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use Table 1.7 to compare approximate incidence and severity of 8 major adverse-effect domains when selecting or switching antipsychotics with the patient.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Key: +++ high, ++ moderate, + low, – very low/zero",
+      "duration": "",
+      "if_no_response": "Always cross-check detailed dedicated adverse-effect sections (EPS, weight, prolactin, QTc, clozapine) for specific clinical management."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Avoiding weight gain",
+      "action": "Lowest risk (– or +): blonanserin (–), lumateperone (–), pimavanserin (–), xanomeline (–), ziprasidone (–), aripiprazole (+), brexpiprazole (+), cariprazine (+), lurasidone (+), amisulpride (+), haloperidol (+). Highest risk (+++): clozapine, olanzapine."
+    },
+    {
+      "condition": "Avoiding hyperprolactinaemia",
+      "action": "Very low/zero (–): aripiprazole, brexpiprazole, cariprazine, clozapine, iloperidone, lumateperone, lurasidone, pimavanserin, quetiapine, sertindole, xanomeline, ziprasidone. Highest risk (+++): amisulpride, benperidol, flupentixol, fluphenazine, haloperidol, loxapine, paliperidone, penfluridol, perphenazine, pimozide, risperidone, sulpiride, trifluoperazine, zuclopenthixol."
+    },
+    {
+      "condition": "Avoiding QT prolongation",
+      "action": "Very low/zero (–): aripiprazole, asenapine, blonanserin, brexpiprazole, cariprazine, flupentixol, lumateperone, loxapine, lurasidone. Highest risk (+++): clozapine, pimozide, sertindole."
+    },
+    {
+      "condition": "Avoiding parkinsonism / akathisia",
+      "action": "Very low/zero (–) for both: clozapine, lumateperone, pimavanserin, xanomeline. Highest parkinsonism (+++): benperidol, fluphenazine, haloperidol, perphenazine, trifluoperazine. Highest akathisia (+++): haloperidol."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.7 Approximate estimates of relative incidence and severity of adverse effects",
+      "headers": [
+        "Drug",
+        "Sedation",
+        "Weight gain",
+        "Akathisia",
+        "Parkinsonism",
+        "Anticholinergic",
+        "Hypotension",
+        "Prolactin elevation",
+        "Prolonged QT interval"
+      ],
+      "rows": [
+        ["Amisulpride", "–", "+", "+", "+", "–", "–", "+++", "++"],
+        ["Aripiprazole", "–", "+", "+", "–", "–", "–", "–", "–"],
+        ["Asenapine", "+", "+", "+", "+", "–", "–", "+", "–"],
+        ["Benperidol", "+", "+", "+", "+++", "+", "+", "+++", "+"],
+        ["Blonanserin", "–", "–", "+", "–", "–", "–", "+", "–"],
+        ["Brexpiprazole", "–", "+", "+", "–", "–", "–", "–", "–"],
+        ["Cariprazine", "–", "+", "+", "–", "–", "–", "–", "–"],
+        ["Chlorpromazine", "+++", "++", "+", "++", "++", "+++", "++", "++"],
+        ["Clozapine", "+++", "+++", "–", "–", "+++", "+++", "–", "+++"],
+        ["Flupentixol", "+", "++", "++", "++", "++", "+", "+++", "–"],
+        ["Fluphenazine", "+", "+", "++", "+++", "+", "+", "+++", "+"],
+        ["Haloperidol", "+", "+", "+++", "+++", "–", "+", "+++", "++"],
+        ["Iloperidone", "–", "++", "+", "+", "–", "+", "–", "++"],
+        ["Levomepromazine", "+++", "+", "+", "+", "++", "++", "++", "+"],
+        ["Lumateperone", "++", "–", "–", "–", "–", "–", "–", "–"],
+        ["Loxapine", "++", "+", "+", "++", "+", "++", "+++", "–"],
+        ["Lurasidone", "+", "+", "+", "+", "–", "–", "–", "–"],
+        ["Olanzapine", "+++", "+++", "+", "–", "+", "+", "+", "+"],
+        ["Paliperidone", "+", "++", "++", "+", "–", "++", "+++", "+"],
+        ["Penfluridol", "–", "++", "++", "++", "++", "+", "+++", "++"],
+        ["Perphenazine", "+", "+", "++", "+++", "+", "+", "+++", "+"],
+        ["Pimavanserin", "–", "–", "–", "–", "–", "–", "–", "++"],
+        ["Pimozide", "+", "++", "++", "+", "++", "+", "+++", "+++"],
+        ["Promazine", "+++", "++", "+", "+", "++", "++", "+", "++"],
+        ["Quetiapine", "+++", "++", "+", "–", "+", "++", "–", "++"],
+        ["Risperidone", "+", "++", "++", "+", "–", "++", "+++", "+"],
+        ["Sertindole", "–", "+", "+", "–", "–", "+++", "–", "+++"],
+        ["Sulpiride", "–", "+", "+", "+", "–", "–", "+++", "+"],
+        ["Thiothixene", "++", "++", "+", "+", "++", "++", "+", "+"],
+        ["Trifluoperazine", "+", "+", "+", "+++", "+", "+", "+++", "?"],
+        ["Xanomeline", "–", "–", "–", "–", "–", "–", "–", "+"],
+        ["Ziprasidone", "+", "–", "+", "–", "–", "+", "–", "++"],
+        ["Zuclopenthixol", "++", "++", "++", "++", "++", "+", "+++", "+"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Table 1.7 is an approximate rough guide and does NOT replace detailed referenced adverse-effect sections; other adverse effects not listed in Table 1.7 (e.g. agranulocytosis, myocarditis, CIGH, seizures, dyslipidaemia, diabetes) also occur."
+  ],
+  "notes": [
+    "Key: +++ = high incidence/severity; ++ = moderate; + = low; – = very low/zero."
+  ],
+  "verify_flags": [
+    "Table 1.7 (book p.44, PDF p.68): Trifluoperazine 'Prolonged QT interval' is printed as '?' (not defined in the table key; preserved verbatim).",
+    "Table 1.7 (book p.44, PDF p.68): Lists 'Xanomeline' (without trospium chloride) with '+' for prolonged QT interval and '–' for all other 7 columns."
+  ],
+  "status": "approved"
+}

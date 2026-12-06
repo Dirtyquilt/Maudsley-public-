@@ -1,0 +1,175 @@
+{
+  "id": "ch04-opioid-dependence-p5",
+  "title": "Opioid dependence (Part 5): naltrexone washout, naloxone test & dosing (Box 4.5), acute/perioperative pain control on methadone or buprenorphine & palliative care",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "opioid-dependence",
+    "hepatic-impairment"
+  ],
+  "drug_tags": [
+    "buprenorphine",
+    "ketamine",
+    "methadone",
+    "naloxone",
+    "naltrexone",
+    "pregabalin"
+  ],
+  "drug_roles": {
+    "buprenorphine": "Washout before naltrexone: up to 7d if final dose >2mg & use >2w (or 2-3d if <2mg & <2w). Acute/perioperative pain (PAIN guidelines): CONTINUE buprenorphine + non-opioid + regional anaesthesia + full agonist if needed (if unresolved: reduce buprenorphine or add ketamine; if stopped, re-establish via low-dose micro-induction)",
+    "ketamine": "Second-line adjuvant non-opioid analgesic option (Australian guidelines, 3rd step) for unresolved acute pain in buprenorphine-maintained patients",
+    "methadone": "Washout before naltrexone: up to 10 days (long half-life). Acute pain: use non-opioids first; if opioid analgesia indicated (codeine, dihydrocodeine, morphine), co-prescribe & titrate per usual protocols — NO need to rationalise entire opioid requirement to methadone alone",
+    "naloxone": "IM test dose (0.2-0.8mg) before starting naltrexone: much shorter half-life than naltrexone, so any precipitated withdrawal is shorter-lived",
+    "naltrexone": "Initiation after opioid washout (+ optional IM naloxone 0.2-0.8mg test): start 25mg, monitor 4h (have symptomatic meds ready; withdrawal lasts 4-8h) -> increase to 50mg daily maintenance; CONTRAINDICATED in hepatic dysfunction (monitor LFTs); Box 4.5 fatal OD warnings",
+    "pregabalin": "May be used for palliative/pain relief, BUT carries abuse potential and co-prescription with opioids increases fatal overdose risk"
+  },
+  "synonyms": [
+    "Box 4.5",
+    "naloxone challenge",
+    "naltrexone washout",
+    "PAIN guidelines",
+    "perioperative buprenorphine",
+    "pain control on OST",
+    "palliative care OST"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Opioid dependence",
+    "book_pages": "518-522",
+    "pdf_pages": "542-546",
+    "tables_figures": [
+      "Box 4.5 Important points regarding prescribing naltrexone (p.518)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Naltrexone (after confirmed opioid-free washout)",
+      "drug_id": "naltrexone",
+      "dose": "Initial 25mg (monitor for 4 hours for withdrawal; symptomatic meds ready) -> maintenance 50mg daily",
+      "evidence": "Washout: methadone <=10d; heroin/morphine/fentanyl <=7d; buprenorphine <=7d (>2mg, >2w) or 2-3d (<2mg, <2w). Optional IM naloxone 0.2-0.8mg challenge (p.518)"
+    },
+    {
+      "drug": "Acute pain on OST: non-opioids first + continue maintenance OST",
+      "drug_id": "buprenorphine",
+      "dose": "Methadone: add titrated non-methadone opioid if needed. Buprenorphine (PAIN guidelines): CONTINUE buprenorphine + non-opioid + regional anaesthesia + additional opioid if needed.",
+      "evidence": "Maintains analgesia while preventing opioid withdrawal and self-discharge against medical advice (pp.518-519)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ENFORCE FULL OPIOID WASHOUT & OPTIONAL NALOXONE CHALLENGE BEFORE NALTREXONE (p.518, Box 4.5): Screen thoroughly for hidden/OTC opioid analgesics and warn patient of precipitated withdrawal & fatal overdose risk (Box 4.5: abstinence markedly lowers opioid tolerance; stopping naltrexone raises inadvertent OD risk). Minimum opioid-free intervals: Methadone (long t1/2) up to 10 days; short-acting opioids (heroin, morphine, fentanyl) up to 7 days; Buprenorphine up to 7 days if final dose >2mg & use >2 weeks (sometimes 2-3 days if <2mg & <2 weeks). Optional IM naloxone challenge (0.2-0.8mg) before naltrexone: much shorter t1/2 than naltrexone so any precipitated withdrawal resolves faster.",
+      "drug": "Naloxone IM test dose (optional) -> Naltrexone",
+      "drug_id": "naloxone",
+      "dose": "IM naloxone challenge 0.2-0.8mg after opioid-free washout (2-10 days depending on opioid)",
+      "duration": "Single challenge prior to naltrexone Day 1",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "INITIATE & MONITOR NALTREXONE (p.518): Give initial dose of 25mg naltrexone after adequate washout (+ challenge if appropriate). Monitor patient for 4 HOURS after the first dose for precipitated opioid withdrawal, keeping symptomatic withdrawal medication immediately available (withdrawal may last 4-8 hours). Once 25mg is tolerated, increase to 50mg daily maintenance. Naltrexone is CONTRAINDICATED in hepatic dysfunction — monitor LFTs during treatment.",
+      "drug": "Naltrexone",
+      "drug_id": "naltrexone",
+      "dose": "25mg Day 1 (observe 4 hours) -> 50mg daily maintenance",
+      "duration": "Ongoing with supervision & LFT monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MANAGE ACUTE PAIN IN METHADONE-MAINTAINED PATIENTS (pp.518-519): Prefer non-opioid analgesics initially (paracetamol, NSAIDs). If opioid analgesia (e.g. codeine, dihydrocodeine, morphine) is warranted by pain type/severity, titrate for pain relief per standard analgesic protocols. Co-prescribe a non-methadone opioid alongside maintenance methadone — it is NOT necessary to 'rationalise' the patient's entire opioid requirement to a single drug.",
+      "drug": "Continue Methadone + non-opioid / co-prescribed full-agonist analgesic",
+      "drug_id": "methadone",
+      "dose": "Maintain baseline OST methadone + titrate standard non-opioid or additional opioid analgesia",
+      "duration": "Duration of acute pain episode",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MANAGE ACUTE/PERIOPERATIVE PAIN ON BUPRENORPHINE & PALLIATIVE CARE (p.519): Buprenorphine attenuates added opioid analgesics, with no head-to-head superiority between stopping vs continuing. UK PAIN guidelines recommend CONTINUING buprenorphine during acute/perioperative pain + non-opioid analgesia + regional anaesthesia + additional opioid if needed (Australian guidelines allow a potent agonist e.g. fentanyl to displace buprenorphine; PAIN finds insufficient evidence favouring one full agonist). If pain remains uncontrolled: consider reducing buprenorphine dose and/or adding second-line non-opioid adjuvant (e.g. KETAMINE). If buprenorphine IS stopped for acute pain, re-establish via LOW-DOSE MICRO-INDUCTION (practical on busy wards without relying on PRN withdrawal monitoring). Palliative care: same analgesic principles as other adults, liaise closely with addictions, keep maintenance OST as a SEPARATE prescription from palliative analgesia with separate follow-up plans; beware PREGABALIN abuse & fatal OD risk with opioids.",
+      "drug": "Continue Buprenorphine (+ regional/non-opioid/opioid/ketamine); separate palliative Rx",
+      "drug_id": "buprenorphine",
+      "dose": "Continue baseline buprenorphine (reduce dose or add ketamine if refractory; low-dose micro-induction to restart if stopped)",
+      "duration": "Perioperative / acute pain or palliative trajectory with pain + addictions liaison",
+      "if_no_response": "Liaise jointly with in-patient pain team and local addiction service to avoid withdrawal and self-discharge against medical advice."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Buprenorphine was stopped during severe acute pain management",
+      "action": "Re-establish buprenorphine using a low-dose induction (micro-induction) protocol — tolerable and practical in acute hospitals without needing prerequisite withdrawal."
+    },
+    {
+      "condition": "Unresolved acute pain despite continuing buprenorphine + non-opioids + regional block + full-agonist opioid",
+      "action": "Consider reducing the buprenorphine dose and/or adding a second-line non-opioid adjuvant such as ketamine (liaise with in-patient pain team & addiction service)."
+    },
+    {
+      "condition": "Patient has hepatic dysfunction and requests naltrexone",
+      "action": "Do NOT prescribe naltrexone — it is CONTRAINDICATED in hepatic dysfunction."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Recommended Opioid-Free Washout Intervals Before Naltrexone (p.518)",
+      "headers": [
+        "Prior opioid",
+        "Recommended minimum washout",
+        "Pre-dose check"
+      ],
+      "rows": [
+        ["Methadone (long half-life)", "Up to 10 days", "Screen for OTC/hidden opioids; optional IM naloxone 0.2-0.8mg test"],
+        ["Short-acting opioids (heroin, morphine, fentanyl)", "Up to 7 days", "Screen for OTC/hidden opioids; optional IM naloxone 0.2-0.8mg test"],
+        ["Buprenorphine (>2mg final dose & >2 weeks use)", "Up to 7 days", "Screen for OTC/hidden opioids; optional IM naloxone 0.2-0.8mg test"],
+        ["Buprenorphine (<2mg final dose & <2 weeks use)", "2-3 days (selected cases)", "Observe 4h after initial 25mg naltrexone (withdrawal may last 4-8h)"]
+      ]
+    },
+    {
+      "title": "Acute Pain Control in OST-Maintained Patients (pp.518-519)",
+      "headers": [
+        "Maintenance OST",
+        "First-line pain strategy",
+        "Escalation / special notes"
+      ],
+      "rows": [
+        ["Methadone", "Non-opioids (paracetamol, NSAIDs) first; maintain baseline methadone", "If opioid needed (codeine, dihydrocodeine, morphine), co-prescribe & titrate per usual protocols — NO need to rationalise to one opioid"],
+        ["Buprenorphine", "UK PAIN guidelines: CONTINUE buprenorphine + non-opioids + regional anaesthesia + additional opioid if needed", "If unresolved: reduce buprenorphine dose and/or add ketamine (Australian step 3). If stopped, restart via low-dose induction. Liaise with pain & addictions teams"],
+        ["Palliative care (any OST)", "Standard adult palliative analgesia principles + close addictions liaison", "Keep maintenance OST as a SEPARATE prescription with separate follow-up plan; caution with pregabalin (abuse + fatal OD with opioids)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Post-first-dose withdrawal observation on naltrexone",
+      "when": "4 hours continuously after initial 25mg naltrexone dose",
+      "action_threshold": "Have symptomatic withdrawal meds ready (precipitated withdrawal can last 4-8 hours); escalate to 50mg daily only once 25mg is tolerated."
+    },
+    {
+      "test": "Liver function tests (LFTs) on naltrexone",
+      "when": "Baseline and during naltrexone maintenance treatment",
+      "action_threshold": "Naltrexone is CONTRAINDICATED in hepatic dysfunction."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Naltrexone is CONTRAINDICATED in patients with hepatic dysfunction; monitor LFTs during treatment.",
+    "cardiac": "",
+    "substance_use": "Box 4.5: abstinence markedly lowers opioid tolerance -> extreme fatal overdose risk if returning to opioids after detox or stopping naltrexone. Caution co-prescribing pregabalin with opioids in pain/palliative care (fatal overdose & abuse risk)."
+  },
+  "warnings": [
+    "Box 4.5: Following detoxification and abstinence, opioid tolerance drops markedly — returning to opioids or discontinuing naltrexone carries a GREATLY increased risk of fatal overdose.",
+    "Naltrexone causes SEVERE precipitated withdrawal if given without sufficient washout (up to 10d methadone, up to 7d heroin/morphine/fentanyl/buprenorphine) — screen for hidden OTC opioids and observe for 4 hours after the first 25mg dose.",
+    "Naltrexone is CONTRAINDICATED in hepatic dysfunction.",
+    "In acute pain on OST, maintain background medication to prevent withdrawal and discharge against medical advice; co-prescribing pregabalin with opioids increases fatal overdose risk."
+  ],
+  "notes": [
+    "References 1–102 for the entire Opioid dependence chapter span pp.520-522 (PDF pp.544-546).",
+    "PAIN = British Peri-operative Pain and Addiction Interdisciplinary Network."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "flupentixol",
+  "generic_name": "Flupentixol",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Depixol",
+    "Fluanxol"
+  ],
+  "synonyms": [
+    "flupentixol decanoate"
+  ],
+  "topic_ids": [
+    "ch01-antipsychotic-depots-long-acting-injections-p1",
+    "ch01-depot-antipsychotics-summary-of-pharmacokinetics",
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-equivalent-doses",
+    "ch01-first-generation-antipsychotics-place-in-therapy",
+    "ch01-general-introduction",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch01-sexual-dysfunction-and-antipsychotics-p1",
+    "ch02-antipsychotic-long-acting-injections-in-bipolar-disorder",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p2",
+    "ch07-drug-choice-in-breastfeeding-p2",
+    "ch08-hepatic-impairment-p1",
+    "ch08-renal-impairment-p1",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch10-epilepsy-p2",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+    "ch14-site-of-administration-of-intramuscular-injections"
+  ],
+  "is_example": false
+}

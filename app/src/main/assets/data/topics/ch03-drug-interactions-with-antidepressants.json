@@ -1,0 +1,311 @@
+{
+  "id": "ch03-drug-interactions-with-antidepressants",
+  "title": "Drug interactions with antidepressants: CYP450 pathways (Tables 3.11 & 3.12) and pharmacodynamic interactions",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder",
+    "cyp-smoking-alcohol-interactions"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "aripiprazole",
+    "atomoxetine",
+    "brexpiprazole",
+    "bupropion",
+    "carbamazepine",
+    "chlorpromazine",
+    "citalopram",
+    "clomipramine",
+    "clozapine",
+    "desvenlafaxine",
+    "dextromethorphan-bupropion",
+    "diazepam",
+    "donepezil",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "esketamine",
+    "fluoxetine",
+    "fluphenazine",
+    "fluvoxamine",
+    "galantamine",
+    "haloperidol",
+    "imipramine",
+    "levomilnacipran",
+    "lofepramine",
+    "lumateperone",
+    "methadone",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "modafinil",
+    "nortriptyline",
+    "olanzapine",
+    "paroxetine",
+    "phenelzine",
+    "reboxetine",
+    "risperidone",
+    "sertraline",
+    "st-johns-wort",
+    "tranylcypromine",
+    "trazodone",
+    "trimipramine",
+    "valproate",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "agomelatine": "predominant CYP1A2 substrate (also CYP2C9 in Table 3.12); major toxicity risk with CYP1A2 inhibitors like fluvoxamine",
+    "amitriptyline": "predominant CYP1A2 & CYP2D6 substrate (also CYP3A4, CYP2C19); strong SRI -> serotonin syndrome risk with serotonergic drugs; H1/anticholinergic/alpha-1/arrhythmogenic/proconvulsant PD risks",
+    "aripiprazole": "CYP2D6 substrate (Table 3.12)",
+    "atomoxetine": "CYP2D6 substrate (Table 3.12)",
+    "brexpiprazole": "CYP2D6 substrate (Table 3.12)",
+    "bupropion": "predominant CYP2B6 substrate; POTENT CYP2D6 inhibitor (also CYP2C9 substrate in Table 3.12)",
+    "carbamazepine": "inducer of CYP1A2, CYP2B6, CYP2D6 (per Table 3.12), CYP3A4/5/7; CYP3A4/5/7 substrate",
+    "chlorpromazine": "CYP2D6 inhibitor (Table 3.12)",
+    "citalopram": "predominant CYP2C19 substrate (also CYP2D6, CYP3A4, CYP2C9); weak CYP2D6 inhibitor; SSRI PD risks (serotonin syndrome, GI bleeding, hyponatraemia, low BMD)",
+    "clomipramine": "TCA with strong SRI activity (high serotonin syndrome risk with serotonergic drugs); shares Amitriptyline CYP block in Table 3.11",
+    "clozapine": "CYP1A2, CYP2D6, CYP3A4/5/7 substrate (Table 3.12)",
+    "desvenlafaxine": "CYP3A4 substrate; weak CYP2D6 inhibitor",
+    "dextromethorphan-bupropion": "predominant CYP2B6 & CYP2D6 substrate; POTENT CYP2D6 inhibitor (bupropion component)",
+    "diazepam": "CYP2C9 & CYP2C19 substrate (Table 3.12)",
+    "donepezil": "CYP2D6 & CYP3A4/5/7 substrate (Table 3.12)",
+    "dosulepin": "CYP2D6 substrate (and possibly other pathways)",
+    "doxepin": "CYP2D6 substrate; minor CYP1A2 & CYP3A4",
+    "duloxetine": "predominant CYP1A2 & CYP2D6 substrate; MODERATE CYP2D6 inhibitor",
+    "escitalopram": "predominant CYP2C19 substrate (also CYP2D6, CYP3A4, CYP2C9); weak CYP2D6 inhibitor",
+    "esketamine": "predominant CYP3A4 & CYP2B6 substrate",
+    "fluoxetine": "predominant CYP2D6 substrate (also CYP3A4); moderate-to-potent CYP2D6 inhibitor, moderate CYP2C9 inhibitor, weak CYP3A4 inhibitor (also inhibits CYP2C19 in Table 3.12); serotonin syndrome with tramadol/triptans",
+    "fluphenazine": "CYP2D6 inhibitor (Table 3.12)",
+    "fluvoxamine": "CYP2D6 substrate; POTENT CYP1A2 & POTENT CYP2C19 inhibitor; weak CYP3A4 & CYP2C9 inhibitor",
+    "galantamine": "CYP3A4/5/7 substrate (Table 3.12)",
+    "haloperidol": "CYP1A2 & CYP2D6 substrate; CYP2D6 inhibitor (Table 3.12)",
+    "imipramine": "predominant CYP1A2 & CYP2D6 substrate (also CYP3A4, CYP2C19)",
+    "levomilnacipran": "predominant CYP3A4 substrate (also CYP2C8, CYP2C19, CYP2D6)",
+    "lofepramine": "CYP2D6 substrate (metabolised to desipramine); CYP inhibition not known",
+    "lumateperone": "antipsychotic with serotonergic activity — serotonin syndrome risk if co-prescribed with MAOIs (p.405)",
+    "methadone": "CYP2B6 & CYP3A4/5/7 substrate (Table 3.12)",
+    "mianserin": "CYP2D6 substrate",
+    "mirtazapine": "CYP1A2, CYP2D6, CYP3A4 substrate; weak CYP2D6 inhibitor",
+    "moclobemide": "CYP2C19 substrate; inhibits CYP2C9 & CYP2C19 (Table 3.12)",
+    "modafinil": "CYP2C19 inhibitor (alongside armodafinil in Table 3.12)",
+    "nortriptyline": "predominant CYP2D6 substrate",
+    "olanzapine": "CYP1A2 substrate (Table 3.12)",
+    "paroxetine": "predominant CYP2D6 substrate; POTENT CYP2D6 inhibitor (reduces tamoxifen activation -> possible increased breast cancer recurrence risk)",
+    "phenelzine": "inhibits CYP2C19 & CYP3A4; irreversible MAOI -> fatal serotonin syndrome with serotonergic drugs & hypertensive crisis with sympathomimetics/dietary tyramine",
+    "reboxetine": "predominant CYP3A4 substrate",
+    "risperidone": "CYP2D6 & CYP3A4/5/7 substrate (Table 3.12)",
+    "sertraline": "predominant CYP3A4 substrate (minor CYP2D6 & other pathways); weak CYP2D6 inhibitor (also listed under CYP2C9 & CYP3A4/5/7 inhibitors in Table 3.12)",
+    "st-johns-wort": "CYP3A4/5/7 inducer (Table 3.12)",
+    "tranylcypromine": "POTENT CYP2A6 inhibitor; inhibits CYP2C19; irreversible MAOI -> fatal serotonin syndrome & tyramine/sympathomimetic hypertensive crisis",
+    "trazodone": "CYP3A4 substrate (also CYP2D6 substrate in Table 3.12)",
+    "trimipramine": "predominant CYP2D6 substrate",
+    "valproate": "CYP3A4/5/7 substrate (Table 3.12)",
+    "venlafaxine": "predominant CYP2D6 substrate (also CYP3A4); weak CYP2D6 inhibitor",
+    "vilazodone": "predominant CYP3A4 substrate; inhibits CYP2C8",
+    "vortioxetine": "predominant CYP2D6 substrate (also CYP2A6, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP3A4)",
+    "ziprasidone": "antipsychotic with serotonergic activity — serotonin syndrome risk if co-prescribed with MAOIs (p.405)"
+  },
+  "synonyms": [
+    "Table 3.11",
+    "Table 3.12",
+    "CYP450",
+    "CYP2D6",
+    "CYP1A2",
+    "CYP2C19",
+    "CYP3A4",
+    "tamoxifen interaction",
+    "tyramine crisis",
+    "pharmacodynamic interactions"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Drug interactions with antidepressants",
+    "book_pages": "401-405",
+    "pdf_pages": "425-429",
+    "tables_figures": [
+      "Table 3.11 Summary of antidepressant effects on CYP enzymes (pp.401-402)",
+      "Table 3.12 Pharmacokinetic interactions: brief summary of important interactions (p.403)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "SCREEN FOR HIGH-RISK PHARMACOKINETIC (CYP450) INHIBITORS & INDUCERS (Tables 3.11 & 3.12): Identify potent antidepressant CYP inhibitors — FLUVOXAMINE (potent CYP1A2 & CYP2C19), PAROXETINE (potent CYP2D6), FLUOXETINE (moderate-to-potent CYP2D6, moderate CYP2C9), BUPROPION / DEXTROMETHORPHAN-BUPROPION (potent CYP2D6), DULOXETINE (moderate CYP2D6), TRANYLCYPROMINE (potent CYP2A6) — and check co-prescribed inducers (carbamazepine, phenytoin, rifampicin, St John's wort, tobacco smoke). Note FMO and UGT systems also metabolise psychotropics but are less well studied.",
+      "drug": "CYP interaction check (Fluvoxamine, Paroxetine, Fluoxetine, Bupropion, Duloxetine)",
+      "drug_id": "fluvoxamine",
+      "dose": "Avoid contraindicated pairs or adjust substrate dose & monitor plasma levels/toxicity",
+      "duration": "Whenever starting, stopping, or changing dose of interacting drugs",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CHECK CRITICAL CLINICAL PK PAIR — TAMOXIFEN + POTENT CYP2D6 INHIBITORS: Paroxetine (and other potent CYP2D6 inhibitors such as fluoxetine/bupropion) reduces conversion of tamoxifen to its active metabolite, potentially increasing breast cancer recurrence risk — avoid paroxetine in patients taking tamoxifen.",
+      "drug": "Avoid Paroxetine with Tamoxifen",
+      "drug_id": "paroxetine",
+      "dose": "Select an antidepressant with minimal CYP2D6 inhibition (e.g. citalopram/escitalopram/venlafaxine)",
+      "duration": "Throughout tamoxifen therapy",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SCREEN FOR PHARMACODYNAMIC INTERACTIONS BY CLASS (pp.404-405): (a) TCAs: additive sedation/respiratory depression (H1 + alcohol/sedatives), anticholinergic toxicity/cognitive impairment/GI obstruction (antihistamines, antipsychotics), postural hypotension & falls (alpha-1 blockers, antihypertensives), arrhythmogenicity, lowered seizure threshold (proconvulsants/epilepsy), and serotonin syndrome (especially amitriptyline, clomipramine + tramadol/SSRIs/MAOIs/triptans). (b) SSRIs/SNRIs: serotonin syndrome (with tramadol, triptans, other serotonergics), upper GI bleeding (additive with aspirin/NSAIDs), hyponatraemia (exacerbates diuretics), and reduced bone mineral density (additive with prolactin-elevating drugs -> higher fall/fracture harm).",
+      "drug": "Class pharmacodynamic review (TCAs, SSRIs/SNRIs)",
+      "drug_id": "amitriptyline",
+      "dose": "Co-prescribe gastroprotection if SSRI+NSAID unavoidable; monitor Na+, falls, ECG, and serotonergic load",
+      "duration": "Ongoing during co-prescription",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MAOI PHARMACODYNAMIC SAFETY (pp.404-405): Irreversible MAOIs prevent breakdown of serotonin and catecholamines. (1) Potentially FATAL serotonin syndrome with serotonergic drugs: SSRIs/related antidepressants, OTC medicines (chlorphenamine, dextromethorphan), opioids (tramadol, pethidine), serotonergic antipsychotics (lumateperone, ziprasidone), and illicit drugs (MDMA). (2) HYPERTENSIVE CRISIS with sympathomimetic drugs (e.g. psychostimulants) and high-tyramine aged/fermented foods.",
+      "drug": "MAOIs (Phenelzine, Tranylcypromine)",
+      "drug_id": "phenelzine",
+      "dose": "Strict contraindication of serotonergic/sympathomimetic co-prescription & enforce low-tyramine diet",
+      "duration": "Throughout MAOI therapy and washout",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Poor / ultra-rapid CYP metaboliser genetics (Table 3.12)",
+      "action": "Factor in genetic polymorphism: CYP2C19 poor metabolisers = ~20% Asian & 3-5% European descent; CYP2C9 PM = 5-10% European; CYP2D6 PM = 3-5% European; CYP1A2 ultra-rapid metabolisers possible; CYP3A4/5/7 = 60% of hepatic P450; CYP2B6 = 2-10%."
+    },
+    {
+      "condition": "Patient on Tamoxifen",
+      "action": "Avoid potent CYP2D6 inhibitors (especially paroxetine) which block metabolic activation of tamoxifen and may increase breast cancer recurrence risk."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.11: Summary of Antidepressant Effects on CYP Enzymes (pp.401-402; BOLD/CAPS = predominant pathway or potent inhibition)",
+      "headers": [
+        "Antidepressant",
+        "Substrate for",
+        "Inhibits"
+      ],
+      "rows": [
+        ["Citalopram (SSRI)", "CYP2C19 (predominant), CYP2D6, CYP3A4", "CYP2D6 (weak)"],
+        ["Escitalopram (SSRI)", "CYP2C19 (predominant), CYP2D6, CYP3A4", "CYP2D6 (weak)"],
+        ["Fluoxetine (SSRI)", "CYP2D6 (predominant), CYP3A4", "CYP2D6 (moderate to potent), CYP2C9 (moderate), CYP3A4 (weak)"],
+        ["Fluvoxamine (SSRI)", "CYP2D6; others possibly involved", "CYP1A2 (potent), CYP2C19 (potent), CYP3A4 (weak), CYP2C9 (weak)"],
+        ["Paroxetine (SSRI)", "CYP2D6 (predominant)", "CYP2D6 (potent)"],
+        ["Sertraline (SSRI)", "CYP3A4 (predominant), CYP2D6 (minor) & possibly other pathways", "CYP2D6 (weak — bold in source)"],
+        ["Desvenlafaxine (SNRI)", "CYP3A4", "CYP2D6 (weak)"],
+        ["Duloxetine (SNRI)", "CYP1A2 (predominant), CYP2D6 (predominant)", "CYP2D6 (moderate)"],
+        ["Levomilnacipran (SNRI)", "CYP3A4 (predominant), CYP2C8, CYP2C19, CYP2D6", "None listed"],
+        ["Venlafaxine (SNRI)", "CYP2D6 (predominant), CYP3A4", "CYP2D6 (weak)"],
+        ["Amitriptyline & Clomipramine (TCAs)", "CYP1A2 (predominant), CYP2D6 (predominant), CYP3A4, CYP2C19 (note: Clomipramine cell blank beneath Amitriptyline)", "None listed"],
+        ["Desipramine (TCA)", "CYP2D6 (predominant)", "None listed"],
+        ["Dosulepin (TCA)", "CYP2D6 and possibly other pathways", "None listed"],
+        ["Doxepin (TCA)", "CYP2D6, CYP1A2 (minor), CYP3A4 (minor)", "None listed"],
+        ["Imipramine (TCA)", "CYP1A2 (predominant), CYP2D6 (predominant), CYP3A4, CYP2C19", "None listed"],
+        ["Lofepramine (TCA)", "CYP2D6 (predominant; metabolised to desipramine)", "Not known"],
+        ["Nortriptyline (TCA)", "CYP2D6 (predominant)", "None listed"],
+        ["Trimipramine (TCA)", "CYP2D6 (predominant)", "None listed"],
+        ["Agomelatine", "CYP1A2 (predominant)", "None listed"],
+        ["Brexanolone", "Metabolised via non-CYP pathways", "CYP2C9"],
+        ["Bupropion", "CYP2B6 (predominant)", "CYP2D6 (potent)"],
+        ["Dextromethorphan/bupropion", "CYP2B6 (predominant), CYP2D6 (predominant)", "CYP2D6 (potent)"],
+        ["Esketamine", "CYP3A4 (predominant), CYP2B6 (predominant)", "None listed"],
+        ["Mianserin", "CYP2D6", "None listed"],
+        ["Mirtazapine", "CYP1A2, CYP2D6, CYP3A4", "CYP2D6 (weak)"],
+        ["Phenelzine", "None listed", "CYP2C19, CYP3A4"],
+        ["Reboxetine", "CYP3A4 (predominant)", "None listed"],
+        ["Tranylcypromine", "None listed", "CYP2A6 (potent), CYP2C19"],
+        ["Trazodone", "CYP3A4", "None listed"],
+        ["Vortioxetine", "CYP2D6 (predominant), CYP2A6, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP3A4", "None listed"],
+        ["Vilazodone", "CYP3A4 (predominant)", "CYP2C8"]
+      ]
+    },
+    {
+      "title": "Table 3.12: Key CYP450 Inducers, Inhibitors & Substrates (p.403)",
+      "headers": [
+        "Enzyme & Polymorphism",
+        "Induced by",
+        "Inhibited by",
+        "Metabolises (key substrates)"
+      ],
+      "rows": [
+        [
+          "CYP1A2 (Genetic polymorphism; ultra-rapid metabolisers possible)",
+          "Carbamazepine, charcoal cooking, tobacco smoke, omeprazole, phenobarbital, phenytoin",
+          "Cimetidine, ciprofloxacin, erythromycin, fluvoxamine",
+          "Agomelatine, benzodiazepines, caffeine, clozapine, duloxetine, haloperidol, mirtazapine, olanzapine, ramelteon, theophylline, tizanidine, tricyclics, warfarin"
+        ],
+        [
+          "CYP2B6 (2-10% of total hepatic CYP content)",
+          "Carbamazepine, efavirenz (chronically), lopinavir, rifampicin, ritonavir",
+          "Clopidogrel, efavirenz (acutely), ticlopidine, voriconazole",
+          "Bupropion, methadone, tramadol"
+        ],
+        [
+          "CYP2C9 (5-10% of European descent poor metabolisers)",
+          "Phenytoin, rifampicin",
+          "Cimetidine, fluoxetine, fluvoxamine, moclobemide, sertraline",
+          "Agomelatine, bupropion, citalopram, diazepam, escitalopram, omeprazole, phenytoin, tricyclics, warfarin"
+        ],
+        [
+          "CYP2C19 (~20% Asian & 3-5% European descent poor metabolisers)",
+          "Apalutamide, artemisinin, efavirenz, enzalutamide, rifampicin",
+          "Armodafinil, etravirine, fluconazole, fluoxetine, fluvoxamine, esomeprazole, isoniazid, moclobemide, modafinil, omeprazole, voriconazole, cimetidine",
+          "Citalopram, diazepam, moclobemide"
+        ],
+        [
+          "CYP2D6 (3-5% of European descent poor metabolisers)",
+          "Carbamazepine, phenytoin (listed verbatim in source — see verify_flags)",
+          "Bupropion, citalopram, chlorpromazine, desvenlafaxine, duloxetine, escitalopram, fluoxetine, fluphenazine, haloperidol, paroxetine, sertraline, tricyclics",
+          "Aripiprazole, atomoxetine, brexpiprazole, clozapine, codeine, dextromethorphan, donepezil, duloxetine, haloperidol, phenothiazines, risperidone, tamoxifen, tricyclics, tramadol, trazodone, venlafaxine, vortioxetine"
+        ],
+        [
+          "CYP3A4/5/7 (60% of hepatic P450 content)",
+          "Carbamazepine, phenytoin, prednisolone, rifampicin, St John's wort",
+          "Erythromycin, fluoxetine, fluvoxamine, grapefruit juice, ketoconazole, norfluoxetine, paroxetine, sertraline, tricyclics",
+          "Calcium blockers, carbamazepine, clozapine, donepezil, erythromycin, galantamine, levomilnacipran, methadone, mirtazapine, reboxetine, risperidone, statins, tricyclics, valproate, venlafaxine, vilazodone, vortioxetine, z-hypnotics"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical toxicity, plasma levels (where applicable), bleeding, Na+, BP & ECG review",
+      "when": "Whenever initiating, stopping, or adjusting doses of CYP inhibitors/inducers or pharmacodynamically interacting drugs",
+      "action_threshold": "Adjust dose or substitute non-interacting antidepressant if clinically significant PK or PD interaction arises."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Additive postural hypotension (TCAs + antihypertensives), hyponatraemia (SSRIs/SNRIs + diuretics), GI bleeding (SSRIs + NSAIDs), and reduced bone mineral density increase fall and fracture harm in older adults.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Presence of comorbid physical illness alters clinical consequences of PK interactions.",
+    "cardiac": "TCAs are arrhythmogenic — exercise caution with other drugs altering cardiac conduction directly or indirectly.",
+    "substance_use": "Alcohol exacerbates TCA sedation and respiratory depression; MDMA with MAOIs risks fatal serotonin syndrome; tobacco smoke induces CYP1A2."
+  },
+  "warnings": [
+    "MAOIs + serotonergic drugs (SSRIs, chlorphenamine, dextromethorphan, tramadol, pethidine, lumateperone, ziprasidone, MDMA) risk potentially FATAL serotonin syndrome; MAOIs + sympathomimetics or dietary tyramine risk hypertensive crisis.",
+    "Paroxetine (potent CYP2D6 inhibitor) reduces tamoxifen activation and may increase breast cancer recurrence risk.",
+    "Fluvoxamine is a potent inhibitor of CYP1A2 and CYP2C19 (dramatically elevates agomelatine, clozapine, olanzapine, theophylline, caffeine, warfarin).",
+    "SSRIs/SNRIs increase upper GI bleeding (exacerbated by aspirin/NSAIDs), hyponatraemia (exacerbated by diuretics), and reduce bone mineral density (additive with prolactin-elevating drugs)."
+  ],
+  "notes": [
+    "Clinical consequences of PK interactions depend on degree of inhibition/induction, PK properties & concentration-response relationship of affected drug, metabolic enzyme genetics, primary/secondary pathway balance, and comorbid physical illness.",
+    "Book p.405 contains References 1-23."
+  ],
+  "verify_flags": [
+    "Formatting ambiguity in Table 3.11 (Book p.402 | PDF p.426): 'Clomipramine' appears directly beneath 'Amitriptyline' without a horizontal separator and with a blank 'Substrate for' cell (implicitly sharing Amitriptyline's CYP1A2, CYP2D6, CYP3A4, CYP2C19 pathways); also 'Sertraline' has 'CYP2D6' bolded in the 'Inhibits' column despite being labelled '(weak)'.",
+    "Notable pharmacology discrepancy in Table 3.12 (Book p.403 | PDF p.427): 'CYP2D6' lists 'carbamazepine, phenytoin' under 'Induced by:', whereas CYP2D6 is generally considered non-inducible by classic enzyme inducers (reproduced verbatim from Table 3.12).",
+    "Minor text glitch (Book p.401 | PDF p.425, para 2): 'genetic differences in metabolic enzymes variability^3 in the role of primary and secondary metabolic pathways' is missing a comma/conjunction between 'enzymes' and 'variability'."
+  ],
+  "status": "approved"
+}

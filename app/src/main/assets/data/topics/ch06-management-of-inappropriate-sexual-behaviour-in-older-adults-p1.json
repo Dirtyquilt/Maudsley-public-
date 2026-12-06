@@ -1,0 +1,225 @@
+{
+  "id": "ch06-management-of-inappropriate-sexual-behaviour-in-older-adults-p1",
+  "title": "Management of Inappropriate Sexual Behaviour in Older Adults (Part 1 of 2): Assessment, Box 6.3 Non-Pharmacological Measures & Table 6.7 (Antiandrogens, Antidepressants, Anticonvulsants)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "bpsd-inappropriate-sexual-behaviour",
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "citalopram",
+    "clomipramine",
+    "escitalopram",
+    "gabapentin",
+    "mirtazapine",
+    "oxcarbazepine",
+    "paroxetine",
+    "trazodone",
+    "valproate"
+  ],
+  "drug_roles": {
+    "carbamazepine": "Table 6.7 Anticonvulsants: 200–800 mg/day (may lower testosterone/libido; potent enzyme inducer with hyponatraemia, ataxia, blood dyscrasia & skin reaction risks)",
+    "citalopram": "Table 6.7 Antidepressants (first-line pharmacotherapy): 20 mg/day (↓libido & antiobsessive; SSRIs cited as best first-line drug option)",
+    "clomipramine": "Table 6.7 Antidepressants: 150–175 mg/day (↓libido, but high anticholinergic & orthostatic hypotension burden — less than ideal in older adults)",
+    "escitalopram": "Table 6.7 Antidepressants (first-line pharmacotherapy): 10–20 mg/day printed (note UK max 10 mg/day in >65y; SSRIs cited as best first-line drug option)",
+    "gabapentin": "Table 6.7 Anticonvulsants: 300–1800 mg/day (↑GABA; AEs: confusion, dizziness, drowsiness, nystagmus, GI upset)",
+    "mirtazapine": "Table 6.7 Antidepressants: 30 mg/day (mechanism unknown; AEs: confusion, drowsiness, dizziness, constipation, ↑appetite)",
+    "oxcarbazepine": "Table 6.7 Anticonvulsants: start 150 mg/day, +150 mg/day in 2 divided doses, avg effective 600–750 mg/day BD (↓testosterone; hyponatraemia, ataxia, leucopenia)",
+    "paroxetine": "Table 6.7 Antidepressants (first-line pharmacotherapy): 20 mg/day (↓libido & antiobsessive; note AEC score 2 in Table 6.4)",
+    "trazodone": "Table 6.7 Antidepressants: 100–500 mg/day (↓libido; daytime sedation, orthostatic hypotension, priapism, falls/fractures, delirium)",
+    "valproate": "Table 6.7 Anticonvulsants: 50–200 mg/day used (mechanism unknown; tremor, confusion, hepatic/haemorrhage & reproductive warnings)"
+  },
+  "synonyms": [
+    "inappropriate sexual behaviour",
+    "ISB",
+    "sexual disinhibition",
+    "hypersexuality dementia",
+    "Box 6.3",
+    "Table 6.7",
+    "cyproterone meningioma"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Management of inappropriate sexual behaviour in older adults (Part 1 of 2)",
+    "book_pages": "680-683",
+    "pdf_pages": "704-707",
+    "tables_figures": [
+      "Box 6.3 Non-pharmacological measures (p.680)",
+      "Table 6.7 Pharmacological options in inappropriate sexual behaviour in older adults (Part 1, pp.682-683)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Box 6.3 Non-Pharmacological Interventions, Privacy Care Planning & Stopping Offending Drugs (First-Line)",
+      "drug_id": "",
+      "dose": "Rule out urinary retention/genital pain, delirium, mania & offending drugs (benzodiazepines, dopamine agonists, high-dose L-dopa); avoid pathologising private masturbation; use diversion, intimacy alternatives & environmental strategies before any drug",
+      "evidence": "Maudsley 15e (pp.680–681, Box 6.3): No gold-standard or licensed drug for dementia hypersexuality; all drugs carry significant harm."
+    },
+    {
+      "drug": "SSRIs (e.g. Citalopram 20 mg/day, Escitalopram 10–20 mg/day, Paroxetine 20 mg/day) — First-Line Pharmacotherapy",
+      "drug_id": "citalopram",
+      "dose": "Trial only after non-pharmacological measures fail; citalopram 20 mg/day (max in >65y), escitalopram 10 mg/day (printed 10–20 mg/day), or paroxetine 20 mg/day (beware paroxetine AEC = 2)",
+      "evidence": "Maudsley 15e (pp.681–682, Table 6.7): Cited as best first-line pharmacological option across systematic reviews; sparse data in women."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EPIDEMIOLOGY, ASSESSMENT & REVERSIBLE CAUSES (pp.680–681): Inappropriate sexual behaviour (ISB) affects 1.8–25.9% of neurocognitive disorder patients and 2–17% of people with dementia (roughly equal in men and women), especially frontal-lobe pathology (stroke, behavioural-variant FTD) and Parkinson's disease (dopaminergic side effects). Take a full medical, psychiatric, medication, and sexual history plus physical exam, mapping precipitants, frequency, setting, and risks. Avoid pathologising normal sexual expression (e.g. masturbating in one's own bedroom -> adjust care plans for scheduled privacy). Actively treat/reverse triggers: urinary retention or genital discomfort causing genital touching, delirium, mania/depression, and offending drugs (BENZODIAZEPINES, dopamine agonists [apomorphine, pramipexole, rotigotine], high-dose L-dopa).",
+      "drug": "Assess precipitants/privacy, treat urinary/genital/delirium/mood triggers & stop/reduce benzodiazepines or dopaminergic agents",
+      "drug_id": "",
+      "dose": "Exhaust Box 6.3 non-pharmacological interventions before initiating off-label psychotropics",
+      "duration": "Ongoing behavioural care plan with family and care-home staff",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "BOX 6.3 NON-PHARMACOLOGICAL MEASURES (FIRST-LINE) (p.680): (1) Identify/treat medical causes (urinary retention, genital disorders, delirium); (2) Treat psychiatric causes (mania, depression); (3) Stop or reduce causative drugs (benzodiazepines, dopamine agonists, high-dose L-dopa); (4) Prevent via healthy intimacy/connection (group meals, peer conversation, walking/exercise); (5) Discuss with patient, carers, and relatives to understand context and attitudes; (6) Distraction/diversion occupying the hands and reducing sexual stimulation (iPads, magazines, TV); (7) Sensory/environmental stimulation (aromatherapy, music, multisensory, pet therapy); (8) Behavioural/CBT approaches if available (limited evidence).",
+      "drug": "Implement tailored Box 6.3 behavioural, social-connection & sensory diversion strategies",
+      "drug_id": "",
+      "dose": "Individualise care plans with staff and relatives",
+      "duration": "First-line trial before prescribing any potentially harmful off-label drug",
+      "if_no_response": "Escalate to first-line pharmacotherapy (SSRIs)"
+    },
+    {
+      "n": 3,
+      "action": "FIRST-LINE PHARMACOTHERAPY — ANTIDEPRESSANTS (SSRIs) (pp.681–682, Table 6.7): Two reviews place SSRIs first-line (followed by antiandrogens or antipsychotics second-line, and LHRH agonists/oestrogens/hormonal modulators third-line). Options in Table 6.7: CITALOPRAM 20 mg/day, ESCITALOPRAM 10–20 mg/day (note UK geriatric max 10 mg/day), PAROXETINE 20 mg/day (↓libido + antiobsessive; note paroxetine carries AEC score 2). Non-SSRI antidepressants have higher geriatric hazards: CLOMIPRAMINE 150–175 mg/day (severe anticholinergic/orthostatic risk — less than ideal), TRAZODONE 100–500 mg/day (sedation, orthostasis, priapism, falls/fractures, delirium), MIRTAZAPINE 30 mg/day (confusion, drowsiness, dizziness).",
+      "drug": "SSRIs first-line (citalopram 20 mg/day or escitalopram); avoid clomipramine (anticholinergic) and watch trazodone falls/priapism",
+      "drug_id": "citalopram",
+      "dose": "Citalopram 20 mg/day; escitalopram 10 mg/day (Table 6.7 prints 10–20 mg/day); paroxetine 20 mg/day",
+      "duration": "Review efficacy and tolerability regularly; note limited evidence in women",
+      "if_no_response": "Consider second-line antiandrogens, anticonvulsants, or Part 2 options (antipsychotics/hormonal agents)"
+    },
+    {
+      "n": 4,
+      "action": "ANTIANDROGENS & ANTICONVULSANTS (Table 6.7, pp.682–683): (1) ANTIANDROGENS: CYPROTERONE ACETATE (low dose 10 mg/day; high dose 50–100 mg/day; UK-licensed for male hypersexuality 50 mg BD) reduces testosterone via LH/FSH inhibition — causes gynaecomastia, galactorrhoea, hyperglycaemia, depression, osteoporosis, and MENINGIOMA RISK (monitor & discontinue if diagnosed; surgical hormonal implantation falls under Section 57 UK MHA requiring consent + second medical opinion!). MEDROXYPROGESTERONE ACETATE (MPA: oral 5 mg/day or 100–400 mg/day; IM 100–300 mg/week every 2 weeks as printed) causes sedation, weight gain, hot flushes, depression, hyperglycaemia. FINASTERIDE 5 mg/day (for men with BPH) causes gynaecomastia, testicular pain, depression. (2) ANTICONVULSANTS: GABAPENTIN 300–1800 mg/day (confusion, drowsiness, dizziness); CARBAMAZEPINE 200–800 mg/day (↓testosterone; potent enzyme inducer, hyponatraemia, dyscrasias, severe rash); OXCARBAZEPINE start 150 mg/day -> avg 600–750 mg/day in 2 divided doses (↓testosterone; hyponatraemia, ataxia, leucopenia); VALPROATE 50–200 mg/day used (confusion, tremor, hepatic/bleeding & reproductive harms).",
+      "drug": "Second/third-line antiandrogens (cyproterone, MPA, finasteride if BPH) or anticonvulsants (gabapentin, carbamazepine, oxcarbazepine, valproate)",
+      "drug_id": "gabapentin",
+      "dose": "Monitor cyproterone for meningioma & hyperglycaemia; watch carbamazepine/oxcarbazepine hyponatraemia & interactions",
+      "duration": "Lowest effective dose with regular review and deprescribing attempts",
+      "if_no_response": "See Part 2 (pp.684–687) for antipsychotics, GnRH/LHRH agonists, oestrogens, rivastigmine, buspirone, cimetidine, naltrexone & spironolactone"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Care-home resident masturbates privately in their own bedroom without harming others",
+      "action": "Do NOT pathologise normal sexual expression or prescribe psychotropics — collaborate with staff and relatives on a care plan guaranteeing scheduled privacy."
+    },
+    {
+      "condition": "Male patient on cyproterone acetate develops neurological symptoms or meningioma is diagnosed",
+      "action": "Discontinue cyproterone acetate immediately (established meningioma risk); note surgical hormonal implantation requires UK MHA Section 57 consent and second medical opinion."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.7 Pharmacological Options in Older-Adult ISB — Part 1: Antiandrogens, Antidepressants & Anticonvulsants (pp.682–683)",
+      "headers": [
+        "Class & Drug",
+        "Dose",
+        "Mechanism",
+        "Key Adverse Effects & Cautions"
+      ],
+      "rows": [
+        [
+          "Antiandrogen: Cyproterone acetate",
+          "Low 10 mg/day; high 50–100 mg/day; UK male hypersexuality licence 50 mg BD",
+          "↓Testosterone via LH/FSH inhibition",
+          "Gynaecomastia, galactorrhoea, ↑glucose, depression, osteoporosis, MENINGIOMA risk (stop if diagnosed); surgical implant subject to UK MHA s.57"
+        ],
+        [
+          "Antiandrogen: Medroxyprogesterone acetate (MPA)",
+          "Oral 5 mg/day or 100–400 mg/day; IM 100–300 mg/week every 2 weeks (as printed)",
+          "↓Testosterone",
+          "Sedation, weight gain, hot flushes, depression, ↑blood glucose"
+        ],
+        [
+          "Antiandrogen: Finasteride (men with BPH)",
+          "5 mg/day",
+          "↓Testosterone",
+          "Gynaecomastia, testicular pain, depression"
+        ],
+        [
+          "SSRI (1st-line): Citalopram / Escitalopram / Paroxetine",
+          "Citalopram 20 mg/day; Escitalopram 10–20 mg/day; Paroxetine 20 mg/day",
+          "↓Libido & antiobsessive",
+          "Best first-line drug option; insomnia, somnolence, nausea, diarrhoea, headache, anorexia (note UK elderly escitalopram max 10 mg/day & paroxetine AEC = 2)"
+        ],
+        [
+          "Antidepressant: Clomipramine",
+          "150–175 mg/day",
+          "↓Libido",
+          "Postural hypotension, severe anticholinergic AEs (constipation, urinary retention, memory impairment) — less than ideal in older adults"
+        ],
+        [
+          "Antidepressant: Trazodone",
+          "100–500 mg/day",
+          "↓Libido",
+          "Daytime sedation, orthostatic hypotension, priapism, falls & fractures, delirium"
+        ],
+        [
+          "Antidepressant: Mirtazapine",
+          "30 mg/day",
+          "Unknown",
+          "↑Appetite, arthralgia, confusion, constipation, diarrhoea, dizziness, drowsiness, dry mouth, fatigue"
+        ],
+        [
+          "Anticonvulsant: Gabapentin",
+          "300–1800 mg/day",
+          "↑GABA",
+          "GI upset, skin reactions, confusion, nystagmus, dizziness, drowsiness"
+        ],
+        [
+          "Anticonvulsant: Carbamazepine",
+          "200–800 mg/day",
+          "May lower testosterone -> ↓libido",
+          "Potent enzyme inducer; dizziness, ataxia, drowsiness, diplopia, hyponatraemia, blood dyscrasias, severe skin reactions"
+        ],
+        [
+          "Anticonvulsant: Oxcarbazepine",
+          "Start 150 mg/day, +150 mg/day in 2 divided doses; avg 600–750 mg/day BD",
+          "May lower testosterone -> ↓libido",
+          "Hyponatraemia, ataxia, impaired concentration, depression, dizziness, drowsiness, nystagmus, skin reactions, leucopenia"
+        ],
+        [
+          "Anticonvulsant: Valproate",
+          "50–200 mg/day used (not formally specified)",
+          "Unknown",
+          "Tremor, confusion, agitation, hallucination, hepatic disorders, haemorrhage, alopecia, anaemia; serious pregnancy & paternal reproductive harm"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Behavioural precipitants/frequency chart, blood glucose & meningioma surveillance (cyproterone), serum sodium/FBC (carbamazepine/oxcarbazepine), falls/orthostasis & cognition",
+      "when": "Baseline before starting medication and regularly on treatment",
+      "action_threshold": "Discontinue cyproterone immediately if meningioma is diagnosed; stop/switch any drug causing falls, delirium, or hyponatraemia."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Valproate causes serious harm in pregnancy and in children of men taking valproate (see Chapter 7).",
+    "breastfeeding": "",
+    "elderly": "All off-label pharmacotherapies for ISB in older adults carry substantial harm; sparse data exist in women. Note UK geriatric max escitalopram dose is 10 mg/day (Table 6.7 prints 10–20 mg/day).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CYPROTERONE ACETATE MENINGIOMA RISK & MHA SECTION 57: Monitor for meningiomas and discontinue cyproterone if diagnosed; surgical hormonal implantation to reduce male sex drive requires UK MHA Section 57 consent and a second medical opinion.",
+    "AVOID ANTICHOLINERGIC & HIGH-FALL-RISK AGENTS IN DEMENTIA: Clomipramine (AEC 3) is less than ideal in older adults; trazodone carries high risks of daytime sedation, orthostatic hypotension, priapism, falls/fractures, and delirium.",
+    "STOP OFFENDING DRUGS FIRST: Benzodiazepines, dopamine agonists (apomorphine, pramipexole, rotigotine), and high-dose L-dopa can directly induce hypersexuality."
+  ],
+  "notes": [
+    "Continued in Part 2 (pp.684–687) covering antipsychotics, pindolol, buspirone, cimetidine, ketoconazole, GnRH/LHRH agonists, L-tryptophan, naltrexone, oestrogens, rivastigmine, and spironolactone."
+  ],
+  "verify_flags": [
+    "AMBIGUOUS DOSING INTERVAL & GERIATRIC DOSE NOTE IN TABLE 6.7 (Book p.682 | PDF p.706): Prints medroxyprogesterone acetate IM dose as 'IM 100–300mg/week every 2 weeks' (ambiguous weekly vs fortnightly frequency) and lists escitalopram as '10–20mg/day' without noting the UK MHRA geriatric maximum of 10 mg/day in adults >65 years (QT prolongation)."
+  ],
+  "status": "approved"
+}

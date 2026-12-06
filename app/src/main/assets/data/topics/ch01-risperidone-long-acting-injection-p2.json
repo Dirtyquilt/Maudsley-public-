@@ -1,0 +1,121 @@
+{
+  "id": "ch01-risperidone-long-acting-injection-p2",
+  "title": "Risperidone & paliperidone LAIs: master dose equivalence table (Part 2)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "risperidone",
+    "paliperidone"
+  ],
+  "drug_roles": {
+    "risperidone": "master oral-to-LAI dose equivalence across Consta, Rykindo, Risperidone ISM, RBP-7000 (Perseris), and Uzedy 1- & 2-monthly (Table 1.25)",
+    "paliperidone": "master oral-to-LAI dose equivalence for oral paliperidone, PP1M, and PP3M alongside risperidone LAIs (Table 1.25)"
+  },
+  "synonyms": [
+    "Table 1.25",
+    "risperidone LAI equivalence",
+    "Consta equivalence",
+    "Rykindo equivalence",
+    "Okedi equivalence",
+    "Perseris equivalence",
+    "Uzedy equivalence",
+    "paliperidone equivalence"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Risperidone long-acting injection (Part 2 of 2: Table 1.25 Equivalent doses)",
+    "book_pages": "103-105",
+    "pdf_pages": "127-129",
+    "tables_figures": [
+      "Table 1.25"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use Table 1.25 to convert cleanly between oral risperidone, oral paliperidone, and all risperidone/paliperidone LAI formulations (Consta, Rykindo, Risperidone ISM, RBP-7000/Perseris, Uzedy 1-monthly & 2-monthly, PP1M, and PP3M).",
+      "drug": "Risperidone / Paliperidone",
+      "drug_id": "risperidone",
+      "dose": "See Table 1.25",
+      "duration": "",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "When initiating Risperidone ISM (Okedi/Risvan) from oral risperidone, give the first IM injection 24 hours after the last oral dose of risperidone.",
+      "drug": "Risperidone ISM",
+      "drug_id": "risperidone",
+      "dose": "75mg/28d (=3mg/d oral) or 100mg/28d (=4mg/d oral)",
+      "duration": "24 hours after last oral dose",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with renal/hepatic impairment or poor antipsychotic tolerability starting Rykindo",
+      "action": "Recommended starting dose is Rykindo 12.5mg/2 weeks (corresponding to 1mg/day oral risperidone; not formally studied in clinical trials)."
+    },
+    {
+      "condition": "Patient needing 6mg/day oral risperidone equivalent on RBP-7000 (Perseris)",
+      "action": "No single 180mg syringe exists; 180mg given as two SC injections of 90mg RBP-7000 is equivalent to 6mg/day oral risperidone."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.25 Equivalent doses – risperidone-based & paliperidone long-acting injections",
+      "headers": [
+        "Risperidone oral (bioavail. 70%)",
+        "Paliperidone oral (bioavail. 28%)",
+        "Consta* (mg/2wk)",
+        "Rykindo* (mg/2wk)",
+        "Risperidone ISM† (mg/28d)",
+        "RBP-7000* (mg/28d)",
+        "Uzedy* (mg/mo)",
+        "Uzedy* (mg/2mo)",
+        "PP1M** (mg/mo)",
+        "PP3M** (mg/3mo)"
+      ],
+      "rows": [
+        ["1mg/day", "–", "–", "12.5***", "–", "–", "–", "–", "–", "–"],
+        ["2mg/day", "3mg/day", "25", "25", "–", "–", "50", "100", "50", "175"],
+        ["3mg/day", "6mg/day", "37.5", "37.5", "75", "90", "75", "150", "75", "263"],
+        ["4mg/day", "9mg/day", "50", "50", "100", "120", "100", "200", "100", "350"],
+        ["6mg/day", "12mg/day", "–", "–", "–", "–†† (2x90mg = 180mg)", "125", "250", "150", "525"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Rykindo 12.5mg/2 weeks recommended as starting dose in renal impairment (not studied in clinical trials).",
+    "hepatic": "Rykindo 12.5mg/2 weeks recommended as starting dose in hepatic impairment (not studied in clinical trials).",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Bioavailability differences explain the oral dose gap: oral risperidone bioavailability is 70%, oral paliperidone is 28%, and LAI formulations are ~100%.",
+    "12.5mg Rykindo (for renal/hepatic impairment or poor tolerability) was not studied in clinical trials."
+  ],
+  "notes": [
+    "* Bioavailability assumed to be 100%.",
+    "** Bioavailability confirmed to be 100%.",
+    "† Initiate Risperidone ISM 24 hours after the last oral dose of risperidone.",
+    "*** Rykindo 12.5mg: recommended starting dose for patients with renal or hepatic impairment or poor antipsychotic tolerability (not studied in clinical trials).",
+    "†† 180mg (two SC injections of 90mg) of RBP-7000 (Perseris) is equivalent to 6mg daily oral risperidone."
+  ],
+  "verify_flags": [
+    "Table 1.25 (book p.103, PDF p.127): Footnote markers in the printed table body ('12.5***') and footnote legend have minor symbol mismatch (legend prints '‡' instead of '***'); clinical meaning preserved verbatim."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "zopiclone",
+  "generic_name": "Zopiclone",
+  "drug_class": "Hypnotic (Z-drug)",
+  "brands": [
+    "Zimovane"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p1",
+    "ch03-benzodiazepines-z-drugs-and-gabapentinoids-dependence-withdrawal-p2",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch04-opioid-dependence-p4",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p3",
+    "ch06-management-of-behavioural-and-psychological-symptoms-of-dementia-p2",
+    "ch07-drug-choice-in-breastfeeding-p3",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch08-renal-impairment-p4",
+    "ch11-drug-interactions-with-alcohol",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-driving-and-psychotropic-medicines",
+    "ch13-psychotropics-in-overdose-p2"
+  ],
+  "is_example": false
+}

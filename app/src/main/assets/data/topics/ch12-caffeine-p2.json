@@ -1,0 +1,141 @@
+{
+  "id": "ch12-caffeine-p2",
+  "title": "Caffeine (Part 2 of 2): Mood Disorders, Anxiety Disorders, ADHD, Cognition & Clinical Summary",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "caffeine-and-nicotine",
+    "major-depressive-disorder",
+    "acute-mania-hypomania",
+    "anxiety-spectrum-disorders",
+    "adult-adhd"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "fluvoxamine",
+    "lithium"
+  ],
+  "drug_roles": {
+    "clozapine": "Summary (p.905): Caffeine inhibits clozapine metabolism (CYP1A2)",
+    "fluvoxamine": "Summary (p.905): Caffeine may cause toxicity when co-administered with CYP1A2 inhibitors such as fluvoxamine",
+    "lithium": "Mood disorders (p.905): Caffeine increases lithium clearance by promoting diuresis"
+  },
+  "synonyms": [
+    "caffeine mood disorders",
+    "caffeine anxiety panic",
+    "caffeine mania",
+    "caffeine ECT seizure length",
+    "caffeine lithium diuresis"
+  ],
+  "source": {
+    "chapter": 12,
+    "section": "Caffeine",
+    "book_pages": "905-907",
+    "pdf_pages": "929-931",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Always Exclude Caffeine Intoxication in Anxiety, Panic, Insomnia or Unexplained Mania — Trial Caffeine Avoidance",
+      "drug_id": "lithium",
+      "dose": "In panic/anxiety disorders, symptoms may diminish markedly or abate completely on caffeine avoidance; remember caffeine also promotes lithium clearance via diuresis and prolongs ECT seizures",
+      "evidence": "Maudsley 15e (pp.905–907): Summarises disorder-specific psychiatric effects of caffeine across mood disorders, anxiety/panic disorders, ADHD and late-life cognitive decline."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MOOD DISORDERS (p.905): Caffeine may elevate mood by increasing noradrenaline release, and modest consumption may protect against depression in people WITHOUT a pre-existing mood disorder. However, people with mood disorders consume more caffeine (particularly when depressed), depressed patients are more sensitive to caffeine's anxiogenic effects, and excessive caffeine (including energy drinks) may precipitate MANIA. Physiological/treatment interactions in mood disorders: caffeine increases cortisol secretion (producing false-positive dexamethasone suppression tests), increases seizure length during electroconvulsive therapy (ECT), and increases LITHIUM clearance by promoting diuresis.",
+      "drug": "Review caffeine intake in bipolar/depressed patients for mania triggers, anxiety & lithium clearance effects",
+      "drug_id": "lithium",
+      "dose": "Avoid excessive caffeine/energy drinks in bipolar disorder; maintain consistent intake on lithium",
+      "duration": "Monitor lithium levels if heavy caffeine is initiated or stopped",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANXIETY DISORDERS & SLEEP (p.905): Caffeine increases vigilance, decreases reaction times, increases sleep latency and worsens sleep quality — effects that are more pronounced in CYP1A2 poor metabolisers. It may precipitate or worsen generalised anxiety and panic attacks (vulnerability may be genetically determined). Effects are so marked that CAFFEINE INTOXICATION MUST ALWAYS BE CONSIDERED when patients present with anxiety symptoms or insomnia. Symptoms may diminish considerably or abate completely if caffeine is avoided. Patients with panic disorder consume much more caffeine than controls (reasons unclear), and higher consumption triggers panic attacks specifically in panic disorder (not in other populations).",
+      "drug": "Trial structured caffeine reduction/avoidance in generalised anxiety, panic disorder and insomnia",
+      "drug_id": "",
+      "dose": "Taper gradually to prevent withdrawal headache/anxiety/dysphoria",
+      "duration": "Reassess anxiety, panic frequency and sleep latency after sustained avoidance",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "OTHER DISORDERS & CHAPTER SUMMARY (p.905): Weak evidence suggests possible benefit of caffeine in ADHD and that high caffeine consumption may protect against late-life cognitive decline. Clinical summary: (1) High caffeine occurs in coffee, some soft drinks and especially energy drinks; (2) Caffeine may worsen psychosis and anxiety, with young people particularly vulnerable; (3) Caffeine inhibits clozapine metabolism; (4) Caffeine intoxication is characterised by psychomotor agitation and rambling speech; (5) Co-administration with CYP1A2 inhibitors such as fluvoxamine can cause caffeine toxicity; (6) Caffeine can enhance reinforcing effects of nicotine and possibly other drugs of misuse.",
+      "drug": "Check for CYP1A2 drug interactions (clozapine, fluvoxamine) and high-risk energy drink intake",
+      "drug_id": "fluvoxamine",
+      "dose": "Reduce caffeine strictly with fluvoxamine; check clozapine levels if caffeine habits change",
+      "duration": "See Part 1 (pp.901–904) for Tables 12.1–12.3, Box 12.1 and schizophrenia details",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient presents with new or refractory anxiety, panic attacks or prolonged sleep latency",
+      "action": "Take a quantified caffeine history (including energy drinks and poor-metaboliser sensitivity) and trial gradual caffeine avoidance — symptoms may substantially diminish or resolve."
+    },
+    {
+      "condition": "Patient with bipolar disorder develops hypomania/mania or subtherapeutic lithium levels",
+      "action": "Check for excessive caffeine or energy drink intake (precipitates mania and increases lithium renal clearance via diuresis)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Caffeine Effects Across Psychiatric Disorders (p.905)",
+      "headers": [
+        "Disorder / Context",
+        "Key Clinical Effects of Caffeine"
+      ],
+      "rows": [
+        [
+          "Depression & Mood Disorders",
+          "Modest intake may protect against de novo depression (noradrenaline release), but depressed patients are more sensitive to anxiogenic effects and consume more caffeine"
+        ],
+        [
+          "Bipolar Disorder / Mania & ECT / Lithium",
+          "Excessive intake may precipitate mania; increases cortisol (false-positive dexamethasone suppression test); prolongs ECT seizure duration; increases lithium clearance via diuresis"
+        ],
+        [
+          "Anxiety Disorders, Panic & Insomnia",
+          "Increases sleep latency & worsens sleep quality (worse in poor metabolisers); precipitates/worsens GAD & panic attacks (triggers panic specifically in panic disorder); avoidance may markedly reduce or resolve symptoms"
+        ],
+        [
+          "ADHD & Late-Life Cognition",
+          "Weak evidence for benefit in ADHD and protection against late-life cognitive decline"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Caffeine intake review in anxiety, panic, insomnia, bipolar mania, ECT & lithium therapy",
+      "when": "At initial assessment and whenever symptoms worsen or lithium levels fluctuate",
+      "action_threshold": "Consider gradual caffeine cessation trial in panic/anxiety/insomnia and monitor serum lithium if heavy intake changes."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Weak evidence suggests high caffeine consumption may protect against late-life cognitive decline.",
+    "children": "Young people are particularly vulnerable to caffeine worsening psychosis and anxiety (especially via energy drinks).",
+    "renal": "Caffeine promotes diuresis, thereby increasing renal clearance of lithium.",
+    "hepatic": "CYP1A2 poor metabolisers experience more marked vigilance, sleep-latency and sleep-quality disturbances from caffeine.",
+    "cardiac": "",
+    "substance_use": "Caffeine can enhance the reinforcing effects of nicotine and possibly other drugs of misuse."
+  },
+  "warnings": [
+    "PANIC & ANXIETY TRIGGER: Always consider caffeine intoxication in patients complaining of anxiety, panic attacks or insomnia — higher intake specifically triggers panic attacks in panic disorder.",
+    "MANIA & LITHIUM CLEARANCE: Excessive caffeine can precipitate mania and increase lithium clearance via diuresis.",
+    "ECT & HPA TESTING: Caffeine prolongs seizure length during ECT and causes false-positive results on the dexamethasone suppression test.",
+    "CYP1A2 INTERACTIONS: Caffeine inhibits clozapine metabolism, and co-administration with CYP1A2 inhibitors such as fluvoxamine risks caffeine toxicity."
+  ],
+  "notes": [
+    "Pages 906–907 contain References 1–48 for the entire Caffeine section (Parts 1 and 2)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

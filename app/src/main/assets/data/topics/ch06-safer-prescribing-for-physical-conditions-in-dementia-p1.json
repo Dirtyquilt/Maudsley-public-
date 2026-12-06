@@ -1,0 +1,207 @@
+{
+  "id": "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+  "title": "Safer Prescribing for Physical Conditions in Dementia (Part 1 of 3): Anticholinergic Burden (AEC Scale, Table 6.4), Urinary & GI Drugs",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "dementia-cognitive-decline",
+    "older-adults-depression-dosing"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "amitriptyline",
+    "atropine",
+    "benztropine",
+    "chlorpromazine",
+    "clomipramine",
+    "clozapine",
+    "cyproheptadine",
+    "diphenhydramine",
+    "dosulepin",
+    "doxepin",
+    "fluoxetine",
+    "hyoscine-hydrobromide",
+    "imipramine",
+    "levomepromazine",
+    "lofepramine",
+    "mianserin",
+    "nortriptyline",
+    "olanzapine",
+    "paroxetine",
+    "pimozide",
+    "prazosin",
+    "procyclidine",
+    "promazine",
+    "promethazine",
+    "quetiapine",
+    "risperidone",
+    "trifluoperazine",
+    "trihexyphenidyl",
+    "trimipramine"
+  ],
+  "drug_roles": {
+    "amantadine": "Table 6.4 AEC score = 2 (STOP or switch to lower-AEC alternative in cognitive impairment/dementia/delirium)",
+    "amitriptyline": "Table 6.4 AEC score = 3 (high anticholinergic cognitive burden — STOP or switch in dementia/delirium)",
+    "atropine": "Table 6.4 AEC score = 3 systemic (eye drops = 1) — STOP or switch systemic atropine in dementia",
+    "benztropine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "chlorpromazine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "clomipramine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "clozapine": "Table 6.4 AEC score = 3 (high anticholinergic burden; review carefully in cognitive impairment)",
+    "cyproheptadine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "diphenhydramine": "Table 6.4 AEC score = 2 (STOP or switch in dementia/delirium)",
+    "dosulepin": "Table 6.4 AEC score = 3 (dothiepin — STOP or switch in dementia/delirium)",
+    "doxepin": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "fluoxetine": "Table 6.4 AEC score = 1; p.658 CYP inhibitor that increases serum levels and AEs of tertiary-amine bladder antimuscarinics (oxybutynin, tolterodine, solifenacin, fesoterodine, darifenacin)",
+    "hyoscine-hydrobromide": "Table 6.4 AEC score = 3 (centrally active — STOP or switch in dementia; note hyoscine butylbromide = 1)",
+    "imipramine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "levomepromazine": "Table 6.4 AEC score = 2 (methotrimeprazine — STOP or switch in dementia/delirium)",
+    "lofepramine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "mianserin": "Table 6.4 AEC score = 2 (STOP or switch in dementia/delirium)",
+    "nortriptyline": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "olanzapine": "Table 6.4 AEC score = 2 (STOP or switch to lower-AEC alternative where feasible in dementia/delirium)",
+    "paroxetine": "Table 6.4 AEC score = 2 (highest AEC among SSRIs — STOP or switch to lower-AEC SSRI in dementia)",
+    "pimozide": "Table 6.4 AEC score = 2 (STOP or switch in dementia/delirium)",
+    "prazosin": "Table 6.4 AEC score = 0; p.658 α-blocker for urinary retention (no anticholinergic action, but causes drowsiness, dizziness & depression)",
+    "procyclidine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "promazine": "Table 6.4 AEC score = 2 (STOP or switch in dementia/delirium)",
+    "promethazine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)",
+    "quetiapine": "Table 6.4 AEC score = 2 (STOP or switch to lower-AEC alternative where feasible in dementia/delirium)",
+    "risperidone": "Table 6.4 AEC score = 0 (zero-AEC antipsychotic contrast to olanzapine/quetiapine/chlorpromazine)",
+    "trifluoperazine": "Table 6.4 AEC score = 2 (STOP or switch in dementia/delirium)",
+    "trihexyphenidyl": "Table 6.4 AEC score = 3 (benzhexol — STOP or switch in dementia/delirium)",
+    "trimipramine": "Table 6.4 AEC score = 3 (STOP or switch in dementia/delirium)"
+  },
+  "synonyms": [
+    "AEC scale",
+    "anticholinergic burden",
+    "Medichec",
+    "Table 6.4",
+    "physical health dementia",
+    "overactive bladder dementia",
+    "domperidone dementia"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Safer prescribing for physical conditions in dementia (Part 1 of 3)",
+    "book_pages": "654-658",
+    "pdf_pages": "678-682",
+    "tables_figures": [
+      "Table 6.4 Anticholinergic Effect on Cognition (AEC) scale scores (pp.655-657)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Minimise Anticholinergic Burden Using the AEC Scale (Table 6.4 / www.medichec.com)",
+      "drug_id": "",
+      "dose": "Individual drug AEC score 2 or 3 -> STOP or SWITCH to lower-AEC (preferably 0) alternative. Total combined AEC ≥3 (even if no single drug ≥2) -> conduct structured patient–clinician review. Withdraw gradually to avoid cholinergic rebound",
+      "evidence": "Maudsley 15e (pp.654–658, Table 6.4): Anticholinergics antagonise acetylcholinesterase inhibitors and increase delirium, falls, cognitive decline, hospitalisation, and mortality."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTICHOLINERGIC EFFECT ON COGNITION (AEC) ACTION THRESHOLDS (p.654): People with dementia are highly susceptible to cognitive adverse effects via cholinergic, histaminergic, opioid, and other pathways. Anticholinergics directly reduce the efficacy of acetylcholinesterase inhibitors and drive sedation, delirium, falls, cognitive decline, hospitalisation, and mortality. Use the AEC scale (Table 6.4; updated web app at www.medichec.com, which also flags dizziness/drowsiness, QTc, hyponatraemia, bleeding, and constipation): (1) Any individual drug with AEC score 2 or 3 in older people with cognitive impairment, dementia, or delirium MUST be STOPPED or SWITCHED to a lower-AEC alternative (preferably 0); (2) If no single drug scores 2–3, a cumulative TOTAL AEC ≥3 triggers a patient–clinician medication review; (3) Taper off gradually where possible to prevent cholinergic rebound (nausea, sweating, urinary frequency, diarrhoea).",
+      "drug": "Audit every prescription against AEC Table 6.4; stop/switch any AEC 2–3 drug and review total AEC ≥3",
+      "drug_id": "",
+      "dose": "Prefer AEC 0 drugs or peripherally restricted agents with minimal BBB penetration; withdraw gradually",
+      "duration": "At dementia diagnosis, delirium onset, and every medication review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "URINARY INCONTINENCE & RETENTION MEDICINES IN DEMENTIA (p.658): (1) OVERACTIVE BLADDER ANTIMUSCARINICS: OXYBUTYNIN (AEC 3) penetrates the CNS and causes cognitive decline; TOLTERODINE (AEC 2) has case reports of memory loss, hallucinations, and delirium; SOLIFENACIN (AEC 1) may cause memory impairment (though neutral in stroke patients). Safer choices: TROSPIUM (AEC 0 — NOT metabolised by CYP450, minimal PK interaction risk), FESOTERODINE (AEC 0), and DARIFENACIN (AEC 0, M3-selective — no cognitive detriment vs placebo, though dementia studies lacking). Beware CYP450 interactions: tertiary amines (oxybutynin, tolterodine, solifenacin, fesoterodine, darifenacin) accumulate with CYP inhibitors such as erythromycin or FLUOXETINE. (2) ALPHA BLOCKERS FOR URINARY RETENTION: tamsulosin, alfuzosin, and PRAZOSIN have AEC 0 (no anticholinergic action), but cause drowsiness, dizziness, and depression.",
+      "drug": "Avoid oxybutynin & tolterodine; prefer trospium (non-CYP), fesoterodine, or darifenacin for OAB",
+      "drug_id": "fluoxetine",
+      "dose": "Check for CYP inhibitors (e.g. fluoxetine, erythromycin) raising tertiary-amine OAB drug levels",
+      "duration": "Monitor cognition, dizziness, and falls after starting urological agents",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "GASTROINTESTINAL DRUGS & ANTIEMETICS IN DEMENTIA (p.658): (1) LOPERAMIDE (AEC 0): no direct data showing cognitive worsening, but low anticholinergic activity may add to cumulative burden when combined with other anticholinergics. (2) LAXATIVES: NO negative cognitive impact — actively treating constipation can IMPROVE delirium and BPSD! (3) ANTIEMETICS: avoid CYCLIZINE (1st-gen H1, impairs cognition & psychomotor performance); use METOCLOPRAMIDE and PROCHLORPERAZINE (AEC 2) cautiously due to D2-blockade movement disorders. DOMPERIDONE (AEC 1) normally spares the CNS, BUT altered BBB permeability in dementia allows CNS entry (risk of tardive dyskinesia/psychosis) AND it carries serious cardiac risks -> CONTRAINDICATED in underlying cardiac disease, severe hepatic impairment, concurrent QT-prolonging drugs, or potent CYP3A4 inhibitors, and treatment MUST NOT EXCEED 1 WEEK.",
+      "drug": "Treat constipation actively with laxatives; avoid cyclizine/prochlorperazine/metoclopramide; restrict domperidone to ≤1 week with strict cardiac/QT exclusions",
+      "drug_id": "",
+      "dose": "Domperidone strictly ≤1 week and never with cardiac disease, severe hepatic impairment, QT-prolonging drugs, or potent CYP3A4 inhibitors (5HT3 antagonists covered in Part 2)",
+      "duration": "Limit domperidone to ≤7 days",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with dementia or delirium takes an individual drug with AEC score 2 or 3 (e.g. amitriptyline, paroxetine, olanzapine, quetiapine, oxybutynin, promethazine)",
+      "action": "Stop or gradually switch to a therapeutically equivalent AEC 0 (or lower-AEC) alternative while watching for cholinergic rebound (nausea, sweating, urinary frequency, diarrhoea)."
+    },
+    {
+      "condition": "Patient with dementia takes multiple AEC 1 drugs summing to a total AEC score ≥3",
+      "action": "Perform a structured patient–clinician medication review to trim cumulative anticholinergic load."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.4 Anticholinergic Effect on Cognition (AEC) Scale Summary — Psychotropics & Key Medical Drugs (pp.655–657)",
+      "headers": [
+        "AEC Score & Action",
+        "Psychotropics in Table 6.4",
+        "Key Physical-Health Drugs in Table 6.4"
+      ],
+      "rows": [
+        [
+          "AEC = 3 (STOP or SWITCH)",
+          "Amitriptyline, atropine (systemic), benztropine, chlorpromazine, clomipramine, clozapine, cyproheptadine, dosulepin, doxepin, hyoscine hydrobromide, imipramine, lofepramine, nortriptyline, procyclidine, promethazine, trihexyphenidyl, trimipramine",
+          "Alimemazine (trimeprazine), clemastine, orphenadrine, oxybutynin"
+        ],
+        [
+          "AEC = 2 (STOP or SWITCH)",
+          "Amantadine, diphenhydramine, levomepromazine, mianserin, olanzapine, paroxetine, pimozide, promazine, quetiapine, trifluoperazine",
+          "Chlorphenamine, desipramine, dicycloverine, dimenhydrinate, disopyramide, pethidine, prochlorperazine, propantheline, tolterodine, zotepine"
+        ],
+        [
+          "AEC = 1 (Review if total AEC ≥3)",
+          "Aripiprazole, asenapine, bromocriptine, buspirone, carbamazepine, citalopram, diazepam, escitalopram, fluoxetine, flupentixol, fluphenazine, hydroxyzine, iloperidone, isocarboxazid, lithium, midazolam, mirtazapine, paliperidone, perphenazine, phenelzine, pirenzepine, sertindole, sertraline, temazepam, zuclopenthixol",
+          "Amiodarone, atropine eye drops, cinnarizine, cyclizine, domperidone, fentanyl, hyoscine butylbromide (Buscopan), prednisolone, quinidine, quinine, solifenacin"
+        ],
+        [
+          "AEC = 0 (Cognitively preferred)",
+          "Agomelatine, alprazolam, amisulpride, atomoxetine, buprenorphine, bupropion, cariprazine, chlordiazepoxide, dexamfetamine, donepezil, duloxetine, fluvoxamine, gabapentin, galantamine, haloperidol, lamotrigine, lorazepam, lurasidone, melatonin, memantine, moclobemide, prazosin, propranolol, reboxetine, risperidone, rivastigmine, selegiline, sulpiride, tranylcypromine, trazodone, valproate, venlafaxine, vortioxetine, ziprasidone, zolpidem",
+          "Darifenacin, fesoterodine, trospium, mirabegron, paracetamol, cetirizine, loratadine, fexofenadine, granisetron, ondansetron, ipratropium/tiotropium (inhaled), alverine, mebeverine, peppermint oil, statins, most antihypertensives & laxatives"
+        ],
+        [
+          "NK (Not Known)",
+          "Baclofen, clonazepam, clonidine, oxcarbazepine, pregabalin, topiramate, zopiclone",
+          "Apixaban, dabigatran, rivaroxaban, digoxin, codeine, oxycodone, dihydrocodeine, metformin, levetiracetam, phenytoin, lansoprazole, ramipril, bisoprolol"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Individual and cumulative AEC score calculation (www.medichec.com), delirium/cognition check, cholinergic rebound symptoms on withdrawal, and cardiac/QT check before domperidone",
+      "when": "At every dementia/geriatric medication review and whenever acute confusion or falls occur",
+      "action_threshold": "Any single drug with AEC 2–3 -> stop/switch; total AEC ≥3 -> full review; domperidone duration MUST NOT exceed 7 days."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "High anticholinergic burden accelerates cognitive decline, delirium, falls, hospitalisation, and mortality in older adults with dementia.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Domperidone is contraindicated in severe hepatic impairment.",
+    "cardiac": "Domperidone is contraindicated in underlying cardiac conditions or alongside QT-prolonging drugs or potent CYP3A4 inhibitors.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ANTICHOLINERGICS ANTAGONISE DEMENTIA MEDICATIONS & INCREASE MORTALITY: Stop or switch any individual drug with AEC score 2 or 3 (e.g. TCAs, paroxetine, olanzapine, quetiapine, oxybutynin, promethazine, procyclidine).",
+    "GRADUAL WITHDRAWAL FOR CHOLINERGIC REBOUND: Taper anticholinergics gradually where possible to prevent rebound nausea, sweating, urinary frequency, and diarrhoea.",
+    "DOMPERIDONE BBB & CARDIAC RESTRICTIONS: BBB breakdown in dementia permits CNS adverse effects (tardive dyskinesia/psychosis); contraindicated in cardiac disease, severe hepatic failure, QT-prolonging co-therapy, or potent CYP3A4 inhibitors; maximum 1 week."
+  ],
+  "notes": [
+    "See Part 2 (pp.659–662) for 5HT3 antiemetics, antispasmodics, bronchodilators, analgesics, antihistamines, statins, cardiovascular drugs, PPIs, and antibiotics, and Part 3 (pp.663–666) for Table 6.5."
+  ],
+  "verify_flags": [
+    "SPELLING TYPOS IN TABLE 6.4 (Book p.657 | PDF p.681): Prints 'Candersartan – 0' instead of 'Candesartan – 0' and 'Exanatide – 0' instead of 'Exenatide – 0'."
+  ],
+  "status": "approved"
+}

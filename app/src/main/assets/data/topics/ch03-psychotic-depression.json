@@ -1,0 +1,168 @@
+{
+  "id": "ch03-psychotic-depression",
+  "title": "Psychotic depression: acute combination therapy, STOP-PD II maintenance, ECT & ketamine evidence",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "psychotic-depression",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "olanzapine",
+    "fluoxetine",
+    "sertraline",
+    "imipramine",
+    "nortriptyline",
+    "venlafaxine",
+    "mirtazapine",
+    "ketamine",
+    "esketamine",
+    "methylphenidate",
+    "lamotrigine",
+    "phenelzine",
+    "aripiprazole",
+    "quetiapine"
+  ],
+  "drug_roles": {
+    "olanzapine": "FIRST-CHOICE SGA in acute psychotic depression combined with fluoxetine (2024 14-RCT NMA: highest response & best efficacy/tolerability balance) or sertraline (STOP-PD II: stopping olanzapine doubled relapse 55% vs 20%)",
+    "fluoxetine": "FIRST-CHOICE SSRI combined with olanzapine in acute psychotic depression (strongest NMA evidence)",
+    "sertraline": "STOP-PD II combination partner with olanzapine; continuing combination >=4-6 months post-remission markedly reduces relapse",
+    "imipramine": "drug of choice if monotherapy must be used (2024 NMA: TCAs [imipramine, amoxapine] beat venlafaxine & mirtazapine monotherapy, though inferior to antidepressant + antipsychotic combination)",
+    "nortriptyline": "small RCT showed maintenance ECT + nortriptyline beat nortriptyline alone at 2 years",
+    "venlafaxine": "monotherapy less efficacious than TCAs in 2024 NMA",
+    "mirtazapine": "monotherapy less efficacious than TCAs in 2024 NMA",
+    "ketamine": "not first-line; small studies (IV 0.5mg/kg over 40 min, SC, or IN 30-120mg q3-7d; 2023 n=36 add-on IV 0.5mg/kg 2x/wk) showed reduced depressive & some psychotic symptoms without worsening psychosis",
+    "esketamine": "not first-line; small case series (n=4; 0.5mg/kg IV or SC) suggested safety & efficacy in TRD with psychotic features",
+    "methylphenidate": "anecdotal case report in refractory unipolar psychotic depression",
+    "lamotrigine": "case report in bipolar depression with psychotic features",
+    "phenelzine": "case report of phenelzine + aripiprazole + quetiapine in refractory psychotic unipolar depression",
+    "aripiprazole": "case report in combination (phenelzine + aripiprazole + quetiapine) for refractory psychotic depression",
+    "quetiapine": "case report in combination (phenelzine + aripiprazole + quetiapine) for refractory psychotic depression"
+  },
+  "synonyms": [
+    "delusional depression",
+    "depression with psychotic features",
+    "STOP-PD II",
+    "Oliva 2024 NMA",
+    "mifepristone psychotic depression",
+    "ECT psychotic depression"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Psychotic depression",
+    "book_pages": "362-365",
+    "pdf_pages": "386-389",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Antipsychotic + Antidepressant Combination (strongest evidence: Olanzapine + Fluoxetine)",
+      "drug_id": "olanzapine",
+      "start_dose": "Standard therapeutic doses of SGA + SSRI (e.g. Olanzapine + Fluoxetine, or Olanzapine + Sertraline)",
+      "usual_dose": "Full antidepressant + antipsychotic doses",
+      "max_dose": "Standard licensed maximums",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "No drug has specific regulatory approval for psychotic depression, but 2024 14-RCT NMA (Oliva et al.) and NICE 2022 confirm antidepressant + antipsychotic combination is MORE effective than either alone — olanzapine + fluoxetine achieved the highest response rate and best efficacy/tolerability balance."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "IDENTIFY PSYCHOTIC FEATURES & ASSESS HIGH SUICIDE RISK: Lifetime prevalence is 1% (occurs in both MDD and bipolar disorder), frequently under-diagnosed. Carries greater severity, impairment, episode duration, poorer response to combined drug/psychological therapy, recurrent psychosis risk in future episodes, and MUCH higher risk of attempted and completed suicide than non-psychotic depression.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Active screening for delusions, hallucinations & suicidality",
+      "duration": "Urgent assessment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ACUTE FIRST-LINE — ANTIPSYCHOTIC + ANTIDEPRESSANT COMBINATION: Prescribe an SGA + SSRI combination — strongest evidence is for OLANZAPINE + FLUOXETINE (highest response rate and best efficacy/tolerability balance vs placebo in 2024 14-RCT NMA; combination beats either antidepressant or antipsychotic alone; NICE 2022 advocates combination). Note: the 2024 NMA included acute studies published up to 2013 only. If monotherapy is strictly necessary (less effective than combination), TCAs (imipramine, amoxapine) are the drugs of choice (outperformed venlafaxine & mirtazapine in the 2024 NMA).",
+      "drug": "Olanzapine + Fluoxetine (or Olanzapine + Sertraline; TCAs if monotherapy unavoidable)",
+      "drug_id": "olanzapine",
+      "dose": "Full therapeutic combination doses",
+      "duration": "Acute remission phase",
+      "if_no_response": "If rapid response is required or pharmacotherapy fails -> consider ECT (Step 4)."
+    },
+    {
+      "n": 3,
+      "action": "MAINTENANCE — CONTINUE COMBINATION FOR AT LEAST 4-6 MONTHS AFTER REMISSION (STOP-PD II): In STOP-PD II, withdrawing olanzapine from sertraline co-therapy more than doubled relapse (55% vs 20%, with almost all excess relapse occurring in the FIRST 2 MONTHS; 20% still relapsed over 36 weeks on combination). Continue combined therapy for AT LEAST 4-6 MONTHS after remission. Thereafter, decide collaboratively whether to continue, slowly taper the antipsychotic (reintroducing promptly if psychosis returns), or switch to a better-tolerated antipsychotic based on relapse/psychosis history vs metabolic adverse effects (e.g. weight gain).",
+      "drug": "Continue Antidepressant + Antipsychotic combination",
+      "drug_id": "sertraline",
+      "dose": "Full remission doses",
+      "duration": ">=4-6 months post-remission before considering slow antipsychotic taper",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "ECT, KETAMINE & SPECIALIST OPTIONS: (1) ECT — effective and may be MORE efficacious & protective against relapse in psychotic than non-psychotic depression (pooled sham-controlled trials: clear 4-week benefit, no difference at 6 months; small RCT: maintenance ECT + nortriptyline beat nortriptyline alone at 2 years). Consider when rapid response is required or treatments fail. (2) Ketamine / Esketamine — NOT first-line (limited small-sample data: IV 0.5mg/kg over 40 min 1-7x over 3-8w or 2x/wk [n=36], IN 30-120mg q3-7d, esketamine 0.5mg/kg IV/SC [n=4]), reduced depression & sometimes psychosis without reported worsening of psychosis despite theoretical concern. (3) Experimental: mifepristone 7-day pooled analysis (5 RCTs; n=833 vs 627) reduced psychotic symptoms especially at plasma level >=1637ng/mL; open-label minocycline; case reports for methylphenidate, lamotrigine, and phenelzine + aripiprazole + quetiapine.",
+      "drug": "ECT / Ketamine (non-first-line)",
+      "drug_id": "ketamine",
+      "dose": "ECT course; or ketamine 0.5mg/kg IV (specialist)",
+      "duration": "Refractory or urgent psychotic depression",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient unable to take combination therapy (monotherapy required)",
+      "action": "Monotherapy is LESS effective than antidepressant + antipsychotic combination, but if monotherapy is the only viable option, TCAs (e.g. imipramine) are the drugs of choice (outperformed venlafaxine and mirtazapine in the 2024 NMA)."
+    },
+    {
+      "condition": "Urgent / life-threatening psychotic depression or pharmacotherapy failure",
+      "action": "Consider ECT early — provides rapid response and has strong efficacy and relapse-prevention support in psychotic depression (consider maintenance ECT + nortriptyline in refractory late-life cases)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Psychotic depression treatment summary & STOP-PD II maintenance milestones (pp.362-364)",
+      "headers": [
+        "Phase / Modality",
+        "Recommended approach",
+        "Key trial evidence"
+      ],
+      "rows": [
+        ["Acute first-line", "Antipsychotic + antidepressant combination — strongest evidence: Olanzapine + Fluoxetine", "Oliva 2024 NMA (14 RCTs): highest response & best efficacy/tolerability balance; combination beats either monotherapy (NICE 2022 agrees)"],
+        ["Acute monotherapy (only if combination impossible)", "Tricyclic antidepressant (imipramine / amoxapine)", "Less effective than combination, but TCAs outperformed venlafaxine & mirtazapine in 2024 NMA"],
+        ["Maintenance (>=4-6 months post-remission)", "Continue BOTH antidepressant and antipsychotic for at least 4-6 months after remission", "STOP-PD II (olanzapine + sertraline): stopping olanzapine doubled relapse (55% vs 20%), mostly within first 2 months"],
+        ["Post-6-month review", "Weigh relapse/psychosis history vs metabolic syndrome/weight gain; consider slow antipsychotic taper or switch", "No controlled evidence defines optimal tapering protocol; reintroduce antipsychotic promptly if psychosis recurs"],
+        ["Rapid response / refractory", "ECT (first consideration) or Ketamine / Esketamine (non-first-line)", "ECT beats sham at 4 weeks & maintenance ECT + nortriptyline beat nortriptyline at 2 years; small ketamine studies showed benefit without reported psychotic worsening"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Suicide risk, psychotic symptom recurrence (especially during first 2 months after any antipsychotic taper) & antipsychotic metabolic parameters",
+      "when": "Close monitoring acutely, at 4-6 months post-remission, and intensively during/after any antipsychotic taper",
+      "action_threshold": "Reintroduce antipsychotic promptly if psychotic or severe depressive symptoms re-emerge; manage olanzapine metabolic/weight burden proactively."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Late-life psychotic depression responds well to ECT — small RCT showed maintenance ECT + nortriptyline outperformed nortriptyline alone at 2 years.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Caution with TCAs (imipramine/nortriptyline) in overdose or cardiac conduction disease.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Psychotic depression carries a MUCH higher risk of attempted and completed suicide than non-psychotic depression and is frequently under-diagnosed.",
+    "No pharmacological treatment holds specific regulatory approval for psychotic depression (off-label prescribing).",
+    "Do NOT stop the antipsychotic immediately upon remission — STOP-PD II showed stopping olanzapine from sertraline doubled relapse (55% vs 20%), mostly in the first 2 months; continue combination >=4-6 months.",
+    "Ketamine and esketamine are NOT first-line agents for psychotic depression (small studies only; theoretical concern of transient psychotic worsening)."
+  ],
+  "notes": [
+    "Non-indexed agents noted in text: amoxapine (TCA), mifepristone (glucocorticoid receptor antagonist; 5-RCT pooled analysis showed benefit especially >=1637ng/mL), and minocycline (open study).",
+    "Book pp.364-365 contain References."
+  ],
+  "verify_flags": [
+    "Pharmacology class typo on Book p.362 (PDF p.386), Acute treatment paragraph 3: describes mirtazapine as 'noradrenergic and specific serotonergic reuptake inhibitors (mirtazapine)' — mirtazapine is a noradrenergic and specific serotonergic antidepressant (NaSSA; presynaptic alpha-2 and 5-HT2/5-HT3 antagonist), NOT a reuptake inhibitor.",
+    "Minor omission on Book p.363 (PDF p.387), Maintenance treatment: prints 'in the sertraline placebo group' (missing '+' for 'sertraline + placebo group')."
+  ],
+  "status": "approved"
+}

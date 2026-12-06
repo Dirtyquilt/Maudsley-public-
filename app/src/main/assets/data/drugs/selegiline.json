@@ -1,0 +1,23 @@
+{
+  "id": "selegiline",
+  "generic_name": "Selegiline",
+  "drug_class": "Antidepressant (MAOI)",
+  "brands": [
+    "Emsam"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-negative-symptoms",
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch03-switching-antidepressants-p1",
+    "ch03-switching-antidepressants-p2",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch06-dementia-p3",
+    "ch08-hepatic-impairment-p2",
+    "ch10-parkinsons-disease",
+    "ch15-summary-of-psychiatric-adverse-effects-of-non-psychotropics"
+  ],
+  "is_example": false
+}

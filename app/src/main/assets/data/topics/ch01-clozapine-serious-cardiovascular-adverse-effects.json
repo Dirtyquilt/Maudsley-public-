@@ -1,0 +1,187 @@
+{
+  "id": "ch01-clozapine-serious-cardiovascular-adverse-effects",
+  "title": "Clozapine: serious cardiovascular adverse effects (VTE, myocarditis & cardiomyopathy)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia",
+    "antipsychotic-hyponatraemia-bp-vte"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "valproate",
+    "lithium",
+    "risperidone",
+    "haloperidol",
+    "chlorpromazine",
+    "fluphenazine"
+  ],
+  "drug_roles": {
+    "clozapine": "associated with VTE (1 in 2,000-6,000, peak first 6 months), myocarditis (7/1,000; CFR 12.7%; peak weeks 1-8, median 3 weeks; Table 1.56 CRP/troponin protocol), and cardiomyopathy (6/1,000; CFR 7.8%; median 9 months)",
+    "valproate": "concurrent sodium valproate increases risk of clozapine-induced myocarditis (avoid concomitant use if possible during titration)",
+    "lithium": "other psychotropic associated with myocarditis (preferable to avoid concomitant use with clozapine if feasible)",
+    "risperidone": "other psychotropic associated with myocarditis (preferable to avoid concomitant use with clozapine if feasible)",
+    "haloperidol": "other psychotropic associated with myocarditis (preferable to avoid concomitant use with clozapine if feasible)",
+    "chlorpromazine": "other psychotropic associated with myocarditis (preferable to avoid concomitant use with clozapine if feasible)",
+    "fluphenazine": "other psychotropic associated with myocarditis (preferable to avoid concomitant use with clozapine if feasible)"
+  },
+  "synonyms": [
+    "clozapine myocarditis",
+    "clozapine cardiomyopathy",
+    "Table 1.56",
+    "CRP >100",
+    "troponin",
+    "NT-proBNP",
+    "clozapine VTE",
+    "pulmonary embolism",
+    "myocarditis rechallenge"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine: serious cardiovascular adverse effects",
+    "book_pages": "253-257",
+    "pdf_pages": "277-281",
+    "tables_figures": [
+      "Table 1.56 (p.255)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MYOCARDITIS MONITORING PROTOCOL DURING INITIATION (Table 1.56 — detects 100% of symptomatic cases): Baseline: pulse, BP, temp, RR, FBC, CRP, troponin (I or T), ECG, and echocardiography (if available, especially if cardiac disease/risk factors). Daily (if possible): vitals + ask about chest pain, fever, cough, dyspnoea, exercise capacity. Days 7, 14, 21, and 28 (consider extending to 8 weeks as 5-8% occur in month 2, mostly weeks 4-6): CRP, troponin, FBC, and ECG (if possible). Avoid rapid titration and concomitant sodium valproate (myocarditis risk rises 31% per decade of older age).",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Slow titration; avoid concomitant sodium valproate where possible",
+      "duration": "Baseline, daily vitals, Days 7/14/21/28 (consider through week 8)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ACT IMMEDIATELY ON MYOCARDITIS STOP / ESCALATION CRITERIA (Table 1.56): If CRP >100mg/L OR troponin >2x upper limit of normal -> STOP clozapine immediately, repeat echocardiography, check NT-proBNP, and refer to cardiology. If fever + tachycardia + raised CRP or troponin (below stop thresholds) -> measure DAILY CRP and troponin plus NT-proBNP. Note: signs of heart failure ALWAYS require immediate cessation of clozapine and cardiology referral.",
+      "drug": "",
+      "drug_id": "clozapine",
+      "dose": "STOP clozapine if CRP >100mg/L or troponin >2x ULN or heart failure",
+      "duration": "Emergency",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SCREEN FOR LATE-ONSET CARDIOMYOPATHY & VTE: Cardiomyopathy (median onset 9 months, 6/1,000, CFR 7.8%, diagnosed by echo showing LV dilatation/reduced EF/hypertrophy) is often initially asymptomatic -> investigate ANY palpitations, chest pain, syncope, sweating, reduced exercise capacity, or dyspnoea; STOP clozapine & refer if heart failure appears. VTE (1 in 2,000-6,000, peak first 6 months): encourage exercise and good hydration; manage sedation/stasis, obesity, and smoking.",
+      "drug": "",
+      "drug_id": "clozapine",
+      "dose": "",
+      "duration": "Ongoing throughout treatment (especially months 1-6 for VTE & month 9+ for cardiomyopathy)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clozapine rechallenge after myocarditis (62% published success rate; specialist cardiology-led)",
+      "action": "Requires echocardiography, CRP, and troponin monitoring throughout; beta-blockers, ACE inhibitors, mineralocorticoid receptor antagonists, and treating metabolic syndrome/diabetes may assist. Proposed ultra-slow rechallenge schedule: 6.25mg increments every 4 days up to 75mg/day -> then 6.25mg every 3 days up to 150mg/day -> then 6.25mg every 2 days above 150mg/day."
+    },
+    {
+      "condition": "Clozapine rechallenge after cardiomyopathy (or pre-existing cardiomyopathy/heart failure)",
+      "action": "Successful rechallenge (and safe use in pre-existing non-clozapine cardiomyopathy) has been reported with rigorous cardiac monitoring (including serial echocardiography) and disease-modifying cardiac therapy."
+    },
+    {
+      "condition": "Resource-limited settings without routine echocardiography",
+      "action": "Absence of echocardiography beyond routine bloods (CRP, troponin, FBC) and ECG should NOT act as a barrier to prescribing clozapine for most patients."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.56 Suggested monitoring for clozapine-induced myocarditis (p.255)",
+      "headers": [
+        "Timepoint / Trigger",
+        "Required assessments & actions"
+      ],
+      "rows": [
+        [
+          "Baseline",
+          "Pulse, BP, temperature, respiratory rate; FBC; CRP; Troponin; Echocardiography (if available); ECG"
+        ],
+        [
+          "Daily (if possible)",
+          "Pulse, BP, temperature, respiratory rate; ask about chest pain, fever, cough, shortness of breath, exercise capacity"
+        ],
+        [
+          "On days 7, 14, 21, and 28",
+          "CRP; Troponin; FBC; ECG (if possible)"
+        ],
+        [
+          "If CRP >100mg/L OR troponin >2x upper limit of normal",
+          "STOP clozapine; repeat echocardiography; measure NT-proBNP (and refer to cardiology)"
+        ],
+        [
+          "If fever + tachycardia* + raised CRP or troponin (below above thresholds)",
+          "Daily CRP and troponin measures; measure NT-proBNP"
+        ]
+      ]
+    },
+    {
+      "title": "Summary of serious clozapine cardiovascular syndromes (pp.253-254)",
+      "headers": [
+        "Condition",
+        "Incidence & CFR",
+        "Peak timing",
+        "Key clinical features & risk factors"
+      ],
+      "rows": [
+        [
+          "Thromboembolism (VTE/PE)",
+          "1 in 2,000 to 1 in 6,000 (Swedish data)",
+          "First 6 months (any time)",
+          "Antiphospholipid antibodies, platelet aggregation, sedation/venous stasis, obesity, smoking, hyperprolactinaemia. Encourage exercise & good hydration."
+        ],
+        [
+          "Myocarditis (hypersensitivity)",
+          "7/1,000 (<1% meta-analysis; up to 3-9.8% in Australia); CFR 12.7%",
+          "First 6-8 weeks (median 3 weeks; 5-8% in month 2, mostly weeks 4-6)",
+          "Hypotension, tachycardia, fever, flu-like illness, fatigue, dyspnoea/tachypnoea, chest pain, ST depression, cardiomegaly, eosinophilia. Risks: rapid titration, sodium valproate, older age (+31%/decade)."
+        ],
+        [
+          "Cardiomyopathy (LV dilatation/reduced EF)",
+          "6/1,000 (0.02-5% in Australia); CFR 7.8%",
+          "Later onset (median 9 months; any time)",
+          "Often asymptomatic early -> palpitations, chest pain, syncope, sweating, reduced exercise tolerance, dyspnoea. Risks: unrecognised myocarditis, persistent tachycardia, obesity, diabetes."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "CRP, Troponin (I or T), FBC, vitals, ECG (+/- echo & NT-proBNP)",
+      "when": "Baseline, daily vitals/symptoms, Days 7, 14, 21, and 28 (consider through week 8); echo at baseline, 6 months & yearly is routine in Australia",
+      "action_threshold": "CRP >100mg/L or troponin >2x ULN -> STOP clozapine, repeat echo, NT-proBNP, cardiology referral. Fever + tachycardia + lesser CRP/troponin rise -> daily CRP/troponin + NT-proBNP."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Older age increases myocarditis risk by 31% for each additional decade.",
+    "children": "Despite overall mortality reduction on clozapine, younger patients may carry an increased risk of sudden death (possibly ECG-related).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Pre-existing cardiac disease, prior cardiac event, or family history warrants baseline echo and heightened caution.",
+    "substance_use": "Smoking is an independent VTE risk factor; illicit drug use warrants extra myocarditis caution."
+  },
+  "warnings": [
+    "STOP clozapine immediately, repeat echocardiography, check NT-proBNP, and refer to cardiology if CRP >100mg/L, troponin >2x ULN, or ANY sign of heart failure develops.",
+    "Fatal myocarditis can occur WITHOUT clear cardiac symptoms (though fever and tachycardia are usually present) — proactive CRP/troponin monitoring is critical.",
+    "Tachycardia alone is NOT a specific indicator of myocarditis (present in almost all myocarditis cases, but also very common without myocarditis).",
+    "Avoid rapid titration and concomitant sodium valproate (both increase myocarditis risk); also note myocarditis reports with lithium, risperidone, haloperidol, chlorpromazine, and fluphenazine.",
+    "Cardiomyopathy (median 9 months) is frequently asymptomatic early — investigate unexplained dyspnoea, reduced exercise tolerance, syncope, or palpitations promptly."
+  ],
+  "notes": [
+    "Myocarditis rechallenge schedule (pp.253-254): +6.25mg every 4 days to 75mg/day -> +6.25mg every 3 days to 150mg/day -> +6.25mg every 2 days thereafter (62% published success rate with echo/CRP/troponin surveillance).",
+    "Book pp.256-257 contain References."
+  ],
+  "verify_flags": [
+    "Table 1.56 (Book p.255 | PDF p.279) prints a stray asterisk on 'Baseline*' in Row 1 alongside 'tachycardia*' in Row 5, while the single table footnote '* Tachycardia is not a good indicator of myocarditis...' applies only to tachycardia."
+  ],
+  "status": "approved"
+}

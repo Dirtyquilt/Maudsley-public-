@@ -1,0 +1,192 @@
+{
+  "id": "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+  "title": "Antidepressants: relative adverse effects – a rough guide (Table 3.23)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "desvenlafaxine",
+    "dextromethorphan-bupropion",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "isocarboxazid",
+    "levomilnacipran",
+    "lofepramine",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "paroxetine",
+    "phenelzine",
+    "protriptyline",
+    "reboxetine",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "trimipramine",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 3.23: Sedation +; Postural hypotension −; Cardiac −; Anticholinergic −; Nausea/vomiting −; Sexual dysfunction −",
+    "amitriptyline": "Table 3.23: Sedation +++; Postural hypotension +++; Cardiac +++; Anticholinergic +++; Nausea/vomiting +; Sexual dysfunction +++",
+    "bupropion": "Table 3.23: Sedation −; Postural hypotension −; Cardiac +; Anticholinergic −; Nausea/vomiting +; Sexual dysfunction −",
+    "citalopram": "Table 3.23: Sedation −; Postural hypotension −; Cardiac +; Anticholinergic −; Nausea/vomiting ++; Sexual dysfunction +++",
+    "clomipramine": "Table 3.23: Sedation ++; Postural hypotension +++; Cardiac +++; Anticholinergic ++; Nausea/vomiting ++; Sexual dysfunction +++",
+    "desvenlafaxine": "Table 3.23 (grouped with venlafaxine): Sedation −; Postural hypotension −* (hypertension reported); Cardiac +; Anticholinergic −; Nausea/vomiting +++; Sexual dysfunction +++",
+    "dextromethorphan-bupropion": "Table 3.23: Sedation +; Postural hypotension −; Cardiac +; Anticholinergic −; Nausea/vomiting ++; Sexual dysfunction −",
+    "dosulepin": "Table 3.23: Sedation +++; Postural hypotension +++; Cardiac +++; Anticholinergic ++; Nausea/vomiting +; Sexual dysfunction +",
+    "doxepin": "Table 3.23: Sedation +++; Postural hypotension ++; Cardiac +++; Anticholinergic +++; Nausea/vomiting +; Sexual dysfunction +",
+    "duloxetine": "Table 3.23: Sedation −; Postural hypotension −* (hypertension reported); Cardiac −; Anticholinergic −; Nausea/vomiting ++; Sexual dysfunction +++",
+    "escitalopram": "Table 3.23: Sedation −; Postural hypotension −; Cardiac +; Anticholinergic −; Nausea/vomiting ++; Sexual dysfunction +++",
+    "fluoxetine": "Table 3.23: Sedation −; Postural hypotension −; Cardiac −; Anticholinergic −; Nausea/vomiting ++; Sexual dysfunction +++",
+    "fluvoxamine": "Table 3.23: Sedation +; Postural hypotension −; Cardiac −; Anticholinergic −; Nausea/vomiting +++; Sexual dysfunction +++",
+    "imipramine": "Table 3.23: Sedation ++; Postural hypotension +++; Cardiac +++; Anticholinergic +++; Nausea/vomiting +; Sexual dysfunction +",
+    "isocarboxazid": "Table 3.23: Sedation +; Postural hypotension ++; Cardiac +; Anticholinergic ++; Nausea/vomiting +; Sexual dysfunction +",
+    "levomilnacipran": "Table 3.23: Sedation −; Postural hypotension −* (hypertension reported); Cardiac −; Anticholinergic −; Nausea/vomiting ++; Sexual dysfunction ++",
+    "lofepramine": "Table 3.23: Sedation +; Postural hypotension +; Cardiac +; Anticholinergic ++; Nausea/vomiting +; Sexual dysfunction +",
+    "mianserin": "Table 3.23: Sedation ++; Postural hypotension −; Cardiac −; Anticholinergic −; Nausea/vomiting −; Sexual dysfunction −",
+    "mirtazapine": "Table 3.23: Sedation +++; Postural hypotension +; Cardiac −; Anticholinergic +; Nausea/vomiting +; Sexual dysfunction −",
+    "moclobemide": "Table 3.23: Sedation −; Postural hypotension −; Cardiac −; Anticholinergic −; Nausea/vomiting +; Sexual dysfunction +",
+    "nortriptyline": "Table 3.23: Sedation +; Postural hypotension ++; Cardiac ++; Anticholinergic +; Nausea/vomiting +; Sexual dysfunction +",
+    "paroxetine": "Table 3.23: Sedation +; Postural hypotension −; Cardiac −; Anticholinergic +; Nausea/vomiting ++; Sexual dysfunction +++",
+    "phenelzine": "Table 3.23: Sedation +; Postural hypotension +; Cardiac +; Anticholinergic +; Nausea/vomiting +; Sexual dysfunction +",
+    "protriptyline": "Table 3.23: Sedation −; Postural hypotension +; Cardiac ++; Anticholinergic ++; Nausea/vomiting ++; Sexual dysfunction +",
+    "reboxetine": "Table 3.23: Sedation +; Postural hypotension −* (hypertension reported); Cardiac −; Anticholinergic +; Nausea/vomiting +; Sexual dysfunction +",
+    "sertraline": "Table 3.23: Sedation −; Postural hypotension −; Cardiac −; Anticholinergic −; Nausea/vomiting ++; Sexual dysfunction +++",
+    "tranylcypromine": "Table 3.23: Sedation −; Postural hypotension +; Cardiac +; Anticholinergic +; Nausea/vomiting +; Sexual dysfunction +",
+    "trazodone": "Table 3.23: Sedation +++; Postural hypotension +; Cardiac +; Anticholinergic +; Nausea/vomiting +; Sexual dysfunction +",
+    "trimipramine": "Table 3.23: Sedation +++; Postural hypotension +++; Cardiac ++; Anticholinergic ++; Nausea/vomiting +; Sexual dysfunction +",
+    "venlafaxine": "Table 3.23: Sedation −; Postural hypotension −* (hypertension reported); Cardiac +; Anticholinergic −; Nausea/vomiting +++; Sexual dysfunction +++",
+    "vilazodone": "Table 3.23: Sedation −; Postural hypotension −; Cardiac −; Anticholinergic −; Nausea/vomiting +; Sexual dysfunction ++",
+    "vortioxetine": "Table 3.23: Sedation −; Postural hypotension +; Cardiac −; Anticholinergic −; Nausea/vomiting +; Sexual dysfunction +"
+  },
+  "synonyms": [
+    "Table 3.23",
+    "antidepressant side effect comparison",
+    "rough guide",
+    "sedation",
+    "anticholinergic",
+    "postural hypotension"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressants: relative adverse effects – a rough guide",
+    "book_pages": "444-445",
+    "pdf_pages": "468-469",
+    "tables_figures": [
+      "Table 3.23 Common adverse effects of antidepressants (pp.444-445)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "USE TABLE 3.23 FOR RAPID SIDE-EFFECT MATCHING AT PRESCRIBING: Table 3.23 offers a very approximate, unreferenced comparison of 6 common adverse effects across 31 antidepressants. Consult the dedicated Chapter 3 sections for detailed evidence on cardiac arrhythmia, hyponatraemia, bleeding, and sexual dysfunction.",
+      "drug": "Side-effect-guided antidepressant selection",
+      "drug_id": "sertraline",
+      "dose": "Match adverse-effect profile to patient comorbidities and priorities",
+      "duration": "At drug selection and switching",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient needs sedation (insomnia/agitation)",
+      "action": "Highest sedation (+++): mirtazapine, trazodone, amitriptyline, dosulepin, doxepin, trimipramine (moderate ++: clomipramine, imipramine, mianserin)."
+    },
+    {
+      "condition": "Patient wants to minimise sexual dysfunction & sedation",
+      "action": "Cleanest overall Table 3.23 profiles: agomelatine (+ sedation only), bupropion (+ cardiac/nausea only), moclobemide (+ nausea/SD only), vortioxetine (+ hypotension/nausea/SD)."
+    },
+    {
+      "condition": "Patient has hypertension",
+      "action": "Note footnote * ('Hypertension reported') on duloxetine, levomilnacipran, reboxetine, and venlafaxine/desvenlafaxine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.23: Common Adverse Effects of Antidepressants (pp.444-445; +++ high, ++ moderate, + low, − very low/none; *Hypertension reported)",
+      "headers": [
+        "Drug",
+        "Sedation",
+        "Postural hypotension",
+        "Cardiac conduction disturbance",
+        "Anticholinergic effects",
+        "Nausea / vomiting",
+        "Sexual dysfunction"
+      ],
+      "rows": [
+        ["Amitriptyline (TCA)", "+++", "+++", "+++", "+++", "+", "+++"],
+        ["Clomipramine (TCA)", "++", "+++", "+++", "++", "++", "+++"],
+        ["Dosulepin (TCA)", "+++", "+++", "+++", "++", "+", "+"],
+        ["Doxepin (TCA)", "+++", "++", "+++", "+++", "+", "+"],
+        ["Imipramine (TCA)", "++", "+++", "+++", "+++", "+", "+"],
+        ["Lofepramine (TCA)", "+", "+", "+", "++", "+", "+"],
+        ["Nortriptyline (TCA)", "+", "++", "++", "+", "+", "+"],
+        ["Protriptyline (TCA)", "−", "+", "++", "++", "++", "+"],
+        ["Trimipramine (TCA)", "+++", "+++", "++", "++", "+", "+"],
+        ["Agomelatine", "+", "−", "−", "−", "−", "−"],
+        ["Bupropion", "−", "−", "+", "−", "+", "−"],
+        ["Dextromethorphan/bupropion", "+", "−", "+", "−", "++", "−"],
+        ["Duloxetine (SNRI)", "−", "−*", "−", "−", "++", "+++"],
+        ["Levomilnacipran (SNRI)", "−", "−*", "−", "−", "++", "++"],
+        ["Mianserin", "++", "−", "−", "−", "−", "−"],
+        ["Mirtazapine", "+++", "+", "−", "+", "+", "−"],
+        ["Reboxetine", "+", "−*", "−", "+", "+", "+"],
+        ["Trazodone", "+++", "+", "+", "+", "+", "+"],
+        ["Venlafaxine / Desvenlafaxine (SNRI)", "−", "−*", "+", "−", "+++", "+++"],
+        ["Citalopram (SSRI)", "−", "−", "+", "−", "++", "+++"],
+        ["Escitalopram (SSRI)", "−", "−", "+", "−", "++", "+++"],
+        ["Fluoxetine (SSRI)", "−", "−", "−", "−", "++", "+++"],
+        ["Fluvoxamine (SSRI)", "+", "−", "−", "−", "+++", "+++"],
+        ["Paroxetine (SSRI)", "+", "−", "−", "+", "++", "+++"],
+        ["Sertraline (SSRI)", "−", "−", "−", "−", "++", "+++"],
+        ["Vilazodone (listed under SSRIs in source)", "−", "−", "−", "−", "+", "++"],
+        ["Vortioxetine (listed under SSRIs in source)", "−", "+", "−", "−", "+", "+"],
+        ["Isocarboxazid (MAOI)", "+", "++", "+", "++", "+", "+"],
+        ["Phenelzine (MAOI)", "+", "+", "+", "+", "+", "+"],
+        ["Tranylcypromine (MAOI)", "−", "+", "+", "+", "+", "+"],
+        ["Moclobemide (RIMA)", "−", "−", "−", "−", "+", "+"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Avoid high anticholinergic (+++) and postural hypotension (+++) TCAs (amitriptyline, doxepin, imipramine, trimipramine, dosulepin, clomipramine) in older adults.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Highest cardiac conduction disturbance (+++): amitriptyline, clomipramine, dosulepin, doxepin, imipramine; moderate (++): nortriptyline, protriptyline, trimipramine.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Table 3.23 is a very approximate, unreferenced quick-reference guide — always consult dedicated Chapter 3 sections for detailed cardiac, hyponatraemia, bleeding, and sexual adverse-effect guidance.",
+    "Hypertension is reported (*) with duloxetine, levomilnacipran, reboxetine, and venlafaxine/desvenlafaxine."
+  ],
+  "notes": [
+    "Key: +++ high; ++ moderate; + low; − very low/none; * Hypertension reported."
+  ],
+  "verify_flags": [
+    "Classification grouping quirk in Table 3.23 (Book p.445 | PDF p.469): 'Vilazodone' and 'Vortioxetine' appear under the continued 'SSRIs' subheading even though both are multimodal/serotonin modulator antidepressants rather than pure SSRIs."
+  ],
+  "status": "approved"
+}

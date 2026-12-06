@@ -1,0 +1,186 @@
+{
+  "id": "ch01-blood-pressure-changes-with-antipsychotics",
+  "title": "Blood Pressure Changes With Antipsychotics: Orthostatic Hypotension (Tables 1.40–1.41) & Antipsychotic-Associated Hypertension",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-hyponatraemia-bp-vte",
+    "clozapine-adverse-effects",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "asenapine",
+    "chlorpromazine",
+    "clozapine",
+    "iloperidone",
+    "lurasidone",
+    "olanzapine",
+    "perphenazine",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Case reports of rapid antipsychotic-induced hypertension (substantially fewer UK MHRA Yellow Card hypertension reports than clozapine)",
+    "asenapine": "LOWEST reported SGA incidence of orthostatic hypotension (<2%)",
+    "chlorpromazine": "Low-potency phenothiazine considered most likely among FGAs to cause orthostatic hypotension",
+    "clozapine": "HIGHEST risk of BOTH postural hypotension (24% incidence; high α1 blockade; fludrocortisone 1st-line / midodrine 2nd-line if refractory) AND antipsychotic-associated hypertension (most case reports & UK Yellow Card reports; can mimic phaeochromocytoma; extreme care needed in essential hypertension, though usually continuable with antihypertensives)",
+    "iloperidone": "HIGH SGA incidence of orthostatic hypotension (19.5%; strong α1 antagonism)",
+    "lurasidone": "LOWEST reported SGA incidence of orthostatic hypotension (<2%)",
+    "olanzapine": "Substantially fewer Yellow Card hypertension reports than clozapine; case reports of water retention/hypertension/preterm preeclampsia in pregnancy and idiopathic intracranial hypertension in an adolescent",
+    "perphenazine": "Only antipsychotic showing increased hypertension risk in one cross-sectional study (mechanism not readily explained by pharmacology)",
+    "quetiapine": "HIGHEST reported SGA incidence of orthostatic hypotension (27%; α1 blockade); also case reports/Yellow Card reports of hypertension",
+    "risperidone": "Case reports and UK Yellow Card reports of hypertension (substantially fewer than clozapine); α1 blockade also contributes to postural hypotension during rapid titration",
+    "sulpiride": "Case reports of acute hypertensive episodes",
+    "ziprasidone": "Case reports of worsening hypertension"
+  },
+  "synonyms": [
+    "orthostatic hypotension",
+    "postural hypotension",
+    "antipsychotic hypertension",
+    "clozapine hypotension fludrocortisone midodrine",
+    "clozapine hypertension",
+    "Table 1.40",
+    "Table 1.41"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Blood pressure changes with antipsychotics",
+    "book_pages": "182-185",
+    "pdf_pages": "206-209",
+    "tables_figures": [
+      "Table 1.40 Risk factors for orthostatic hypotension (p.182)",
+      "Table 1.41 Management of antipsychotic-induced orthostatic hypotension (pp.182-183)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Prevent Orthostatic Hypotension With Slow Titration, Split/MR Dosing & Non-Pharmacological Measures (Fluids 1.25–2.5 L/day, Compression); Manage Antipsychotic Hypertension With Standard Protocols (Valsartan/Telmisartan) or Cardiometabolic Switch",
+      "drug_id": "clozapine",
+      "dose": "Confirm OH by lying/standing BP (≥20 mmHg systolic and/or ≥10 mmHg diastolic drop within 3 min of standing); refractory clozapine OH -> short-term fludrocortisone (1st-line) or midodrine (2nd-line; watch for acute dystonia)",
+      "evidence": "Maudsley 15e (pp.182–184, Tables 1.40–1.41): Subjective dizziness correlates poorly with objective BP drops; orthostatic hypotension increases falls, CVD, depression, and mortality, while 30–40% of long-term antipsychotic patients develop hypertension."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ORTHOSTATIC HYPOTENSION — DIAGNOSIS, RISK FACTORS & DRUG HIERARCHY (pp.182–183, Table 1.40): Presents most commonly acutely during initial dose titration (though can become chronic), causing dizziness, light-headedness, asthenia, headache, and visual disturbance. Because subjective dizziness correlates ONLY WEAKLY with objective BP drops, MEASURE LYING AND STANDING BP in suspected cases: orthostatic hypotension = ≥20 mmHg fall in systolic BP and/or ≥10 mmHg fall in diastolic BP within 3 minutes of standing (associated with ↑falls, CVD, depression, and death). RISK FACTORS (Table 1.40): IM route (higher/faster peak levels), rapid dose increases, antipsychotic polypharmacy, drug interactions (TCAs, antihypertensives — especially α-blockers, β-blockers, diuretics; TOTAL NUMBER of antihypertensives may be more predictive than class), old age (young patients may show sinus tachycardia with minimal BP drop), autonomic dysfunction (e.g. Parkinson's disease), dehydration, and CVD. DRUG INCIDENCE (high postsynaptic α1 affinity): Highest SGAs -> QUETIAPINE (27%), CLOZAPINE (24%), ILOPERIDONE (19.5%); lowest SGAs -> LURASIDONE (<2%) and ASENAPINE (<2%). FGAs -> low-potency phenothiazines (e.g. CHLORPROMAZINE) most likely.",
+      "drug": "Measure lying and standing BP (within 3 minutes) in suspected orthostatic hypotension; avoid rapid titration and IM/polypharmacy excess in elderly or high-risk patients",
+      "drug_id": "quetiapine",
+      "dose": "Diagnostic threshold: ≥20 mmHg systolic and/or ≥10 mmHg diastolic fall within 3 min standing",
+      "duration": "Especially during initial dose titration and after dose increases",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MANAGEMENT OF ANTIPSYCHOTIC-INDUCED ORTHOSTATIC HYPOTENSION (pp.182–183, Table 1.41): (1) MINIMISE TREATMENT RISK -> Limit initial doses and titrate slowly (most patients develop tolerance); consider temporary dose reduction if hypotension emerges; blunt peak plasma levels via smaller, more frequent doses or modified-release (MR) formulations. (2) NON-PHARMACOLOGICAL THERAPIES -> Advise sitting on edge of bed for several minutes before standing and rising slowly; use abdominal binders and compression stockings; increase fluid intake to 1.25–2.5 L/day (if not fluid-restricted). (3) PHARMACOLOGICAL THERAPIES (ONLY when a compelling indication such as CLOZAPINE exists and other measures fail) -> FLUDROCORTISONE for clozapine-induced OH (mandatory electrolyte & BP monitoring; LONG-TERM USE NOT RECOMMENDED); MIDODRINE (α1 agonist) recommended SECOND-LINE in clozapine-induced OH or when fludrocortisone is contraindicated/poorly tolerated — CAUTION: linked to ACUTE DYSTONIA with antipsychotics; sodium chloride supplementation may help antidepressant-induced OH; ETILEFRINE CANNOT be recommended due to unfavourable risk–benefit profile.",
+      "drug": "Apply slow titration, MR/divided dosing, fluids (1.25–2.5 L/day), and compression first; reserve short-term fludrocortisone (1st-line) or midodrine (2nd-line) for refractory clozapine-induced OH",
+      "drug_id": "clozapine",
+      "dose": "Fluids 1.25–2.5 L/day; fludrocortisone short-term only with U&E/BP checks; midodrine 2nd-line (monitor for acute dystonia)",
+      "duration": "Until tolerance develops; avoid long-term fludrocortisone",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIPSYCHOTIC-ASSOCIATED HYPERTENSION — TWO CLINICAL PATTERNS & CAUSATIVE AGENTS (pp.183–184): Antipsychotics cause or worsen hypertension via TWO distinct pathways: (1) SLOW STEADY RISE OVER TIME -> Driven by weight gain (Framingham model: for every 30 people gaining just 4 kg, 1 develops hypertension over 10 years); in long-term treatment, hypertension occurs in ~30–40% of patients regardless of antipsychotic prescribed. (2) UNPREDICTABLE RAPID SHARP RISE -> Occurs within HOURS OF THE FIRST DOSE to 1 MONTH after starting or increasing dose (weight-independent; postulated mechanisms: D1–D5 renal Na/BP regulation, α2 antagonism causing prolonged noradrenaline release, renal K+ loss, D4-mediated Na/fluid retention). MOST IMPLICATED AGENT: CLOZAPINE (most case reports and UK MHRA Yellow Card reports; BP can normalise on stopping/dose reduction and rebound on rechallenge; may elevate urinary catecholamines MIMICKING PHAEOCHROMOCYTOMA!). Case reports also implicate aripiprazole, sulpiride, risperidone, quetiapine, ziprasidone, olanzapine (pregnancy water retention/preeclampsia; adolescent idiopathic intracranial hypertension), and perphenazine (cross-sectional study).",
+      "drug": "Monitor BP closely after initiating or up-titrating clozapine (and other antipsychotics) as well as longitudinally with weight gain",
+      "drug_id": "olanzapine",
+      "dose": "Beware acute BP surges from hours after first dose up to 1 month (clozapine may mimic phaeochromocytoma with raised urinary catecholamines)",
+      "duration": "Baseline, early titration, and regular long-term physical health reviews",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "CLINICAL MANAGEMENT OF ANTIPSYCHOTIC-ASSOCIATED HYPERTENSION (p.184): NO antipsychotic is strictly contraindicated in essential hypertension, but EXTREME CARE is required when prescribing CLOZAPINE. Beware concomitant SSRIs, which may increase hypertension risk (possibly by inhibiting antipsychotic metabolism). Clozapine can usually be CONTINUED alongside standard antihypertensive therapy. Follow standard hypertension management protocols; consider switching to an antipsychotic with lower cardiometabolic risk where clinically possible. Specific clinical evidence supports the ARBs VALSARTAN and TELMISARTAN in antipsychotic-related hypertension.",
+      "drug": "Treat per standard hypertension guidelines (specific evidence for valsartan and telmisartan); continue clozapine with antihypertensives when indicated or switch to a lower-cardiometabolic-risk antipsychotic",
+      "drug_id": "lurasidone",
+      "dose": "Standard antihypertensive therapy (valsartan or telmisartan have specific supporting evidence); review concomitant SSRI interactions",
+      "duration": "Ongoing BP control and cardiovascular risk management",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on clozapine develops refractory orthostatic hypotension despite slow titration, divided dosing, fluids (1.25–2.5 L/day), and compression",
+      "action": "Consider short-term fludrocortisone (1st-line; monitor electrolytes and supine/standing BP; avoid long-term use); if contraindicated or poorly tolerated, consider midodrine (2nd-line, monitoring carefully for acute dystonia). Do NOT use etilefrine."
+    },
+    {
+      "condition": "Patient develops sharp acute hypertension shortly after starting clozapine (with or without raised urinary catecholamines)",
+      "action": "Check for concomitant SSRIs/metabolic inhibitors, evaluate for secondary causes (noting clozapine itself can mimic phaeochromocytoma with elevated urinary catecholamines), and initiate standard antihypertensive therapy (e.g. valsartan or telmisartan); clozapine can usually be safely continued."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.40 Risk Factors for Antipsychotic-Induced Orthostatic Hypotension (p.182)",
+      "headers": [
+        "Category",
+        "Risk Factors"
+      ],
+      "rows": [
+        [
+          "Treatment factors",
+          "IM administration route (higher & faster peak plasma levels); rapid dose increases; antipsychotic polypharmacy; drug interactions (TCAs, antihypertensives — especially α-blockers, β-blockers, diuretics; number of antihypertensives may be more predictive than class)."
+        ],
+        [
+          "Patient factors",
+          "Old age (young patients may show sinus tachycardia with minimal BP drop); autonomic dysfunction (e.g. Parkinson's disease); dehydration; cardiovascular disease."
+        ]
+      ]
+    },
+    {
+      "title": "Table 1.41 Management of Antipsychotic-Induced Orthostatic Hypotension (pp.182–183)",
+      "headers": [
+        "Strategy Tier",
+        "Recommended Interventions & Clinical Caveats"
+      ],
+      "rows": [
+        [
+          "Minimise treatment risk",
+          "Limit initial doses and titrate slowly (most patients develop tolerance); consider temporary dose reduction; reduce peak plasma levels via smaller, more frequent doses or modified-release preparations."
+        ],
+        [
+          "Non-pharmacological therapies",
+          "Advise sitting on edge of bed for several minutes before standing and rising slowly; abdominal binders and compression stockings; increase fluid intake to 1.25–2.5 L/day (unless fluid restricted)."
+        ],
+        [
+          "Pharmacological therapies (compelling indication e.g. clozapine when other strategies fail)",
+          "Fludrocortisone (1st-line for clozapine OH; electrolyte & BP monitoring essential; long-term use NOT recommended); Midodrine (α1 agonist; 2nd-line in clozapine OH or if fludrocortisone contraindicated/intolerated; CAUTION: linked to acute dystonia with antipsychotics); Sodium chloride supplementation (may help antidepressant-induced OH); Etilefrine (NOT recommended — unfavourable risk–benefit profile)."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Lying and standing blood pressure (within 3 minutes of standing) + routine seated BP + serum electrolytes (if on fludrocortisone)",
+      "when": "Baseline, during initial dose titration (especially clozapine, quetiapine, iloperidone, chlorpromazine), after dose increases, when postural symptoms occur, and regularly during long-term therapy",
+      "action_threshold": "≥20 mmHg systolic or ≥10 mmHg diastolic standing drop confirms OH -> pause/slow titration & start non-pharmacological/stepwise care; persistent or acute BP elevation -> treat per standard hypertension guidelines (valsartan/telmisartan)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Olanzapine has been linked in a case report to water retention, hypertension, and subsequent preterm preeclampsia in pregnancy.",
+    "breastfeeding": "",
+    "elderly": "Older age is a major risk factor for orthostatic hypotension (and falls/fractures), especially when combined with multiple antihypertensives, TCAs, dehydration, or autonomic dysfunction (Parkinson's disease).",
+    "children": "Younger patients with postural hypotension may present with sinus tachycardia and minimal BP change; olanzapine has been linked to idiopathic intracranial hypertension in an adolescent.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Cardiovascular disease is a risk factor for orthostatic hypotension (which increases CVD and mortality); no antipsychotic is contraindicated in essential hypertension, but extreme care is required with clozapine.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "DO NOT RELY ON DIZZINESS ALONE TO EXCLUDE ORTHOSTATIC HYPOTENSION: Subjective symptoms correlate weakly with objective BP falls — always check lying and standing BP in suspected cases.",
+    "MIDODRINE + ANTIPSYCHOTICS CAN CAUSE ACUTE DYSTONIA: Reserve midodrine as 2nd-line for refractory clozapine OH and monitor for extrapyramidal reactions; avoid long-term fludrocortisone and do NOT prescribe etilefrine.",
+    "CLOZAPINE CAN CAUSE ACUTE HYPERTENSION MIMICKING PHAEOCHROMOCYTOMA: Sharp BP elevations with raised urinary catecholamines can occur from hours after the first dose up to 1 month (risk may increase with concomitant SSRIs)."
+  ],
+  "notes": [
+    "SGA orthostatic hypotension incidence (p.183): Quetiapine 27%, clozapine 24%, iloperidone 19.5%; lowest with lurasidone (<2%) and asenapine (<2%).",
+    "Long-term hypertension affects ~30–40% of patients across antipsychotics; valsartan and telmisartan have specific supporting evidence in antipsychotic-related hypertension."
+  ],
+  "verify_flags": [
+    "INDIRECT CITATION FOR CLOZAPINE TACHYCARDIA/NAUSEA (Book pp.184–185 | PDF pp.208–209): Page 184 cites Ref 27 for the statement that α2 antagonism may partially explain clozapine-induced tachycardia and nausea, whereas Ref 27 (Pandharipande et al., 2005) is a postanesthesia care unit review of α2 agonists rather than a clozapine pharmacology study."
+  ],
+  "status": "approved"
+}

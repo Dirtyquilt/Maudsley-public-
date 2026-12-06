@@ -1,0 +1,372 @@
+{
+  "id": "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p1",
+  "title": "Psychotropic Medication Doses in Older Adults (Part 1 of 3): Antidepressants (Agomelatine–Vortioxetine) & Oral Antipsychotics (Amisulpride–Lurasidone)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "older-adults-depression-dosing",
+    "bpsd-inappropriate-sexual-behaviour"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amisulpride",
+    "aripiprazole",
+    "brexpiprazole",
+    "bupropion",
+    "cariprazine",
+    "citalopram",
+    "clomipramine",
+    "clozapine",
+    "desvenlafaxine",
+    "dextromethorphan-bupropion",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "iloperidone",
+    "lofepramine",
+    "lorazepam",
+    "lumateperone",
+    "lurasidone",
+    "mirtazapine",
+    "sertraline",
+    "trazodone",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Depression: start 25mg nocte -> maintenance 25-50mg daily -> max 50mg nocte; monitor LFTs; data suggest NOT effective in patients >75 years",
+    "amisulpride": "Chronic schizophrenia: 50mg -> 100-200mg -> max 400mg/d (caution >200mg/d*); Late-life psychosis: 25-50mg -> 50-100mg (+25mg steps) -> max 200mg/d (caution >100mg/d*); BPSD: 25mg nocte -> 25-50mg -> max 50mg/d; caution QTc",
+    "aripiprazole": "Schizophrenia/mania (oral): start 5mg mane* -> 5-15mg/d* -> max 20mg mane*; IM agitation: start 5.25mg* -> 5.25-9.75mg* -> max 15mg/d* (combined oral + IM)",
+    "brexpiprazole": "Schizophrenia: 0.5mg -> d5 1mg -> d8 2mg -> +1mg/w (2-4mg/d), max 4mg/d (3mg/d if CrCl <60/ESRD); Adjunctive depression: 0.5mg -> target 2mg/d -> max 3mg/d (2mg/d if CrCl <60/ESRD); AD agitation: 0.5mg -> d8 1mg -> d15 2mg -> >=14d later 3mg/d (max 2mg/d if CrCl <60/ESRD); CYP3A4/2D6",
+    "bupropion": "Depression: IR 100mg bd -> 100mg tds after 3d; SR 150mg od -> 150mg bd after 3d; XL 150mg od -> 300mg od after >=4d; max 300mg/d*; reduce dose/frequency if CrCl <90mL/min",
+    "cariprazine": "Schizophrenia: 1.5mg od -> d2 3mg (+1.5mg steps; range 1.5-6mg/d), max 6mg/d; Bipolar mania/mixed: 1.5mg -> d2 3mg (+1.5-3mg; usual 3-6mg/d), max 6mg/d; Bipolar depression/adjunctive MDD: 1.5mg -> 3mg after 2w, max 3mg/d; BPSD: dose not yet established; CYP3A4/2D6",
+    "citalopram": "Depression/anxiety: start 10mg mane -> maintenance 10-20mg mane -> max 20mg mane",
+    "clomipramine": "Depression/phobic & obsessional states: start 10mg nocte (cautious increases) -> 30-75mg daily reached after ~10 days -> max 75mg daily",
+    "clozapine": "Schizophrenia: 6.25-12.5mg/d (+<=6.25-12.5mg 1-2x/week) -> 50-100mg/d -> max 100mg/d; PD psychosis: 6.25mg/d -> 25-37.5mg/d -> max 50mg/d; IM clozapine ~2x oral bioavailability (50mg IM ≈ 100mg oral); observe q15min x2h post-IM; >=1h gap from IM lorazepam",
+    "desvenlafaxine": "Major depression: 50mg daily (no formal older-adult dosing; max 400mg/d but no benefit >50mg/d & more AEs/discontinuations); renal: CrCl 50-80 no change; CrCl 30-50 max 50mg/d; CrCl <30 or ESRD max 50mg every other day",
+    "dextromethorphan-bupropion": "Depression (45mg DXM HBr IR + 105mg bupropion HCl XL/tablet): start 1 tab mane -> 1 tab bd (>=8h apart, increase after 3d) -> max 1 tab bd; cap at 1 tab mane if eGFR 30-59, CYP2D6 PM, or strong CYP2D6 inhibitor; avoid strong CYP2B6 inducers",
+    "duloxetine": "Depression/anxiety: start 30mg daily* -> 60mg daily -> max 120mg daily (caution: limited elderly data at 120mg)",
+    "escitalopram": "Depression/anxiety: start 5mg mane -> 5-10mg mane -> max 10mg mane",
+    "fluoxetine": "Depression/anxiety: start 20mg mane -> 20mg mane -> max 40mg mane usually (up to 60mg can be used); caution long t1/2 & multi-CYP inhibitor",
+    "iloperidone": "No formal recommendations available for dosing in older adults",
+    "lofepramine": "Depression: start 35mg nocte* -> 70mg nocte* -> max 140mg nocte or divided* (occasionally 210mg nocte required)",
+    "lorazepam": "Safety spacing rule with IM clozapine: if IM lorazepam is required, leave AT LEAST 1 HOUR between administration of IM clozapine and IM lorazepam (see Part 3 for older-adult lorazepam dosing)",
+    "lumateperone": "Schizophrenia: 42mg daily (=60mg lumateperone tosylate); no titration required; maintenance & max 42mg daily",
+    "lurasidone": "Schizophrenia: 37mg od (18.5mg od with moderate CYP3A4 inhibitors, max 74mg od) -> 18.5-111mg/d; no elderly data for 148mg (caution >=65y at higher doses); same as adults if CrCl >=80mL/min, adjust in renal impairment",
+    "mirtazapine": "Depression: start 7.5mg nocte or usually 15mg nocte* -> 15-30mg nocte -> max 45mg nocte",
+    "sertraline": "Depression/anxiety: start 25-50mg mane (25mg -> 50mg after 1w) -> 50-100mg mane* -> max 100mg (occasionally up to 150mg mane)*",
+    "trazodone": "Depression: start 100mg daily (divided or single night dose) -> 100-200mg/d* -> max 300mg/d; Agitation in dementia: start 25mg bd* -> 25-100mg/d* -> max 200mg/d* divided (AVOID single doses >100mg)",
+    "venlafaxine": "Depression/anxiety: start 37.5mg mane (increase to 75mg XL mane after 1w)* -> 75-150mg XL mane* -> max 150mg/d (occasionally 225mg/d necessary)*; monitor BP on initiation",
+    "vortioxetine": "MDD: start 5mg daily -> 5-10mg daily -> max 10mg daily (caution >=65y >10mg/d, limited data); hepatic CYP2D6 (minor 3A4/5, 2C9) — review DDIs"
+  },
+  "synonyms": [
+    "elderly doses",
+    "geriatric dosing",
+    "older adult antidepressant doses",
+    "older adult antipsychotic doses",
+    "IM clozapine bioavailability"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "A guide to medication doses of commonly used psychotropics in older adults",
+    "book_pages": "700-704",
+    "pdf_pages": "724-728",
+    "tables_figures": [
+      "Antidepressants dosing table in older adults (pp.700-702)",
+      "Oral Antipsychotics (Amisulpride–Lurasidone) dosing table in older adults (pp.702-704)"
+    ]
+  },
+  "provenance": "verbatim",
+  "first_line": [
+    {
+      "drug": "Start low, go slow — apply conservative older-adult ceilings & check renal/CYP adjustments",
+      "drug_id": "",
+      "dose": "Asterisk (*) doses denote conservative clinician-guided ceilings where specific elderly trial data are absent; may be cautiously exceeded only if well tolerated after clinical review",
+      "evidence": "Compiled from BNF October 2023, UK SmPCs, US prescribing information and geriatric psychiatry literature (Refs 1-20, p.711)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIDEPRESSANT DOSING IN OLDER ADULTS (pp.700-702): Observe strict older-adult dose caps and renal/CYP rules: CITALOPRAM max 20mg mane; ESCITALOPRAM max 10mg mane; VORTIOXETINE max 10mg daily (caution >10mg in >=65y); AGOMELATINE 25-50mg nocte (monitor LFTs; data suggest NOT effective in >75y); SERTRALINE 25-50mg -> 50-100mg (occ. 150mg)*; MIRTAZAPINE 7.5-15mg -> 15-30mg -> max 45mg nocte; VENLAFAXINE 37.5mg -> 75-150mg XL (occ. 225mg)* + monitor BP; DULOXETINE 30mg* -> 60mg -> max 120mg (limited elderly data); DESVENLAFAXINE 50mg daily (CrCl 30-50 max 50mg/d; CrCl <30/ESRD 50mg alternate days); BUPROPION max 300mg/d* (reduce if CrCl <90); DEXTROMETHORPHAN/BUPROPION 1 tab mane -> bd after 3d (>=8h apart), cap at 1 tab mane if eGFR 30-59, CYP2D6 PM, or strong CYP2D6 inhibitor; TRAZODONE 100-200mg (max 300mg) for depression OR 25mg bd -> 25-100mg (max 200mg divided) for dementia agitation (AVOID single doses >100mg); LOFEPRAMINE 35 -> 70 -> 140mg nocte* (occ. 210mg); CLOMIPRAMINE 10mg -> 30-75mg (max 75mg/d); FLUOXETINE 20mg -> max 40mg (up to 60mg; long t1/2 & multi-CYP inhibitor).",
+      "drug": "Antidepressants (older-adult starting, maintenance & maximum doses)",
+      "drug_id": "sertraline",
+      "dose": "See Table 1 below for exact indication-specific starting, maintenance and max doses",
+      "duration": "Review tolerability, renal function & DDIs at every step",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ORAL ANTIPSYCHOTICS (AMISULPRIDE TO LURASIDONE) IN OLDER ADULTS (pp.702-704): ALL antipsychotics carry boxed warnings for increased mortality in older patients with dementia. Key older-adult rules: AMISULPRIDE — chronic schizophrenia max 400mg (caution >200mg*), late-life psychosis max 200mg (caution >100mg*), dementia BPSD 25-50mg/d (caution QTc); ARIPIPRAZOLE — oral 5 -> 5-15 -> max 20mg mane*, IM 5.25 -> 5.25-9.75 -> max 15mg/d combined*; BREXPIPRAZOLE — renal cap if CrCl <60/ESRD (max 3mg schizophrenia, 2mg adjunctive MDD & AD agitation); CARIPRAZINE — schizophrenia/mania 1.5 -> 3 -> max 6mg/d, bipolar depression/adjunctive MDD 1.5 -> max 3mg/d, BPSD dose not established; CLOZAPINE — schizophrenia 6.25-12.5mg/d (+<=6.25-12.5mg 1-2x/w) -> 50-100mg/d (max 100mg/d), PD psychosis 6.25mg -> 25-37.5mg (max 50mg/d), IM clozapine has ~2x oral bioavailability (50mg IM ≈ 100mg oral -> observe q15min x2h; leave >=1 HOUR between IM clozapine & IM lorazepam); ILOPERIDONE — no formal older-adult recommendations; LUMATEPERONE — 42mg daily (no titration); LURASIDONE — 37mg (18.5mg with mod CYP3A4 inhibitor, max 74mg) -> 18.5-111mg/d (no elderly data at 148mg; adjust in renal impairment if CrCl <80mL/min).",
+      "drug": "Oral antipsychotics (Amisulpride–Lurasidone)",
+      "drug_id": "clozapine",
+      "dose": "See Table 2 below for full indication-by-indication dosing & renal/CYP adjustments",
+      "duration": "Monitor QTc, sedation, falls, renal function & drug interactions",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Administering IM clozapine in an older adult",
+      "action": "Oral bioavailability is ~50% of IM (50mg IM ≈ 100mg oral). Observe patient EVERY 15 MINUTES for the first 2 HOURS for excess sedation. If IM lorazepam is needed, leave AT LEAST 1 HOUR between IM clozapine and IM lorazepam."
+    },
+    {
+      "condition": "Renal impairment in older adults on Desvenlafaxine, Brexpiprazole, Dextromethorphan/bupropion, Bupropion or Lurasidone",
+      "action": "Desvenlafaxine: CrCl 30-50 max 50mg/d, CrCl <30/ESRD 50mg alternate days. Brexpiprazole CrCl <60/ESRD: max 3mg (schizophrenia) or 2mg (MDD/AD agitation). DXM/bupropion eGFR 30-59: max 1 tab mane. Bupropion CrCl <90: consider reduced dose/frequency. Lurasidone CrCl <80: adjust per renal status."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antidepressants: Starting, Maintenance & Maximum Doses in Older Adults (pp.700-702)",
+      "headers": [
+        "Drug & Indication",
+        "Starting Dose",
+        "Usual Maintenance",
+        "Maximum Dose & Key Notes"
+      ],
+      "rows": [
+        [
+          "Agomelatine (Depression)",
+          "25mg nocte",
+          "25-50mg daily",
+          "50mg nocte (monitor LFTs; data suggest NOT effective >75y)"
+        ],
+        [
+          "Bupropion (Depression)",
+          "IR: 100mg bd; SR: 150mg od; XL: 150mg od",
+          "IR: 100mg tds (after 3d); SR: 150mg bd (after 3d); XL: 300mg od (after >=4d)",
+          "300mg/day* (consider lower dose/frequency if CrCl <90mL/min)"
+        ],
+        [
+          "Bupropion/dextromethorphan (Depression; 45mg DXM IR / 105mg bupropion XL)",
+          "1 tablet mane",
+          "1 tablet bd (>=8h apart; increase after 3 days)",
+          "1 tablet bd (cap at 1 tab mane if eGFR 30-59, CYP2D6 PM, or strong CYP2D6 inhibitor; avoid strong CYP2B6 inducers)"
+        ],
+        [
+          "Citalopram (Depression/anxiety)",
+          "10mg mane",
+          "10-20mg mane",
+          "20mg mane"
+        ],
+        [
+          "Clomipramine (Depression / phobic & obsessional)",
+          "10mg nocte (cautious increases)",
+          "30-75mg daily (reached after ~10 days)",
+          "75mg daily"
+        ],
+        [
+          "Desvenlafaxine (Major depression)",
+          "50mg daily (CrCl <30/ESRD: 50mg alternate days)",
+          "50mg daily",
+          "Usual 50mg/d (label max 400mg/d, but no added benefit >50mg/d & more AEs; CrCl 30-50 max 50mg/d)"
+        ],
+        [
+          "Duloxetine (Depression/anxiety)",
+          "30mg daily*",
+          "60mg daily",
+          "120mg daily (caution: limited elderly data at 120mg)"
+        ],
+        [
+          "Escitalopram (Depression/anxiety)",
+          "5mg mane",
+          "5-10mg mane",
+          "10mg mane"
+        ],
+        [
+          "Fluoxetine (Depression/anxiety)",
+          "20mg mane",
+          "20mg mane",
+          "40mg mane usually (up to 60mg can be used; caution long t1/2 & multi-CYP inhibitor)"
+        ],
+        [
+          "Lofepramine (Depression)",
+          "35mg nocte*",
+          "70mg nocte*",
+          "140mg nocte or divided* (occasionally 210mg nocte required)"
+        ],
+        [
+          "Mirtazapine (Depression)",
+          "7.5mg nocte or usually 15mg nocte*",
+          "15-30mg nocte",
+          "45mg nocte"
+        ],
+        [
+          "Sertraline (Depression/anxiety)",
+          "25-50mg mane (25mg -> 50mg after 1w)",
+          "50-100mg mane*",
+          "100mg (occasionally up to 150mg mane)*"
+        ],
+        [
+          "Trazodone (Depression)",
+          "100mg daily (divided or single nocte)",
+          "100-200mg daily*",
+          "300mg daily"
+        ],
+        [
+          "Trazodone (Agitation in dementia)",
+          "25mg bd*",
+          "25-100mg daily*",
+          "200mg daily* divided (AVOID single doses >100mg)"
+        ],
+        [
+          "Venlafaxine (Depression/anxiety)",
+          "37.5mg mane (->75mg XL mane after 1w)*",
+          "75-150mg XL mane*",
+          "150mg daily (occasionally 225mg/d necessary)*; monitor BP on initiation"
+        ],
+        [
+          "Vortioxetine (MDD)",
+          "5mg daily",
+          "5-10mg daily",
+          "10mg daily (caution >=65y >10mg/d; CYP2D6/3A4/2C9 DDIs)"
+        ]
+      ]
+    },
+    {
+      "title": "Oral Antipsychotics (Amisulpride–Lurasidone): Older-Adult Dosing Guide (pp.702-704)",
+      "headers": [
+        "Drug & Indication",
+        "Starting Dose",
+        "Usual Maintenance",
+        "Maximum Dose & Key Notes"
+      ],
+      "rows": [
+        [
+          "Amisulpride — Chronic schizophrenia",
+          "50mg daily*",
+          "100-200mg daily*",
+          "400mg daily (caution >200mg daily)*; caution QTc"
+        ],
+        [
+          "Amisulpride — Late-life psychosis",
+          "25-50mg daily*",
+          "50-100mg daily* (+25mg steps)",
+          "200mg daily (caution >100mg daily)*"
+        ],
+        [
+          "Amisulpride — Dementia agitation/psychosis",
+          "25mg nocte",
+          "25-50mg daily",
+          "50mg daily (caution QTc prolongation)"
+        ],
+        [
+          "Aripiprazole — Schizophrenia/mania (oral)",
+          "5mg mane*",
+          "5-15mg daily*",
+          "20mg mane*"
+        ],
+        [
+          "Aripiprazole — Agitation (IM injection)",
+          "5.25mg*",
+          "5.25-9.75mg*",
+          "15mg daily* (combined oral + IM)"
+        ],
+        [
+          "Brexpiprazole — Schizophrenia",
+          "0.5mg od",
+          "Day 5: 1mg -> Day 8: 2mg -> +1mg weekly (range 2-4mg od)",
+          "4mg daily (max 3mg/d if CrCl <60mL/min incl. ESRD; CYP3A4/2D6)"
+        ],
+        [
+          "Brexpiprazole — Adjunctive depression",
+          "0.5mg od",
+          "Target 2mg od (titrate weekly)",
+          "3mg/day (max 2mg/d if CrCl <60mL/min incl. ESRD)"
+        ],
+        [
+          "Brexpiprazole — AD agitation",
+          "0.5mg od",
+          "Day 8: 1mg x7d -> Day 15: 2mg (target) -> >=14d later 3mg",
+          "3mg/day (max 2mg/d if CrCl <60mL/min incl. ESRD)"
+        ],
+        [
+          "Cariprazine — Schizophrenia / Bipolar mania",
+          "1.5mg od",
+          "Day 2: 3mg od; +1.5mg steps (schiz 1.5-6mg; mania 3-6mg)",
+          "6mg/day (CYP3A4 & minor CYP2D6; review DDIs)"
+        ],
+        [
+          "Cariprazine — Bipolar depression / Adjunctive MDD",
+          "1.5mg od",
+          "May increase to 3mg/d after 2 weeks",
+          "3mg/day (BPSD: dose not yet established)"
+        ],
+        [
+          "Clozapine — Schizophrenia",
+          "6.25-12.5mg/d (+<=6.25-12.5mg 1-2x/w)",
+          "50-100mg daily",
+          "100mg daily"
+        ],
+        [
+          "Clozapine — Parkinson's psychosis",
+          "6.25mg daily",
+          "25-37.5mg daily",
+          "50mg daily"
+        ],
+        [
+          "Clozapine — IM injection",
+          "50mg IM ≈ 100mg oral (IM ~2x bioavailability)",
+          "Observe q15min for first 2h post-IM",
+          "Leave >=1 HOUR between IM clozapine & IM lorazepam"
+        ],
+        [
+          "Iloperidone",
+          "No formal older-adult recommendations",
+          "—",
+          "—"
+        ],
+        [
+          "Lumateperone — Schizophrenia",
+          "42mg daily (=60mg tosylate; no titration)",
+          "42mg daily",
+          "42mg daily"
+        ],
+        [
+          "Lurasidone — Schizophrenia",
+          "37mg od (18.5mg w/ mod CYP3A4 inhibitor, max 74mg)",
+          "18.5-111mg daily",
+          "No elderly data at 148mg (caution >=65y); adjust if CrCl <80mL/min"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Post-IM clozapine sedation observations",
+      "when": "Every 15 minutes for the first 2 hours after EACH IM clozapine injection",
+      "action_threshold": "Check for excess sedation/hypotension; enforce >=1-hour separation from IM lorazepam."
+    },
+    {
+      "test": "Renal function (CrCl / eGFR), LFTs, BP & QTc",
+      "when": "Baseline and during titration",
+      "action_threshold": "Apply renal dose ceilings (desvenlafaxine, brexpiprazole, bupropion, DXM/bupropion, lurasidone), LFTs (agomelatine), BP (venlafaxine) and ECG/QTc (amisulpride, citalopram/escitalopram)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Agomelatine data suggest lack of efficacy >75y; citalopram capped at 20mg & escitalopram at 10mg; trazodone avoid single doses >100mg in dementia; lurasidone has no elderly data at 148mg; all antipsychotics carry dementia mortality warnings.",
+    "children": "",
+    "renal": "Mandatory renal dose adjustments for desvenlafaxine (CrCl <50/<30), brexpiprazole (CrCl <60/ESRD), DXM/bupropion (eGFR 30-59), bupropion (CrCl <90) and lurasidone (CrCl <80).",
+    "hepatic": "Monitor LFTs on agomelatine; vortioxetine, brexpiprazole, cariprazine & lurasidone have major CYP metabolism requiring DDI review.",
+    "cardiac": "Caution QTc prolongation on amisulpride, citalopram & escitalopram; monitor BP on venlafaxine initiation.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ALL antipsychotic drugs carry warnings for increased mortality in elderly patients with dementia.",
+    "IM clozapine has roughly DOUBLE the bioavailability of oral clozapine (50mg IM ≈ 100mg oral) — observe every 15 minutes for 2 hours and leave AT LEAST 1 HOUR between IM clozapine and IM lorazepam.",
+    "Avoid single doses of trazodone >100mg when treating agitation in dementia.",
+    "Cap citalopram at 20mg/day, escitalopram at 10mg/day, and vortioxetine at 10mg/day in older adults; agomelatine appears ineffective in patients >75 years."
+  ],
+  "notes": [
+    "Footnote (*): Indicates no specific elderly literature exists; stated doses are conservative clinical guides and may be exceeded only if well tolerated following clinician assessment.",
+    "See Part 2 (pp.705-708) for Olanzapine–Haloperidol & LAIs, and Part 3 (pp.709-712) for Risperidone LAI, Mood Stabilisers, Anxiolytics/Hypnotics & References 1-32."
+  ],
+  "verify_flags": [
+    "Raw citation artifact in chapter section heading (Book p.700 | PDF p.724): Title literally prints 'A guide to medication doses of commonly used psychotropics in older adults, [1] / National Institute for Health and Care Excellence (NICE).' (and Ref 1 on p.711 is actually the BNF, not NICE).",
+    "Missing dose unit in source table (Book p.703 | PDF p.727, Brexpiprazole – Depression adjunctive treatment): Starting dose prints '0.5 once daily¹²' omitting the 'mg' unit (confirmed 0.5mg once daily from surrounding rows & Ref 12)."
+  ],
+  "status": "approved"
+}

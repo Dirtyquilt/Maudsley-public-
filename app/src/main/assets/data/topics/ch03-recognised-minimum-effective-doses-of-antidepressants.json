@@ -1,0 +1,148 @@
+{
+  "id": "ch03-recognised-minimum-effective-doses-of-antidepressants",
+  "title": "Recognised minimum effective doses of antidepressants (Table 3.2)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "lofepramine",
+    "amitriptyline",
+    "clomipramine",
+    "imipramine",
+    "nortriptyline",
+    "citalopram",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "paroxetine",
+    "sertraline",
+    "agomelatine",
+    "bupropion",
+    "desvenlafaxine",
+    "dextromethorphan-bupropion",
+    "duloxetine",
+    "levomilnacipran",
+    "mirtazapine",
+    "moclobemide",
+    "reboxetine",
+    "trazodone",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "lofepramine": "recognised minimum effective dose in depression: 140mg/day (Table 3.2)",
+    "amitriptyline": "tricyclic antidepressant — recognised minimum effective dose unclear: at least 75-100mg/day, possibly 125mg/day (Table 3.2)",
+    "clomipramine": "tricyclic antidepressant — recognised minimum effective dose unclear: at least 75-100mg/day, possibly 125mg/day (Table 3.2)",
+    "imipramine": "tricyclic antidepressant — recognised minimum effective dose unclear: at least 75-100mg/day, possibly 125mg/day (Table 3.2)",
+    "nortriptyline": "tricyclic antidepressant — recognised minimum effective dose unclear: at least 75-100mg/day, possibly 125mg/day (Table 3.2)",
+    "citalopram": "SSRI — recognised minimum effective dose: 20mg/day (Table 3.2)",
+    "escitalopram": "SSRI — recognised minimum effective dose: 10mg/day (Table 3.2)",
+    "fluoxetine": "SSRI — recognised minimum effective dose: 20mg/day (Table 3.2)",
+    "fluvoxamine": "SSRI — recognised minimum effective dose: 50mg/day (Table 3.2)",
+    "paroxetine": "SSRI — recognised minimum effective dose: 20mg/day (Table 3.2)",
+    "sertraline": "SSRI — recognised minimum effective dose: 50mg/day (Table 3.2)",
+    "agomelatine": "recognised minimum effective dose: 25mg/day (Table 3.2)",
+    "bupropion": "recognised minimum effective dose: 150mg/day (Table 3.2)",
+    "desvenlafaxine": "recognised minimum effective dose: 50mg/day (Table 3.2)",
+    "dextromethorphan-bupropion": "recognised minimum effective dose: 45/105mg/day (Table 3.2)",
+    "duloxetine": "recognised minimum effective dose: 60mg/day (Table 3.2)",
+    "levomilnacipran": "recognised minimum effective dose: 40mg/day (Table 3.2)",
+    "mirtazapine": "recognised minimum effective dose: 30mg/day (15mg? — Table 3.2)",
+    "moclobemide": "recognised minimum effective dose: 300mg/day (Table 3.2)",
+    "reboxetine": "recognised minimum effective dose: 8mg/day (Table 3.2)",
+    "trazodone": "recognised minimum effective dose: 150mg/day (Table 3.2)",
+    "venlafaxine": "recognised minimum effective dose: 75mg/day (Table 3.2)",
+    "vilazodone": "recognised minimum effective dose: 20mg/day (Table 3.2)",
+    "vortioxetine": "recognised minimum effective dose: 10mg/day (Table 3.2)"
+  },
+  "synonyms": [
+    "Table 3.2",
+    "antidepressant minimum effective doses",
+    "therapeutic antidepressant dose",
+    "gepirone",
+    "SSRI doses",
+    "SNRI doses",
+    "TCA doses"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Recognised minimum effective doses of antidepressants",
+    "book_pages": "342-343",
+    "pdf_pages": "366-367",
+    "tables_figures": [
+      "Table 3.2 (p.342)"
+    ]
+  },
+  "provenance": "verbatim",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ENSURE AN ADEQUATE THERAPEUTIC DOSE BEFORE DECLARING NON-RESPONSE: Titrate each antidepressant to at least its recognised minimum effective daily dose (Table 3.2) before assessing efficacy at 2-4 weeks or classifying treatment as ineffective. Note that mirtazapine lists 30mg/day (with 15mg/day queried based on 2020 dose-response review), and TCAs require at least 75-100mg/day (possibly 125mg/day; lofepramine 140mg/day).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "See Table 3.2 per agent",
+      "duration": "At initiation / titration",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [],
+  "tables": [
+    {
+      "title": "Table 3.2 Recommended minimum effective doses of antidepressants (p.342)",
+      "headers": [
+        "Antidepressant",
+        "Class",
+        "Minimum effective dose"
+      ],
+      "rows": [
+        ["Tricyclics (amitriptyline, clomipramine, imipramine, nortriptyline, etc.)", "TCA", "Unclear; at least 75-100mg/day, possibly 125mg/day"],
+        ["Lofepramine", "TCA", "140mg/day"],
+        ["Citalopram", "SSRI", "20mg/day"],
+        ["Escitalopram", "SSRI", "10mg/day"],
+        ["Fluoxetine", "SSRI", "20mg/day"],
+        ["Fluvoxamine", "SSRI", "50mg/day"],
+        ["Paroxetine", "SSRI", "20mg/day"],
+        ["Sertraline", "SSRI", "50mg/day"],
+        ["Agomelatine", "Other (Melatonergic)", "25mg/day"],
+        ["Bupropion", "Other (NDRI)", "150mg/day"],
+        ["Desvenlafaxine", "Other (SNRI)", "50mg/day"],
+        ["Dextromethorphan plus bupropion", "Other (NMDA/NDRI)", "45/105mg/day"],
+        ["Duloxetine", "Other (SNRI)", "60mg/day"],
+        ["Gepirone", "Other (5-HT1A agonist)", "20mg/day"],
+        ["Levomilnacipran", "Other (SNRI)", "40mg/day"],
+        ["Mirtazapine", "Other (NaSSA)", "30mg/day (15mg?)"],
+        ["Moclobemide", "Other (RIMA)", "300mg/day"],
+        ["Reboxetine", "Other (NRI)", "8mg/day"],
+        ["Trazodone", "Other (SARI)", "150mg/day"],
+        ["Venlafaxine", "Other (SNRI)", "75mg/day"],
+        ["Vilazodone", "Other (Multimodal)", "20mg/day"],
+        ["Vortioxetine", "Other (Multimodal)", "10mg/day"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Lower starting/maximum doses may apply in older adults (see Chapter 6).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Sub-therapeutic antidepressant dosing (e.g. TCAs <75-100mg/day or duloxetine <60mg/day) is a frequent cause of pseudo-resistance."
+  ],
+  "notes": [
+    "Gepirone (20mg/day) is preserved in Table 3.2 though not separately indexed in the generic medication list.",
+    "Book p.343 contains References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

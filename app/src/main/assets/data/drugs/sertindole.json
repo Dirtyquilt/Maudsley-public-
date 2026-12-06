@@ -1,0 +1,23 @@
+{
+  "id": "sertindole",
+  "generic_name": "Sertindole",
+  "drug_class": "Antipsychotic (SGA)",
+  "brands": [
+    "Serdolect"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch01-alternatives-to-clozapine-p1",
+    "ch01-antipsychotic-induced-weight-gain",
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-equivalent-doses",
+    "ch01-monitoring",
+    "ch01-optimising-clozapine-treatment",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch07-drug-choice-in-breastfeeding-p2",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1"
+  ],
+  "is_example": false
+}

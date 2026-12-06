@@ -1,0 +1,200 @@
+{
+  "id": "ch02-carbamazepine",
+  "title": "Carbamazepine: formulations, indications, auto-induction, HLA-B*15:02 screening, adverse effects & interactions",
+  "is_example": false,
+  "type": "drug_profile",
+  "section_group": "second_line",
+  "condition_tags": [
+    "acute-mania-hypomania",
+    "bipolar-depression",
+    "bipolar-prophylaxis-monitoring",
+    "alcohol-dependence"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "oxcarbazepine",
+    "lithium",
+    "olanzapine",
+    "clozapine",
+    "zolpidem",
+    "methadone"
+  ],
+  "drug_roles": {
+    "carbamazepine": "second/third-line mood stabiliser licensed for bipolar disorder in lithium non-responders; potent hepatic CYP3A4 inducer & auto-inducer",
+    "oxcarbazepine": "structural derivative (pro-drug for licarbazepine, like eslicarbazepine) with some evidence in mania and adjunctive prophylaxis, though Cochrane review found insufficient high-quality trials",
+    "lithium": "generally considered superior to carbamazepine in bipolar prophylaxis and suicide reduction; rare neurotoxicity reported in combination",
+    "olanzapine": "one study found carbamazepine alone as effective as carbamazepine + olanzapine in acute mania (note CYP induction reduces plasma antipsychotic levels)",
+    "clozapine": "carbamazepine increases neutropenia risk when combined with bone-marrow-depressing drugs like clozapine (and induces its metabolism)",
+    "zolpidem": "plasma levels reduced by carbamazepine hepatic enzyme induction",
+    "methadone": "plasma levels reduced by carbamazepine hepatic enzyme induction"
+  },
+  "synonyms": [
+    "Tegretol",
+    "Tegretol Retard",
+    "oxcarbazepine",
+    "eslicarbazepine",
+    "licarbazepine",
+    "Table 2.4",
+    "HLA-B*15:02",
+    "auto-induction",
+    "CYP3A4",
+    "agranulocytosis",
+    "DRESS"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Carbamazepine",
+    "book_pages": "295-299",
+    "pdf_pages": "319-323",
+    "tables_figures": [
+      "Table 2.4 (p.298)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Carbamazepine (modified-release / Tegretol Retard preferred for tolerability)",
+      "drug_id": "carbamazepine",
+      "start_dose": "100-200mg twice daily (start low & increase slowly to reduce dizziness/somnolence/ataxia)",
+      "usual_dose": "Aim for 400mg twice daily (800mg/day; affective disorder efficacy often needs >=600mg/day; most positive mood-stabiliser trials used 800-1200mg/day)",
+      "max_dose": "Guided by response, tolerability & trough plasma level (adverse effects increase >12mg/L)",
+      "route": "PO",
+      "frequency": "Controlled-release: once or twice daily (10-15% lower bioavailability -> may need 10-15% higher dose); non-modified-release: 2-3 times daily",
+      "notes": "NOT first-line for mania (most formal guidelines); NICE considers it third-line for bipolar prophylaxis (after antipsychotics/lithium & valproate). Licensed in UK for bipolar illness in patients unresponsive to lithium. Potent CYP3A4 inducer & auto-inducer."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CONFIRM CLINICAL POSITIONING & PRE-TREATMENT GENETIC/LAB SCREENING: Licensed for bipolar illness unresponsive to lithium; NOT first-line for acute mania; third-line for bipolar prophylaxis (NICE); weak evidence in bipolar/unipolar depression, alcohol withdrawal (high initial doses poorly tolerated), and schizophrenia aggression. Baseline tests (Table 2.4 & p.297): U&Es, FBC, LFTs, desirable baseline weight, HLA-B*15:02 genetic testing BEFORE prescribing in people of South-East Asian ancestry (~70% sensitivity, ~100% specificity for severe exfoliative skin reactions in certain populations), and CYP3A4 genotyping (Table 2.4). Confirm contraception + prophylactic folate if unavoidable in women of childbearing age (established human teratogen).",
+      "drug": "Carbamazepine",
+      "drug_id": "carbamazepine",
+      "dose": "Pre-treatment U&Es, FBC, LFTs, HLA-B*15:02 (SE Asian ancestry), CYP3A4 genotyping",
+      "duration": "Baseline",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "INITIATE LOW, TITRATE SLOWLY & PREFER CONTROLLED-RELEASE: Start 100-200mg twice daily and titrate gradually against response and adverse effects toward 400mg twice daily (some need 800-1200mg/day, as used in most mood-stabiliser RCTs; affective illness may require >=600mg/day). Prefer controlled-release (Tegretol Retard, OD or BD) to blunt peak-level dizziness, diplopia, drowsiness, ataxia, nausea, and headaches — note controlled-release has 10-15% lower bioavailability so a 10-15% dose increase may be required.",
+      "drug": "Carbamazepine (Tegretol Retard)",
+      "drug_id": "carbamazepine",
+      "dose": "Start 100-200mg BD -> aim 400mg BD (trials: 800-1200mg/day)",
+      "duration": "Titration",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ACCOUNT FOR HEPATIC AUTO-INDUCTION & TROUGH MONITORING: Carbamazepine induces its own metabolism — initial half-life (~30 hours) falls to ~12 hours on chronic dosing. Draw trough plasma level immediately BEFORE the first dose of the day (large within-interval fluctuation). Re-check levels 2-4 weeks after starting or increasing dose (Table 2.4: 2 weeks after dose increase) to confirm target level is maintained. Antiseizure range: 4-12mg/L; affective illness may need >=7mg/L; levels >12mg/L carry higher adverse-effect burden.",
+      "drug": "Carbamazepine",
+      "drug_id": "carbamazepine",
+      "dose": "Target trough >=7mg/L in affective illness (stay <=12mg/L)",
+      "duration": "Check 2-4 weeks after initiation or dose rise",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MONITOR SAFETY & AUDIT DRUG INTERACTIONS: Repeat U&Es, FBC, and LFTs after 6 months (NICE text p.297) and yearly/when clinically indicated (Table 2.4 p.298), plus weight/BMI. Watch for chronic low WBC (common), agranulocytosis/aplastic anaemia (1 in 20,000), hyponatraemia (common), sexual dysfunction (reduced testosterone), ~3% erythematous rash, rare fatal multiorgan hypersensitivity/DRESS (rash + low WBC + abnormal LFTs; no fixed timescale). Mild ALP/GGT elevations are common (GGT 2-3x ULN rarely concerning). Check ALL co-medications for potent CYP3A4 induction and CYP3A4 inhibition toxicity.",
+      "drug": "Carbamazepine",
+      "drug_id": "carbamazepine",
+      "dose": "Review co-medications & contraception (>=50mcg oestrogen or non-hormonal)",
+      "duration": "Ongoing maintenance",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "DISCONTINUATION: Taper slowly over AT LEAST 1 month, preferably longer (small case series showed depression/mood recurrence within 1-3 months of stopping; Table 2.4 notes hyperbolic tapering has theoretical support).",
+      "drug": "Carbamazepine",
+      "drug_id": "carbamazepine",
+      "dose": "Slow taper >=1 month (preferably longer; hyperbolic tapering theoretically supported)",
+      "duration": ">=1 month",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient of South-East Asian ancestry",
+      "action": "Perform HLA-B*15:02 genetic testing BEFORE prescribing carbamazepine (~70% sensitivity, approaching 100% specificity in certain populations for severe exfoliative dermatological reactions)."
+    },
+    {
+      "condition": "Woman of childbearing age where carbamazepine cannot be avoided",
+      "action": "Carbamazepine is an established human teratogen AND induces oestrogen metabolism — prescribe prophylactic folate AND either a non-hormonal contraceptive method OR an oral contraceptive containing NOT LESS THAN 50mcg oestrogen."
+    },
+    {
+      "condition": "Rash with low WBC and/or abnormal LFTs",
+      "action": "Suspect rare delayed multiorgan hypersensitivity reaction (DRESS) — fatalities reported with no clear timescale; stop carbamazepine urgently and seek immediate medical assessment."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.4 Carbamazepine: prescribing and monitoring (p.298)",
+      "headers": [
+        "Domain",
+        "Guidance"
+      ],
+      "rows": [
+        ["Indications", "Mania (not first-line), bipolar depression (weak evidence), unipolar depression (weak evidence), bipolar prophylaxis (third-line after antipsychotics and valproate), alcohol withdrawal (may be poorly tolerated). Licensed for bipolar illness in lithium non-responders."],
+        ["Pre-carbamazepine work-up", "U&Es, FBC and LFTs. Baseline weight desirable. HLA genotyping. CYP3A4 genotyping."],
+        ["Prescribing", "Start 100-200mg twice daily; titrate upwards against response & adverse effects aiming for 400mg twice daily (some need higher). Modified-release (Tegretol Retard) OD-BD gives less fluctuation & better tolerability. Trough blood immediately pre-dose; re-check 2 weeks after dose increase (auto-induction; p.296 text: 2-4 weeks)."],
+        ["Monitoring", "U&Es, FBC and LFTs yearly and when clinically indicated (note p.297 NICE text: repeat at 6 months). Weight (or BMI)."],
+        ["Stopping", "Reduce slowly over at least 1 month, preferably longer. Hyperbolic tapering has theoretical support."]
+      ]
+    },
+    {
+      "title": "Carbamazepine drug interactions (pp.297-298)",
+      "headers": [
+        "Interaction direction / mechanism",
+        "Interacting drugs",
+        "Clinical impact & action"
+      ],
+      "rows": [
+        ["Potent CYP3A4 induction by carbamazepine (LOWERS partner drug levels)", "Most antidepressants, most antipsychotics, benzodiazepines, warfarin, zolpidem, some cholinesterase inhibitors, methadone, thyroxine, theophylline, oestrogens & other steroids", "Risk of treatment failure / contraceptive failure. Require >=50mcg oestrogen pill or non-hormonal contraception."],
+        ["CYP3A4 inhibitors (RAISE carbamazepine levels)", "Fluconazole, cimetidine, diltiazem, verapamil, erythromycin, some SSRIs", "May precipitate carbamazepine toxicity — monitor levels/symptoms & adjust dose."],
+        ["Pharmacodynamic: bone marrow depression", "Clozapine and other marrow-suppressing drugs", "Increased risk of neutropenia / agranulocytosis — avoid combination."],
+        ["Pharmacodynamic: seizure threshold", "Antipsychotics, antidepressants", "Reduces antiseizure activity of carbamazepine."],
+        ["Pharmacodynamic: sodium depletion", "Diuretics and other hyponatraemia-inducing drugs", "Increased risk of hyponatraemia."],
+        ["Pharmacodynamic: neurotoxicity / MAOI precaution", "Lithium; MAOIs (within 14 days)", "Rare neurotoxicity with lithium. Theoretical 14-day MAOI washout (structural similarity to TCAs), though no clear clinical basis."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "U&Es, FBC, LFTs, weight/BMI, HLA-B*15:02 (SE Asian ancestry) & CYP3A4 genotyping",
+      "when": "Baseline; repeat U&Es, FBC & LFTs at 6 months (NICE, p.297) and yearly / when clinically indicated (Table 2.4, p.298)",
+      "action_threshold": "Monitor for hyponatraemia, neutropenia/agranulocytosis (1 in 20,000), and multiorgan hypersensitivity (skin rash + low WBC + abnormal LFTs). GGT 2-3x normal is rarely concerning."
+    },
+    {
+      "test": "Trough plasma carbamazepine (pre-first morning dose)",
+      "when": "2-4 weeks after starting or dose increase (Table 2.4: 2 weeks after dose increase) due to hepatic auto-induction",
+      "action_threshold": "Affective illness may need >=7mg/L (>=600mg/day); antiseizure range 4-12mg/L; adverse effects rise >12mg/L."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Established human teratogen (see Chapter 7). Risk of unplanned pregnancy in mania exceeds the 50% population norm — if unavoidable, ensure prophylactic folate + non-hormonal contraception or >=50mcg oestrogen pill.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Potent hepatic enzyme inducer (CYP3A4) and auto-inducer; monitor LFTs (raised ALP and GGT 2-3x ULN common and rarely concerning, but abnormal LFTs with rash/low WBC signals potentially fatal multiorgan hypersensitivity).",
+    "cardiac": "",
+    "substance_use": "Data exist for alcohol withdrawal symptoms, but high initial doses are poorly tolerated and Cochrane review found insufficient evidence."
+  },
+  "warnings": [
+    "Perform HLA-B*15:02 testing BEFORE prescribing in people from South-East Asia to prevent life-threatening exfoliative skin reactions.",
+    "ESTABLISHED HUMAN TERATOGEN + causes hormonal contraceptive failure via CYP3A4 induction — use non-hormonal contraception or >=50mcg oestrogen pill plus prophylactic folate if unavoidable.",
+    "Agranulocytosis/aplastic anaemia occurs in 1 in 20,000 patients; AVOID combining with clozapine or other bone-marrow-depressing drugs.",
+    "Delayed multiorgan hypersensitivity (skin rash, low WBC, abnormal LFTs) can be FATAL with no clear timescale.",
+    "Potent CYP3A4 inducer AND auto-inducer (half-life drops from ~30h to ~12h) — drastically reduces levels of most antipsychotics, antidepressants, benzodiazepines, warfarin, methadone, and oral contraceptives."
+  ],
+  "notes": [
+    "Mechanism: blocks voltage-dependent sodium channels (inhibiting repetitive firing), reduces glutamate release, decreases dopamine and noradrenaline turnover. Structurally resembles TCAs but pharmacologically distinct. Oxcarbazepine and eslicarbazepine are pro-drugs for licarbazepine (likely active molecule of all three).",
+    "Unlike some antiseizure drugs, carbamazepine has NOT been implicated in increased suicidal behaviour (and may have anti-suicidal properties, though lithium is generally considered superior).",
+    "Common adverse effects: dizziness, diplopia, drowsiness, ataxia, nausea, headache, dry mouth, oedema, hyponatraemia, sexual dysfunction (low testosterone), and generalised erythematous rash (~3%).",
+    "Book p.299 contains References."
+  ],
+  "verify_flags": [
+    "Typographical error on Book p.297 (PDF p.321), Adverse effects: printed as 'Raised alkaline phosphate (ALP)' instead of 'alkaline phosphatase (ALP)'.",
+    "Internal monitoring discrepancy: On-treatment monitoring text (Book p.297 | PDF p.321) states NICE recommends repeating U&Es, FBC and LFTs 'after 6 months', whereas Table 2.4 (Book p.298 | PDF p.322) specifies 'yearly and when clinically indicated'.",
+    "Minor plasma re-check timing variation: Plasma levels text (Book p.296 | PDF p.320) states re-check '2-4 weeks' after starting or dose increase, whereas Table 2.4 (Book p.298 | PDF p.322) specifies '2 weeks after an increase in dose'."
+  ],
+  "status": "approved"
+}

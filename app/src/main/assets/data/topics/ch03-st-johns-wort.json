@@ -1,0 +1,144 @@
+{
+  "id": "ch03-st-johns-wort",
+  "title": "St John's Wort (Hypericum perforatum): Evidence, Quality/Adulteration, Potent CYP/P-gp Induction & Serotonin Syndrome (Box 3.5)",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "paroxetine",
+    "sertraline",
+    "st-johns-wort"
+  ],
+  "drug_roles": {
+    "clozapine": "Case reports: St John's wort lowers plasma clozapine concentrations via potent CYP/P-gp induction (risk of psychotic relapse, and rebound toxicity if SJW is abruptly stopped)",
+    "paroxetine": "Case reports: Serotonin syndrome reported when St John's wort was combined with paroxetine — avoid combining SJW with any predominantly serotonergic drug",
+    "sertraline": "Case reports: Serotonin syndrome reported when St John's wort was combined with sertraline — avoid combining SJW with any predominantly serotonergic drug",
+    "st-johns-wort": "Hypericum perforatum herbal remedy; likely effective in mild–moderate depression (uncertain in severe depression), but unstandardised, frequently adulterated, unlicensed in UK, and a potent CYP3A4/2C9/2C19/2E1 + P-gp inducer — Maudsley 15e advises SJW should probably NOT be prescribed"
+  },
+  "synonyms": [
+    "SJW",
+    "Hypericum perforatum",
+    "Box 3.5",
+    "hyperforin CYP3A4 induction",
+    "herbal antidepressant interactions"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "St John's wort",
+    "book_pages": "440-443",
+    "pdf_pages": "464-467",
+    "tables_figures": [
+      "Box 3.5 Key points that patients should know about St John's wort (p.441)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Do NOT Prescribe St John's Wort; Proactively Ask Every Patient About OTC/Herbal Use and Screen for Critical Interactions",
+      "drug_id": "st-johns-wort",
+      "dose": "No reliable standardised therapeutic dose established (hyperforin content varies 50-fold across brands; <1 mg/day hyperforin less likely to induce CYP enzymes)",
+      "evidence": "Maudsley 15e (pp.440–442, Box 3.5): Despite Cochrane support in mild–moderate depression, active constituent and therapeutic dose are undefined, preparations are unlicensed/unstandardised/often adulterated, and serious CYP/P-gp & serotonergic interactions occur."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "EFFICACY, STANDARDISATION & ADULTERATION LIMITS (p.440): St John's wort (Hypericum perforatum) contains ≥10 constituents (hypericin, hyperforin, flavonoids) with unclear mechanism (may inhibit MAO and NA/5-HT reuptake, alter 5-HT receptor expression). Cochrane concluded SJW outperforms placebo and equals standard antidepressants with better tolerability in MILD TO MODERATE depression, and it is licensed for depression in Germany (UK Traditional Herbal Registration is based ONLY on traditional use, not proven efficacy). However: (1) German-speaking trials were more favourable than elsewhere and comparator SSRIs were often underdosed; (2) patient/clinician treatment-assignment beliefs predicted outcomes more strongly than actual allocation in 2 reanalyses of a large negative RCT; (3) efficacy in SEVERE depression is uncertain, and long-term/relapse-prevention data are lacking (no published depression trials since 2020); (4) active antidepressant constituent is unknown (hypericins alone are ineffective); (5) an analysis of 47 internet/supplement products found 36% adulterated with other Hypericum species and 19% with food dyes. VERDICT: On balance, SJW should probably NOT be prescribed.",
+      "drug": "Advise against prescribing St John's wort; prefer licensed, standardised antidepressants or psychological therapies",
+      "drug_id": "st-johns-wort",
+      "dose": "Traditional Herbal Registration does NOT guarantee clinical efficacy or dose consistency",
+      "duration": "Proactively ask about herbal use at every psychiatric consultation",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CRITICAL PHARMACOKINETIC (CYP/P-gp) & SEROTONERGIC INTERACTIONS (p.441, Box 3.5): SJW (via HYPERFORIN, which varies 50-fold between brands; <1 mg/day less inducing) is a POTENT INDUCER of intestinal and hepatic CYP3A4, CYP2C9, CYP2C19, CYP2E1, and intestinal P-GLYCOPROTEIN. CYP3A4 induction develops over 1–2 WEEKS and resolves ~7 DAYS after stopping SJW. CLINICALLY SIGNIFICANT INTERACTIONS: (1) Significantly reduces plasma levels of WARFARIN (thrombosis risk), HORMONAL CONTRACEPTIVES (unwanted pregnancy), DIGOXIN, and INDINAVIR (↑HIV viral load); (2) Case reports of lowered levels of CLOZAPINE, THEOPHYLLINE, CICLOSPORIN, GLICLAZIDE, RIVAROXABAN, and STATINS; (3) Theoretical interaction with antiseizure medications; (4) Can INCREASE effects of CLOPIDOGREL (pro-drug activation); (5) SEROTONIN SYNDROME reported with SERTRALINE, PAROXETINE, nefazodone, and triptans -> NEVER combine SJW with any predominantly serotonergic drug!",
+      "drug": "Avoid combining St John's wort with serotonergic drugs (sertraline, paroxetine, triptans) and audit all CYP3A4/2C9/2C19/P-gp substrates (clozapine, warfarin, contraceptives, DOACs, immunosuppressants)",
+      "drug_id": "clozapine",
+      "dose": "Remember de-induction takes ~7 days after stopping SJW (monitor clozapine levels / INR closely after discontinuation to avoid rebound toxicity!)",
+      "duration": "Monitor closely for at least 1–2 weeks after starting or stopping SJW",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ADVERSE EFFECTS & PROACTIVE PATIENT COUNSELLING (pp.441–442, Box 3.5): Generally well tolerated (adverse effects similar to placebo: nausea, rash, fatigue, restlessness, PHOTOSENSITIVITY — warn patients about increased light sensitivity). Also reported: (1) BLEEDING propensity similar to SSRIs (prolonged epistaxis after nasal insertion); (2) MANIA, HYPOMANIA & MIXED STATES in patients with AND without prior bipolar disorder (onset 3 days to 2 months -> caution with high doses or bipolar history); (3) Single case report of supraventricular tachycardia (SVT). Because patients often view herbal remedies as 'natural = safe' and rarely disclose OTC use (German study n=588: 1 OTC purchase per prescription, many with severe/persistent depression), clinicians MUST proactively ask about SJW and share Box 3.5 counselling points.",
+      "drug": "Counsel patients that 'natural' does not mean safe; screen for undisclosed OTC St John's wort before initiating serotonergic antidepressants",
+      "drug_id": "sertraline",
+      "dose": "Allow appropriate washout/monitoring when transitioning patients off self-medicated SJW onto prescription antidepressants",
+      "duration": "Routine medication reconciliation at intake and follow-up",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient taking warfarin, hormonal contraceptives, rivaroxaban, clozapine, ciclosporin, digoxin, or HIV antiretrovirals is self-medicating with St John's wort",
+      "action": "Advise stopping St John's wort under medical supervision and monitor therapeutic drug levels/INR closely over the next 7–14 days (as CYP3A4/P-gp induction wears off, plasma concentrations of co-prescribed narrow-therapeutic-index drugs like clozapine or warfarin can rebound to toxic levels!)."
+    },
+    {
+      "condition": "Patient taking an SSRI (e.g. sertraline, paroxetine) or triptan wants to add or is secretly taking St John's wort",
+      "action": "Contraindicated due to serotonin syndrome risk; discontinue St John's wort immediately and monitor for serotonergic toxicity."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Clinically Significant St John's Wort Drug Interactions (p.441)",
+      "headers": [
+        "Interaction Mechanism",
+        "Affected Drugs",
+        "Clinical Consequence"
+      ],
+      "rows": [
+        [
+          "Potent CYP3A4, CYP2C9, CYP2C19, CYP2E1 & intestinal P-gp induction (via hyperforin; onset 1–2 wk, offset ~7 d)",
+          "Warfarin, hormonal contraceptives, digoxin, indinavir (strong evidence); clozapine, theophylline, ciclosporin, gliclazide, rivaroxaban, statins (case reports); antiseizure drugs (theoretical)",
+          "Markedly reduced plasma concentrations -> thrombosis (warfarin/rivaroxaban), contraceptive failure/unwanted pregnancy, ↑HIV viral load, psychotic relapse (clozapine), organ rejection (ciclosporin); rebound toxicity when SJW is stopped"
+        ],
+        [
+          "Pro-drug CYP activation",
+          "Clopidogrel",
+          "Increased antiplatelet effect / bleeding risk"
+        ],
+        [
+          "Pharmacodynamic serotonergic synergy",
+          "Sertraline, paroxetine, nefazodone, triptans, and any predominantly serotonergic drug",
+          "Serotonin syndrome — avoid co-administration completely"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Direct enquiry about OTC/herbal use; INR, clozapine/ciclosporin/digoxin levels, and signs of serotonin syndrome or manic switch",
+      "when": "At baseline psychiatric assessment, whenever starting/stopping prescription psychotropics, and for 1–2 weeks after stopping SJW",
+      "action_threshold": "Any undisclosed SJW use with serotonergics or narrow-therapeutic-index CYP/P-gp substrates requires supervised cessation and drug-level/INR monitoring."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Can cause failure of hormonal contraceptives leading to unwanted pregnancy (Box 3.5); avoid in pregnancy.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Single case report of supraventricular tachycardia (SVT); significantly reduces digoxin plasma levels.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "POTENT CYP & P-gp INDUCER: Induces CYP3A4, CYP2C9, CYP2C19, CYP2E1, and P-gp (onset 1–2 weeks; offset ~7 days), causing treatment failure of warfarin, hormonal contraceptives, HIV antiretrovirals, digoxin, rivaroxaban, ciclosporin, and clozapine.",
+    "SEROTONIN SYNDROME: Never combine St John's wort with sertraline, paroxetine, triptans, or any predominantly serotonergic drug.",
+    "MANIA, PHOTOSENSITIVITY & ADULTERATION: Can precipitate mania/hypomania (onset 3 days–2 months, even without known bipolar disorder) and photosensitivity; 36% of tested internet products were adulterated with other Hypericum species and 19% with food dyes."
+  ],
+  "notes": [
+    "Preparations delivering <1 mg/day hyperforin are less likely to induce CYP enzymes, but hyperforin content varies 50-fold across commercial brands.",
+    "Box 3.5 reminds patients that depressive symptoms may reflect other physical or mental illnesses requiring medical investigation, and to always consult a doctor before taking herbal remedies."
+  ],
+  "verify_flags": [
+    "TYPO IN BOX 3.5 (Book p.441 | PDF p.465): Prints 'SJW can interact with other medicine³' (missing plural 's' -> 'medicines'). Also states 'SJW is not a licensed medicine' reflecting UK status, whereas p.440 notes SJW is licensed for depression in Germany."
+  ],
+  "status": "approved"
+}

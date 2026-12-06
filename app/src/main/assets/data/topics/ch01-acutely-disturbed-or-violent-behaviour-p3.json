@@ -1,0 +1,177 @@
+{
+  "id": "ch01-acutely-disturbed-or-violent-behaviour-p3",
+  "title": "Rapid tranquillisation emergencies: remedial measures & flumazenil protocol (Part 3)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "acutely-disturbed-behaviour",
+    "extrapyramidal-symptoms",
+    "neuroleptic-malignant-syndrome",
+    "antipsychotic-hyponatraemia-bp-vte"
+  ],
+  "drug_tags": [
+    "procyclidine",
+    "flumazenil",
+    "lorazepam",
+    "midazolam",
+    "diazepam"
+  ],
+  "drug_roles": {
+    "procyclidine": "emergency treatment of RT-induced acute dystonia / oculogyric crisis (5–10mg IM or IV)",
+    "flumazenil": "benzodiazepine reversal for RR <10/min after lorazepam, midazolam, or diazepam (200mcg IV over 15s, then 100mcg q60s; max 1mg/24h)",
+    "lorazepam": "benzodiazepine whose respiratory depression (RR <10/min) is reversed by flumazenil",
+    "midazolam": "benzodiazepine whose respiratory depression (RR <10/min) is reversed by flumazenil",
+    "diazepam": "benzodiazepine whose respiratory depression (RR <10/min) is reversed by flumazenil; long half-life risks re-sedation after flumazenil wears off"
+  },
+  "synonyms": [
+    "flumazenil protocol",
+    "RT remedial measures",
+    "acute dystonia emergency",
+    "oculogyric crisis",
+    "benzodiazepine respiratory depression",
+    "procyclidine IM IV"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Acutely disturbed or violent behaviour (Part 3 of 3: Remedial measures & Flumazenil guidelines)",
+    "book_pages": "70-73",
+    "pdf_pages": "94-97",
+    "tables_figures": [
+      "Remedial measures in rapid tranquillisation (p.70)",
+      "Guidelines for the use of flumazenil (p.70)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Procyclidine (for acute dystonia / oculogyric crisis)",
+      "drug_id": "procyclidine",
+      "start_dose": "5–10mg",
+      "usual_dose": "5–10mg",
+      "max_dose": "See EPS section",
+      "route": "IM or IV",
+      "frequency": "Stat emergency dose",
+      "notes": "Immediate treatment for RT-induced acute dystonia including oculogyric crises."
+    },
+    {
+      "drug": "Flumazenil (for benzodiazepine-induced RR <10/min)",
+      "drug_id": "flumazenil",
+      "start_dose": "200mcg IV over 15 seconds",
+      "usual_dose": "Subsequent doses: 100mcg IV over 15 seconds if needed after 60 seconds",
+      "max_dose": "1mg in 24 hours (1 initial 200mcg dose + 8 subsequent 100mcg doses = 1000mcg)",
+      "route": "IV",
+      "frequency": "Repeat every 60 seconds as required",
+      "notes": "Indicated ONLY if RR <10/min after lorazepam, midazolam, or diazepam. Contraindicated in epilepsy patients receiving long-term benzodiazepines."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Recognise acute RT complication from post-RT observations and apply the matched emergency intervention immediately (see Remedial Measures table).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Immediate",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "If respiratory rate <10/min or SpO2 <90%: administer oxygen, elevate legs, ensure patient is NOT lying face down. If benzodiazepine-induced (after lorazepam, midazolam, or diazepam), check contraindications and initiate IV Flumazenil.",
+      "drug": "Flumazenil",
+      "drug_id": "flumazenil",
+      "dose": "Initial 200mcg IV over 15 seconds; then 100mcg IV over 15 seconds every 60 seconds if needed (max 1mg/24h = 1 initial + 8 subsequent doses)",
+      "duration": "Monitor RR continuously until returned to baseline",
+      "if_no_response": "If respiratory depression was caused by any non-benzodiazepine sedative, OR if RR/alertness fails to recover after initial flumazenil doses -> assume another cause, transfer to a medical bed, and ventilate mechanically."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Acute dystonia (including oculogyric crisis)",
+      "action": "Give Procyclidine 5–10mg IM or IV."
+    },
+    {
+      "condition": "Irregular or slow pulse (<50/min)",
+      "action": "Refer to specialist medical care immediately."
+    },
+    {
+      "condition": "Fall in blood pressure (>30mmHg orthostatic drop or diastolic <50mmHg)",
+      "action": "Lie patient flat, tilt bed head-down (towards head), and monitor closely."
+    },
+    {
+      "condition": "Increased temperature (pyrexia)",
+      "action": "Suspect NMS (and possible arrhythmia) — check creatine kinase (CK) urgently."
+    },
+    {
+      "condition": "Patient with epilepsy on long-term benzodiazepines",
+      "action": "Flumazenil is CONTRAINDICATED (seizure precipitation risk); support airway/oxygen and transfer for medical ventilation instead."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Remedial measures in rapid tranquillisation (p.70)",
+      "headers": [
+        "Emergency problem",
+        "Immediate action"
+      ],
+      "rows": [
+        ["Acute dystonia (including oculogyric crises)", "Give procyclidine 5–10mg IM or IV"],
+        ["Reduced respiratory rate (<10/min) or SpO2 (<90%)", "Give oxygen; raise legs; ensure patient is NOT lying face down; give flumazenil if benzodiazepine-induced; if caused by any other sedative -> transfer to medical bed and ventilate mechanically"],
+        ["Irregular or slow pulse (<50/min)", "Refer to specialist medical care immediately"],
+        ["Blood pressure fall (>30mmHg orthostatic drop or <50mmHg diastolic)", "Lie patient flat, tilt bed towards head, monitor closely"],
+        ["Increased temperature", "Risk of NMS and possibly arrhythmia; check creatine kinase urgently"]
+      ]
+    },
+    {
+      "title": "Flumazenil dosing & safety protocol (p.70)",
+      "headers": [
+        "Parameter",
+        "Specification"
+      ],
+      "rows": [
+        ["Indication", "RR <10/min following lorazepam, midazolam, or diazepam"],
+        ["Contraindication", "Patients with epilepsy receiving long-term benzodiazepines"],
+        ["Caution", "Titrate carefully in hepatic impairment"],
+        ["Initial dose & route", "200mcg IV over 15 seconds"],
+        ["Subsequent dose", "100mcg IV over 15 seconds if adequate consciousness not reached after 60 seconds"],
+        ["Repeat interval", "60 seconds"],
+        ["Maximum dose", "1mg in 24 hours (1 initial 200mcg dose + 8 subsequent 100mcg doses; arithmetic check: 200 + 800 = 1000mcg = 1mg)"],
+        ["Adverse effects", "Agitation, anxiety, or fear on waking; seizures in regular benzodiazepine users; cardiac arrhythmia (SVT) — usually subside"],
+        ["Monitoring", "Monitor respiratory rate continuously until baseline restored; watch for re-sedation (flumazenil half-life is much shorter than diazepam)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Continuous respiratory rate after flumazenil",
+      "when": "Continuously until RR returns to baseline and remains stable",
+      "action_threshold": "Flumazenil has a short half-life (much shorter than diazepam) — respiratory depression may relapse after initial recovery. If no recovery after initial doses, assume non-benzodiazepine cause."
+    },
+    {
+      "test": "Urgent creatine kinase (CK)",
+      "when": "Whenever pyrexia occurs after RT",
+      "action_threshold": "Evaluate urgently for NMS and arrhythmia"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Flumazenil: titrate dose carefully in hepatic impairment.",
+    "cardiac": "Flumazenil may cause supraventricular tachycardia (SVT); irregular or slow pulse (<50/min) post-RT requires immediate specialist medical referral.",
+    "substance_use": "Regular benzodiazepine users risk seizures on flumazenil administration."
+  },
+  "warnings": [
+    "Flumazenil is CONTRAINDICATED in patients with epilepsy receiving long-term benzodiazepines (high seizure risk).",
+    "Flumazenil has a short half-life (much shorter than diazepam) — respiratory depression may recur after transient awakening; maintain continuous respiratory monitoring.",
+    "If respiratory depression is caused by a non-benzodiazepine sedative (or fails to respond to initial flumazenil), transfer urgently to a medical bed for mechanical ventilation.",
+    "Ensure an over-sedated patient is NEVER left lying face down."
+  ],
+  "notes": [
+    "Arithmetic check verified (p.70): Initial 200mcg + 8 subsequent 100mcg doses = 1000mcg = 1mg maximum in 24 hours."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,263 @@
+{
+  "id": "ch06-depression-in-older-adults",
+  "title": "Depression in older adults: NICE NG222 sequence, OPTIMUM TRD trial, maintenance vs withdrawal, special agents & Table 6.8 antidepressant comparison",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "older-adults-depression-dosing",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "aripiprazole",
+    "bupropion",
+    "citalopram",
+    "duloxetine",
+    "escitalopram",
+    "esketamine",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "ketamine",
+    "lofepramine",
+    "memantine",
+    "methylphenidate",
+    "mianserin",
+    "mirtazapine",
+    "moclobemide",
+    "paroxetine",
+    "quetiapine",
+    "reboxetine",
+    "sertraline",
+    "trazodone",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "Effective, well tolerated, NO hyponatraemia, ZERO anticholinergic effect, aids sleep & improves cognition; limited by mandatory frequent LFT monitoring & avoid potent CYP1A2 inhibitors; dizziness possible",
+    "amitriptyline": "Older TCA — AGENT OF LAST RESORT in older adults: profound sedation, mod-severe peripheral/central anticholinergic toxicity (confusion/dementia risk), postural hypotension/fractures, weight gain & fatal overdose toxicity (seizures, arrhythmias)",
+    "aripiprazole": "OPTIMUM trial (NEJM 2023): AUGMENTING an antidepressant with aripiprazole was superior to switching to bupropion in older adults with treatment-resistant depression (TRD)",
+    "bupropion": "OPTIMUM trial (NEJM 2023): AUGMENTING with bupropion (like aripiprazole) was superior to switching to bupropion in older-adult TRD",
+    "citalopram": "SSRI with safest CYP450 profile (alongside escitalopram & vortioxetine), BUT overdose QT risk (cap older-adult dose at 20mg/d) & possible weight gain; watch GI bleed, hyponatraemia & falls",
+    "duloxetine": "Effective, reasonably well-tolerated SNRI (high efficacy in network MA); lower-dose hypotension -> higher-dose BP rise, nausea/weight loss, interstitial lung disease risk & inhibits CYP2D6 (same SSRI bleeding/Na+/falls caveats)",
+    "escitalopram": "SSRI with safest CYP450 profile (alongside citalopram & vortioxetine), BUT QT risk in overdose/higher doses (cap older-adult dose at 10mg/d); watch GI bleed, hyponatraemia & falls",
+    "esketamine": "Evidence of rapid antidepressant efficacy in adults >65 years without worsening cognition",
+    "fluoxetine": "SSRI: potent CYP450 inhibitor (higher DDI burden in older adults) + standard SSRI risks (falls, hyponatraemia, GI bleed, osteopenia)",
+    "fluvoxamine": "SSRI: sedating + potent CYP450 inhibitor (major DDI burden in older adults)",
+    "imipramine": "Older TCA (high efficacy in network MA, moderate sedation) — AGENT OF LAST RESORT due to anticholinergic/cognitive toxicity, postural hypotension, fractures & cardiac overdose toxicity",
+    "ketamine": "Evidence of rapid antidepressant efficacy in adults >65 years without worsening cognition",
+    "lofepramine": "NICE Switch 2 option (safer TCA): minimal sedation, less postural hypotension than older TCAs, relatively safe in overdose & LESS hyponatraemia than other TCAs/SSRIs — BUT moderate anticholinergic (severe constipation/sweating) & raised LFTs",
+    "memantine": "May help mild-to-moderate depression in older adults as an adjunct (alongside polyunsaturated fatty acids / fish oils)",
+    "methylphenidate": "Effective adjunct/option in older adults when rapid antidepressant onset is clinically needed",
+    "mianserin": "Sedative with next-day hangover; minimal anticholinergic effect (Table 6.8)",
+    "mirtazapine": "NICE Switch 1 better-tolerated newer agent: minimal anticholinergic effect, sedative with hangover & HIGHEST weight gain (useful in anorexia/insomnia, but UK observational data noted higher adverse outcomes vs SSRIs — confounding caveat)",
+    "moclobemide": "Minimal anticholinergic effect; inhibits CYP450 enzymes (Table 6.8)",
+    "paroxetine": "AVOID IN OLDER PEOPLE: dry mouth/anticholinergic toxicity, sedation, weight gain, orofacial dyskinesia & potent CYP450 inhibition",
+    "quetiapine": "High efficacy signal in late-life depression network meta-analysis (data inconsistent; monitor metabolic/sedation/fall risks)",
+    "reboxetine": "Noradrenergic 'anticholinergic-like' effects, insomnia & hypokalaemia; low drug-interaction profile (Table 6.8)",
+    "sertraline": "Commonly used 1st-line SSRI in older adults (NICE NG222): safer CYP450 profile than fluoxetine/fluvoxamine/paroxetine; monitor GI bleeding (add gastroprotection with NSAID/aspirin), hyponatraemia, falls & osteopenia",
+    "trazodone": "Sedation & postural hypotension are dose-limiting in older adults (hangover); minimal anticholinergic effect; some utility in depression in dementia",
+    "venlafaxine": "NICE Switch 2 option: noradrenergic 'anticholinergic-like' effects, lower-dose hypotension -> higher-dose BP rise, more toxic in overdose than SSRIs (safer than TCAs), inhibits CYP450, interstitial lung disease risk",
+    "vortioxetine": "Effective & reasonably well tolerated in older adults (high efficacy in network MA; safest CYP450 profile alongside citalopram/escitalopram; apply standard SSRI safety caveats)"
+  },
+  "synonyms": [
+    "Table 6.8",
+    "late-life depression",
+    "elderly depression",
+    "geriatric depression",
+    "OPTIMUM trial",
+    "NICE NG222"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Depression in older adults",
+    "book_pages": "688-693",
+    "pdf_pages": "712-717",
+    "tables_figures": [
+      "Table 6.8 Antidepressants and older people (pp.690-691)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "SSRI — Sertraline commonly used 1st-line (NICE NG222)",
+      "drug_id": "sertraline",
+      "dose": "Start low, titrate to standard effective dose (see older-adult dosing guide); avoid paroxetine",
+      "evidence": "Response rate in older adults is ~51% (similar to younger adults) and effective treatment REDUCES mortality. Cochrane: SSRIs equal TCAs in efficacy with lower withdrawal rates."
+    },
+    {
+      "drug": "Cognitive / physical therapies (1st-line for depression in dementia or MCI)",
+      "drug_id": "",
+      "dose": "Structured cognitive stimulation, psychological & physical exercise therapies",
+      "evidence": "Antidepressants are of doubtful benefit in depression associated with dementia or mild cognitive impairment (MCI)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEP 1 — FIRST-LINE SSRI & EARLY RESPONSE ASSESSMENT (p.688, Table 6.8): Older adults with CVD, chronic pain, diabetes or Parkinson's disease are at high risk of depression, which drives frailty, dehydration, hypothermia, venous stasis & higher relative suicide rates — effective treatment REDUCES mortality. Biological age predicts outcomes better than chronological age; physical illness, baseline anxiety & executive dysfunction predict poorer response (~51% overall response). Follow NICE NG222: initiate an SSRI (SERTRALINE is commonly used 1st-line; citalopram/escitalopram have safest CYP profile but QT caps; AVOID PAROXETINE due to dry mouth/anticholinergic effects, orofacial dyskinesia & CYP inhibition). Non-responders can be identified as early as 4 WEEKS.",
+      "drug": "Sertraline (1st-line SSRI)",
+      "drug_id": "sertraline",
+      "dose": "Start low and titrate cautiously; avoid paroxetine; add PPI/gastroprotection if co-prescribed NSAID or aspirin",
+      "duration": "Assess initial response by 4 weeks",
+      "if_no_response": "Switch to a different SSRI or mirtazapine (Step 2)."
+    },
+    {
+      "n": 2,
+      "action": "STEP 2 — FIRST & SECOND SWITCH OPTIONS (pp.688-689, Table 6.8): If inadequate response or intolerance to 1st-line SSRI: (a) SWITCH 1 (NICE) -> different SSRI OR a better-tolerated newer agent such as MIRTAZAPINE (note highest weight gain & sedative hangover; UK GP observational study [Coupland BMJ 2011] found higher stroke/TIA, fracture, seizure, self-harm & all-cause mortality with 'other antidepressants' vs SSRIs, though confounding by indication applies); (b) SWITCH 2 (NICE) -> different class, less well tolerated, such as VENLAFAXINE (dose-dependent BP rise, higher overdose toxicity than SSRIs, ILD risk) or LOFEPRAMINE (less hypotension/overdose risk & less hyponatraemia than older TCAs/SSRIs, but severe constipation/sweating & raised LFTs). Alternative effective/tolerated agents: DULOXETINE (nausea/weight loss, CYP2D6 inhibitor), VORTIOXETINE (safest CYP profile), AGOMELATINE (zero anticholinergic, NO hyponatraemia, aids sleep, but needs frequent LFTs & avoid potent CYP1A2 inhibitors). Reserve older TCAs (amitriptyline, imipramine) strictly as agents of LAST RESORT.",
+      "drug": "Switch SSRI / Mirtazapine -> Venlafaxine / Lofepramine (or Duloxetine / Vortioxetine / Agomelatine)",
+      "drug_id": "mirtazapine",
+      "dose": "Older-adult adjusted titration; monitor BP (venlafaxine/duloxetine), LFTs (agomelatine/lofepramine), Na+ (SSRIs/SNRIs)",
+      "duration": "Assess response at 4-6 weeks",
+      "if_no_response": "Augment for treatment-resistant late-life depression per OPTIMUM trial (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "STEP 3 — TREATMENT-RESISTANT DEPRESSION (TRD) & RAPID-ONSET ADJUNCTS (pp.688-689): In the landmark OPTIMUM trial (NEJM 2023) in older adults with TRD, AUGMENTING with ARIPIPRAZOLE or BUPROPION was significantly BETTER than switching to bupropion. Additional specialist options: METHYLPHENIDATE is effective when rapid onset is needed; ESKETAMINE and KETAMINE have evidence of rapid efficacy in adults >65 years WITHOUT worsening cognition; polyunsaturated fatty acids (fish oils) and MEMANTINE may help mild-to-moderate depression. Network MA signals (inconsistent data) also highlight quetiapine, duloxetine, agomelatine, imipramine & vortioxetine.",
+      "drug": "Augment with Aripiprazole or Bupropion (OPTIMUM trial)",
+      "drug_id": "aripiprazole",
+      "dose": "Low-dose older-adult augmentation (aripiprazole or bupropion); consider methylphenidate or esketamine/ketamine in specialist settings",
+      "duration": "Monitor response & tolerability closely",
+      "if_no_response": "Re-evaluate physical comorbidity, executive dysfunction, dementia/MCI & non-pharmacological/ECT options."
+    },
+    {
+      "n": 4,
+      "action": "STEP 4 — MAINTENANCE THERAPY VS DEPRESCRIBING INEFFECTIVE DRUGS (p.688): Relapse risk is very high in older adults — >60% relapsed within 2 years after discontinuing antidepressants following a 2-year recovery (partly influenced by withdrawal symptoms and tapering speed). Therefore: CONTINUE effective antidepressant treatment long-term (especially after severe or recurrent episodes), AND proactively WITHDRAW ineffective treatment to prevent unnecessary polypharmacy, falls, bleeding and hyponatraemia.",
+      "drug": "Long-term continuation of effective antidepressant / gradual taper of ineffective drugs",
+      "drug_id": "",
+      "dose": "Maintain effective treatment dose; taper slowly if stopping",
+      "duration": "Long-term (>=2 years or indefinite in severe/recurrent late-life depression)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient taking concurrent NSAID, aspirin, corticosteroid or warfarin on an SSRI/SNRI",
+      "action": "Prescribe gastroprotection (PPI) — GI bleeding risk is highest in very old patients, prior GI bleed, and combined NSAID/steroid/warfarin therapy. Also note haemorrhagic stroke risk (may persist post-cessation)."
+    },
+    {
+      "condition": "Recurrent or high risk of hyponatraemia (SIADH) in an older adult",
+      "action": "Avoid SSRIs (highest hyponatraemia risk). Consider agomelatine (NO hyponatraemia, requires frequent LFTs) or lofepramine (less hyponatraemia than SSRIs and other TCAs)."
+    },
+    {
+      "condition": "Depression in a patient with dementia or mild cognitive impairment (MCI)",
+      "action": "Prioritise cognitive and physical therapies first — antidepressants are of doubtful benefit in dementia and MCI (if severe depression in dementia, see BPSD Part 2; trazodone has some utility)."
+    },
+    {
+      "condition": "Need for rapid antidepressant onset in an older adult",
+      "action": "Consider specialist use of methylphenidate (effective for rapid onset) or esketamine/ketamine (rapid efficacy in >65y without cognitive worsening)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.8: Antidepressants and Older People — Safety, Tolerability & Interaction Matrix (pp.690-691)",
+      "headers": [
+        "Drug / Class",
+        "Anticholinergic & Cardiovascular",
+        "Sedation, Weight & Overdose",
+        "Special Problems & Drug Interactions"
+      ],
+      "rows": [
+        [
+          "Older TCAs (amitriptyline, imipramine, etc.)",
+          "Mod-severe peripheral & central anticholinergic (confusion/cognition); postural hypotension",
+          "Mod (imipramine) to profound (amitriptyline) sedation; weight gain; TOXIC in overdose (seizures, arrhythmias)",
+          "Seizures, serotonergic bleeding, fractures; PD interactions with BZDs, diuretics & anticholinergics -> LAST RESORT"
+        ],
+        [
+          "Lofepramine",
+          "Mod anticholinergic (severe constipation, sweating); less postural hypotension than older TCAs",
+          "Minimal sedation; relatively safe in overdose",
+          "Raised LFTs; LESS hyponatraemia than other TCAs & SSRIs"
+        ],
+        [
+          "SSRIs (sertraline, citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine)",
+          "Paroxetine dry mouth (AVOID in older people); falls risk; citalopram/escitalopram QT risk",
+          "Sedation with paroxetine/fluvoxamine; weight gain with paroxetine/possibly citalopram; overdose safe EXCEPT citalopram/escitalopram QT",
+          "GI bleeds (gastroprotection w/ NSAID/aspirin), highest hyponatraemia & falls, osteopenia, cognitive impairment, orofacial dyskinesia (paroxetine), ILD; CYP: fluvoxamine/fluoxetine/paroxetine potent inhibitors; sertraline safer; citalopram/escitalopram/vortioxetine safest"
+        ],
+        [
+          "Mirtazapine & Mianserin",
+          "Minimal anticholinergic effect",
+          "Sedative with hangover; HIGHEST weight gain with mirtazapine",
+          "Observational cohort noted higher mortality/stroke/fracture for 'other' class vs SSRIs (confounding caveat)"
+        ],
+        [
+          "Venlafaxine & Duloxetine (SNRIs)",
+          "Noradrenergic 'anticholinergic-like' effects; lower-dose hypotension -> higher-dose BP rise",
+          "Venlafaxine more overdose-toxic than SSRIs (safer than TCAs); duloxetine causes nausea & weight loss",
+          "Interstitial lung disease (SNRIs); duloxetine inhibits CYP2D6; venlafaxine inhibits CYP450; apply SSRI bleeding/Na+ caveats"
+        ],
+        [
+          "Trazodone",
+          "Minimal anticholinergic; postural hypotension (dose-limiting)",
+          "Sedative with next-day hangover (dose-limiting)",
+          "Some utility in depression associated with dementia"
+        ],
+        [
+          "Agomelatine",
+          "ZERO anticholinergic effect; dizziness",
+          "Aids sleep",
+          "NO hyponatraemia; requires FREQUENT LFT blood tests; avoid potent CYP1A2 inhibitors"
+        ],
+        [
+          "Reboxetine & Moclobemide",
+          "Reboxetine: noradrenergic 'anticholinergic-like' effects; Moclobemide: minimal anticholinergic",
+          "Reboxetine: insomnia",
+          "Reboxetine: hypokalaemia, low DDI; Moclobemide: inhibits CYP450"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Serum sodium (U&E) for hyponatraemia / SIADH",
+      "when": "Baseline, 2-4 weeks after starting/increasing SSRIs/SNRIs, and if confusion, lethargy or falls occur",
+      "action_threshold": "SSRIs carry highest hyponatraemia risk; switch to agomelatine or lofepramine if clinically significant SIADH develops."
+    },
+    {
+      "test": "Blood pressure (standing/lying) & falls assessment",
+      "when": "Baseline and during titration of TCAs, trazodone, venlafaxine, duloxetine & SSRIs",
+      "action_threshold": "Check postural hypotension (TCAs/trazodone/low-dose SNRIs) and hypertension (higher-dose venlafaxine/duloxetine); assess osteopenia/fracture risk on SSRIs."
+    },
+    {
+      "test": "Liver function tests (LFTs)",
+      "when": "Baseline & frequent mandated schedule on agomelatine; periodically on lofepramine",
+      "action_threshold": "Stop agomelatine if transaminases exceed >3x ULN or signs of hepatotoxicity appear."
+    },
+    {
+      "test": "Clinical response review",
+      "when": "At 4 weeks",
+      "action_threshold": "Non-responders are identifiable by 4 weeks -> switch/augment rather than leaving patients on ineffective therapy."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Biological age matters more than chronological age. Avoid paroxetine and older TCAs; add gastroprotection with SSRI + NSAID/aspirin; monitor hyponatraemia, falls, osteopenia & GI bleeding; continue effective therapy long-term (>60% 2-year relapse if stopped).",
+    "children": "",
+    "renal": "Monitor U&E/sodium (SSRI hyponatraemia) and potassium (reboxetine hypokalaemia).",
+    "hepatic": "Mandatory frequent LFT monitoring on agomelatine; lofepramine can raise LFTs.",
+    "cardiac": "Older TCAs carry severe cardiac conduction/arrhythmia overdose toxicity; citalopram/escitalopram prolong QT; venlafaxine/duloxetine raise BP at higher doses.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID paroxetine in older people (anticholinergic dry mouth, sedation, weight gain, orofacial dyskinesia, potent CYP inhibition).",
+    "Reserve older TCAs (amitriptyline, imipramine) strictly as LAST RESORT (anticholinergic cognitive decline/dementia risk, postural hypotension, fractures & fatal cardiac/seizure overdose toxicity).",
+    "SSRIs carry the HIGHEST risks of hyponatraemia and falls, plus GI bleeding (add gastroprotection with NSAID/aspirin), haemorrhagic stroke, osteopenia & interstitial lung disease.",
+    "More than 60% of older adults relapse within 2 years of stopping antidepressants after 2-year recovery — maintain effective therapy long-term, and withdraw ineffective therapy."
+  ],
+  "notes": [
+    "Effective antidepressant treatment reduces excess mortality in older adults with depression.",
+    "Coupland et al. (BMJ 2011) observational findings of higher stroke/fracture/mortality with 'other' antidepressants vs SSRIs may reflect residual confounding by indication."
+  ],
+  "verify_flags": [
+    "Source typo (Book p.688 | PDF p.712): Misspells the landmark NEJM 2023 OPTIMUM late-life TRD trial as 'The OTIMUM trial'.",
+    "Source typo (Book p.689 | PDF p.713): Prints 'Polysaturated fatty acids (fish oils)' instead of 'Polyunsaturated fatty acids'.",
+    "Wrong citation in source (Book p.690 & p.692 | PDF pp.714 & 716, Table 6.8): Row 'Older tricyclics¹⁰' cites Ref 10 (Brown PJ et al. 2018 on biological age in late-life depression) instead of Ref 50 (Draper B 2008).",
+    "Classification note (Book p.690 | PDF p.714, Table 6.8): Lists 'vortioxetine' inside the SSRIs Drug interactions cell for CYP450 comparison (vortioxetine is a multimodal antidepressant, not an SSRI)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,220 @@
+{
+  "id": "ch09-borderline-personality-disorder-bpd",
+  "title": "Borderline Personality Disorder (BPD): NICE Principles, Comorbidity Priority, Off-Label Pharmacotherapy & Crisis Management",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "borderline-personality-disorder"
+  ],
+  "drug_tags": [
+    "alprazolam",
+    "aripiprazole",
+    "bupropion",
+    "carbamazepine",
+    "citalopram",
+    "clozapine",
+    "duloxetine",
+    "esketamine",
+    "fluoxetine",
+    "flupentixol",
+    "gabapentin",
+    "ketamine",
+    "lamotrigine",
+    "lisdexamfetamine",
+    "lithium",
+    "lumateperone",
+    "memantine",
+    "methylphenidate",
+    "midazolam",
+    "naltrexone",
+    "olanzapine",
+    "promethazine",
+    "quetiapine",
+    "topiramate",
+    "valproate",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "alprazolam": "Crisis warning (p.790, Ref 29): Short-acting benzodiazepine associated with behavioural dyscontrol/disinhibition in BPD — avoid",
+    "aripiprazole": "Off-label SGA (p.788): Low-certainty RCT evidence of benefit for anger in BPD (moderate-high risk of bias)",
+    "bupropion": "Real-world database study (p.789, Ref 20): Associated with decreased risk of psychiatric re-hospitalisation in BPD",
+    "carbamazepine": "Ineffective in BPD (p.789): Do not prescribe for BPD core symptoms",
+    "citalopram": "Case report (p.790, Ref 25): Combined with intranasal esketamine for BPD + TRD improved depression, anxiety & behaviour",
+    "clozapine": "Severe treatment-refractory BPD (p.788, Refs 9, 14): Evidence of improving psychotic symptoms, aggression, impulsivity, self-harm, overall functioning & reducing hospitalisations in severe high-suicide-risk refractory BPD",
+    "duloxetine": "Small pilot study (p.789, Ref 17): Reported improvement in overall psychopathology, depression, impulsivity & affective dysregulation (weak overall antidepressant evidence)",
+    "esketamine": "Case report (p.790, Ref 25): Intranasal esketamine + citalopram improved depression, anxiety & behavioural symptoms in BPD + TRD (further studies needed)",
+    "fluoxetine": "Mixed/cautionary evidence (p.789, Ref 16): Noted to improve impulsivity/self-harm/anger/mood instability in small studies, BUT an RCT of DBT/supportive therapy ± fluoxetine showed HIGHER rates of suicide attempts in the fluoxetine arm",
+    "flupentixol": "Single open study (p.789, Ref 19): Low 'antidepressant' doses improved general psychopathology & impulsivity in adolescents/young adults, never replicated",
+    "gabapentin": "Limited evidence (p.789, Ref 9): May improve anxiety, affective instability & depressive symptoms",
+    "ketamine": "Preliminary evidence (p.790, Refs 23-24): Single infusion (vs midazolam) improved socio-occupational functioning at day 14 (likely via mood); repeated infusions in TRD + comorbid BPD improved both depressive & BPD symptoms",
+    "lamotrigine": "Large RCT NEGATIVE (p.789, Refs 9-10): Despite small earlier studies, a large definitive RCT found NO effect at all on any BPD symptom domain",
+    "lisdexamfetamine": "Real-world database study (p.789, Ref 20): Decreased all hospitalisations, death & psychiatric re-hospitalisation in BPD (likely reflecting treatment of comorbid ADHD)",
+    "lithium": "Licensed in UK for aggressive behaviour or intentional self-harm (p.789, Ref 21), though use in BPD has declined due to long-term toxicity & overdose risk",
+    "lumateperone": "Placebo-controlled RCT in BPD underway at time of writing (p.788, Ref 15)",
+    "memantine": "Small RCT (n=33, p.789, Ref 9): Adjunctive memantine 20mg/day more effective than placebo & well tolerated — more trials needed",
+    "methylphenidate": "Real-world database study (p.789, Ref 20): Decreased all hospitalisations, death & psychiatric re-hospitalisation in BPD (likely reflecting comorbid ADHD treatment)",
+    "midazolam": "Active comparator in single-infusion ketamine BPD pilot RCT (p.790, Ref 23)",
+    "naltrexone": "Very limited evidence for reducing dissociative symptoms; no definitive trials in BPD (p.789, Ref 9)",
+    "olanzapine": "Off-label SGA (p.788): Best-supported SGA for some BPD, depressive & anxiety symptoms (NOT self-harm or aggression); high metabolic risk -> informed consent & 'last resort' only when psychotherapy fails",
+    "promethazine": "Crisis short-term sedative option (p.790): 25-50mg usually well tolerated as part of a coordinated crisis plan <=1 week (no RCT evidence; avoid long-term due to dry mouth, constipation, impaired sleep architecture & no true anxiolytic effect)",
+    "quetiapine": "Most widely used off-label antipsychotic in BPD (p.788, Refs 10, 12-13): Low-certainty/small studies show modest improvement in aggression & several symptoms, but NOT impulsivity",
+    "topiramate": "Limited evidence (p.789, Ref 10): May improve anger in BPD (watch teratogenicity/cognitive AEs)",
+    "valproate": "Limited evidence (p.789, Refs 9-10): May improve anger, aggression & irritability — NEVER prescribe to people of child-bearing potential due to teratogenicity",
+    "venlafaxine": "Small study (p.789, Ref 18): Reduced somatic symptoms & self-injurious behaviour (weak overall antidepressant evidence)"
+  },
+  "synonyms": [
+    "BPD",
+    "EUPD",
+    "emotionally unstable personality disorder",
+    "NICE CG78",
+    "DBT",
+    "crisis promethazine"
+  ],
+  "source": {
+    "chapter": 9,
+    "section": "Borderline personality disorder (BPD)",
+    "book_pages": "787-791",
+    "pdf_pages": "811-815",
+    "tables_figures": [
+      "NICE CG78 Recommendations & Drug-Class Evidence Synthesis (pp.787-790; Refs 1–29, p.791)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Structured Psychotherapy (e.g. Dialectical Behaviour Therapy [DBT]) + Treat Comorbid Disorders First — NO Routine Medication for BPD",
+      "drug_id": "",
+      "dose": "Psychotherapy is first-line (75 RCTs in 2020 Cochrane review; 43 studies in 2023 NMA); NO drug is licensed specifically for BPD",
+      "evidence": "NICE CG78 & 2022 Cochrane review (low/very low certainty): medication has little or no effect on BPD severity, self-harm, suicide outcomes or functioning vs placebo. Always diagnose and treat comorbid depression, bipolar disorder, anxiety, eating disorders, PTSD, ADHD or SUD FIRST per standard guidelines (pp.787-788)."
+    },
+    {
+      "drug": "Crisis Short-Term Sedative ONLY (e.g. Promethazine 25–50 mg, MAX 1 week) — AVOID Benzodiazepines & TCAs",
+      "drug_id": "promethazine",
+      "dose": "Promethazine 25–50 mg short-term as part of a coordinated crisis care plan; agreed duration NO LONGER THAN 1 WEEK",
+      "evidence": "NICE CG78 (pp.788, 790): Benzodiazepines (esp. short-acting e.g. alprazolam) provoke disinhibition, TCAs are highly lethal in overdose, and sedative antipsychotics cause EPS/weight gain. Promethazine lacks RCT proof and must NOT be continued long-term."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSTIC & PRESCRIBING FRAMEWORK (pp.787-788, NICE CG78): BPD affects 2% of the community, >10% of CMHT patients & 20% of in-patients (>75% attempt suicide; 2-5% die by suicide), yet >90% in England receive psychotropics — often polypharmacy without documented comorbidity! Follow three core rules: (1) NO medicine is licensed for BPD or any core BPD symptom, and the 2022 Cochrane review found little/no effect of drugs on BPD severity, self-harm, suicide outcomes or psychosocial functioning (slight effect on interpersonal problems; low/very low certainty). (2) Prioritise evidence-based PSYCHOTHERAPY (e.g. DBT). (3) Actively identify and treat COMORBID psychiatric disorders FIRST (unipolar/bipolar mood disorders, anxiety, eating disorders, PTSD, SUD, ADHD) using usual condition-specific guidelines — treating comorbid ADHD with lisdexamfetamine/methylphenidate (or comorbid depression with bupropion) reduced hospitalisations/death in database cohorts (Ref 20).",
+      "drug": "Psychotherapy (DBT) + treat comorbid psychiatric conditions per standard guidelines",
+      "drug_id": "",
+      "dose": "Avoid routine psychotropic prescribing or polypharmacy for core BPD symptoms",
+      "duration": "Ongoing structured psychological care; review & deprescribe ineffective off-label drugs",
+      "if_no_response": "Only consider rigorously evaluated, time-limited off-label trials for severe distressing symptoms unresponsive to psychotherapy"
+    },
+    {
+      "n": 2,
+      "action": "OFF-LABEL PHARMACOTHERAPY EVIDENCE BY CLASS (pp.788-790 — ALL LOW CERTAINTY / OFF-LABEL EXCEPT LITHIUM FOR AGGRESSION/SELF-HARM): (1) SGAs: No overall BPD/functioning benefit. OLANZAPINE has best support for some BPD/depressive/anxiety symptoms (NOT self-harm/aggression) -> 'last resort' only after informed consent on metabolic syndrome; QUETIAPINE most widely used (modest symptom/aggression effect, NOT impulsivity); ARIPIPRAZOLE low-certainty anger benefit; CLOZAPINE shows benefit for psychosis, aggression, impulsivity, self-harm, functioning & reduced admissions in severe treatment-refractory, high-suicide-risk BPD (lumateperone RCT underway). (2) ANTIDEPRESSANTS: Weak/modest at best — FLUOXETINE showed higher suicide attempts vs therapy alone in one RCT (Ref 16); small studies for duloxetine, venlafaxine & low-dose flupentixol; bupropion cut re-hospitalisation in registry data. (3) MOOD STABILISERS: LAMOTRIGINE large RCT was COMPLETELY NEGATIVE; CARBAMAZEPINE & mifepristone INEFFECTIVE; valproate/topiramate limited anger signal (NEVER prescribe valproate to childbearing-age patients!); gabapentin limited anxiety/affective signal; LITHIUM licensed for aggression/intentional self-harm (declining use due to toxicity). (4) ADJUNCTS/EMERGING: Marine OMEGA-3 fatty acids (2021 meta-analysis: add-on benefit for impulsivity & affective dysregulation); MEMANTINE 20mg/d (1 small RCT n=33); KETAMINE/ESKETAMINE (preliminary benefit likely via comorbid TRD); NALTREXONE (very limited dissociation signal); glabellar botulinum toxin NOT superior to acupuncture.",
+      "drug": "Severe refractory high-risk cases only: Clozapine (or Olanzapine 'last resort' / Marine Omega-3 add-on)",
+      "drug_id": "clozapine",
+      "dose": "Every off-label drug trial must have clear target symptoms, informed consent, overdose safety assessment & stop rule",
+      "duration": "Time-limited, rigorously evaluated trial; discontinue if no clear benefit",
+      "if_no_response": "Discontinue ineffective medication rather than escalating to polypharmacy"
+    },
+    {
+      "n": 3,
+      "action": "CRISIS MANAGEMENT (pp.788, 790): BPD symptoms fluctuate markedly — crisis prescribing must be intermittent, time-limited and weighed carefully against overdose lethality and harm. NICE CG78 permits a short-term sedative for NO LONGER THAN 1 WEEK as part of a coordinated care plan. AVOID BENZODIAZEPINES (especially short-acting e.g. alprazolam -> behavioural disinhibition), AVOID TCAs (extreme overdose lethality), and caution with sedative antipsychotics (EPS, major weight gain). PROMETHAZINE 25–50 mg is usually well tolerated short-term (despite no RCT proof), but dry mouth, constipation, impaired sleep architecture and lack of true anxiolytic effect preclude longer-term prescribing.",
+      "drug": "Promethazine 25–50 mg (short-term crisis ONLY, <=1 week)",
+      "drug_id": "promethazine",
+      "dose": "25–50 mg PRN/short-term; agree explicit <=1-week stop date with patient",
+      "duration": "Maximum 1 week — review and stop once acute crisis resolves",
+      "if_no_response": "Escalate psychosocial crisis plan rather than extending sedatives or adding benzodiazepines"
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Severe, treatment-refractory BPD with persistent high suicide risk, severe self-harm/aggression and frequent hospitalisations",
+      "action": "Consider off-label clozapine under specialist supervision — systematic review evidence (Ref 14) supports improvements in psychotic symptoms, aggression, impulsivity, self-harm, overall functioning and reduced hospital use, provided full haematological/cardiac monitoring and adherence support are in place."
+    },
+    {
+      "condition": "Patient with BPD presents with comorbid ADHD, depression, bipolar disorder, PTSD or SUD",
+      "action": "Treat the comorbid condition FIRST using its standard evidence-based guideline (e.g. stimulants for comorbid ADHD reduced hospitalisations and mortality in BPD registry data, Ref 20; ketamine/esketamine improved both depressive and BPD symptoms in comorbid TRD, Refs 24-25)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Evidence Summary of Pharmacological Options in BPD (pp.788-790)",
+      "headers": [
+        "Class / Agent",
+        "Evidence & Target Symptoms",
+        "Key Safety & Prescribing Caveats"
+      ],
+      "rows": [
+        [
+          "Psychotherapy (DBT etc.)",
+          "FIRST-LINE (75 RCTs Cochrane 2020; 43-study NMA 2023)",
+          "Drugs alone unsupported; pairing w/ psychotherapy yields better mood/behaviour gains"
+        ],
+        [
+          "Olanzapine / Quetiapine / Aripiprazole",
+          "No global BPD gain; olanzapine best-supported for some symptoms (not self-harm/aggression); quetiapine aggression; aripiprazole anger",
+          "Low-certainty evidence; olanzapine 'last resort' only (metabolic syndrome consent required)"
+        ],
+        [
+          "Clozapine",
+          "Psychosis, aggression, impulsivity, self-harm, functioning & fewer admissions in severe refractory BPD",
+          "Off-label; reserve for severe treatment-refractory, high-suicide-risk patients w/ mandatory monitoring"
+        ],
+        [
+          "Antidepressants (Fluoxetine, Duloxetine, Venlafaxine, Bupropion)",
+          "Weak/modest at best; bupropion cut re-hospitalisation in registry cohort",
+          "One RCT of therapy ± fluoxetine showed HIGHER suicide attempts in fluoxetine arm; AVOID TCAs (overdose)"
+        ],
+        [
+          "Lamotrigine / Carbamazepine / Valproate / Topiramate / Lithium",
+          "Lamotrigine large RCT NEGATIVE; carbamazepine ineffective; valproate/topiramate anger; lithium licensed for aggression/self-harm",
+          "NEVER give valproate to childbearing-age patients (teratogen); lithium toxicity/overdose risk"
+        ],
+        [
+          "Lisdexamfetamine / Methylphenidate",
+          "Lower hospitalisations, re-hospitalisations & mortality in BPD database cohort",
+          "Likely reflects treatment of comorbid ADHD"
+        ],
+        [
+          "Marine Omega-3 / Memantine / Ketamine",
+          "Omega-3 (2021 MA): impulsivity & affective dysregulation add-on; Memantine 20mg (1 small RCT n=33); Ketamine (likely via comorbid TRD)",
+          "Adjunctive/preliminary only; naltrexone very limited for dissociation; botulinum toxin no better than acupuncture"
+        ],
+        [
+          "Crisis Sedative: Promethazine",
+          "25-50mg short-term crisis option (no RCT proof)",
+          "MAX 1 WEEK (NICE CG78); AVOID benzodiazepines (disinhibition, esp. alprazolam) & long-term promethazine"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Regular medication review, overdose lethality risk, target-symptom response & metabolic/haematological monitoring if SGAs/clozapine used",
+      "when": "Before starting any off-label drug, at <=1 week for crisis sedatives, and regularly to deprescribe ineffective polypharmacy",
+      "action_threshold": "Stop crisis sedatives within 1 week; discontinue any off-label drug that fails to deliver clear, documented clinical benefit."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "NEVER prescribe valproate to people of childbearing potential (severe teratogenicity/neurodevelopmental harm); avoid topiramate in pregnancy/childbearing potential without highly effective contraception.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Low-dose flupentixol was studied in one un-replicated 1995 open trial in adolescents/young adults.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "SUD is highly comorbid with BPD — treat comorbid SUD concurrently and avoid benzodiazepines (high disinhibition & misuse liability)."
+  },
+  "warnings": [
+    "NO medication is licensed for BPD per se — >90% prescribing rate in practice reflects inappropriate polypharmacy; always prioritise psychotherapy (DBT) and treat comorbid disorders FIRST.",
+    "NEVER prescribe VALPROATE to people of child-bearing age; AVOID BENZODIAZEPINES (disinhibition, especially short-acting e.g. alprazolam) and TCAs (extreme overdose lethality) in BPD.",
+    "One RCT of DBT/supportive therapy ± fluoxetine showed HIGHER rates of suicide attempts in the fluoxetine group — monitor suicidality closely when prescribing antidepressants.",
+    "Limit crisis sedatives (e.g. promethazine 25-50mg) strictly to <=1 WEEK (NICE CG78) — do not drift into chronic prescribing."
+  ],
+  "notes": [
+    "ICD-11 now classifies personality disorders as a single dimension by severity; UK NICE CG78 (2009) is currently under review.",
+    "A placebo-controlled RCT of lumateperone in BPD (NCT05356013) is underway at the time of writing."
+  ],
+  "verify_flags": [
+    "Classification note (Book p.789 | PDF p.813): Low-dose 'flupentixol' (an FGA antipsychotic used at 'antidepressant doses' in an un-replicated 1995 open trial, Ref 19) is discussed under the 'Antidepressants' subheading rather than 'Antipsychotics'."
+  ],
+  "status": "approved"
+}

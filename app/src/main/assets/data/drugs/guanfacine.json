@@ -1,0 +1,20 @@
+{
+  "id": "guanfacine",
+  "generic_name": "Guanfacine",
+  "drug_class": "ADHD Medication (Alpha-2A Agonist)",
+  "brands": [
+    "Intuniv"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-clozapine-induced-hypersalivation",
+    "ch05-adhd-in-children-and-adolescents-p1",
+    "ch05-adhd-in-children-and-adolescents-p2",
+    "ch05-anxiety-disorders-in-children-and-adolescents",
+    "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p1",
+    "ch05-principles-of-prescribing-practice-in-childhood-and-adolescence",
+    "ch05-tics-and-tourettes-syndrome-in-children-and-adolescents",
+    "ch09-attention-deficit-hyperactivity-disorder-adhd-in-adults"
+  ],
+  "is_example": false
+}

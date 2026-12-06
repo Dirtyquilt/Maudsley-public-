@@ -1,0 +1,252 @@
+{
+  "id": "ch03-anxiety-spectrum-disorders-p2",
+  "title": "Anxiety spectrum disorders (Part 2): Panic (Box 3.7), PTSD (Box 3.8), OCD (Box 3.9) & Social phobia (Box 3.10)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "second_line",
+  "condition_tags": [
+    "anxiety-spectrum-disorders",
+    "benzodiazepines-z-drugs-gabapentinoids"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "amitriptyline",
+    "aripiprazole",
+    "citalopram",
+    "clomipramine",
+    "clonazepam",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "gabapentin",
+    "haloperidol",
+    "imipramine",
+    "ketamine",
+    "lamotrigine",
+    "lofepramine",
+    "memantine",
+    "mirtazapine",
+    "moclobemide",
+    "olanzapine",
+    "paroxetine",
+    "phenelzine",
+    "prazosin",
+    "pregabalin",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "topiramate",
+    "valproate",
+    "venlafaxine",
+    "vilazodone"
+  ],
+  "drug_roles": {
+    "amantadine": "OCD experimental (200mg/day; 1 positive RCT)",
+    "amitriptyline": "PTSD second-line TCA (50-300mg/day; recommended by NICE; start low & titrate)",
+    "aripiprazole": "OCD second-line antipsychotic adjunct to SSRI (most evidence alongside risperidone; low to moderate doses)",
+    "citalopram": "OCD second-line NICE-recommended combination (citalopram 40mg + clomipramine 150mg; ECG monitoring required); Social phobia first-line SSRI",
+    "clomipramine": "Panic second-line (25-250mg/day, good evidence); OCD first-line after >=1 SSRI (up to 250mg; also IV clomipramine experimental & combined 150mg + citalopram 40mg with ECG)",
+    "clonazepam": "Social phobia second-line (0.3-6mg/day; or added up to 3mg/day to sertraline — switching SSRI to venlafaxine no better than adding clonazepam)",
+    "duloxetine": "PTSD experimental (60-120mg, start 30mg x1 week; 2 small open studies); OCD experimental SNRI (60mg)",
+    "escitalopram": "OCD experimental high-dose SSRI (25-50mg; ECG monitoring recommended); Social phobia first-line SSRI (meta-analysis Ref 150)",
+    "fluoxetine": "PTSD preferred first-line SSRI (NICE); Panic/OCD/Social phobia first-line SSRI (high-dose 120mg/day used in OCD; 20mg + ondansetron 4mg in OCD)",
+    "fluvoxamine": "Social phobia first-line SSRI (supporting meta-analysis); Panic/OCD first-line SSRI (200mg + granisetron 1mg in OCD)",
+    "gabapentin": "Panic experimental (600-3600mg/day; benefit in more severely ill); Social phobia second-line (900-3600mg/day)",
+    "haloperidol": "OCD second-line antipsychotic adjunct to SSRI (some evidence; low-moderate doses)",
+    "imipramine": "Panic second-line (25-300mg/day, good evidence); PTSD second-line TCA (50-300mg/day)",
+    "ketamine": "PTSD second-line IV (rapid symptom reduction; acute & chronic evidence); OCD experimental IV; Social phobia experimental (0.5mg/kg IV — 1 good RCT + 1 post-hoc)",
+    "lamotrigine": "PTSD experimental (up to 500mg/day; small 15-patient DB study); OCD second-line adjunct (100mg+ added to SSRI; slow SPC titration; WARNING: may worsen OCD in some)",
+    "lofepramine": "Panic second-line TCA (70-210mg/day divided doses)",
+    "memantine": "OCD experimental (20mg/day added to SSRIs — GOOD evidence; MOST effective add-on in 2023 meta-analysis)",
+    "mirtazapine": "Panic second-line (15-60mg/day; helps associated anxiety, not panic attacks); PTSD second-line (15-45mg/day; NICE-recommended; 2nd most effective in NMA); OCD experimental (30-60mg)",
+    "moclobemide": "Panic second-line (300-600mg/day); Social phobia second-line (600mg/day divided, start 300mg/day; UK licensed & NICE-recommended)",
+    "olanzapine": "PTSD second-line (5-20mg; may be most effective treatment); Social phobia second-line (5-20mg; most antipsychotic evidence)",
+    "paroxetine": "PTSD preferred first-line SSRI (NICE); Panic/OCD/Social phobia first-line SSRI",
+    "phenelzine": "Panic second-line (10-60mg/day; reserve for refractory); PTSD second-line (15-75mg/day; NICE-recommended; MOST effective in NMA); Social phobia second-line (15-90mg/day; NICE-recommended; low-tyramine diet)",
+    "prazosin": "PTSD second-line for nightmares & sleep disturbances (2-15mg at night; initiate 1mg at night & titrate slowly to reduce hypotension; supported by systematic review & meta-analysis)",
+    "pregabalin": "OCD experimental (75-225mg/day added to sertraline; 1 small positive RCT); Social phobia second-line (150-600mg/day; 600mg/day > placebo)",
+    "quetiapine": "PTSD second-line (50-800mg; more robust support than risperidone)",
+    "risperidone": "PTSD second-line (0.5-6mg; specifically mentioned by NICE); OCD second-line antipsychotic adjunct to SSRI (most evidence alongside aripiprazole)",
+    "sertraline": "PTSD preferred first-line SSRI (NICE); Panic/OCD/Social phobia first-line SSRI (OCD experimental high-dose 250-400mg, up to 650mg used; + pregabalin in OCD; + clonazepam in social phobia)",
+    "topiramate": "OCD second-line adjunct (up to 400mg added to SSRI; poor tolerability; compulsions only, 2 negative trials); Social phobia experimental (25-400mg/day; poorly tolerated)",
+    "valproate": "Panic experimental (500-2250mg/day; 2 small open studies); PTSD experimental (up to 2.5g; PROBABLY NOT EFFECTIVE); Social phobia experimental (500-2500mg/day; small open study)",
+    "venlafaxine": "PTSD first-line (MR 37.5-300mg; NICE-recommended); OCD experimental SNRI (up to 375mg); Social phobia first-line (MR 75-225mg/day)",
+    "vilazodone": "Social phobia emerging first-line data"
+  },
+  "synonyms": [
+    "Box 3.7",
+    "Box 3.8",
+    "Box 3.9",
+    "Box 3.10",
+    "PTSD",
+    "OCD",
+    "social anxiety disorder",
+    "social phobia",
+    "prazosin nightmares",
+    "memantine OCD"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Anxiety spectrum disorders",
+    "book_pages": "451-455",
+    "pdf_pages": "475-479",
+    "tables_figures": [
+      "Box 3.7 Panic disorder – Second-line & Experimental (p.451)",
+      "Box 3.8 Post-traumatic stress disorder (p.452)",
+      "Box 3.9 Obsessive-compulsive disorder (pp.453-454)",
+      "Box 3.10 Social phobia / social anxiety disorder (pp.454-455)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "PTSD First-line: Paroxetine, Sertraline, or Fluoxetine (after psychological therapy) -> Venlafaxine MR",
+      "drug_id": "sertraline",
+      "start_dose": "Lower starting dose",
+      "usual_dose": "Up to maximum licensed dose (Venlafaxine MR 37.5-300mg)",
+      "max_dose": "Max licensed SSRI / Venlafaxine MR 300mg/day",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Psychological approaches should be used before drugs (NICE). Preferred SSRIs: paroxetine, sertraline, fluoxetine (small effect size)."
+    },
+    {
+      "drug": "OCD First-line: Any SSRI -> Clomipramine",
+      "drug_id": "clomipramine",
+      "start_dose": "Standard SSRI titrated to max licensed dose; try >=1 SSRI before Clomipramine (up to 250mg)",
+      "usual_dose": "High licensed SSRI dose or Clomipramine up to 250mg/day",
+      "max_dose": "Max licensed SSRI / Clomipramine 250mg/day",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "Try an alternative SSRI if first fails/not tolerated; use clomipramine after >=1 SSRI due to poorer tolerability."
+    },
+    {
+      "drug": "Social Phobia First-line: SSRIs (fluvoxamine, escitalopram; vilazodone emerging) -> Venlafaxine MR",
+      "drug_id": "fluvoxamine",
+      "start_dose": "Standard antidepressant starting dose (well tolerated)",
+      "usual_dose": "Up to max licensed SSRI dose or Venlafaxine MR 75-225mg/day",
+      "max_dose": "Max licensed dose",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "NICE recommends CBT first-line. If first SSRI fails, try an alternative SSRI."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PANIC DISORDER — SECOND-LINE & EXPERIMENTAL (Box 3.7, p.451): Second-line (no order): Clomipramine 25-250mg/day, Imipramine 25-300mg/day, Lofepramine 70-210mg/day divided (start low; good evidence), Moclobemide 300-600mg/day (450mg fixed-dose & flexible-dose trials), Mirtazapine 15-60mg/day (helps associated anxiety, not panic attacks; limited data), Phenelzine 10-60mg/day (reserve for resistant cases). Experimental: Gabapentin 600-3600mg/day (benefit in more severely ill), Inositol 12g/day (=fluvoxamine in 1 study), Levetiracetam 250mg bd, Pindolol 7.5mg/day (2.5mg tds augmenting fluoxetine), Valproate 500-2250mg/day. (Note: Hydrocortisone appears at bottom of Box 3.7 as acute PTSD prevention — see verify_flags).",
+      "drug": "Clomipramine / Imipramine / Lofepramine / Moclobemide / Phenelzine",
+      "drug_id": "clomipramine",
+      "dose": "Clomipramine 25-250mg; Imipramine 25-300mg; Lofepramine 70-210mg; Moclobemide 300-600mg",
+      "duration": "Titrate by tolerability & response",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PTSD — FIRST-LINE, SECOND-LINE & EXPERIMENTAL (Box 3.8, p.452): Psychological therapy first. First-line: SSRIs (paroxetine, sertraline, fluoxetine — NICE; small effect size) -> Venlafaxine MR 37.5-300mg (NICE). Second-line: Antipsychotics (intrusion symptoms — flashbacks/nightmares — NOT avoidance/hyperarousal): Olanzapine 5-20mg (may be most effective), Quetiapine 50-800mg (more robust than risperidone), Risperidone 0.5-6mg (NICE-mentioned); Mirtazapine 15-45mg/day (NICE; 2nd most effective in NMA); Phenelzine 15-75mg/day (NICE; MOST effective in NMA); PRAZOSIN 2-15mg ON for nightmares/sleep (start 1mg ON & titrate slowly to reduce hypotension); Amitriptyline 50-300mg/day (NICE) / Imipramine 50-300mg/day (best TCA evidence is desipramine); Ketamine IV (rapid reduction; acute & chronic data). Experimental: Duloxetine 60-120mg (start 30mg x1 wk), Lamotrigine <=500mg/day, MDMA-assisted therapy, Phenytoin (target 10-20 mcg/mL — printed 'ng/ml' in source!), Valproate <=2.5g (probably NOT effective).",
+      "drug": "SSRIs / Venlafaxine MR -> Prazosin (nightmares) / Mirtazapine / Phenelzine / SGAs / TCAs",
+      "drug_id": "prazosin",
+      "dose": "Prazosin start 1mg at night -> titrate slowly to 2-15mg ON; Phenelzine 15-75mg; Mirtazapine 15-45mg",
+      "duration": ">=6 months (probably longer)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "OCD — FIRST-LINE, SECOND-LINE & EXPERIMENTAL (Box 3.9, pp.453-454): First-line: Any SSRI up to max licensed dose (try alternative SSRI if first fails) -> Clomipramine up to 250mg. Second-line: Add antipsychotic to SSRI (low-to-moderate dose: ARIPIPRAZOLE or RISPERIDONE have most evidence; some for HALOPERIDOL); Citalopram 40mg + Clomipramine 150mg (NICE-recommended; ECG MONITORING REQUIRED); Acetylcysteine up to 2400mg/day added to SSRI/clomipramine (pooled benefit; GI AEs); Lamotrigine 100mg+ added to SSRI (slow titration; may WORSEN OCD in some); Topiramate up to 400mg added to SSRI (poor tolerability; compulsions only; 2 negative trials). Experimental: High-dose SSRIs (escitalopram 25-50mg, sertraline 250-400mg [up to 650mg], fluoxetine 120mg/day — ECG MONITORING RECOMMENDED); MEMANTINE 20mg/day added to SSRIs (good evidence; MOST effective add-on in 2023 MA); NSAIDs (celecoxib 400mg/day); Amantadine 200mg/day; Venlafaxine <=375mg; Duloxetine 60mg; Mirtazapine 30-60mg; 5-HT3 antagonists (ondansetron 4mg + fluoxetine 20mg [possibly > granisetron 1mg + fluvoxamine 200mg]); Pregabalin 75-225mg + sertraline; Riluzole 50mg bd; Triptorelin 3.75mg IM q4w (men); Psilocybin; IV clomipramine; IV ketamine; once-weekly morphine 15-45mg (transient).",
+      "drug": "SSRI -> Clomipramine -> Aripiprazole/Risperidone or Memantine 20mg/day adjunct",
+      "drug_id": "aripiprazole",
+      "dose": "Low-moderate SGA adjunct; OR Citalopram 40mg + Clomipramine 150mg (ECG); OR Memantine 20mg/day",
+      "duration": "10-12 weeks for initial response; >=1-2 years maintenance",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "SOCIAL PHOBIA — FIRST-LINE, SECOND-LINE & EXPERIMENTAL (Box 3.10, pp.454-455): First-line: SSRIs up to max licensed dose (fluvoxamine & escitalopram meta-analyses; vilazodone emerging) -> Venlafaxine MR 75-225mg/day. Second-line: Moclobemide 600mg/day divided (start 300mg/day; UK licensed & NICE-recommended), Phenelzine 15-90mg/day (NICE-recommended; low-tyramine diet), Pregabalin 150-600mg/day (600mg/day > placebo), Gabapentin 900-3600mg/day, Olanzapine 5-20mg, Benzodiazepines PRN (clonazepam 0.3-6mg/day or bromazepam; adding clonazepam up to 3mg/day to sertraline = switching to venlafaxine), Levetiracetam 300-3000mg/day divided, Atenolol 25-100mg/day (performance autonomic symptoms only; probably ineffective in generalised social phobia). Experimental: Ketamine 0.5mg/kg IV (1 good RCT), Topiramate 25-400mg/day (poorly tolerated), Valproate 500-2500mg/day.",
+      "drug": "SSRI / Venlafaxine MR -> Moclobemide 600mg / Phenelzine / Pregabalin / Clonazepam",
+      "drug_id": "moclobemide",
+      "dose": "Moclobemide start 300mg -> 600mg/day divided; Phenelzine 15-90mg; Pregabalin 150-600mg",
+      "duration": ">=1 year (probably longer)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "PTSD nightmares & sleep disturbance",
+      "action": "Prazosin 2-15mg at night (initiate at 1mg at night and titrate gradually to minimise postural hypotension); antipsychotics also target intrusion symptoms (flashbacks/nightmares) rather than avoidance/hyperarousal."
+    },
+    {
+      "condition": "Refractory OCD",
+      "action": "Evidence-backed augmentations to SSRI: Aripiprazole or Risperidone (standard second-line), Memantine 20mg/day (highest-ranked add-on in 2023 meta-analysis), or Citalopram 40mg + Clomipramine 150mg (ECG required). High-dose SSRIs require ECG monitoring."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Boxes 3.7–3.10: Comparative Pharmacotherapy Across Panic Disorder, PTSD, OCD & Social Phobia (pp.451-455)",
+      "headers": [
+        "Disorder",
+        "First-line drugs",
+        "Key second-line options",
+        "Notable experimental / special notes"
+      ],
+      "rows": [
+        [
+          "Panic disorder (Box 3.7)",
+          "SSRIs (max licensed); Venlafaxine MR 75-225mg (start 37.5mg x7d). Crisis BZDs not recommended by NICE.",
+          "Clomipramine 25-250mg; Imipramine 25-300mg; Lofepramine 70-210mg; Moclobemide 300-600mg; Mirtazapine 15-60mg (anxiety only); Phenelzine 10-60mg",
+          "Gabapentin 600-3600mg (severe); Inositol 12g; Levetiracetam 250mg bd; Pindolol 7.5mg + fluoxetine; Valproate 500-2250mg."
+        ],
+        [
+          "PTSD (Box 3.8)",
+          "Psychological therapy first. SSRIs (paroxetine, sertraline, fluoxetine); Venlafaxine MR 37.5-300mg",
+          "Prazosin 2-15mg ON (start 1mg; nightmares); Phenelzine 15-75mg (#1 NMA); Mirtazapine 15-45mg (#2 NMA); Olanzapine 5-20mg; Quetiapine 50-800mg; Risperidone 0.5-6mg; Amitriptyline/Imipramine 50-300mg; Ketamine IV",
+          "Duloxetine 60-120mg; Lamotrigine <=500mg; MDMA-assisted therapy; Phenytoin; Valproate <=2.5g (probably ineffective). Acute hydrocortisone prevents PTSD."
+        ],
+        [
+          "OCD (Box 3.9)",
+          "Any SSRI (up to max licensed; try 2nd SSRI if needed) -> Clomipramine (up to 250mg)",
+          "Add SGA to SSRI (Aripiprazole, Risperidone, some Haloperidol); Citalopram 40mg + Clomipramine 150mg (ECG!); Acetylcysteine <=2400mg; Lamotrigine 100mg+ (may worsen OCD); Topiramate <=400mg",
+          "High-dose SSRIs (escitalopram 25-50mg, sertraline 250-400mg, fluoxetine 120mg — ECG!); Memantine 20mg/day (#1 add-on in 2023 MA); Celecoxib 400mg; Amantadine 200mg; Venlafaxine <=375mg; Duloxetine 60mg; Ondansetron 4mg / Granisetron 1mg; Pregabalin 75-225mg; IV clomipramine / IV ketamine; Psilocybin."
+        ],
+        [
+          "Social phobia (Box 3.10)",
+          "SSRIs (fluvoxamine, escitalopram; vilazodone emerging); Venlafaxine MR 75-225mg",
+          "Moclobemide 600mg (start 300mg; UK licensed, NICE); Phenelzine 15-90mg (NICE); Pregabalin 150-600mg (600mg > placebo); Gabapentin 900-3600mg; Olanzapine 5-20mg; Clonazepam 0.3-6mg (or + sertraline <=3mg); Levetiracetam 300-3000mg; Atenolol 25-100mg (performance only)",
+          "Ketamine 0.5mg/kg IV (1 good RCT); Topiramate 25-400mg (poor tolerability); Valproate 500-2500mg."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG monitoring & BP (prazosin)",
+      "when": "Mandatory for Citalopram 40mg + Clomipramine 150mg and recommended for high-dose SSRIs in OCD (escitalopram 25-50mg, sertraline 250-400mg); monitor postural BP on Prazosin",
+      "action_threshold": "Watch for QTc/conduction delay on combined citalopram + clomipramine or supratherapeutic SSRIs; start prazosin at 1mg at night."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "ECG monitoring is REQUIRED for citalopram 40mg + clomipramine 150mg and RECOMMENDED for high-dose SSRIs in OCD.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ECG monitoring is REQUIRED when combining citalopram 40mg + clomipramine 150mg in OCD and RECOMMENDED when prescribing high-dose SSRIs (e.g. escitalopram 25-50mg, sertraline 250-400mg).",
+    "Prazosin for PTSD nightmares MUST be initiated at 1mg at night and titrated gradually to reduce first-dose/postural hypotension.",
+    "Lamotrigine added to SSRIs in OCD requires slow SPC titration and may WORSEN OCD in some patients.",
+    "Phenelzine requires strict avoidance of tyramine-rich foods; valproate is probably NOT effective in PTSD."
+  ],
+  "notes": [
+    "Antipsychotics in PTSD may help intrusion symptoms (flashbacks, nightmares) but NOT avoidance or hyperarousal.",
+    "In social phobia, switching an SSRI to venlafaxine is no more effective than adding clonazepam to an SSRI."
+  ],
+  "verify_flags": [
+    "Misplaced table row in Box 3.7 Panic disorder (Book p.451 | PDF p.475): the final experimental row 'Hydrocortisone — Only acute treatment shown to prevent development of post-traumatic stress disorder^88' belongs to PTSD (Box 3.8, p.452) rather than Panic disorder.",
+    "Critical unit error & typo in Box 3.8 PTSD (Book p.452 | PDF p.476): Phenytoin plasma concentration is printed as '10-20ng/ml' — off by 1,000-fold (therapeutic phenytoin range is 10-20 mcg/mL or mg/L); SSRIs comment prints 'small effective size' instead of 'small effect size'.",
+    "Drug-citation mismatch in Box 3.10 Social phobia (Book p.454 | PDF p.478): SSRIs comment states 'Supporting meta-analyses for fluvoxamine^149 and citalopram.^150', whereas Ref 150 on p.459 (Baldwin et al. 2016) is a meta-analysis of ESCITALOPRAM (not citalopram)."
+  ],
+  "status": "approved"
+}

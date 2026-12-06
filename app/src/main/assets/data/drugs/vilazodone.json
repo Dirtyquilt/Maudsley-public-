@@ -1,0 +1,28 @@
+{
+  "id": "vilazodone",
+  "generic_name": "Vilazodone",
+  "drug_class": "Antidepressant (Multimodal)",
+  "brands": [
+    "Viibryd"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressant-induced-arrhythmia",
+    "ch03-antidepressant-induced-hyponatraemia",
+    "ch03-antidepressant-withdrawal-symptoms",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-drug-treatment-of-depression",
+    "ch03-recognised-minimum-effective-doses-of-antidepressants",
+    "ch03-ssris-and-bleeding-p1",
+    "ch08-hepatic-impairment-p2",
+    "ch10-epilepsy-p1",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p1"
+  ],
+  "is_example": false
+}

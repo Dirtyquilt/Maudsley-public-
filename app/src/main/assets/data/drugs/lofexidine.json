@@ -1,0 +1,15 @@
+{
+  "id": "lofexidine",
+  "generic_name": "Lofexidine",
+  "drug_class": "Opioid Withdrawal Adjunct",
+  "brands": [
+    "BritLofex",
+    "Lucemyra"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-clozapine-induced-hypersalivation",
+    "ch11-drug-interactions-with-alcohol"
+  ],
+  "is_example": false
+}

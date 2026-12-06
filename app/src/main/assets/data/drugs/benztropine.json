@@ -1,0 +1,20 @@
+{
+  "id": "benztropine",
+  "generic_name": "Benztropine",
+  "drug_class": "Anticholinergic (EPS)",
+  "brands": [
+    "Cogentin"
+  ],
+  "synonyms": [
+    "benzatropine"
+  ],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch01-clozapine-induced-hypersalivation",
+    "ch01-clozapine-uncommon-or-unusual-adverse-effects",
+    "ch01-extrapyramidal-symptoms",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch10-parkinsons-disease"
+  ],
+  "is_example": false
+}

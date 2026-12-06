@@ -1,0 +1,26 @@
+{
+  "id": "amantadine",
+  "generic_name": "Amantadine",
+  "drug_class": "Dopaminergic / EPS Adjunct",
+  "brands": [
+    "Symmetrel"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-catatonia-p2",
+    "ch01-ecg-changes-qt-prolongation-p2",
+    "ch01-hyperprolactinaemia",
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch01-treatment-of-antipsychotic-induced-weight-gain",
+    "ch01-treatment-of-tardive-dyskinesia",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p1",
+    "ch06-dementia-p3",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch10-huntingtons-disease",
+    "ch10-multiple-sclerosis",
+    "ch15-summary-of-psychiatric-adverse-effects-of-non-psychotropics"
+  ],
+  "is_example": false
+}

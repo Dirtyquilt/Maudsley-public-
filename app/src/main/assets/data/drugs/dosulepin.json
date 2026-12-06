@@ -1,0 +1,29 @@
+{
+  "id": "dosulepin",
+  "generic_name": "Dosulepin",
+  "drug_class": "Antidepressant (TCA)",
+  "brands": [
+    "Prothiaden"
+  ],
+  "synonyms": [
+    "dothiepin"
+  ],
+  "topic_ids": [
+    "ch03-antidepressant-induced-arrhythmia",
+    "ch03-antidepressant-prophylaxis",
+    "ch03-antidepressants-and-hyperprolactinaemia",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-ssris-and-bleeding-p1",
+    "ch03-switching-antidepressants-p2",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch07-drug-choice-in-breastfeeding-p2",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p2",
+    "ch08-renal-impairment-p4",
+    "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1"
+  ],
+  "is_example": false
+}

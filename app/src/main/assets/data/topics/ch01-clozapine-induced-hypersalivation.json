@@ -1,0 +1,189 @@
+{
+  "id": "ch01-clozapine-induced-hypersalivation",
+  "title": "Clozapine-induced hypersalivation (sialorrhoea): topical, oral & specialist treatments",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "amisulpride",
+    "amitriptyline",
+    "atropine",
+    "trihexyphenidyl",
+    "benztropine",
+    "bupropion",
+    "clonidine",
+    "diphenhydramine",
+    "glycopyrrolate",
+    "guanfacine",
+    "hyoscine-hydrobromide",
+    "lofexidine",
+    "moclobemide",
+    "pirenzepine",
+    "quetiapine",
+    "sulpiride",
+    "cyproheptadine",
+    "doxepin"
+  ],
+  "drug_roles": {
+    "clozapine": "dose- and plasma-level-related sialorrhoea (aspiration pneumonia risk & major driver of non-adherence); no licensed treatments — favour topical antimuscarinics first to avoid compounding CIGH",
+    "amisulpride": "100-400mg/day; positive placebo & moclobemide RCTs; may allow clozapine dose reduction (second-line benzamide group)",
+    "amitriptyline": "25-100mg/day; limited support, troublesome adverse effects & worsens constipation; inferior to topical atropine in 2024 RCT",
+    "atropine": "sublingual drops or 1mg/10mL mouthwash; 2024 RCT superior to amitriptyline & ipratropium spray (though 1 meta-analysis negative vs placebo); administration issues reported",
+    "trihexyphenidyl": "5-15mg/day (lower doses 2mg may work); small open study; impairs cognition & worsens constipation",
+    "benztropine": "2mg/day + terazosin 2mg/day better than either alone (terazosin alpha-1 blockade causes hypotension)",
+    "bupropion": "100-150mg/day; single case report; may lower seizure threshold",
+    "clonidine": "0.1-0.2mg weekly patch or 0.1mg PO at night; alpha-2 partial agonist; limited support; may worsen psychosis/depression & cause hypotension",
+    "diphenhydramine": "antihistamine & potent antimuscarinic; few high-quality studies; beware CIGH/constipation",
+    "glycopyrrolate": "0.5-4mg BD (2mg/day RCT beat placebo for nocturnal sialorrhoea; RCT outperformed biperiden without worsening cognition); may worsen constipation",
+    "guanfacine": "1mg/day; alpha-2 agonist; single case report; may cause hypotension",
+    "hyoscine-hydrobromide": "0.3mg tablet sucked/chewed up to TDS or 1.5mg/72h patch (unlicensed in UK); 1 double-blind RCT; causes cognitive impairment, drowsiness & worsens constipation",
+    "lofexidine": "0.2mg BD; alpha-2 agonist; very few data; may worsen psychosis/depression & cause hypotension",
+    "moclobemide": "150-300mg/day; effective in 9/14 in open study; comparable to amisulpride",
+    "pirenzepine": "50-150mg/day; selective M1/M4 antagonist; wide experience but only RCT showed no effect; unlicensed in UK/US; may cause constipation",
+    "quetiapine": "may reduce hypersalivation indirectly by permitting lower clozapine doses",
+    "sulpiride": "150-300mg/day; 1 small positive RCT & Cochrane support (at higher doses); may allow clozapine dose reduction (second-line benzamide)",
+    "cyproheptadine": "ranked second in 2023 NMA ('low-confidence' evidence) for clozapine-induced sialorrhoea",
+    "doxepin": "included in 2023 NMA ('low-confidence' evidence) for clozapine-induced sialorrhoea"
+  },
+  "synonyms": [
+    "sialorrhoea",
+    "drooling",
+    "Table 1.57",
+    "topical atropine",
+    "hyoscine",
+    "glycopyrrolate",
+    "propantheline",
+    "metoclopramide",
+    "sofpironium"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine-induced hypersalivation",
+    "book_pages": "258-262",
+    "pdf_pages": "282-286",
+    "tables_figures": [
+      "Table 1.57 (pp.259-260)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Topical Antimuscarinic (e.g. Sublingual Atropine / 1mg/10mL Mouthwash) OR Peripheral Antimuscarinic (Glycopyrrolate / Propantheline)",
+      "drug_id": "atropine",
+      "start_dose": "Atropine sublingual drops or 1mg/10mL mouthwash; OR Glycopyrrolate 0.5mg BD; OR Propantheline 7.5mg at night",
+      "usual_dose": "Glycopyrrolate 0.5-4mg BD (2mg/day positive nocturnal RCT); Propantheline 7.5mg ON; Hyoscine hydrobromide 0.3mg sucked/chewed up to TDS or 1.5mg/72h patch",
+      "max_dose": "Per Table 1.57 agent limits (all off-label/unlicensed for sialorrhoea)",
+      "route": "Sublingual/topical preferred to minimise systemic GI hypomotility; PO/transdermal alternatives",
+      "frequency": "Bedtime or divided doses per agent",
+      "notes": "No drug is licensed for clozapine-induced sialorrhoea. Topical antimuscarinics are preferred first to avoid worsening life-threatening clozapine-induced GI hypomotility (CIGH). Metoclopramide (start 10mg/day) and benzamides (amisulpride 100-400mg/day, sulpiride 150-300mg/day) are probably second-line."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TREAT PROACTIVELY & START NON-DRUG + DOSE REVIEW: Hypersalivation is dose/plasma-level related, drives clozapine non-adherence, and contributes to fatal aspiration pneumonia. Reduce clozapine dose if clinically feasible. Non-drug measures: chew gum during the day, elevate pillows, place a towel over the pillow at night.",
+      "drug": "Clozapine (dose review)",
+      "drug_id": "clozapine",
+      "dose": "Lowest effective clozapine dose",
+      "duration": "Ongoing",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PREFER TOPICAL OR PERIPHERAL ANTIMUSCARINICS FIRST (MINIMISING CIGH & COGNITIVE BURDEN): Topical antimuscarinics are preferred to avoid compounding clozapine's GI hypomotility risk: sublingual atropine or atropine mouthwash (1mg/10mL; beat amitriptyline & ipratropium in 2024 RCT, though watch administration errors) or sofpironium bromide 5% gel (40% flow cut in 2023 RCT; Japan only). Peripheral oral options with RCT support: glycopyrrolate 0.5-4mg BD (no cognitive worsening) or propantheline 7.5mg at night (meta-analyses beat placebo, no central effects; still monitor constipation). Hyoscine hydrobromide (0.3mg sucked/chewed up to TDS or 1.5mg/72h patch) is common but causes sedation, cognitive impairment, and constipation.",
+      "drug": "Atropine (topical) / Glycopyrrolate / Propantheline",
+      "drug_id": "atropine",
+      "dose": "See Table 1.57",
+      "duration": "Assess nocturnal drooling & bowel habit",
+      "if_no_response": "Proceed to Step 3 (second-line benzamides / metoclopramide or specialist options)."
+    },
+    {
+      "n": 3,
+      "action": "SECOND-LINE BENZAMIDES & SPECIALIST OPTIONS: Metoclopramide (start 10mg/day; ranked highest in 2023 'low-confidence' NMA; positive double-blind RCT) and benzamide antipsychotics (amisulpride 100-400mg/day or sulpiride 150-300mg/day — may also allow clozapine dose reduction) are probably second-line. Refractory specialist option: bilateral parotid botulinum toxin (150 IU into each gland; slow onset; 6 clozapine cases, widely used in some US centres).",
+      "drug": "Metoclopramide / Amisulpride / Sulpiride",
+      "drug_id": "amisulpride",
+      "dose": "Metoclopramide 10mg/day start; Amisulpride 100-400mg/day; Sulpiride 150-300mg/day",
+      "duration": "Monitor efficacy & EPS/prolactin",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient already has constipation / CIGH risk",
+      "action": "Avoid systemic anticholinergics (hyoscine, amitriptyline, trihexyphenidyl, propantheline, pirenzepine, diphenhydramine, glycopyrrolate if worsening bowels) and prioritise topical atropine, metoclopramide, amisulpride/sulpiride, or parotid botulinum toxin."
+    },
+    {
+      "condition": "2023 Network Meta-Analysis ranking (all 'low-confidence' evidence)",
+      "action": "Ranked efficacy order from highest to lowest: metoclopramide > cyproheptadine > sulpiride > propantheline > diphenhydramine > benzhexol (trihexyphenidyl) > doxepin > amisulpride > chlorpheniramine > amitriptyline > atropine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.57 Clozapine-related hypersalivation – pharmacological options (alphabetical, pp.259-260)",
+      "headers": [
+        "Treatment & dose",
+        "Evidence & clinical caveats"
+      ],
+      "rows": [
+        ["Amisulpride (100-400mg/day)", "Positive placebo RCT, moclobemide comparator RCT, numerous case studies; may allow clozapine dose reduction."],
+        ["Amitriptyline (25-100mg/day)", "Limited support; troublesome adverse effects; worsens constipation; inferior to topical atropine in 2024 RCT."],
+        ["Atropine (sublingual or 1mg/10mL mouthwash)", "Uncertain overall benefit-risk (1 meta-analysis negative vs placebo), BUT 2024 RCT beat amitriptyline & ipratropium and clinical reports favourable; administration problems reported."],
+        ["Benzhexol / Trihexyphenidyl (5-15mg/day; 2mg may work)", "Small open study; may impair cognition & worsen constipation."],
+        ["Benztropine 2mg/day + terazosin 2mg/day", "Combination better than either alone; terazosin (alpha-1 blocker) causes hypotension."],
+        ["Botulinum toxin / Botox (150 IU bilateral parotid glands)", "6 successful clozapine cases; widely used in some US centres; slow onset; some preparations licensed for neurological sialorrhoea."],
+        ["Bupropion (100-150mg/day)", "Single case report; may lower seizure threshold."],
+        ["Chlorphenamine", "Antihistamine, weak antimuscarinic; one high-quality study."],
+        ["Clonidine (0.1-0.2mg weekly patch or 0.1mg PO at night)", "Alpha-2 partial agonist; limited support; may worsen psychosis/depression & cause hypotension."],
+        ["Diphenhydramine", "Antihistamine & potent antimuscarinic; few high-quality studies."],
+        ["Glycopyrrolate (0.5-4mg BD)", "RCT outperformed biperiden without cognitive impairment; 2mg/day RCT beat placebo for nocturnal sialorrhoea; may worsen constipation."],
+        ["Guanfacine (1mg/day)", "Alpha-2 agonist; single case report; may cause hypotension."],
+        ["Hyoscine hydrobromide (0.3mg sucked/chewed up to TDS or 1.5mg/72h patch)", "Commonly prescribed (unlicensed in UK); 1 double-blind RCT; causes cognitive impairment, drowsiness, and worsens constipation."],
+        ["Ipratropium nasal spray (0.06% up to 2 sprays TDS sublingually, or 0.03% 1 spray/nostril daily)", "Limited support; only placebo-controlled RCT was negative."],
+        ["Lofexidine (0.2mg BD)", "Alpha-2 agonist; very few data; may worsen psychosis/depression & cause hypotension."],
+        ["Metoclopramide (start 10mg/day)", "Positive double-blind RCT for nocturnal sialorrhoea; ranked highest in 2023 NMA; effective & well tolerated."],
+        ["Moclobemide (150-300mg/day)", "Effective in 9/14 in open study; appears as effective as amisulpride."],
+        ["N-acetylcysteine", "Antioxidant/glutamatergic modulator; small case series showed significant decrease."],
+        ["Oxybutynin (5mg up to BD)", "Single case report."],
+        ["Pirenzepine (50-150mg/day)", "Selective M1/M4 antagonist; extensive experience but only RCT showed no effect; unlicensed in UK & US; may cause constipation."],
+        ["Propantheline (7.5mg at night)", "Peripheral anticholinergic (no central effects); meta-analyses beat placebo; may worsen constipation."],
+        ["Quetiapine", "May reduce hypersalivation by enabling lower clozapine doses."],
+        ["Sofpironium bromide 5% gel", "Small 2023 RCT showed 40% reduction in saliva flow at 4 weeks; very limited availability (Japan only)."],
+        ["Sulpiride (150-300mg/day)", "1 small positive RCT & Cochrane support (at higher doses); may allow clozapine dose reduction."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Bowel habit (constipation/CIGH), cognitive function, orthostatic BP, and nocturnal drooling/choking",
+      "when": "Before starting and after initiating any anti-sialorrhoea agent",
+      "action_threshold": "Stop systemic antimuscarinic immediately if constipation worsens or cognitive impairment develops"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Avoid central anticholinergics (hyoscine, amitriptyline, trihexyphenidyl) due to cognitive/delirium and constipation risks.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Clonidine, guanfacine, lofexidine, and terazosin cause hypotension.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Hypersalivation contributes to potentially FATAL aspiration pneumonia and is a major driver of clozapine non-adherence — treat actively.",
+    "Systemic antimuscarinics compound clozapine's risk of life-threatening gastrointestinal hypomotility (CIGH) — prefer topical antimuscarinics or non-anticholinergic options first.",
+    "No medication is formally licensed for clozapine-induced sialorrhoea; counsel patients regarding off-label use.",
+    "Bupropion may lower seizure threshold in clozapine-treated patients; clonidine and lofexidine may worsen psychosis or depression and cause hypotension."
+  ],
+  "notes": [
+    "Hypersalivation may diminish modestly over several months but usually persists; proposed mechanisms include M4 agonism, alpha-2 antagonism, and impaired swallowing reflex.",
+    "Book pp.260-262 contain References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

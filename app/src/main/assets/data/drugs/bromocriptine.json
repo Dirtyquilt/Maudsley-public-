@@ -1,0 +1,16 @@
+{
+  "id": "bromocriptine",
+  "generic_name": "Bromocriptine",
+  "drug_class": "Dopamine Agonist (NMS)",
+  "brands": [
+    "Parlodel"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-hyperprolactinaemia",
+    "ch01-neuroleptic-malignant-syndrome",
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch10-huntingtons-disease"
+  ],
+  "is_example": false
+}

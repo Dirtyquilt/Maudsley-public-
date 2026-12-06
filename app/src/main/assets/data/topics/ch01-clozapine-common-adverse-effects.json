@@ -1,0 +1,221 @@
+{
+  "id": "ch01-clozapine-common-adverse-effects",
+  "title": "Clozapine: common adverse effects (time course & bedside management)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "valproate",
+    "quetiapine",
+    "moclobemide",
+    "aripiprazole",
+    "trihexyphenidyl",
+    "imipramine",
+    "amitriptyline",
+    "methylphenidate",
+    "modafinil",
+    "topiramate",
+    "lamotrigine",
+    "gabapentin"
+  ],
+  "drug_roles": {
+    "clozapine": "comprehensive time-course and management table for 13 common adverse effects (constipation, fever, GERD, hypersalivation, hypertension, hypotension, myoclonus, nausea, nocturnal enuresis, pneumonia, sedation, seizures, tachycardia, weight gain)",
+    "valproate": "concurrent valproate may increase clozapine fever risk; first choice for myoclonus (limited utility) and seizure option (1000-2000mg/day; plasma target 50-100mg/L; Epilim Chrono OD), BUT avoid in most cases due to neurodevelopmental/birth defect risks in pregnancy & paternal pre-conception",
+    "quetiapine": "concurrent quetiapine may increase risk of clozapine-associated fever",
+    "moclobemide": "alternative option (with Bovril) for severe clozapine-induced hypotension",
+    "aripiprazole": "option for clozapine-induced nocturnal enuresis (10-15mg daily) and may help clozapine-induced sedation",
+    "trihexyphenidyl": "alternative option for clozapine-induced nocturnal enuresis",
+    "imipramine": "alternative option for clozapine-induced nocturnal enuresis",
+    "amitriptyline": "alternative option for clozapine-induced nocturnal enuresis",
+    "methylphenidate": "case-report option for refractory clozapine-induced sedation",
+    "modafinil": "does NOT appear to be effective for clozapine-induced sedation",
+    "topiramate": "antiseizure prophylaxis/treatment option for clozapine seizures (useful if weight loss needed; beware cognitive effects)",
+    "lamotrigine": "antiseizure prophylaxis/treatment option for clozapine seizures (helpful if poor clozapine response or persistent negative symptoms)",
+    "gabapentin": "antiseizure prophylaxis/treatment option for clozapine seizures (if other anticonvulsants poorly tolerated)"
+  },
+  "synonyms": [
+    "clozapine side effects",
+    "clozapine constipation",
+    "clozapine fever",
+    "clozapine tachycardia",
+    "clozapine seizures",
+    "clozapine myoclonus",
+    "clozapine enuresis",
+    "clozapine hypotension",
+    "clozapine pneumonia"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine: common adverse effects",
+    "book_pages": "241-244",
+    "pdf_pages": "265-268",
+    "tables_figures": [
+      "Clozapine common adverse effects management table (pp.241-242)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ACTIVELY PREVENT FATAL COMPLICATIONS FROM DAY 1 (CONSTIPATION & PNEUMONIA): Counsel on constipation before starting, screen regularly, ensure fibre/fluid/exercise, and start early/prophylactic stimulant laxatives (senna or bisacodyl first-line) with docusate and/or macrogols — AVOID bulk-forming laxatives. Watch closely for pneumonia (common cause of death on clozapine, linked to saliva aspiration, obesity, anticholinergic burden) — respiratory infections & smoking cessation during illness suppress CYP1A2 and sharply spike clozapine levels.",
+      "drug": "Senna / Bisacodyl + Docusate / Macrogols",
+      "drug_id": "clozapine",
+      "dose": "Early or prophylactic laxative therapy",
+      "duration": "Continuous throughout clozapine therapy (first 4 months highest risk)",
+      "if_no_response": "See dedicated CIGH section (pp.263-266)."
+    },
+    {
+      "n": 2,
+      "action": "RULE OUT SERIOUS INFLAMMATORY/CARDIAC CAUSES FOR FEVER, NAUSEA, OR TACHYCARDIA: Benign early clozapine fever (first 4 weeks; raised CRP, IL-6, eosinophils) responds to paracetamol + slower titration, BUT always check FBC for neutropenia and exclude myocarditis, NMS, and pneumonia. Isolated nausea/vomiting (first 6 weeks) can be the ONLY presenting sign of myocarditis. Persistent resting tachycardia WITH fever, hypotension, or chest pain indicates possible myocarditis/pericarditis -> urgent workup & cardiology referral.",
+      "drug": "",
+      "drug_id": "clozapine",
+      "dose": "",
+      "duration": "High vigilance in first 4-6 weeks",
+      "if_no_response": "Benign sinus tachycardia: consider bisoprolol or atenolol (limited evidence) or ivabradine if hypotension/contraindications preclude beta-blockers (prolonged tachycardia can cause cardiomyopathy)."
+    },
+    {
+      "n": 3,
+      "action": "MANAGE NEUROLOGICAL, AUTONOMIC & METABOLIC ADVERSE EFFECTS PROMPTLY: Myoclonus (e.g. knee-buckling) may precede tonic-clonic seizures -> reduce clozapine dose & refer to neurology. After a seizure: WITHHOLD clozapine for 1 day, restart at HALF the previous dose, and add an antiseizure drug (lamotrigine, topiramate, or gabapentin; avoid valproate in most cases due to teratogenicity/paternal pre-conception risk). Severe hypotension: >2L/day fluid, fludrocortisone 0.05-0.3mg/day first-line (monitor K+/Na+/fluid) or midodrine 2.5-5mg TDS (max 30mg/day). Enuresis (~1 in 5): aripiprazole 10-15mg/day or desmopressin (monitor for hyponatraemia).",
+      "drug": "Targeted symptomatic agent per Table",
+      "drug_id": "clozapine",
+      "dose": "See Table for exact doses",
+      "duration": "Ongoing review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Seizure on clozapine (or high seizure risk / plasma level >=600mcg/L)",
+      "action": "Prophylaxis: consider topiramate (good if weight loss needed; watch cognition), lamotrigine (good if poor clozapine response/negative symptoms), gabapentin (if others poorly tolerated), or valproate (1000-2000mg/day; plasma target 50-100mg/L; Epilim Chrono OD — AVOID in most cases due to pregnancy & paternal pre-conception neurodevelopmental/birth-defect risks) if risk factors present and/or level >=600mcg/L (note some consider risk below 1300mcg/L insufficient for primary prophylaxis). AFTER A SEIZURE: withhold clozapine for 1 day -> restart at HALF previous dose -> start antiseizure medication."
+    },
+    {
+      "condition": "Clozapine-induced GERD (any time)",
+      "action": "PPIs are often prescribed, BUT some PPIs are CYP1A2 inducers (lowering clozapine levels) and possibly increase risk of neutropenia and agranulocytosis."
+    },
+    {
+      "condition": "Clozapine-induced sedation",
+      "action": "Give a smaller morning dose, shift evening dose earlier if morning waking is hard, or switch to once-daily evening dosing (effective and well tolerated). Case reports support methylphenidate and betahistine; aripiprazole may help; modafinil does NOT appear effective."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Clozapine: common adverse effects – time course and management (pp.241-242)",
+      "headers": [
+        "Adverse effect",
+        "Time course",
+        "Action & specific dosing"
+      ],
+      "rows": [
+        [
+          "Constipation",
+          "First 4 months highest risk; usually persists",
+          "Counsel pre-start, screen regularly, fibre/fluid/exercise. Early/prophylactic stimulant laxatives (senna or bisacodyl first-line) + docusate and/or macrogols. AVOID bulk-forming laxatives. Stop contributing drugs; reduce clozapine if possible. Fatal if untreated."
+        ],
+        [
+          "Fever",
+          "First 4 weeks",
+          "Inflammatory response (raised CRP, IL-6, eosinophils). Give paracetamol, check FBC for neutropenia, slow titration. Concurrent valproate or quetiapine may raise risk. Usually not blood dyscrasia, BUT exclude myocarditis, NMS, pneumonia, and inflammatory organ injury."
+        ],
+        [
+          "Gastro-esophageal reflux disease (GERD)",
+          "Any time",
+          "PPIs often prescribed, BUT some induce CYP1A2 and may increase neutropenia/agranulocytosis risk. Mechanism unclear (clozapine is an H2 antagonist)."
+        ],
+        [
+          "Hypersalivation",
+          "First few months; usually persists (worse at night)",
+          "Reduce dose if possible. Many options (see dedicated hypersalivation section). Avoid systemic anticholinergics first-line (worsen constipation and cognition)."
+        ],
+        [
+          "Hypertension",
+          "First 4 weeks (sometimes longer)",
+          "Monitor closely; titrate as slowly as necessary. Antihypertensive therapy sometimes needed."
+        ],
+        [
+          "Hypotension",
+          "First 4 weeks",
+          "Stand up in stages; reduce dose or slow titration; ensure fluid intake >2L/day. Severe: fludrocortisone 0.05-0.3mg/day first-line (monitor fluid, K+, Na+) OR midodrine 2.5-5mg TDS (max 30mg/day). Alternatives: moclobemide + Bovril, or etilefrine."
+        ],
+        [
+          "Myoclonus",
+          "During titration or plasma level rises",
+          "May precede tonic-clonic seizure; can present as knee-buckling. Reduce dose. Antiseizure drugs reduce progression to seizures (valproate first choice historically but limited utility; observe valproate restrictions). Refer to neurology."
+        ],
+        [
+          "Nausea",
+          "First 6 weeks",
+          "Anti-emetic allowed: AVOID prochlorperazine if prior EPS; AVOID domperidone if cardiac risk/QTc prolongation; ondansetron good choice (may worsen constipation); metoclopramide may help hypersalivation. WARNING: nausea/vomiting can be ONLY presenting signs of myocarditis."
+        ],
+        [
+          "Nocturnal enuresis",
+          "Any time (affects ~1 in 5)",
+          "Reduce dose or adjust timing to avoid deep sedation; restrict bedtime fluids; scheduled night toileting. Try aripiprazole 10-15mg/day OR desmopressin (10mcg/mL [see verify_flag] nasal spray each nostril at night, or 200-400mcg PO at night — MUST monitor for hyponatraemia). Other options: oxybutynin, trihexyphenidyl, imipramine, amitriptyline, verapamil."
+        ],
+        [
+          "Pneumonia",
+          "Usually early, but any time",
+          "Common cause of death on clozapine (saliva aspiration, rare constipation, obesity, anticholinergic burden, TRS). Respiratory infection + stopping smoking + inflammation reduce CYP1A2 -> sharp clozapine level rise. Often safely continued post-recovery, though recurrence more likely."
+        ],
+        [
+          "Sedation",
+          "First few months (usually wears off partially)",
+          "Smaller morning dose, earlier evening dose, or once-daily evening dosing (effective/well tolerated). Case reports: methylphenidate, betahistine; aripiprazole may help. Modafinil appears ineffective."
+        ],
+        [
+          "Seizures",
+          "Any time (dose, level & titration-speed related)",
+          "Consider prophylaxis (topiramate, lamotrigine, gabapentin, or valproate* 1000-2000mg/day [target 50-100mg/L]) if risk factors and/or level >=600mcg/L (some argue <1300mcg/L insufficient). AFTER SEIZURE: withhold clozapine 1 day -> restart at HALF previous dose -> add antiseizure drug** (avoid valproate in most cases due to teratogenic/paternal pre-conception risk)."
+        ],
+        [
+          "Tachycardia",
+          "First 4 weeks; usually persists",
+          "Very common early, usually benign & dose-related. Persistent resting tachycardia WITH fever, hypotension, or chest pain -> rule out myocarditis/pericarditis & refer to cardiology. Benign sinus tachycardia: bisoprolol or atenolol (weak evidence), or ivabradine if beta-blockers contraindicated/hypotensive. Prolonged tachycardia can cause cardiomyopathy."
+        ],
+        [
+          "Weight gain",
+          "Usually first year; may continue",
+          "Common and often profound (~4.5kg in first 10 weeks). Start dietary counselling BEFORE weight gain occurs; see antipsychotic weight-gain section."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Bowel habit, vital signs (HR, BP, temp), FBC/CRP (if febrile), sodium (if on desmopressin), potassium/sodium (if on fludrocortisone), clozapine plasma level (during infection or after seizure)",
+      "when": "Continuously during first 4-6 weeks and at every clinical review; urgently during respiratory infection or systemic symptoms",
+      "action_threshold": "Fever/nausea/chest pain/persistent tachycardia -> exclude myocarditis & neutropenia; infection/smoking cessation -> check clozapine level & consider temporary dose reduction; seizure -> hold 1 day & restart at 50% dose"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Avoid valproate for seizure prophylaxis/treatment in most cases due to risks of neurodevelopmental disorders and birth defects (applies to pregnancy AND prior to conception in men).",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "Inflammation and respiratory infections suppress CYP1A2, sharply elevating clozapine plasma levels.",
+    "cardiac": "Avoid domperidone for nausea if cardiac risk/QTc prolongation; persistent tachycardia with fever/hypotension/chest pain -> urgent myocarditis/pericarditis workup; chronic tachycardia can trigger cardiomyopathy.",
+    "substance_use": "Abrupt smoking cessation during respiratory infection compounds inflammation-driven CYP1A2 suppression and can trigger clozapine toxicity."
+  },
+  "warnings": [
+    "Constipation and pneumonia are major FATAL complications of clozapine — avoid bulk-forming laxatives, use early stimulant/osmotic laxatives, and check clozapine levels during any respiratory infection.",
+    "Nausea and vomiting can be the ONLY presenting symptoms of clozapine-induced myocarditis; persistent resting tachycardia with fever, hypotension, or chest pain requires urgent myocarditis evaluation.",
+    "AFTER A CLOZAPINE SEIZURE: withhold clozapine for 1 day, restart at HALF the previous dose, and initiate antiseizure therapy (avoid valproate in most cases due to pregnancy and paternal pre-conception risks).",
+    "Do NOT use systemic anticholinergics first-line for hypersalivation (they worsen constipation and cognition).",
+    "Monitor serum sodium closely whenever prescribing desmopressin for nocturnal enuresis."
+  ],
+  "notes": [
+    "EEG abnormalities are common in patients taking clozapine even without clinical seizures.",
+    "Weight gain on clozapine is often rapid and profound (4.5kg in the first 10 weeks).",
+    "Book pp.243-244 contain References."
+  ],
+  "verify_flags": [
+    "Nocturnal enuresis row (Book p.242 | PDF p.266) prints desmopressin nasal spray dose as '10mcg/mL nasal spray into each nostril at night'; standard desmopressin nasal spray delivers 10mcg per spray/actuation (concentration 100mcg/mL, 0.1mL per spray) — verify product strength and spray actuation dose before prescribing."
+  ],
+  "status": "approved"
+}

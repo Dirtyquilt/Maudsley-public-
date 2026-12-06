@@ -1,0 +1,21 @@
+{
+  "id": "cyproheptadine",
+  "generic_name": "Cyproheptadine",
+  "drug_class": "5-HT2 Antagonist (Serotonin Syndrome / Akathisia)",
+  "brands": [
+    "Periactin"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch01-clozapine-induced-hypersalivation",
+    "ch01-extrapyramidal-symptoms",
+    "ch01-sexual-dysfunction-and-antipsychotics-p2",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p3",
+    "ch09-eating-disorders",
+    "ch14-prescribing-drugs-outside-their-licensed-indications-off-label-p"
+  ],
+  "is_example": false
+}

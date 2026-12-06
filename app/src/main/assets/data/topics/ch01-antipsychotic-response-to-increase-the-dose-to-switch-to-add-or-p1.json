@@ -1,0 +1,166 @@
+{
+  "id": "ch01-antipsychotic-response-to-increase-the-dose-to-switch-to-add-or-p1",
+  "title": "Suboptimal antipsychotic response: dose escalation, plasma levels, switching & polypharmacy (Part 1)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "risperidone",
+    "quetiapine",
+    "olanzapine",
+    "ziprasidone",
+    "aripiprazole",
+    "lurasidone",
+    "haloperidol",
+    "fluphenazine",
+    "clozapine",
+    "amisulpride",
+    "xanomeline-trospium",
+    "pimavanserin"
+  ],
+  "drug_roles": {
+    "risperidone": "dose–response plateau ~4mg/day (2–6mg vs up to 16mg no added benefit, higher EPS/prolactin); strong switch option after prior SGA failure; CYP2D6 ultrafast metaboliser check",
+    "quetiapine": "historical optimal 300mg shifted higher in practice, though RCT support inconsistent; outperformed by olanzapine/risperidone on switch",
+    "olanzapine": "maximal benefit ~16mg/day (40mg no better than 10mg in fixed-dose RCT, more weight/prolactin); 2nd most effective after clozapine; asymmetrical switch advantage over risperidone",
+    "ziprasidone": "maximal benefit ~120mg/day; increasing dose-response curve; outperformed by olanzapine/risperidone on switch",
+    "aripiprazole": "maximal benefit 10–15mg/day; CYP2D6 ultrafast metaboliser check; switching for tolerability/weight maintains or improves efficacy",
+    "lurasidone": "160mg/day suggested most effective in acute NMA; 80->160mg escalation at 2wk improved symptoms in one 4wk trial (120mg untested)",
+    "haloperidol": "fixed-dose plateau at 8mg/day (no added benefit above 8mg/day; EPS continues rising beyond high doses)",
+    "fluphenazine": "increasing 20mg->80mg vs switching to haloperidol vs waiting showed equivalent efficacy",
+    "clozapine": "undoubtedly preferred option after >=2 adequate serial antipsychotic trials fail; pharmacogenetic check for ultrafast metabolisers",
+    "amisulpride": "alongside risperidone and olanzapine, one of only 3 non-clozapine SGAs superior to FGAs in meta-analysis",
+    "xanomeline-trospium": "noted as exception without D2 receptor blockade (listed as 'xanomeline')",
+    "pimavanserin": "noted as exception without D2 receptor blockade"
+  },
+  "synonyms": [
+    "non-response",
+    "partial response",
+    "dose escalation",
+    "ultrafast metaboliser",
+    "CATIE",
+    "switch vs increase dose",
+    "antipsychotic response"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotic response – to increase the dose, to switch, to add or just wait – what is the right move? (Part 1 of 2)",
+    "book_pages": "55-58",
+    "pdf_pages": "79-82",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Differentiate poor tolerability (symptoms controlled but problematic AEs) from inadequate symptom response. For poor tolerability, switch to an antipsychotic with a more suitable adverse-effect profile.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": "If symptoms remain poorly controlled despite adequate dose, duration, and adherence, proceed to Step 2."
+    },
+    {
+      "n": 2,
+      "action": "Check adherence and plasma drug levels before abandoning treatment or escalating dose. Marked inter-individual plasma level variation occurs (e.g. patients on risperidone 6mg or olanzapine 20mg can have plasma levels below expected levels for 2mg risperidone or 10mg olanzapine).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Check plasma level; consider genetic testing for ultrafast metabolisers (aripiprazole, risperidone, clozapine)",
+      "duration": "",
+      "if_no_response": "If plasma levels are subtherapeutic despite confirmed adherence and AEs are tolerable, a rational case exists for informed dose increase into optimal plasma range."
+    },
+    {
+      "n": 3,
+      "action": "Avoid routine dose escalation above standard ranges when plasma levels are already adequate — group-level RCT/Cochrane evidence shows no added efficacy above standard ceilings, with rising adverse effects (especially EPS and hyperprolactinaemia).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Standard ceiling examples: risperidone ~4mg, haloperidol 8mg, aripiprazole 10–15mg, olanzapine 10–16mg, ziprasidone 120mg",
+      "duration": "",
+      "if_no_response": "Proceed to Step 4."
+    },
+    {
+      "n": 4,
+      "action": "If >=2 serial adequate trials (dose, duration, adherence) have failed -> offer Clozapine (undoubtedly the preferred option; avoid clinical delay).",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Dedicated clozapine initiation schedule",
+      "duration": "",
+      "if_no_response": "If patient declines clozapine or risk–benefit favours another option, proceed to Step 5."
+    },
+    {
+      "n": 5,
+      "action": "If switching (and clozapine not yet used or declined): prefer Olanzapine or Risperidone if not previously tried (both outperformed quetiapine and ziprasidone in CATIE; olanzapine shows an asymmetrical switch advantage over risperidone and ranks 2nd to clozapine in TRS). Use gradual cross-tapering to minimise destabilisation.",
+      "drug": "Olanzapine or Risperidone",
+      "drug_id": "olanzapine",
+      "dose": "Standard therapeutic dose (cross-taper gradually)",
+      "duration": "",
+      "if_no_response": "Avoid routine non-clozapine antipsychotic polypharmacy (limited D2 rationale, weak double-blind evidence, higher AE burden and high-dose risk); best augmentation rationale is adding a 2nd antipsychotic specifically to clozapine."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Early non-response on lurasidone 80mg/day (at 2 weeks)",
+      "action": "One 4-week RCT found increasing lurasidone 80mg -> 160mg/day improved symptoms vs staying on 80mg/day (clinical certainty limited because 120mg/day was not tested)."
+    },
+    {
+      "condition": "Switching for tolerability / weight gain",
+      "action": "Switching to aripiprazole for tolerability (e.g. weight gain) is associated with either no loss of efficacy or improvement in symptom severity."
+    },
+    {
+      "condition": "Ultrafast metaboliser suspected",
+      "action": "Genetic analysis helps identify ultrafast metabolisers of aripiprazole, risperidone, and clozapine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Dose–response ceilings and escalation evidence (pp.55–56)",
+      "headers": [
+        "Drug",
+        "Approximate maximal-benefit dose / plateau",
+        "High-dose trial findings"
+      ],
+      "rows": [
+        ["Risperidone", "4mg/day (Davis & Chen); usual 2–6mg/day", "Up to 16mg/day: no added efficacy, greater EPS and prolactin"],
+        ["Olanzapine", "16mg/day (Davis & Chen)", "10mg vs 20mg vs 40mg (8-wk fixed-dose RCT): 40mg no better than 10mg, more weight gain & prolactin"],
+        ["Haloperidol", "8mg/day plateau", "No additional efficacy above 8mg/day; EPS continues increasing even beyond high doses"],
+        ["Aripiprazole", "10–15mg/day (Davis & Chen)", "Check CYP2D6 ultrafast metaboliser if subtherapeutic levels"],
+        ["Ziprasidone", "120mg/day (Davis & Chen)", "Increasing curve in NMA; outperformed by olanzapine/risperidone in CATIE switch"],
+        ["Lurasidone", "160mg/day (acute NMA)", "2-wk non-responders on 80mg improved when raised to 160mg (4-wk RCT; 120mg untested)"],
+        ["Fluphenazine", "20mg/day (historical standard)", "Escalating 20mg -> 80mg vs switching to haloperidol vs watchful waiting: equivalent efficacy"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Antipsychotic plasma drug level (and pharmacogenetics if indicated)",
+      "when": "When response is poor despite doses near the top of the recommended range",
+      "action_threshold": "Subtherapeutic plasma level despite confirmed adherence may justify cautious dose increase or ultrafast metaboliser investigation (aripiprazole, risperidone, clozapine)"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "UK community audits show ~40% of eligible TRS patients have not received clozapine, and 85% of those who start experience substantial delay — avoid unnecessary delay.",
+    "Non-clozapine antipsychotic polypharmacy lacks high-quality double-blind efficacy evidence and increases adverse-effect burden and risk of high-dose prescribing.",
+    "EPS risk with haloperidol is NOT capped at the efficacy ceiling (8mg/day) — EPS frequency continues rising at high doses."
+  ],
+  "notes": [
+    "Apart from clozapine, only amisulpride, risperidone, and olanzapine showed superiority over FGAs in meta-analysis.",
+    "See Part 2 (book pp.59–61) for stepping down polypharmacy to monotherapy, watchful waiting, and the 'When treatment fails' summary box."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

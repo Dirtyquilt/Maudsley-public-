@@ -1,0 +1,211 @@
+{
+  "id": "ch03-antidepressants-and-sexual-dysfunction",
+  "title": "Antidepressants and sexual dysfunction: relative risk (Table 3.17), management (Table 3.18) & PSSD",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amantadine",
+    "amitriptyline",
+    "aripiprazole",
+    "brexpiprazole",
+    "bupropion",
+    "buspirone",
+    "citalopram",
+    "clomipramine",
+    "cyproheptadine",
+    "dextromethorphan-bupropion",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "levomilnacipran",
+    "lofepramine",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "paroxetine",
+    "phenelzine",
+    "pimavanserin",
+    "reboxetine",
+    "selegiline",
+    "sertraline",
+    "sildenafil",
+    "tadalafil",
+    "tranylcypromine",
+    "trazodone",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "lowest-risk option (desire −, arousal −, orgasm −; rates similar to placebo); best evidence alongside bupropion & vortioxetine for switching",
+    "amantadine": "effective in earlier studies for SSRI-induced SD, but recent results have been negative",
+    "amitriptyline": "high SD risk among TCAs (alongside clomipramine & imipramine)",
+    "aripiprazole": "TRD augmenting agent associated with improved sexual functioning and desire in secondary analyses (women only)",
+    "brexpiprazole": "adjunctive brexpiprazole associated with modest improvements in sexual functioning",
+    "bupropion": "low SD risk (desire −, arousal +/-, orgasm −; at or below placebo); best evidence alongside agomelatine & vortioxetine for switching; as adjunct may help women at higher doses (300mg/day; lower doses may be ineffective; positive male RCT was retracted)",
+    "buspirone": "effective in one study for citalopram/paroxetine SD, ineffective in another with fluoxetine",
+    "citalopram": "high SD risk (SSRI); STAR*D showed SD problematic in 21% of remitters vs 61% of non-remitters",
+    "clomipramine": "high SD risk (particularly anorgasmia); also therapeutically effective in premature ejaculation & paraphilias",
+    "cyproheptadine": "successful in case reports for SSRI-induced SD in men and anorgasmia in women",
+    "dextromethorphan-bupropion": "less robust data than bupropion alone, but rates of SD also appear low",
+    "duloxetine": "high SD risk (desire ++, arousal +, orgasm ++); similar to some SSRIs & venlafaxine",
+    "escitalopram": "high SD risk (SSRI)",
+    "fluoxetine": "high SD risk (SSRI); drug holidays are NOT effective due to long half-life",
+    "fluvoxamine": "SSRI — rates of anorgasmia may be lower with fluvoxamine than other SSRIs",
+    "imipramine": "high SD risk among TCAs",
+    "levomilnacipran": "arousal ++, orgasm ++ (desire ?); erectile dysfunction & ejaculation disorders shown in RCTs; limited comparative data",
+    "lofepramine": "secondary amine TCA — SD less common than with tertiary amine TCAs",
+    "mirtazapine": "low-risk option (desire +, arousal −, orgasm −; less SD than SSRIs); as adjunct evidence is mixed (open studies positive, one RCT negative)",
+    "moclobemide": "consistently low SD risk (desire −, arousal −, orgasm −); lower-risk switch option",
+    "nortriptyline": "secondary amine TCA — SD less common than with clomipramine/amitriptyline/imipramine",
+    "paroxetine": "high SD risk (SSRI)",
+    "phenelzine": "MAOI — high SD risk (desire ++, arousal ++, orgasm ++; reported incidence 20-42%)",
+    "pimavanserin": "add-on to SSRIs/SNRIs improved sexual functioning in secondary analysis",
+    "reboxetine": "desire −, arousal +, orgasm −; probably less SD than SSRIs/SNRIs (antidepressant efficacy questioned)",
+    "selegiline": "transdermal selegiline has SD rates comparable to placebo (unlike oral MAOIs)",
+    "sertraline": "high SD risk (SSRI)",
+    "sildenafil": "most evidence among PDE5 inhibitors for improving antidepressant-related erectile dysfunction in men (limited data in women; one positive RCT)",
+    "tadalafil": "PDE5 inhibitor proven to improve antidepressant-related erectile dysfunction in men",
+    "tranylcypromine": "MAOI — high SD risk (desire ++, arousal ++, orgasm ++)",
+    "trazodone": "low overall SD reports (desire −, arousal +, orgasm +); case reports of PRIAPISM; systematic review of RCTs showed benefit for psychogenic erectile dysfunction",
+    "venlafaxine": "high SD risk (desire ++, arousal ++, orgasm ++); isolated reports of increased libido/orgasm/spontaneous erections",
+    "vilazodone": "lower-risk option (desire +, arousal +, orgasm +; possibly lower than citalopram & similar to placebo in RCTs, though clear advantage uncertain)",
+    "vortioxetine": "lower-risk option (desire −, arousal +, orgasm +; probably lower than duloxetine & paroxetine; similar to placebo at <=10mg/day); best switching evidence alongside agomelatine & bupropion; anecdotally used in PSSD"
+  },
+  "synonyms": [
+    "Table 3.17",
+    "Table 3.18",
+    "PSSD",
+    "post-SSRI sexual dysfunction",
+    "ASEX",
+    "anorgasmia",
+    "erectile dysfunction",
+    "priapism",
+    "drug holidays"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressants and sexual dysfunction",
+    "book_pages": "426-431",
+    "pdf_pages": "450-455",
+    "tables_figures": [
+      "Table 3.17 Relative frequency of sexual dysfunction with antidepressants (p.427)",
+      "Table 3.18 Management of sexual adverse effects (pp.428-429)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BASELINE ASSESSMENT & RULE OUT OTHER CAUSES (p.426 & Table 3.18): Assess baseline sexual function BEFORE starting antidepressants using a validated scale (e.g. Arizona Sexual Experience Scale [ASEX]) or direct questioning (far more effective than spontaneous reporting). Distinguish depression vs drug: 40-50% of depressed patients have low libido/arousal problems BEFORE treatment, but only 15-20% have orgasm problems (compare with pre-antidepressant baseline, not pre-depression). In STAR*D, SD was problematic in 21% of remitters vs 61% of non-remitters. Rule out alcohol/substance misuse, diabetes, obesity, atherosclerosis, cardiac/neurological disease, and other drugs (diuretics, beta-blockers, other psychotropics).",
+      "drug": "Baseline ASEX / direct questioning & differential review",
+      "drug_id": "citalopram",
+      "dose": "Compare on-treatment function against pre-antidepressant baseline",
+      "duration": "At baseline and follow-up",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "SWITCH TO A LOWER-RISK ANTIDEPRESSANT (Table 3.18): Lower-risk options include AGOMELATINE, BUPROPION, MIRTAZAPINE, VILAZODONE, VORTIOXETINE (especially <=10mg/day), and MOCLOBEMIDE (plus transdermal selegiline). AGOMELATINE, BUPROPION, and VORTIOXETINE have the best evidence supporting a more favourable sexual adverse-effect profile.",
+      "drug": "Agomelatine / Bupropion / Vortioxetine (or Mirtazapine / Moclobemide / Vilazodone)",
+      "drug_id": "vortioxetine",
+      "dose": "Standard therapeutic dose (vortioxetine <=10mg/day has placebo-like SD rates)",
+      "duration": "Cross-taper per Table 3.7",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DOSE ADJUSTMENT / WATCHFUL WAITING / DRUG HOLIDAYS (Table 3.18): SD is largely dose-dependent. (a) Dose reduction: consider if patient has achieved FULL remission. (b) Waiting for spontaneous remission: widely used but least effective (occurs in only 5-10% and may take 4-6 months; mild cases only). (c) Drug holidays: intermittently missing 1-2 doses (or halving dose for 2 consecutive days) prior to sexual activity may help — risks discontinuation symptoms and is NOT effective for FLUOXETINE due to its long half-life.",
+      "drug": "Dose reduction (if remitted) or cautious brief drug holiday (NOT fluoxetine)",
+      "drug_id": "sertraline",
+      "dose": "Reduce dose in full remission, or halve dose 2 days prior to sexual activity",
+      "duration": "Individualised; watch for withdrawal or relapse",
+      "if_no_response": "If switch/reduction not feasible -> Step 4 pharmacological adjuncts."
+    },
+    {
+      "n": 4,
+      "action": "PHARMACOLOGICAL ADJUNCTS (Table 3.18): (a) PDE5 INHIBITORS (SILDENAFIL [most evidence], TADALAFIL): effective in men with antidepressant-related erectile dysfunction; limited evidence in women (1 positive sildenafil RCT). (b) BUPROPION: may help women at higher doses (300mg/day; lower doses may be ineffective; positive male RCT retracted). (c) TRANSDERMAL TESTOSTERONE: RCT efficacy in women with SSRI/SNRI loss of libido and in men on serotonergics with low/low-normal testosterone. (d) TRD AUGMENTATION SECONDARY BENEFITS: aripiprazole (women only), brexpiprazole (modest), pimavanserin. (e) Mixed/weak/limited agents: mirtazapine (open +, 1 RCT −), buspirone (mixed), cyproheptadine (case reports), loratadine (small open), amantadine (recent negative), yohimbine (non-significant), bethanechol (TCA-SD before sex), pine bark extract (1 MA > placebo); flibanserin/bremelanotide lack antidepressant-SD data.",
+      "drug": "Sildenafil / Tadalafil (men) or Bupropion 300mg/day / Transdermal testosterone",
+      "drug_id": "sildenafil",
+      "dose": "Sildenafil/tadalafil PRN; bupropion 300mg/day (women); transdermal testosterone (selected patients)",
+      "duration": "Trial and review efficacy & tolerability",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Post-SSRI Sexual Dysfunction (PSSD — pp.428-429)",
+      "action": "Long-lasting sexual dysfunction persisting AFTER discontinuation of SSRIs/SNRIs (one estimate: 1 in 216 treated patients). Symptoms: decreased libido, erectile dysfunction, delayed ejaculation, anorgasmia, vaginal dryness; in men also decreased genital sensation/numbness, pleasureless orgasm, and premature ejaculation. Diagnosis relies on accurate medication/onset history & excluding other causes (Healy et al. criteria). No definitive treatment exists (anecdotal use of serotonin antagonists, dopaminergic agents, vortioxetine); multidisciplinary management (including urology & endocrinology) is essential."
+    },
+    {
+      "condition": "Therapeutic uses of sexual effects (pp.426, 428)",
+      "action": "Serotonergic antidepressants (including clomipramine) treat premature ejaculation (and paraphilias); short-acting SSRI dapoxetine is licensed for premature ejaculation in many countries; trazodone RCT review showed benefit in psychogenic erectile dysfunction (but carries rare priapism risk)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.17: Relative Frequency of Sexual Dysfunction (SD) with Antidepressants (p.427; ++ common, + may occur, − absent/rare, ? unknown)",
+      "headers": [
+        "Antidepressant",
+        "Desire / Arousal / Orgasm",
+        "Key clinical comments"
+      ],
+      "rows": [
+        ["Agomelatine", "Desire: − | Arousal: − | Orgasm: −", "Rates of SD similar to placebo."],
+        ["Bupropion (and Dextromethorphan/bupropion)", "Desire: − | Arousal: +/- | Orgasm: −", "Low SD rates (at or below placebo). Dextromethorphan/bupropion data less robust but also appear low."],
+        ["Duloxetine", "Desire: ++ | Arousal: + | Orgasm: ++", "Rate of SD similar to some SSRIs and venlafaxine."],
+        ["Levomilnacipran", "Desire: ? | Arousal: ++ | Orgasm: ++", "Limited comparative data; erectile dysfunction and ejaculation disorders shown in RCTs."],
+        ["MAOIs (phenelzine, tranylcypromine) & transdermal Selegiline", "Desire: ++ | Arousal: ++ | Orgasm: ++", "Reported incidence 20-42% (limited evidence). Transdermal selegiline SD rates are comparable to placebo."],
+        ["Mirtazapine", "Desire: + | Arousal: − | Orgasm: −", "Causes less SD than SSRIs."],
+        ["Moclobemide", "Desire: − | Arousal: − | Orgasm: −", "Consistently shown to have a low risk of SD."],
+        ["Reboxetine", "Desire: − | Arousal: + | Orgasm: −", "Probably less SD than SSRIs/SNRIs (antidepressant efficacy questioned)."],
+        ["SSRIs (citalopram, escitalopram, fluoxetine, fluvoxamine, paroxetine, sertraline)", "Desire: ++ | Arousal: ++ | Orgasm: ++", "High SD rates across all SSRIs (incidence varies widely). Anorgasmia may be lower with fluvoxamine."],
+        ["Trazodone", "Desire: − | Arousal: + | Orgasm: +", "Overall SD reports low (early reports of increased desire); PRIAPISM reported in case studies."],
+        ["Tricyclics (clomipramine, amitriptyline, imipramine vs nortriptyline, lofepramine, desipramine)", "Desire: ++ | Arousal: ++ | Orgasm: ++", "More common with clomipramine (esp. anorgasmia), amitriptyline, imipramine; less common with secondary amine TCAs (desipramine, nortriptyline, lofepramine)."],
+        ["Venlafaxine", "Desire: ++ | Arousal: ++ | Orgasm: ++", "High rates of SD. Isolated case reports of increased libido, orgasm, and spontaneous erections."],
+        ["Vilazodone", "Desire: + | Arousal: + | Orgasm: +", "Possibly lower than citalopram and similar to placebo in RCTs; clear advantage over other antidepressants remains uncertain."],
+        ["Vortioxetine", "Desire: − | Arousal: + | Orgasm: +", "Probably lower than duloxetine and paroxetine; reportedly similar to placebo at doses <=10mg/day."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Sexual functioning assessment (ASEX or direct questioning)",
+      "when": "At baseline BEFORE initiating antidepressants and periodically during treatment (and after stopping if PSSD suspected)",
+      "action_threshold": "Direct questioning is far more effective than spontaneous reporting; treatment-emergent SD impairs QoL and reduces adherence."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Depression carries higher comorbid diabetes, obesity, and CVD — all independent causes of sexual dysfunction to screen for.",
+    "substance_use": "Rule out alcohol and substance misuse as alternative causes of sexual dysfunction."
+  },
+  "warnings": [
+    "Post-SSRI Sexual Dysfunction (PSSD) can persist long-term AFTER stopping SSRIs/SNRIs (estimated risk ~1 in 216 treated patients); involves genital numbness/decreased sensation, pleasureless orgasm, low libido, ED, and anorgasmia — requires multidisciplinary urology/endocrinology input.",
+    "Trazodone carries a case-reported risk of priapism despite low overall sexual dysfunction rates.",
+    "Drug holidays risk antidepressant discontinuation symptoms and are NOT effective with fluoxetine due to its long half-life."
+  ],
+  "notes": [
+    "Table 3.18 notes that a previously cited positive RCT of adjunctive bupropion in men (Ref 39 Safarinejad 2010) was later retracted.",
+    "Mechanisms of antidepressant SD include sedation, hormonal changes, cholinergic/adrenergic imbalance, peripheral alpha-adrenergic agonism, nitric oxide inhibition, and increased serotonergic neurotransmission.",
+    "Book pp.430-431 contain References 1-48."
+  ],
+  "verify_flags": [
+    "Minor categorisation quirk in Table 3.18 (Book p.428 | PDF p.452): 'Dose reduction' and 'Drug holidays' are listed under the 'Non-pharmacological treatment strategies' row despite being pharmacological dosing modifications."
+  ],
+  "status": "approved"
+}

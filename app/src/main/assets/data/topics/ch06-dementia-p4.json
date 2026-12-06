@@ -1,0 +1,190 @@
+{
+  "id": "ch06-dementia-p4",
+  "title": "Dementia (Part 4 of 5): novel anti-amyloid mAbs (lecanemab, donanemab), KarXT, trazodone, vascular dementia, DLB, MCI, FTD & BAP clinical summary (Table 6.3)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "donanemab",
+    "donepezil",
+    "galantamine",
+    "lecanemab",
+    "memantine",
+    "rivastigmine",
+    "trazodone",
+    "xanomeline-trospium"
+  ],
+  "drug_roles": {
+    "donanemab": "Anti-amyloid IV mAb given q4w (TRAILBLAZER-ALZ 2, N=1736 early symptomatic AD): slowed cognitive/functional decline by ~35% at 18m (52% amyloid PET-negative by 12m), but ARIA-E 24.0% & ARIA-H 31.4%; under FDA/NICE review at time of writing",
+    "donepezil": "BAP Table 6.3 1st-choice in AD, mixed dementia, DLB & PDD; modest cognitive signal at 10mg in VaD (at cost of AEs); NOT effective in MCI or FTD (may cause agitation in FTD)",
+    "galantamine": "BAP Table 6.3 1st-choice in AD & mixed dementia; slight VaD signal (16-24mg, more AEs); high-quality RCTs still needed in DLB; NOT recommended in MCI or FTD",
+    "lecanemab": "Anti-amyloid IV mAb 10mg/kg q2w (Clarity-AD, N=1795 MCI/early AD with confirmed amyloid): 27% less CDR-SB decline at 18m (0.45-pt absolute difference: 1.21 vs 1.66, p<0.001); ARIA rate 21%; deaths in OLE possibly linked to thrombolytic alteplase; FDA-approved, under EMA review at writing",
+    "memantine": "BAP Table 6.3 2nd-choice in AD, mixed dementia, DLB & PDD (NICE: if AChE-Is not tolerated/contraindicated in DLB); Bayesian NMA noted global benefit in VCI, though BAP lists 'None' for VaD; NOT effective in MCI or FTD",
+    "rivastigmine": "Robust RCT evidence for cognitive symptoms in DLB (BAP Table 6.3 1st-choice in AD, mixed dementia, DLB & PDD); VaD evidence less certain; NOT effective in MCI or FTD",
+    "trazodone": "Do NOT prescribe for cognition in dementia (UK EHR/register cohorts found NO dementia reduction or cognitive benefit vs other antidepressants, plus adverse outcomes in older people); may reduce behavioural symptoms in FTD (no cognitive benefit)",
+    "xanomeline-trospium": "KarXT (Cobenfy; muscarinic agonist + peripheral antimuscarinic trospium): investigational/approved in schizophrenia with post-hoc signal for separable cognitive improvement in cognitively impaired patients"
+  },
+  "synonyms": [
+    "Table 6.3",
+    "BAP dementia guidelines",
+    "Clarity-AD",
+    "TRAILBLAZER-ALZ 2",
+    "ARIA",
+    "aducanumab",
+    "vascular dementia",
+    "VaD",
+    "DLB",
+    "MCI",
+    "frontotemporal dementia",
+    "FTD"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Dementia",
+    "book_pages": "645-649",
+    "pdf_pages": "669-673",
+    "tables_figures": [
+      "Table 6.3 Summary of British Association for Psychopharmacology recommendations (p.649)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "AChE-Is (1st-choice) -> Memantine (2nd-choice) for AD, Mixed Dementia, DLB & PDD (BAP Table 6.3)",
+      "drug_id": "rivastigmine",
+      "dose": "Standard AChE-I / memantine dosing (Part 1); NO anti-dementia drugs recommended for MCI or FTD",
+      "evidence": "BAP clinical practice guidelines (Table 6.3) & NICE NG97: robust DLB efficacy for rivastigmine & donepezil; no clear drug efficacy in VaD, MCI or FTD"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTI-AMYLOID MONOCLONAL ANTIBODIES & EMERGING AGENTS (pp.645-647): LECANEMAB (10mg/kg IV q2w; Clarity-AD, N=1795 amyloid-positive MCI/early AD): 27% relative slowing on CDR-SB at 18m (absolute 0.45 pts: 1.21 vs 1.66, p<0.001); ARIA (oedema/microhaemorrhage) in 21%; serious bleeding/death concern with thrombolytics (alteplase); FDA-approved, under EMA review at writing. DONANEMAB (IV q4w; TRAILBLAZER-ALZ 2, N=1736 early AD): ~35% slowing at 18m (52% PET-negative at 12m), ARIA-E 24.0% & ARIA-H 31.4%; under FDA/NICE review at writing. ADUCANUMAB: controversial FDA accelerated approval (2021) after futility reanalysis; NOT approved in Europe; high ARIA rate. Failed/terminated mAbs: gosuranemab, tilavonemab, zagotenemab, semorinemab (anti-tau: failed functional/global endpoints), solanezumab, crenezumab, gantenerumab. TRAZODONE: despite mouse data, UK cohorts show NO cognitive/dementia-prevention benefit + harms in older adults -> do NOT prescribe for cognition. KarXT (XANOMELINE-TROSPIUM): muscarinic agonist showing post-hoc cognitive gains in schizophrenia trials. Quercetin: poor oral bioavailability/BBB penetration.",
+      "drug": "Lecanemab / Donanemab (early amyloid-positive AD — specialist mAb pathway)",
+      "drug_id": "lecanemab",
+      "dose": "Lecanemab 10mg/kg IV q2w (Clarity-AD); Donanemab IV q4w (TRAILBLAZER-ALZ 2) — monitor ARIA & avoid thrombolytics",
+      "duration": "18-month pivotal trial regimens under specialist amyloid-imaging protocols",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "VASCULAR DEMENTIA (VaD) & MIXED DEMENTIA (p.647, Table 6.3): VaD causes 10-50% of dementias (often mixed with AD). Focus on controlling cerebrovascular risk factors (neither statins nor aspirin conclusively prevent or slow VaD progression). No drug is formally UK-licensed for VaD. Cochrane found slight, likely clinically unimportant cognitive gains for donepezil 5-10mg (10mg largest effect but more AEs) and galantamine 16-24mg (rivastigmine less certain); BAP Table 6.3 lists 'None' (noting slight donepezil 10mg benefit vs AE risk) for pure VaD, while AChE-Is (1st) & memantine (2nd) ARE recommended for MIXED dementia.",
+      "drug": "Vascular risk control (pure VaD) / AChE-I -> Memantine (mixed dementia)",
+      "drug_id": "donepezil",
+      "dose": "No UK-licensed drug for pure VaD; treat mixed dementia per AD pathway",
+      "duration": "Ongoing vascular risk optimisation",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "DEMENTIA WITH LEWY BODIES (DLB) & PARKINSON'S DISEASE DEMENTIA (PDD) (pp.648-649, Table 6.3): DLB (15-25% of dementias) features fluctuating cognition, early visual hallucinations, spontaneous parkinsonism, falls, syncope & severe neuroleptic sensitivity. Robust evidence supports RIVASTIGMINE and DONEPEZIL for cognitive symptoms (galantamine lacks high-quality DLB RCTs). MEMANTINE is 2nd-choice (if AChE-Is not tolerated/contraindicated; role as monotherapy vs combination unclear). Refer to Diamond Lewy summary sheets for symptom-specific management.",
+      "drug": "Rivastigmine or Donepezil (1st-choice) -> Memantine (2nd-choice)",
+      "drug_id": "rivastigmine",
+      "dose": "Standard AChE-I dosing with extra vigilance for bradyarrhythmia (autonomic insufficiency)",
+      "duration": "Long-term review",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MILD COGNITIVE IMPAIRMENT (MCI), FRONTOTEMPORAL DEMENTIA (FTD) & RARE DEMENTIAS (pp.648-649, Table 6.3): MCI: NEITHER AChE-Is NOR memantine are effective or recommended (weak/no progression benefit outweighed by GI/cardiac AEs; rofecoxib also failed). FTD: AChE-Is & memantine are INEFFECTIVE for cognition and AChE-Is MAY CAUSE AGITATION -> BAP Table 6.3 recommends NONE (SSRIs or TRAZODONE may help behavioural symptoms only, without cognitive effect). Rare neurological dementias: Cochrane found unclear efficacy and excess GI AEs with AChE-Is.",
+      "drug": "No cognitive enhancers in MCI or FTD (SSRIs/Trazodone for FTD behavioural symptoms only)",
+      "drug_id": "trazodone",
+      "dose": "Do NOT prescribe AChE-Is or memantine in MCI or FTD",
+      "duration": "N/A",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient receiving lecanemab or donanemab who presents with acute ischaemic stroke",
+      "action": "EXTREME CAUTION with thrombolytics (e.g. alteplase) — open-label deaths on lecanemab were possibly linked to thrombolytic co-administration alongside ARIA microhaemorrhages."
+    },
+    {
+      "condition": "Patient with frontotemporal dementia (FTD) presenting with behavioural disturbance",
+      "action": "Do NOT prescribe AChE-Is (ineffective and may worsen agitation) or memantine; consider SSRIs or trazodone specifically for behavioural symptoms."
+    },
+    {
+      "condition": "Patient with Mild Cognitive Impairment (MCI)",
+      "action": "Do NOT prescribe AChE-Is or memantine (not effective and carry excess GI/cardiovascular harm, including FDA galantamine MCI mortality warning)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.3: Summary of British Association for Psychopharmacology (BAP) Recommendations (p.649)",
+      "headers": [
+        "Condition",
+        "First Choice",
+        "Second Choice"
+      ],
+      "rows": [
+        ["Alzheimer's disease", "AChE-Is", "Memantine"],
+        ["Vascular dementia", "None (some benefit with donepezil 10mg — but risk of AEs)", "None"],
+        ["Mixed dementia", "AChE-Is", "Memantine"],
+        ["Dementia with Lewy bodies", "AChE-Is", "Memantine"],
+        ["Mild cognitive impairment", "None", "None"],
+        ["Dementia with Parkinson's disease", "AChE-Is", "Memantine"],
+        ["Frontotemporal dementia", "None", "None"]
+      ]
+    },
+    {
+      "title": "Novel Anti-Amyloid Monoclonal Antibodies in Early Alzheimer's Disease (pp.646-647)",
+      "headers": [
+        "Agent & Regimen",
+        "Pivotal Trial & Efficacy",
+        "ARIA Risk & Regulatory Status (at writing)"
+      ],
+      "rows": [
+        [
+          "Lecanemab (10mg/kg IV q2w)",
+          "Clarity-AD (N=1795 amyloid+ MCI/early AD): 27% less CDR-SB decline at 18m (0.45 pts: 1.21 vs 1.66, p<0.001)",
+          "ARIA 21%; deaths in OLE possibly linked to thrombolytic alteplase. FDA-approved; under EMA review."
+        ],
+        [
+          "Donanemab (IV q4w)",
+          "TRAILBLAZER-ALZ 2 (N=1736 early AD): ~35% slowing at 18m; 52% amyloid PET-negative by 12m",
+          "ARIA-E 24.0%, ARIA-H 31.4%. Under FDA & NICE evaluation."
+        ],
+        [
+          "Aducanumab",
+          "Failed futility analyses in 2 phase III trials; post-hoc reanalysis submitted",
+          "High ARIA frequency. FDA conditional accelerated approval (2021); NOT approved in Europe."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Amyloid PET / CSF confirmation & serial MRI for ARIA-E / ARIA-H",
+      "when": "Before and throughout anti-amyloid mAb therapy (lecanemab / donanemab)",
+      "action_threshold": "ARIA occurred in 21% on lecanemab and 24.0% (ARIA-E) / 31.4% (ARIA-H) on donanemab; avoid concurrent thrombolytics."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Trazodone is associated with important adverse outcomes in older people and must NOT be prescribed to prevent dementia or improve cognition.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "DLB patients have marked autonomic insufficiency and neuroleptic sensitivity — exercise extreme caution with antipsychotics and bradycardic combinations.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Lecanemab and donanemab carry high rates of ARIA (oedema/microhaemorrhages: 21% to 31.4%), with deaths linked to thrombolytic (alteplase) co-administration.",
+    "Do NOT prescribe AChE-Is or memantine for MCI or FTD (AChE-Is may provoke agitation in FTD).",
+    "Do NOT prescribe trazodone for cognition in dementia (no human cognitive benefit and excess adverse outcomes in older people)."
+  ],
+  "notes": [
+    "Failed anti-amyloid / anti-tau mAbs: gosuranemab, tilavonemab, zagotenemab, semorinemab, solanezumab, crenezumab, gantenerumab.",
+    "References 1-135 for Dementia appear in Part 5 (Book pp.650-653 | PDF pp.674-677)."
+  ],
+  "verify_flags": [
+    "Internal contradiction (Book p.646 vs p.649 | PDF p.670 vs p.673): p.646 explicitly states 'Lecanemab has been approved by the FDA' (and Aducanumab received FDA accelerated approval in 2021), yet p.649 Summary still states 'no disease-modifying agents are either licensed or can be currently recommended for clinical use' (unupdated text carried over from prior edition).",
+    "Swapped citations (Book p.645 & p.652 | PDF p.669 & p.676): Trazodone paragraph cites Ref 104 for the three UK clinical register cohort studies and Ref 103 for not prescribing trazodone — Ref 103 (Sommerlad et al. 2021) is the UK register cohort study and Ref 104 (Coupland et al. 2011) is the older-adult antidepressant harm study.",
+    "Trial announcement year & typos (Book pp.646, 649 | PDF pp.670, 673): p.646 prints 'In 2022, results were announced for... TRAILBLAZER-ALZ 2' (results were announced & published in 2023, Ref 113 JAMA 2023); p.646 prints 'B secretase' instead of 'β secretase'; p.649 misspells 'Ginkgo' as 'Gingko'."
+  ],
+  "status": "approved"
+}

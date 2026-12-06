@@ -1,0 +1,19 @@
+{
+  "id": "acamprosate",
+  "generic_name": "Acamprosate",
+  "drug_class": "Alcohol Relapse Prevention",
+  "brands": [
+    "Campral"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch04-alcohol-dependence-p3",
+    "ch04-alcohol-dependence-p4",
+    "ch04-gambling-disorder",
+    "ch04-substance-misuse-in-pregnancy",
+    "ch09-eating-disorders",
+    "ch10-prescribing-in-human-immunodeficiency-virus-hiv-p1",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli"
+  ],
+  "is_example": false
+}

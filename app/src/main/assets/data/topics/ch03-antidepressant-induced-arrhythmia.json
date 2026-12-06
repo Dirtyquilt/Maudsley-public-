@@ -1,0 +1,207 @@
+{
+  "id": "ch03-antidepressant-induced-arrhythmia",
+  "title": "Antidepressant-induced arrhythmia: ion channels, QTc, post-MI safety, Fatal Toxicity Index (FTI) & ECG monitoring",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "antidepressant-adverse-effects-interactions",
+    "qt-prolongation-ecg",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "desvenlafaxine",
+    "dosulepin",
+    "doxepin",
+    "escitalopram",
+    "fluoxetine",
+    "imipramine",
+    "levomilnacipran",
+    "lofepramine",
+    "milnacipran",
+    "mirtazapine",
+    "moclobemide",
+    "nortriptyline",
+    "reboxetine",
+    "sertraline",
+    "trazodone",
+    "trimipramine",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "no effect on QT even at supratherapeutic doses",
+    "amitriptyline": "TCA — potent cardiac Na+ channel & variable K+ channel blockade (PR/QRS/QT prolongation, Brugada syndrome, high FTI in overdose); avoid in patients at risk of serious arrhythmia",
+    "bupropion": "QTc prolongation reported in overdose; use with caution or avoid in serious arrhythmia risk (baseline & 1-week post-increase ECG if used); some safety data post-MI",
+    "citalopram": "modest dose-related QTc prolongation (most cardiotoxic SSRI, though low overdose FTI and most studies show no arrhythmia/mortality increase in routine practice); CYP2C19 genetics affect metabolite levels; caution/avoid in serious arrhythmia risk (ECG baseline & 1 wk post-increase)",
+    "clomipramine": "TCA — avoid in patients at risk of serious arrhythmia; high overdose FTI",
+    "desvenlafaxine": "does NOT appear to prolong QT even in overdose",
+    "dosulepin": "TCA — high overdose FTI (Ref 65 Buckley 1994 greater toxicity than other TCAs); avoid in arrhythmia risk",
+    "doxepin": "TCA — avoid in patients at risk of serious arrhythmia",
+    "escitalopram": "modest dose-related QTc prolongation; did NOT affect mortality in heart failure trial (MOOD-HF); caution/avoid in serious arrhythmia risk (ECG baseline & 1 wk post-increase)",
+    "fluoxetine": "some evidence of safety post-MI; PK interaction example (CYP inhibition increasing TCA/other antidepressant arrhythmia risk)",
+    "imipramine": "TCA — avoid in patients at risk of serious arrhythmia",
+    "levomilnacipran": "probably no effect on QT at least at therapeutic doses",
+    "lofepramine": "exception among TCAs — lacks overdose arrhythmogenicity & low FTI (despite desipramine metabolite being a potent K+ channel blocker); oddly linked to increased MI risk in one primary care study",
+    "milnacipran": "probably no effect on QT at least at therapeutic doses",
+    "mirtazapine": "clear evidence of safety post-MI; low FTI; very low arrhythmia risk",
+    "moclobemide": "medium FTI; QTc prolongation reported in overdose; use with caution or avoid in serious arrhythmia risk (ECG baseline & 1 wk post-increase)",
+    "nortriptyline": "TCA — mixed data on cardiac arrest in clinical use; FTI varied widely (0.6 to 39.2, partly from postmortem double-counting as amitriptyline metabolite); avoid in serious arrhythmia risk",
+    "reboxetine": "low FTI in overdose",
+    "sertraline": "RECOMMENDED post-MI (clear safety evidence; may improve CV risk factors); prolongs QT by 5-10ms only at supratherapeutic 400mg/day (not normal clinical doses)",
+    "trazodone": "QTc prolongation reported in overdose; one trial suggested SSRIs & trazodone decrease MI risk",
+    "trimipramine": "TCA — avoid in patients at risk of serious arrhythmia",
+    "venlafaxine": "limited Na+ / weak hERG K+ antagonism; no ECG changes at therapeutic or 450mg/day doses; arrhythmia rare even in massive OD (medium FTI likely inflated by channelling to severe/suicidal patients); caution/avoid in serious arrhythmia risk (ECG baseline & 1 wk post-increase)",
+    "vilazodone": "no effect on cardiac conduction",
+    "vortioxetine": "no effect on QT"
+  },
+  "synonyms": [
+    "QTc prolongation",
+    "Brugada syndrome",
+    "Fatal Toxicity Index",
+    "FTI",
+    "hERG",
+    "ECG monitoring",
+    "sudden cardiac death",
+    "torsades de pointes"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Antidepressant-induced arrhythmia",
+    "book_pages": "411-415",
+    "pdf_pages": "435-439",
+    "tables_figures": [
+      "Summary clinical guidance & ECG monitoring protocol (p.413)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Sertraline (recommended post-MI & in arrhythmia-risk patients)",
+      "drug_id": "sertraline",
+      "start_dose": "Standard starting dose",
+      "usual_dose": "50-200mg/day",
+      "max_dose": "200mg/day (QTc +5-10ms only at supratherapeutic 400mg/day)",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Recommended post-MI; other SSRIs (e.g. fluoxetine) and mirtazapine are also likely safe. Systematic review found no adverse mortality effect for any SSRI in heart failure."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PREFERRED AGENTS IN PATIENTS AT RISK OF ARRHYTHMIA OR POST-MI: Choose SERTRALINE (recommended post-MI; clear safety evidence; may improve CV risk factors), or MIRTAZAPINE (clear post-MI safety evidence; low FTI). Other SSRIs (fluoxetine, citalopram/escitalopram in CAD/HF trials) and non-tricyclics generally carry a very low risk of inducing arrhythmia (vortioxetine, agomelatine, vilazodone, desvenlafaxine, levomilnacipran, milnacipran have no clear QT effect).",
+      "drug": "Sertraline or Mirtazapine",
+      "drug_id": "sertraline",
+      "dose": "Standard therapeutic dose",
+      "duration": "Standard treatment course",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CAUTION / AVOID LIST IN SERIOUS ARRHYTHMIA RISK (heart failure, LVH, previous arrhythmia, or recent MI): Use BUPROPION, CITALOPRAM, ESCITALOPRAM, MOCLOBEMIDE, and VENLAFAXINE with caution or avoid in patients at risk of serious arrhythmia. If any of these 5 drugs is used in an at-risk patient -> perform an ECG at BASELINE and 1 WEEK AFTER EVERY DOSE INCREASE.",
+      "drug": "Bupropion / Citalopram / Escitalopram / Moclobemide / Venlafaxine",
+      "drug_id": "citalopram",
+      "dose": "Lowest effective dose; avoid top of range where possible",
+      "duration": "ECG at baseline and 1 week after every dose increase",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "AVOID TCAs (EXCEPT LOFEPRAMINE) IN SERIOUS ARRHYTHMIA RISK: TCAs block cardiac Na+ channels (and variably K+ channels), causing PR, QRS, and QT prolongation and Brugada syndrome (marked in overdose; high FTI). Avoid TCAs completely (except lofepramine) in patients at risk of serious arrhythmia. If a TCA cannot be avoided -> seek CARDIOLOGY SPECIALIST ADVICE and perform ECG at BASELINE, 1 WEEK AFTER EACH DOSE INCREASE, and PERIODICALLY throughout treatment (ECG is more meaningful and useful for TCA toxicity than plasma level monitoring).",
+      "drug": "Tricyclics (except lofepramine)",
+      "drug_id": "amitriptyline",
+      "dose": "Avoid completely if possible; if unavoidable, lowest dose + cardiology input",
+      "duration": "ECG at baseline, 1 week after each increase, and periodically",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "HIGH-DOSE & INTERACTION ECG SCREENING: Arrhythmogenic potential is dose-related. Consider ECG monitoring in ALL patients prescribed doses towards the top of the licensed range, or co-prescribed drugs that add pharmacokinetic risk (e.g. fluoxetine) or pharmacodynamic risk (e.g. diuretics causing hypokalaemia).",
+      "drug": "Dose- & interaction-triggered ECG monitoring",
+      "drug_id": "fluoxetine",
+      "dose": "Review dose ceilings & interacting drugs (CYP inhibitors, diuretics)",
+      "duration": "At high doses or after adding interacting medication",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with Tricyclic antidepressant on clinical monitoring",
+      "action": "Use ECG monitoring (PR, QRS, QT intervals) rather than plasma level monitoring as the primary, more meaningful marker of cardiotoxicity."
+    },
+    {
+      "condition": "Overdose risk / Fatal Toxicity Index (FTI) stratification (p.412)",
+      "action": "High FTI: all TCAs EXCEPT lofepramine. Medium FTI: venlafaxine (likely inflated by channelling to severe/suicidal patients) and moclobemide. Low FTI: SSRIs (including citalopram/escitalopram despite QTc prolongation in ~1/3 of overdoses), mirtazapine, reboxetine, and lofepramine."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antidepressant Arrhythmia Risk, QTc Profile, Overdose FTI & ECG Protocol (pp.411-413)",
+      "headers": [
+        "Risk tier / Drug group",
+        "QTc & cardiac conduction profile",
+        "Overdose FTI & clinical evidence",
+        "Prescribing & ECG monitoring rule"
+      ],
+      "rows": [
+        [
+          "Lowest risk / Preferred post-MI: Sertraline, Mirtazapine (also Vortioxetine, Agomelatine, Vilazodone, Desvenlafaxine, Levomilnacipran, Milnacipran)",
+          "No clinically significant QTc effect at therapeutic doses (sertraline +5-10ms only at 400mg/day; agomelatine none even supratherapeutic; desvenlafaxine none even in OD)",
+          "Low FTI (SSRIs, mirtazapine). Clear post-MI safety for sertraline & mirtazapine; no adverse HF mortality for SSRIs",
+          "Sertraline recommended post-MI; mirtazapine & other SSRIs also likely safe. Routine ECG not required unless top-of-range dose or interacting drugs."
+        ],
+        [
+          "Caution / Avoid in serious arrhythmia risk: Bupropion, Citalopram, Escitalopram, Moclobemide, Venlafaxine",
+          "Modest dose-related QTc rise (citalopram/escitalopram; CYP2C19-influenced); QTc rise mainly in OD (bupropion, moclobemide, rare venlafaxine — venlafaxine shows no ECG change up to 450mg/day)",
+          "Low FTI (citalopram/escitalopram); Medium FTI (venlafaxine [channelling bias], moclobemide)",
+          "Use with caution or avoid in HF, LVH, prior arrhythmia, or recent MI. If used -> ECG at BASELINE and 1 WEEK after every dose increase."
+        ],
+        [
+          "Avoid completely in serious arrhythmia risk: TCAs (amitriptyline, clomipramine, dosulepin, doxepin, imipramine, nortriptyline, trimipramine) — EXCEPTION: Lofepramine",
+          "Potent cardiac Na+ & variable K+ channel blockade -> PR, QRS, QT prolongation & Brugada syndrome (low absolute risk outside OD/high doses per NMA)",
+          "High FTI for all TCAs except lofepramine (low FTI; one study noted MI association with lofepramine)",
+          "Avoid TCAs (except lofepramine) in serious arrhythmia risk. If unavoidable -> CARDIOLOGY advice + ECG at baseline, 1 week after each dose increase, and periodically (ECG > plasma levels)."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "12-lead ECG (PR, QRS, QTc intervals)",
+      "when": "Baseline & 1 week after EVERY dose increase for bupropion/citalopram/escitalopram/moclobemide/venlafaxine in arrhythmia-risk patients; PLUS periodically for unavoidable TCAs; also consider at top-of-range doses or with PK (e.g. fluoxetine) / PD (e.g. diuretics) interactions",
+      "action_threshold": "Consult cardiology for unavoidable TCAs in cardiac disease; ECG is more meaningful than plasma levels for TCA toxicity."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Conflicting cohort data in elderly patients (both increased arrhythmia risk and no increased risk reported).",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Depression itself increases CVD and sudden cardiac death (platelet activation, reduced HRV, inactivity, diabetes). Meta-analysis suggests antidepressants overall may associate with atrial fibrillation but NOT ventricular arrhythmias or sudden cardiac death. Sertraline recommended post-MI; avoid TCAs (except lofepramine) in serious arrhythmia risk.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Avoid TCAs (except lofepramine) completely in patients at risk of serious arrhythmia (heart failure, LVH, previous arrhythmia, or recent MI); if unavoidable, obtain cardiology advice and perform serial ECGs.",
+    "Use bupropion, citalopram, escitalopram, moclobemide, and venlafaxine with caution or avoid in serious arrhythmia risk; if prescribed, obtain ECG at baseline and 1 week after every dose increase.",
+    "For TCAs, ECG monitoring is a more meaningful and useful indicator of toxicity than plasma level monitoring.",
+    "Consider ECG monitoring in ALL patients on top-of-range doses or co-prescribed CYP inhibitors (e.g. fluoxetine) or electrolyte-depleting drugs (e.g. diuretics)."
+  ],
+  "notes": [
+    "Fatal Toxicity Index (FTI = overdose deaths per million FP10 prescriptions) reflects more than cardiotoxicity alone (also serotonin syndrome, seizures, coma, prescribing channelling, and postmortem metabolite double-counting such as nortriptyline from amitriptyline).",
+    "Book pp.413-415 contain References 1-71."
+  ],
+  "verify_flags": [
+    "Typos (Book pp.411-412 | PDF pp.435-436): p.411 para 5 prints 'CYP219' instead of 'CYP2C19' and 'arrythmia'; p.412 para 2 prints 'ventricular arrythmias' and 'increased risk of arrythmias'.",
+    "Mismatched reference superscripts (Book p.412 | PDF p.436, Relative cardiotoxicity para 2): 'nortriptyline, the FTI of which has been estimated at 0.6^16 and 39.2^12 and several values in between.^67' — Refs 16 (Whyte 2003) and 12 (Colbridge 1999) are venlafaxine overdose studies rather than nortriptyline FTI studies (likely carry-over superscripts from an earlier edition; Ref 67 is Taylor et al. 2024 on TCA cardiovascular safety)."
+  ],
+  "status": "approved"
+}

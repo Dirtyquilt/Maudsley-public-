@@ -1,0 +1,181 @@
+{
+  "id": "ch07-drug-choice-in-pregnancy-p4",
+  "title": "Drug Choice in Pregnancy (Part 4 of 4): Perinatal Guidelines, Regulatory Alerts & Landmark Teratogenicity Evidence Index (Refs 54-223)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "pregnancy-prescribing"
+  ],
+  "drug_tags": [
+    "carbamazepine",
+    "duloxetine",
+    "lamotrigine",
+    "lithium",
+    "methylphenidate",
+    "modafinil",
+    "pregabalin",
+    "sertraline",
+    "topiramate",
+    "valproate",
+    "venlafaxine",
+    "zolpidem"
+  ],
+  "drug_roles": {
+    "carbamazepine": "EURAP/UK & Ireland/Cochrane registries (Refs 163-164, 168, 178) quantify NTD & malformation risks compared with valproate & lamotrigine",
+    "duloxetine": "Nationwide Scandinavian & US propensity-matched cohorts (Refs 124, 127) confirm no major malformation/stillbirth rise, with small PPH signal",
+    "lamotrigine": "EURAP & gestational clearance studies (Refs 178-181) confirm lower teratogenicity than valproate/carbamazepine and radical pregnancy clearance rise requiring frequent TDM",
+    "lithium": "Munk-Olsen 2018 (Ref 146), Fornaro 2020 (Ref 145), Boyle 2017 (Ref 151) & Cohen JM 2019 (Ref 155) define modern lithium cardiac & obstetric risk profiles",
+    "methylphenidate": "International Pregnancy Safety Study Consortium (Huybrechts 2018, Ref 219) & Suarez 2024 (Ref 223) define small cardiac signal & absence of child neurodevelopmental risk",
+    "modafinil": "UK MHRA Drug Safety Update 2020 (Ref 220) & Damkier JAMA 2020 (Ref 221) mandate avoiding modafinil in pregnancy + contraception for 2 months post-cessation",
+    "pregabalin": "Nordic 4-country cohort (Dudukina 2023, Ref 193) & UK MHRA 2022 alert (Ref 194) require risk counselling and effective contraception",
+    "sertraline": "Placental passage (Hendrick 2003, Ref 89), PPHN NMA (Masarwa 2019, Ref 96) & delayed neonatal adaptation (Cornet 2024, Ref 93) anchor sertraline as 1st-line SSRI",
+    "topiramate": "EMA 2023 pregnancy prevention measures (Ref 190), Hernandez-Diaz 2018 oral clefts (Ref 188) & Bjork 2022 neurodevelopmental cohort (Ref 189)",
+    "valproate": "UK MHRA 2023 two-specialist rule (Ref 195), Cochrane/NEAD neurodevelopment (Refs 168-171) & Jentink NEJM 2010 (Ref 166)",
+    "venlafaxine": "2022 SNRI meta-analysis (Lou 2022, Ref 120) & Richardson 2019 prospective cohort (Ref 121) confirm SNRIs are not major teratogens",
+    "zolpidem": "Meng Lancet Psychiatry 2023 (Ref 210) on late-pregnancy BZD/Z-drug stillbirth/preterm risk & Wang 2010 (Ref 213) on C-section"
+  },
+  "synonyms": [
+    "pregnancy references",
+    "NICE CG192",
+    "NICE NG235",
+    "MHRA valproate",
+    "MHRA pregabalin",
+    "MHRA modafinil",
+    "EURAP",
+    "COPE 2023"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in pregnancy (References 54-223)",
+    "book_pages": "729-733",
+    "pdf_pages": "753-757",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Authoritative perinatal prescribing guidelines & statutory UK/EU pregnancy-prevention alerts",
+      "drug_id": "",
+      "dose": "Cross-check NICE CG192 (Ref 51), NICE NG235 (Ref 142), COPE 2023 (Ref 52), ACOG 2023 (Ref 6) & UK MHRA alerts for valproate (Ref 195), pregabalin (Ref 194) & modafinil (Ref 220)",
+      "evidence": "Book pp.729-733 index References 54-223 underpinning Parts 1-3 of Drug Choice in Pregnancy."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "REGULATORY PREGNANCY-PREVENTION MANDATES (Refs 190, 194, 195, 220): Four non-negotiable statutory alerts govern prescribing to women of child-bearing potential: (1) VALPROATE (UK MHRA 2023, Ref 195) — no initiation <55y or continuation in child-bearing potential unless two specialists document no other effective/tolerated treatment; (2) TOPIRAMATE (EMA 2023, Ref 190) — contraindicated in pregnancy (clefts, SGA, ASD/ID); (3) MODAFINIL (UK MHRA 2020, Ref 220) — avoid in pregnancy & maintain contraception for 2 months after stopping; (4) PREGABALIN (UK MHRA 2022, Ref 194) — inform of small malformation risk & advise effective contraception.",
+      "drug": "UK MHRA & EMA Pregnancy Prevention Alerts (Valproate, Topiramate, Modafinil, Pregabalin)",
+      "drug_id": "valproate",
+      "dose": "Verify documented contraception & specialist sign-off at every review",
+      "duration": "All women of child-bearing potential",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "LANDMARK PERINATAL COHORT & META-ANALYSIS ANCHORS (Refs 54, 61, 89, 93-96, 120, 145-146, 151, 155, 168, 178-181, 210, 219, 223): Rapid bedside citation bank for counselling expectant parents: Antidepressant discontinuation relapse (Cohen JAMA 2006, 68% vs 26%, Ref 54); No causal antidepressant neurodevelopmental link (Suarez JAMA Intern Med 2022, Ref 61); Sertraline lowest placental transfer & lower PNAS/PPHN (Refs 89, 93, 96); SNRIs not major teratogens (Lou 2022, Ref 120); Lithium modern cardiac & obstetric meta-analyses (Munk-Olsen Lancet Psychiatry 2018 Ref 146; Fornaro 2020 Ref 145; Boyle 2017 Ebstein's Ref 151; Cohen JM 2019 Ref 155); EURAP & Cochrane anticonvulsant teratogenicity/neurodevelopment (Refs 163, 168, 178); Lamotrigine radical pregnancy clearance rise (Refs 179-181); Late BZD/Z-drug stillbirth & preterm birth (Meng Lancet Psychiatry 2023, Ref 210); Stimulant cardiac/neurodevelopmental cohorts (Huybrechts 2018 Ref 219; Suarez 2024 Ref 223).",
+      "drug": "Evidence-grounded perinatal counselling reference index",
+      "drug_id": "lithium",
+      "dose": "Consult Parts 1-3 (pp.713-728) for complete drug algorithms and Boxes 7.1-7.4",
+      "duration": "Point-of-care reference",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient or obstetric colleague asks for primary evidence on prenatal antidepressant or stimulant neurodevelopment",
+      "action": "Cite Suarez et al. JAMA Intern Med 2022 (Ref 61, antidepressants) and Suarez et al. JAMA Psychiatry 2024 / Bang Madsen 2023 (Refs 222-223, ADHD stimulants) — no causal increase in child neurodevelopmental disorders after controlling for maternal illness."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Landmark Perinatal Guidelines, Statutory Alerts & Cohort Studies (Book pp.729-733, Refs 54-223)",
+      "headers": [
+        "Ref #",
+        "Study / Regulatory Guideline",
+        "Bedside Takeaway"
+      ],
+      "rows": [
+        [
+          "Ref 54",
+          "Cohen LS et al. JAMA 2006",
+          "Stopping antidepressants in pregnancy -> 68% relapse vs 26% continuing"
+        ],
+        [
+          "Ref 61",
+          "Suarez EA et al. JAMA Intern Med 2022",
+          "Antidepressant exposure in pregnancy NOT causally linked to child neurodevelopmental disorders"
+        ],
+        [
+          "Refs 89, 93, 96",
+          "Hendrick 2003; Cornet 2024; Masarwa 2019",
+          "Sertraline lowest placental passage & possibly lower PNAS/PPHN than other SSRIs"
+        ],
+        [
+          "Ref 120 & 124",
+          "Lou 2022 (SNRI MA); Huybrechts BMJ 2020",
+          "SNRIs not major teratogens; small postpartum haemorrhage risk with duloxetine/SNRIs"
+        ],
+        [
+          "Ref 142",
+          "NICE NG235 (Intrapartum care 2023)",
+          "Advises additional newborn monitoring after maternal SSRI/SNRI use"
+        ],
+        [
+          "Refs 145-146, 151, 155",
+          "Fornaro 2020; Munk-Olsen 2018; Boyle 2017; Cohen JM 2019",
+          "Lithium Ebstein's risk smaller than older estimates; no placenta-mediated/preterm rise in Cohen JM 2019"
+        ],
+        [
+          "Refs 168, 178-181",
+          "Bromley Cochrane 2014; EURAP 2018; De Haan/Karanam/Clark",
+          "Valproate high NTD/neurodev risk; lamotrigine safer but clearance rises radically in pregnancy"
+        ],
+        [
+          "Refs 190, 194, 195",
+          "EMA Topiramate 2023; UK MHRA Pregabalin 2022 & Valproate 2023",
+          "Statutory pregnancy-prevention rules (valproate 2-specialist sign-off; avoid topiramate; pregabalin contraception)"
+        ],
+        [
+          "Ref 210",
+          "Meng LC et al. Lancet Psychiatry 2023",
+          "Late-pregnancy BZD/Z-drug use substantially elevates stillbirth & preterm birth"
+        ],
+        [
+          "Refs 219-221, 223",
+          "Huybrechts 2018; MHRA Modafinil 2020; Suarez 2024",
+          "Avoid modafinil (+2m contraception post-stop); stimulants not linked to child neurodev disorders"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Annual/pre-conception pregnancy-prevention compliance audit",
+      "when": "Before prescribing and at every review for women of child-bearing potential",
+      "action_threshold": "Verify statutory compliance for valproate (2 specialists), topiramate, carbamazepine, modafinil (+2m contraception) and pregabalin."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Reference backbone (Refs 54-223) supporting Parts 1-3 of Drug Choice in Pregnancy (pp.713-728).",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Book pp.729-733 consist entirely of References 54-223; consult Parts 1-3 (pp.713-728) for complete drug protocols and Boxes 7.1-7.4."
+  ],
+  "notes": [
+    "References 1-53 appear at the end of Part 3 (pp.727-728), including NICE CG192 (Ref 51), COPE 2023 (Ref 52), ACOG 2023 (Ref 6) and the 2023 US/Nordic 6.5M-woman antipsychotic study (Ref 18)."
+  ],
+  "verify_flags": [
+    "Brand-name misspelling in reference list (Book p.731 | PDF p.755, Ref 139): Prints 'Pharmacia Ltd. Erdronax' instead of 'Edronax' (reboxetine).",
+    "Cross-reference mix-ups verified against this reference list (Book pp.731-732): Ref 155 (Cohen JM 2019, anticonvulsant/lithium pregnancy outcomes) was mistakenly cited as Ref 170 (Cohen MJ 2019, NEAD 6y cognition) on p.725; Ref 187 (Bromley 2016) was cited instead of Ref 188 (Hernandez-Diaz 2018) for topiramate clefts on p.724.",
+    "Tracking parameters left in reference URL (Book p.733 | PDF p.757, Ref 220): Gov.UK modafinil URL retains raw email UTM query string ('?utm_source=e-shot&utm_medium=email&utm_campaign=DSU_November2020split1')."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,190 @@
+{
+  "id": "ch10-bariatric-surgery-p2",
+  "title": "Bariatric Surgery (Part 2 of 2): Perioperative Lithium Protocol, Miscellaneous Agents (Table 10.19), General Timelines (Boxes 10.5–10.6), Weight Regain & Alcohol/Suicide Risks",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "cardiac-metabolic-endocrine-comorbidities"
+  ],
+  "drug_tags": [
+    "diazepam",
+    "lisdexamfetamine",
+    "lithium",
+    "methadone",
+    "methylphenidate",
+    "midazolam",
+    "modafinil",
+    "pregabalin",
+    "zolpidem"
+  ],
+  "drug_roles": {
+    "diazepam": "Table 10.19 Benzodiazepines (Ref 46): Bioavailability probably unaffected post-bariatric surgery, with SHORTER time to peak concentration (faster sedation onset)",
+    "lisdexamfetamine": "Table 10.19 (Ref 47): Single-dose case-control study showed NO significant PK difference post-RYGB for lisdexamfetamine or d-amfetamine; monitor interindividual AEs & efficacy",
+    "lithium": "PERIOPERATIVE LITHIUM PROTOCOL (p.853, Ref 40): Pre-op level + mood scale; drink 2.5-3 L/day fluid; post-op lithium + renal function WEEKLY x6w -> 2-WEEKLY x6m -> MONTHLY to 1y; reduce dose if level rises >25% or approaches 1.2mmol/L; WITHHOLD if signs of toxicity",
+    "methadone": "Table 10.19 CRITICAL TOXICITY ALERT (Ref 48): SUBSTANTIAL INCREASE in bioavailability after sleeve gastrectomy (likely faster gastric emptying) -> consider plasma level & QTc monitoring!",
+    "methylphenidate": "Table 10.19 (Refs 49-50): Conflicting data — both malabsorption post-RYGB (fixed by transdermal patch) AND toxicity reported -> monitor closely",
+    "midazolam": "Table 10.19 Benzodiazepines (Ref 45): Bioavailability probably unaffected, faster Tmax post-bariatric surgery",
+    "modafinil": "Table 10.19: No data available on absorption after bariatric surgery",
+    "pregabalin": "Table 10.19 (Ref 17): INCREASED levels shortly after surgery, then DECREASED levels long-term -> monitor early toxicity & late loss of efficacy",
+    "zolpidem": "Table 10.19 (Refs 32, 51): Non-significant lower in vitro dissolution post-RYGB; food delays onset -> take on an EMPTY STOMACH"
+  },
+  "synonyms": [
+    "lithium bariatric protocol",
+    "Table 10.19",
+    "Box 10.5",
+    "Box 10.6",
+    "methadone sleeve gastrectomy",
+    "alcohol gastric bypass"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Bariatric surgery",
+    "book_pages": "853-856",
+    "pdf_pages": "877-880",
+    "tables_figures": [
+      "Table 10.19 Miscellaneous agents in bariatric surgery (p.853)",
+      "Box 10.5 General recommendations for prescribing in bariatric surgery (p.854)",
+      "Box 10.6 General management strategies for patients demonstrating signs of reduced bioavailability (p.854)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Perioperative Lithium Protocol: 2.5–3 L/day Fluids + Weekly Levels/U&Es (x6w) -> 2-Weekly (x6m) -> Monthly (to 1y)",
+      "drug_id": "lithium",
+      "dose": "Cut dose if lithium level rises >25% or approaches 1.2 mmol/L; WITHHOLD immediately if signs of toxicity; alert clinician immediately for dehydration/severe vomiting",
+      "evidence": "Expert perioperative consensus (p.853, Ref 40) preventing severe post-bariatric lithium toxicity & bradycardia."
+    },
+    {
+      "drug": "Structured 3-Phase Bariatric Prescribing Plan (Box 10.5) & 6 Malabsorption Rescue Strategies (Box 10.6)",
+      "drug_id": "",
+      "dose": "Pre-op: do NOT pre-emptively raise doses; switch MR/EC -> IR/liquid. 0–6w: monitor withdrawal/relapse/toxicity. >6w–1y: watch rebound toxicity if doses were raised; consider returning to pre-op regimen at 1 year",
+      "evidence": "Boxes 10.5–10.6 (p.854): Interindividual absorption shifts are unpredictable and often temporary — never assume permanent malabsorption without re-evaluating."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "LITHIUM AROUND THE TIME OF BARIATRIC SURGERY (p.853): Follow all 7 mandatory steps: (1) Measure lithium plasma level & perform scale-based mood rating PRE-OPERATIVELY (and switch to lithium citrate liquid per Part 1); (2) Educate patient pre-op to drink 2.5–3 LITRES of fluid per day (including liquid meal replacements); (3) Monitor lithium levels AND renal function POST-OPERATIVELY: WEEKLY for 6 weeks (as fluid intake increases), then EVERY 2 WEEKS for 6 months, then MONTHLY until 1 year post-op, before resuming routine monitoring; (4) If lithium rises by >25% OR approaches 1.2 mmol/L -> consider reducing dose; (5) WITHHOLD lithium immediately if clinical signs of toxicity appear & review dose; (6) Instruct patient to alert their physician/psychiatrist immediately for ANY drop in food/fluid intake or severe vomiting; (7) Monitor mental state periodically with formal rating scales.",
+      "drug": "Strict Lithium + Renal Monitoring Schedule (Weekly x6w -> 2-Weekly x6m -> Monthly to 1y)",
+      "drug_id": "lithium",
+      "dose": "Target 2.5–3 L/day fluids; cut dose if >25% jump or near 1.2 mmol/L; withhold for toxicity",
+      "duration": "1 full year post-bariatric surgery before returning to standard lithium monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MISCELLANEOUS AGENTS & BOXES 10.5–10.6 PROTOCOLS (pp.853-854, Table 10.19): (1) METHADONE: SUBSTANTIAL bioavailability INCREASE after sleeve gastrectomy (faster gastric emptying) -> consider plasma level & QTc monitoring (overdose/arrhythmia risk!). (2) PREGABALIN: Levels RISE shortly post-op then FALL long-term -> watch early toxicity & late loss of efficacy. (3) METHYLPHENIDATE: Conflicting reports of BOTH malabsorption post-RYGB (resolved w/ transdermal patch) & toxicity. (4) LISDEXAMFETAMINE: Single-dose RYGB PK unchanged (monitor clinically). (5) BENZODIAZEPINES: Bioavailability probably unaffected, SHORTER Tmax (faster onset!). (6) ZOLPIDEM: Take on EMPTY STOMACH (food delays onset). (7) NO DATA: Antimuscarinics, modafinil, orexin antagonists, solriamfetol. BOX 10.6 — 6 STRATEGIES FOR REDUCED BIOAVAILABILITY: (a) Non-oral routes (e.g. depots); (b) Divide doses (small pouch capacity); (c) Switch MR/PR/DR -> IR; (d) Switch solid tablets -> liquid/orodispersible; (e) Switch large tablets (>10 mm) -> smaller; (f) If doses were escalated for early malabsorption, MONITOR FOR EMERGENT TOXICITY as absorption normalises (consider returning to pre-op regimen at 1 year per Box 10.5!).",
+      "drug": "Monitor Methadone (toxicity/QTc), Pregabalin (biphasic levels) & apply Boxes 10.5–10.6",
+      "drug_id": "methadone",
+      "dose": "Consider methadone TDM & ECG post-sleeve; apply 6 Box 10.6 strategies if malabsorption occurs",
+      "duration": "Monitor throughout first post-operative year",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "WEIGHT REGAIN, ALCOHOL PK & POST-OP SUICIDE / OPIOID RISKS (pp.854-855): (1) WEIGHT REGAIN: ~70% regain >10% of lowest post-op weight within 5 years — avoid high-weight-gain psychotropics where possible (conflicting data, though SNRIs/TCAs & obesogenic drugs linked to reduced weight loss; BED, alcohol misuse & depression predict regain). (2) ALCOHOL: RYGB causes ACCELERATED alcohol absorption, HIGHER peak BAC, LONGER elimination & HIGHER RISK OF ALCOHOL USE DISORDER (less clear for sleeve; no change for gastric banding) -> counsel every RYGB patient! (3) WIDER PSYCHIATRIC SAFETY: Severe mental illness (schizophrenia, bipolar disorder) is NOT an absolute contraindication — surgery can be effective with close monitoring! However, while many patients improve mentally, depression & eating disorders can persist/re-emerge/develop de novo, AND there is an INCREASED POST-OPERATIVE RISK OF SELF-HARM, SUICIDE, ALCOHOL DISORDER AND OPIOID MISUSE.",
+      "drug": "Avoid obesogenic drugs; screen actively for AUD, opioid misuse, ED relapse & suicide post-op",
+      "drug_id": "",
+      "dose": "Structured mental-health & substance-use follow-up for >=1–5 years post-surgery",
+      "duration": "Pages 855-856 list References 1–57 for Bariatric Surgery",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient maintained on methadone undergoes sleeve gastrectomy",
+      "action": "Monitor closely for opioid oversedation, respiratory depression and QTc prolongation — sleeve gastrectomy can substantially increase methadone bioavailability via accelerated gastric emptying (Ref 48); consider TDM and ECG monitoring and dose reduction."
+    },
+    {
+      "condition": "Patient whose psychotropic dose was increased during the first 6 weeks post-op develops new adverse effects months later",
+      "action": "Suspect normalisation of gut absorption or weight-loss-driven clearance reduction (Boxes 10.5–10.6) — check plasma levels where available and step back down toward the pre-surgical regimen (review formally at 1 year)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 10.5: Three-Phase Prescribing & Monitoring Plan for Bariatric Surgery (p.854)",
+      "headers": [
+        "Phase",
+        "Mandatory Clinical Actions"
+      ],
+      "rows": [
+        [
+          "Before surgery",
+          "Do NOT routinely increase doses; rate mental state w/ validated scales & consider baseline TDM; switch MR/EC -> IR tablets or liquids; educate lithium patients on 2.5-3 L/day fluids"
+        ],
+        [
+          "After surgery (0–6 weeks)",
+          "Rate mental state w/ validated scales; monitor closely for malabsorption (relapse, withdrawal) & toxicity; serial TDM (lithium/renal WEEKLY x6w); apply Box 10.6 strategies if malabsorbing; withhold & reassess if toxic"
+        ],
+        [
+          "After surgery (>6 weeks to 1 year)",
+          "Continue regular scale-based monitoring x1 year (lithium/renal 2-weekly x6m -> monthly to 1y); watch REBOUND TOXICITY if doses were raised early; consider returning to pre-surgical regimen at 1 year"
+        ]
+      ]
+    },
+    {
+      "title": "Table 10.19: Miscellaneous Psychotropics & Substance Risks Post-Bariatric Surgery (pp.853-855)",
+      "headers": [
+        "Agent / Substance",
+        "Post-Bariatric Pharmacokinetic & Safety Profile"
+      ],
+      "rows": [
+        [
+          "Methadone",
+          "SUBSTANTIAL bioavailability INCREASE post-sleeve gastrectomy -> consider TDM & QTc monitoring!"
+        ],
+        [
+          "Pregabalin",
+          "Increased levels shortly post-op -> DECREASED levels long-term (monitor early toxicity & late relapse)"
+        ],
+        [
+          "Methylphenidate / Lisdexamfetamine",
+          "MPH: conflicting (both malabsorption fixed by patch & toxicity reported); Lisdexamfetamine: single-dose RYGB PK unchanged"
+        ],
+        [
+          "Benzodiazepines / Zolpidem",
+          "BZDs: bioavailability unchanged, SHORTER Tmax; Zolpidem: take on empty stomach"
+        ],
+        [
+          "Alcohol (RYGB)",
+          "Accelerated absorption, higher Cmax, slower elimination & HIGHER risk of alcohol use disorder (no change w/ gastric banding)"
+        ],
+        [
+          "Antimuscarinics / Modafinil / Orexins / Solriamfetol",
+          "No bariatric absorption data available"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Lithium + U&Es (weekly x6w -> 2-weekly x6m -> monthly to 1y), validated mood/psychosis scales, methadone TDM/ECG & post-op suicide/AUD/opioid screen",
+      "when": "Pre-op, 0–6 weeks, 6 weeks–1 year and long-term follow-up",
+      "action_threshold": "Cut lithium if level rises >25% or nears 1.2 mmol/L (withhold if toxic); cut methadone for oversedation/QTc; actively intervene for post-op self-harm, AUD or opioid misuse."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Monitor renal function alongside EVERY post-bariatric lithium level (weekly x6w -> 2-weekly x6m -> monthly to 1y).",
+    "hepatic": "",
+    "cardiac": "Monitor ECG/QTc closely if methadone bioavailability spikes after sleeve gastrectomy.",
+    "substance_use": "HIGH POST-OP RISK: RYGB accelerates alcohol absorption/Cmax and increases alcohol use disorder; post-bariatric surgery also carries increased risk of OPIOID MISUSE, self-harm and suicide."
+  },
+  "warnings": [
+    "LITHIUM TOXICITY EMERGENCY: Withhold lithium if ANY toxicity signs occur, cut dose if level jumps >25% or approaches 1.2 mmol/L, and instruct patients to report vomiting or poor fluid intake (<2.5–3 L/day) IMMEDIATELY.",
+    "METHADONE OVERDOSE / QTc RISK AFTER SLEEVE GASTRECTOMY: Bioavailability can rise substantially — monitor plasma levels, sedation and ECG.",
+    "INCREASED POST-OP SUICIDE, SELF-HARM, ALCOHOL & OPIOID MISUSE RISK — maintain close mental-health follow-up even when weight loss succeeds.",
+    "REBOUND TOXICITY: Early post-op dose escalations can become toxic months later as absorption normalises or weight drops — reassess at 1 year."
+  ],
+  "notes": [
+    "Severe mental illness (schizophrenia, bipolar disorder) is NOT an absolute contraindication to bariatric surgery when closely monitored.",
+    "Completes all 8 priority topics of Chapter 10 (HIV, Epilepsy, Parkinson's Disease, Atrial Fibrillation & Bariatric Surgery)."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,218 @@
+{
+  "id": "ch01-equivalent-doses",
+  "title": "Equivalent doses of antipsychotics",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "schizophrenia",
+    "switching-stopping-antipsychotics",
+    "antipsychotic-lai-depots"
+  ],
+  "drug_tags": [
+    "chlorpromazine",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "pericyazine",
+    "perphenazine",
+    "pimozide",
+    "sulpiride",
+    "trifluoperazine",
+    "zuclopenthixol",
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "blonanserin",
+    "brexpiprazole",
+    "cariprazine",
+    "clotiapine",
+    "iloperidone",
+    "lumateperone",
+    "lurasidone",
+    "melperone",
+    "molindone",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "quetiapine",
+    "risperidone",
+    "sertindole",
+    "xanomeline-trospium",
+    "ziprasidone",
+    "clozapine"
+  ],
+  "drug_roles": {
+    "chlorpromazine": "reference standard (100mg/day) for FGA equivalent doses (Table 1.4)",
+    "flupentixol": "approximate FGA equivalent dose — oral & LAI (Table 1.4)",
+    "fluphenazine": "approximate FGA equivalent dose — oral & LAI (Table 1.4)",
+    "haloperidol": "approximate FGA equivalent dose — oral & LAI (Table 1.4)",
+    "pericyazine": "approximate FGA equivalent dose — oral (Table 1.4)",
+    "perphenazine": "approximate FGA equivalent dose — oral (Table 1.4)",
+    "pimozide": "approximate FGA equivalent dose — oral (Table 1.4)",
+    "sulpiride": "approximate FGA equivalent dose — oral (Table 1.4)",
+    "trifluoperazine": "approximate FGA equivalent dose — oral (Table 1.4)",
+    "zuclopenthixol": "approximate FGA equivalent dose — oral & LAI (Table 1.4)",
+    "amisulpride": "approximate SGA equivalent dose (Table 1.5)",
+    "aripiprazole": "approximate SGA equivalent dose — oral & LAI (Table 1.5)",
+    "asenapine": "approximate SGA equivalent dose — sublingual & patch (Table 1.5)",
+    "blonanserin": "equivalence unknown at time of writing (Table 1.5)",
+    "brexpiprazole": "approximate SGA equivalent dose (Table 1.5)",
+    "cariprazine": "approximate SGA equivalent dose (Table 1.5)",
+    "clotiapine": "approximate equivalent dose — listed under SGAs in Table 1.5",
+    "iloperidone": "approximate SGA equivalent dose (Table 1.5)",
+    "lumateperone": "approximate SGA equivalent dose — expert consensus (Table 1.5)",
+    "lurasidone": "approximate SGA equivalent dose (Table 1.5)",
+    "melperone": "approximate equivalent dose — listed under SGAs in Table 1.5",
+    "molindone": "approximate equivalent dose — listed under SGAs in Table 1.5",
+    "olanzapine": "approximate SGA equivalent dose — oral & LAI (Table 1.5)",
+    "paliperidone": "approximate SGA equivalent dose — LAI (Table 1.5)",
+    "pimavanserin": "approximate SGA equivalent dose — expert consensus (Table 1.5)",
+    "quetiapine": "approximate SGA equivalent dose (Table 1.5)",
+    "risperidone": "approximate SGA equivalent dose — oral & LAIs; ~1.5mg ≈ 100mg chlorpromazine (Table 1.5)",
+    "sertindole": "approximate SGA equivalent dose — expert consensus (Table 1.5)",
+    "xanomeline-trospium": "equivalence unknown at time of writing (listed as 'Xanomeline' in Table 1.5)",
+    "ziprasidone": "approximate SGA equivalent dose (Table 1.5)",
+    "clozapine": "excluded from equivalence tables (distinct titration, high plasma variability, different mechanism)"
+  },
+  "synonyms": [
+    "chlorpromazine equivalents",
+    "CPZ equivalents",
+    "dose equivalence",
+    "antipsychotic conversion",
+    "Table 1.4",
+    "Table 1.5"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Equivalent doses",
+    "book_pages": "14-16",
+    "pdf_pages": "38-40",
+    "tables_figures": [
+      "Table 1.4",
+      "Table 1.5"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use Table 1.4 (FGAs, referenced to chlorpromazine 100mg/day) or Table 1.5 (SGAs, mutual approximate daily/LAI equivalences) only as a rough guide when switching antipsychotics.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Approximate bridge between tables: 100mg chlorpromazine ≈ 1.5mg risperidone",
+      "duration": "",
+      "if_no_response": "Always titrate according to individual clinical response and tolerability rather than relying mechanically on calculated equivalents."
+    },
+    {
+      "n": 2,
+      "action": "Exclude clozapine from equivalence calculations — always initiate clozapine using its dedicated titration schedule regardless of prior antipsychotic dose.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Use dedicated clozapine initiation schedule",
+      "duration": "",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching between an FGA and an SGA",
+      "action": "Very approximately, 100mg chlorpromazine ≈ 1.5mg risperidone (Table 1.5 uses risperidone 4mg as the anchor level alongside olanzapine 10mg, quetiapine 400mg, aripiprazole 15mg, amisulpride 400mg)."
+    },
+    {
+      "condition": "Converting to/from FGA depots (Table 1.4)",
+      "action": "Table 1.4 expresses depot equivalents per week (e.g. flupentixol decanoate 10mg/week, haloperidol decanoate 15mg/week); adjust to actual 2- to 4-weekly injection interval when prescribing."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.4 Equivalent doses of FGAs (referenced to chlorpromazine 100mg/day)",
+      "headers": [
+        "Formulation",
+        "Drug",
+        "Approximate equivalent dose",
+        "Range of values in literature"
+      ],
+      "rows": [
+        ["Oral", "Chlorpromazine", "100mg/day", "Reference"],
+        ["Oral", "Flupentixol", "3mg/day", "2–3mg/day"],
+        ["Oral", "Fluphenazine", "2mg/day", "1–5mg/day"],
+        ["Oral", "Haloperidol", "2mg/day", "1.5–5mg/day"],
+        ["Oral", "Pericyazine", "10mg/day", "10mg/day"],
+        ["Oral", "Perphenazine", "10mg/day", "5–10mg/day"],
+        ["Oral", "Pimozide", "2mg/day", "1.33–2mg/day"],
+        ["Oral", "Sulpiride", "200mg/day", "133–300mg/day"],
+        ["Oral", "Trifluoperazine", "5mg/day", "2.5–5mg/day"],
+        ["Oral", "Zuclopenthixol", "25mg/day", "25–60mg/day"],
+        ["LAI", "Flupentixol decanoate", "10mg/week", "10–20mg/week"],
+        ["LAI", "Fluphenazine decanoate", "5mg/week", "1–12.5mg/week"],
+        ["LAI", "Haloperidol decanoate", "15mg/week", "5–25mg/week"],
+        ["LAI", "Zuclopenthixol decanoate", "100mg/week", "40–100mg/week"]
+      ]
+    },
+    {
+      "title": "Table 1.5 Approximate equivalent doses of SGAs (mutually equivalent target doses)",
+      "headers": [
+        "Formulation",
+        "Drug",
+        "Approximate equivalent dose"
+      ],
+      "rows": [
+        ["Oral", "Amisulpride", "400mg"],
+        ["Oral", "Aripiprazole", "15mg"],
+        ["Oral", "Asenapine", "10mg"],
+        ["Oral", "Blonanserin", "~"],
+        ["Oral", "Brexpiprazole", "2mg"],
+        ["Oral", "Cariprazine", "1.5mg"],
+        ["Oral", "Clotiapine", "100mg"],
+        ["Oral", "Iloperidone", "12mg"],
+        ["Oral", "Lumateperone", "21mg*"],
+        ["Oral", "Lurasidone", "80mg (74mg base)"],
+        ["Oral", "Melperone", "300mg"],
+        ["Oral", "Molindone", "50mg"],
+        ["Oral", "Olanzapine", "10mg"],
+        ["Oral", "Pimavanserin", "17mg*"],
+        ["Oral", "Quetiapine", "400mg"],
+        ["Oral", "Risperidone", "4mg"],
+        ["Oral", "Sertindole", "10mg*"],
+        ["Oral", "Xanomeline", "~"],
+        ["Oral", "Ziprasidone", "80mg"],
+        ["LAI", "Aripiprazole 1-monthly", "300mg/month"],
+        ["LAI", "Aripiprazole lauroxil", "441mg every 2 months"],
+        ["LAI", "Olanzapine pamoate", "405mg/4 weeks"],
+        ["LAI", "Paliperidone palmitate", "100mg/month"],
+        ["LAI", "Risperidone (Consta)", "50mg/2 weeks"],
+        ["LAI", "Risperidone (Okedi)", "100mg/4 weeks"],
+        ["LAI", "Risperidone (Uzedy)", "100mg/month or 200mg every 2 months"],
+        ["Patch", "Asenapine", "5.7mg/24 hr"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Dose equivalence tables are only a rough guide and are NO substitute for clinical titration.",
+    "Clozapine is deliberately excluded because of its distinct initial titration requirement, large inter-individual dose–plasma level variability, and probable distinct mechanism of action.",
+    "Do not confuse Table 1.4 weekly depot equivalents with 2- or 4-weekly injection doses."
+  ],
+  "notes": [
+    "Very approximately: 100mg chlorpromazine ≈ 1.5mg risperidone.",
+    "~ Unknown equivalence at time of writing.",
+    "* Expert consensus recommendation."
+  ],
+  "verify_flags": [
+    "Table 1.4 (book p.14, PDF p.38): LAI equivalent doses are stated per week (not per 2–4 week injection interval).",
+    "Table 1.5 (book p.15, PDF p.39): Lists 'Clotiapine', 'Melperone', and 'Molindone' under SGAs – oral, and lists 'Xanomeline' (without trospium) and 'Blonanserin' as '~' (unknown equivalence). Also note oral paliperidone is omitted from Table 1.5 (only paliperidone palmitate LAI 100mg/month is listed)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,168 @@
+{
+  "id": "ch01-first-generation-antipsychotics-place-in-therapy",
+  "title": "First-Generation Antipsychotics – Place in Therapy: Therapeutic Index, NbN/Data-Driven Clusters, Efficacy & TD/EPS Trade-Offs",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "schizophrenia",
+    "extrapyramidal-symptoms",
+    "tardive-dyskinesia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "flupentixol",
+    "haloperidol",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "perphenazine",
+    "quetiapine",
+    "risperidone",
+    "sulpiride",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "amisulpride": "Data-driven taxonomy cluster: relatively pure D2 antagonism; slightly more efficacious than some FGAs; raises prolactin MORE than FGAs",
+    "flupentixol": "Commonly prescribed FGA depot preparation retaining an important clinical role",
+    "haloperidol": "Frequent PRN choice and commonly prescribed depot; extremely narrow EPS-free therapeutic index (~4.0–4.5 mg/day); in RCT vs paliperidone palmitate, efficacy was identical, weight/prolactin lower, but akathisia, parkinsonism, and numerically TD were higher",
+    "lurasidone": "Data-driven taxonomy cluster: relatively low D2 antagonism (alongside partial agonists)",
+    "olanzapine": "Data-driven taxonomy cluster: high muscarinic affinity; wide EPS-free therapeutic window (text prints 5–40 mg/day; note UK licensed max 20 mg/day); slightly more efficacious than some FGAs",
+    "paliperidone": "Raises prolactin MORE than FGAs; in LAI RCT vs low-dose haloperidol decanoate, efficacy was identical with less EPS/TD but more weight gain and prolactin elevation",
+    "perphenazine": "Main FGA comparator in CATIE pragmatic trial, showing few important effectiveness differences vs SGAs",
+    "quetiapine": "Data-driven taxonomy cluster: high muscarinic affinity (alongside olanzapine)",
+    "risperidone": "Data-driven taxonomy cluster: serotonergic antagonism; slightly more efficacious than some FGAs; raises prolactin MORE than FGAs",
+    "sulpiride": "Main FGA comparator in CUtLASS pragmatic trial, showing few important effectiveness differences vs SGAs",
+    "zuclopenthixol": "Commonly prescribed FGA depot preparation retaining an important clinical role"
+  },
+  "synonyms": [
+    "FGA place in therapy",
+    "typical antipsychotics",
+    "CATIE CUtLASS",
+    "data-driven antipsychotic taxonomy",
+    "haloperidol vs paliperidone LAI",
+    "FGA tardive dyskinesia"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "First-generation antipsychotics – place in therapy",
+    "book_pages": "49-51",
+    "pdf_pages": "73-75",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "FGAs Remain Valid Alternatives When SGAs Are Poorly Tolerated (e.g. Metabolic Risk), Preferred by Patients, or Needed as PRN / Depots — Use Lowest Effective Dose",
+      "drug_id": "haloperidol",
+      "dose": "Always prescribe the lowest effective dose (e.g. haloperidol EPS-free window is very narrow, ~4.0–4.5 mg/day) and observe closely for acute EPS, dysphoria, hyperprolactinaemia, and tardive dyskinesia",
+      "evidence": "Maudsley 15e (pp.49–50): CATIE (perphenazine) and CUtLASS (sulpiride) showed few major effectiveness differences vs SGAs; haloperidol decanoate matched paliperidone palmitate efficacy with less weight/prolactin gain but significantly more akathisia/parkinsonism and numerically higher TD."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BEYOND FGA VS SGA — THERAPEUTIC INDEX, NbN & 2023 DATA-DRIVEN CLUSTERS (p.49): FGAs (pre-1990) and SGAs (post-1990) are NOT categorically distinct: most SGAs cause dose-related EPS, some raise prolactin MORE than FGAs (risperidone, paliperidone, amisulpride), and all can cause TD (at lower rates); conversely, metabolic/cardiac risks occur with some FGAs too. The real practical difference is the THERAPEUTIC INDEX FOR ACUTE EPS (e.g. haloperidol ~4.0–4.5 mg/day narrow window vs wide EPS-free window for olanzapine). Use Neuroscience-based Nomenclature (NbN, free smartphone app) OR the 2023 in-vitro DATA-DRIVEN TAXONOMY (4 receptor clusters mapping closely to adverse effects): (1) HIGH MUSCARINIC AFFINITY (olanzapine, quetiapine); (2) RELATIVELY LOW D2 ANTAGONISM (partial agonists, lurasidone); (3) SEROTONERGIC ANTAGONISM (risperidone); (4) RELATIVELY PURE D2 ANTAGONISM (amisulpride).",
+      "drug": "Select antipsychotics by receptor/adverse-effect cluster (NbN / 2023 taxonomy) rather than assuming categorical FGA vs SGA differences",
+      "drug_id": "amisulpride",
+      "dose": "Respect narrow EPS therapeutic index when prescribing potent FGAs like haloperidol",
+      "duration": "Individualised drug selection",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CLINICAL ROLE OF OLDER ANTIPSYCHOTICS (pp.49–50): FGAs retain an important clinical role for: (1) PRN medication (e.g. HALOPERIDOL); (2) DEPOT PREPARATIONS (haloperidol, zuclopenthixol, flupentixol remain widely used); (3) VALID ALTERNATIVE TO SGAs when SGAs are poorly tolerated (especially METABOLIC CHANGES) or when preferred by the patient. Efficacy differences are modest: amisulpride, olanzapine, and risperidone may be slightly more efficacious than some FGAs, yet CATIE (mainly perphenazine) and CUtLASS (mainly sulpiride) found few major differences.",
+      "drug": "Consider FGAs (including perphenazine, sulpiride, or low-dose FGA depots) when metabolic intolerance limits SGAs or patients prefer them",
+      "drug_id": "perphenazine",
+      "dose": "Lowest effective dose; avoid high-dose FGA escalation",
+      "duration": "Regular monitoring for EPS, dysphoria, and TD",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "KEY DRAWBACKS OF FGAs — EPS, DYSPHORIA, PROLACTIN & TARDIVE DYSKINESIA (p.50): (1) ACUTE EPS & DYSPHORIA -> Potent D2 antagonism causes akathisia, parkinsonism, and subjective dysphoria (potentially smaller quality-of-life gains than some SGAs); (2) HYPERPROLACTINAEMIA -> Practically unavoidable with FGAs because effective dose overlaps prolactin-raising dose (even asymptomatic elevation disrupts hypothalamic-pituitary-gonadal axis & causes sexual dysfunction; note risperidone/paliperidone/amisulpride raise prolactin even more); (3) TARDIVE DYSKINESIA (TD) -> Very probably MORE frequent with FGAs than SGAs (dose is crucial; dopamine partial agonists likely have the lowest TD risk; note spontaneous TD also occurs in untreated schizophrenia). Even with careful low dosing, TD risk with some FGAs may be unacceptably high — as illustrated by McEvoy 2014 RCT (paliperidone palmitate vs low-dose haloperidol decanoate: IDENTICAL efficacy, more weight/prolactin on paliperidone, but significantly MORE akathisia, parkinsonism, and numerically higher TD on haloperidol).",
+      "drug": "Weigh metabolic/prolactin advantages of low-dose FGAs against higher akathisia, parkinsonism, dysphoria, and TD risks; monitor systematically for TD",
+      "drug_id": "paliperidone",
+      "dose": "Always use lowest effective FGA dose; switch toward a dopamine partial agonist if TD emerges or risk is prohibitive",
+      "duration": "Ongoing movement-disorder surveillance throughout FGA therapy",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient develops severe metabolic syndrome/weight gain on SGAs and prefers an alternative",
+      "action": "A carefully dosed FGA (or low-metabolic SGA such as aripiprazole/lurasidone/amisulpride) is a valid alternative — balance reduced metabolic burden against akathisia, parkinsonism, dysphoria, and TD risks."
+    },
+    {
+      "condition": "Patient on an FGA develops persistent parkinsonism, dysphoria, or early signs of tardive dyskinesia",
+      "action": "Reduce to the lowest effective dose or switch to a lower-TD SGA (dopamine partial agonists likely have the lowest TD risk)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "2023 Data-Driven Receptor Clusters & FGA vs SGA Trade-Offs (pp.49–50)",
+      "headers": [
+        "Cluster / Comparison",
+        "Representative Drugs",
+        "Key Clinical Implications"
+      ],
+      "rows": [
+        [
+          "Cluster 1: High muscarinic affinity",
+          "Olanzapine, quetiapine",
+          "Wide EPS-free therapeutic window; higher metabolic/anticholinergic burden"
+        ],
+        [
+          "Cluster 2: Relatively low D2 antagonism",
+          "Dopamine partial agonists (e.g. aripiprazole), lurasidone",
+          "Lowest TD risk (partial agonists); favourable metabolic/prolactin profile"
+        ],
+        [
+          "Cluster 3: Serotonergic antagonism",
+          "Risperidone",
+          "High positive-symptom efficacy; marked hyperprolactinaemia; dose-related EPS"
+        ],
+        [
+          "Cluster 4: Relatively pure D2 antagonism",
+          "Amisulpride",
+          "High efficacy; marked hyperprolactinaemia"
+        ],
+        [
+          "Head-to-head LAI benchmark (McEvoy 2014)",
+          "Low-dose haloperidol decanoate vs paliperidone palmitate",
+          "Identical efficacy; paliperidone = ↑weight & prolactin; haloperidol = ↑akathisia, ↑parkinsonism, numerically ↑TD"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Regular movement-disorder assessment (akathisia, parkinsonism, tardive dyskinesia), dysphoria/quality of life, prolactin/sexual side effects & physical health",
+      "when": "Baseline, during titration, and periodically throughout maintenance",
+      "action_threshold": "Emergent TD, intolerable akathisia/dysphoria, or symptomatic hyperprolactinaemia warrants dose reduction or switch to a lower-risk SGA."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Cardiovascular and metabolic complications occur across both SGAs and some FGAs.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "TARDIVE DYSKINESIA & ACUTE EPS: FGAs carry higher risk of akathisia, parkinsonism, dysphoria, and TD than SGAs (even at carefully managed doses) — always prescribe the lowest effective dose and observe closely.",
+    "NARROW EPS-FREE WINDOW FOR HALOPERIDOL: Haloperidol's EPS-free therapeutic range is extremely narrow (~4.0–4.5 mg/day).",
+    "PROLACTIN ELEVATION: Practically unavoidable with FGAs (and even greater with risperidone, paliperidone, and amisulpride), affecting hypothalamic function even when asymptomatic."
+  ],
+  "notes": [
+    "CATIE (perphenazine) and CUtLASS (sulpiride) showed few major pragmatic effectiveness differences between FGAs and SGAs.",
+    "Spontaneous dyskinesia can also occur in never-treated schizophrenia."
+  ],
+  "verify_flags": [
+    "OFF-LABEL OLANZAPINE DOSE RANGE & MISNUMBERED CITATIONS (Book pp.49–50 | PDF pp.73–74): Page 49 states olanzapine has 'a wide range of therapeutic doses (5–40mg/day)' without flagging that the UK/BNF licensed maximum is 20 mg/day (40 mg/day is double the licensed ceiling). Additionally, citation numbering on pp.49–50 is disrupted: refs 1–3 are cited for metabolic/cardiac complications in para 1 AND reused for NbN/McCutcheon 2023 taxonomy in para 3, while CATIE on p.50 cites ref 6 (Gründer 2016) instead of Lieberman 2005."
+  ],
+  "status": "approved"
+}

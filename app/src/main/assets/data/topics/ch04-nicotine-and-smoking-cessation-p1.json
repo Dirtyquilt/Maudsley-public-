@@ -1,0 +1,182 @@
+{
+  "id": "ch04-nicotine-and-smoking-cessation-p1",
+  "title": "Nicotine & smoking cessation (Part 1): NICE options, NRT preparations & doses (Table 4.20), varenicline, cytisine & bupropion",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "nicotine-smoking-cessation",
+    "cyp-smoking-alcohol-interactions"
+  ],
+  "drug_tags": [
+    "bupropion",
+    "carbamazepine",
+    "cytisine",
+    "haloperidol",
+    "imipramine",
+    "nicotine-replacement-therapy",
+    "risperidone",
+    "valproate",
+    "varenicline"
+  ],
+  "drug_roles": {
+    "bupropion": "Antidepressant & nicotinic antagonist (>18yo; Cochrane RR 1.60 vs placebo; 3-4x quit odds in SMI; less effective than varenicline/combo NRT): CI in seizure disorders, eating disorders & alcohol dependence; caution manic switch in bipolar; CYP2B6 substrate & CYP2D6 inhibitor (raises imipramine, risperidone, haloperidol)",
+    "carbamazepine": "CYP2B6 inducer: caution with bupropion (may reduce bupropion efficacy)",
+    "cytisine": "Nicotinic partial agonist (>18yo; network MA OR 2.21; Cochrane RR 1.30 vs placebo, RR 1.43 vs NRT, comparable to varenicline; no SMI studies): 25-day course, quit <=Day 5; CI in pregnancy/breastfeeding; avoid with antituberculous drugs",
+    "haloperidol": "CYP2D6 substrate whose plasma levels increase when co-prescribed with bupropion (use lower starting doses)",
+    "imipramine": "CYP2D6 substrate whose plasma levels increase when co-prescribed with bupropion (use lower starting doses)",
+    "nicotine-replacement-therapy": "Licensed >12yo including pregnancy & breastfeeding (8 UK GSL products, Table 4.20): combination NRT (patch + oral/nasal) outperforms single NRT (RR 1.27; network MA OR 1.93); no PK psychotropic interactions; coffee/carbonated drinks block oral NRT absorption; fatal ingested dose 0.5-1g",
+    "risperidone": "CYP2D6 substrate whose plasma levels increase when co-prescribed with bupropion (use lower starting doses)",
+    "valproate": "CYP2B6 inhibitor: caution with bupropion (may increase bupropion adverse effects)",
+    "varenicline": "Selective nicotinic partial agonist (>18yo; network MA OR 2.33; 2023 Cochrane RR 2.32 vs placebo, RR 1.36 vs bupropion, RR 1.25 vs single NRT, ≈ combo NRT; 4-5x quit odds in SMI): avoid pregnancy/breastfeeding; NO excess neuropsychiatric AEs vs placebo/NRT (EAGLES); no PK psychotropic interactions"
+  },
+  "synonyms": [
+    "Table 4.20",
+    "NRT",
+    "Champix",
+    "Zyban",
+    "Cytisinicline",
+    "EAGLES trial",
+    "CYP1A2 smoking cessation",
+    "combination NRT"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Nicotine and smoking cessation",
+    "book_pages": "523-527",
+    "pdf_pages": "547-551",
+    "tables_figures": [
+      "Table 4.20 Nicotine preparations and doses (p.525)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Combination NRT (patch + fast-acting oral/nasal product)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": ">20 cigs/d or <=30 min waking: 21mg/24h or 25mg/16h patch + hourly oral/nasal NRT (Table 4.20)",
+      "evidence": "NICE NG209 first-line (+ behavioural support); Cochrane combo > single NRT (RR 1.27); network MA OR 1.93; safe in >12yo, pregnancy & breastfeeding"
+    },
+    {
+      "drug": "Varenicline (+ behavioural support)",
+      "drug_id": "varenicline",
+      "dose": "Set quit date 1-2 weeks after starting (or within 5 weeks); see Part 2 Table 4.21 for titration",
+      "evidence": "NICE NG209 first-line; network MA OR 2.33; 2023 Cochrane RR 2.32 vs placebo; 4-5x quit odds in SMI; NO excess neuropsychiatric AEs"
+    },
+    {
+      "drug": "Cytisine (+ behavioural support)",
+      "drug_id": "cytisine",
+      "dose": "25-day multiple-dosing course; target quit date <=Day 5 (see Part 2 Table 4.21)",
+      "evidence": "Network MA OR 2.21; Cochrane RR 1.30 vs placebo, RR 1.43 vs NRT, comparable to varenicline (no SMI trials yet)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "OFFER CESSATION TO ALL SMOKERS & CHECK CYP1A2 SUBSTRATES (p.523): NICE NG209 recommends offering stop-smoking support to EVERY smoker including psychiatric in-patients and out-patients (or temporary abstinence treatment if unwilling/unable to quit). Component network meta-analysis top ORs: nicotine vaping (OR 2.37), varenicline (OR 2.33), cytisine (OR 2.21), combination NRT (OR 1.93); efficacy is NOT reduced in mental illness. CRITICAL PK WARNING: tobacco smoke induces CYP1A2 — quitting smoking raises plasma levels of CYP1A2 substrates (e.g. clozapine, olanzapine; see Chapter 11).",
+      "drug": "Combination NRT, Varenicline, Cytisine or Nicotine Vaping + behavioural support",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Always combine with behavioural support; review CYP1A2 psychotropics on smoking cessation",
+      "duration": "See Part 2 Tables 4.21–4.22",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "OPTIMISE NICOTINE REPLACEMENT THERAPY (NRT) TECHNIQUE & DOSING (pp.523-525, Table 4.20): Licensed in UK >12yo, including pregnancy, breastfeeding, temporary abstinence & stopping vaping (8 GSL products: patches, lozenges, gum, sublingual tablets, inhalator, nasal spray, mouth spray, oral strips). Combination NRT beats single NRT (RR 1.27); higher patches (25mg/16h or 21mg/24h) beat lower patches (15mg/16h or 14mg/24h), though ultra-high 42/44mg patches lack clear superiority in general populations (smokers with schizophrenia extract more nicotine per cigarette and may need higher NRT). Correct oral technique: chew gum / suck lozenge until strong taste -> park between cheek & gum -> repeat for 20-30 min. AVOID coffee & carbonated drinks with oral NRT (they block buccal nicotine absorption!). No PK interactions with psychotropics; fatal ingested nicotine threshold ~0.5-1g.",
+      "drug": "Combination NRT (Table 4.20)",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "21mg/24h or 25mg/16h patch (remove 16h patch at bedtime) + oral/nasal PRN within Table 4.20 daily caps",
+      "duration": "Typically up to 12 weeks (safe long-term to prevent relapse)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "VARENICLINE & CYTISINE — NICOTINIC PARTIAL AGONISTS (pp.524-526): Varenicline (>18yo; avoid pregnancy/breastfeeding; 2021 Pfizer nitrosamine recall, generics in some countries): high-certainty superiority over placebo (RR 2.32), bupropion (RR 1.36) & single NRT (RR 1.25), similar to combo NRT; improves quit odds 4-5x in SMI (effective in CVD, COPD, SMI, depression, HIV; inconclusive in asthma/SUD/AUD). Very common AEs (>1/10): nausea, strange dreams, sleep disturbance, headache; NO PK psychotropic interactions; NO excess neuropsychiatric AEs vs placebo/patches (EAGLES). Cytisine (>18yo; CI pregnancy/breastfeeding): similar mechanism, 25-day course (quit <=Day 5); Cochrane RR 1.30 vs placebo, RR 1.43 vs NRT, comparable to varenicline (no SMI trials); AEs include appetite/weight gain, dizziness, mood/anxiety, abnormal dreams, tachycardia, HTN, dry mouth, nausea (less nausea than varenicline); SPC: do NOT use with antituberculous drugs.",
+      "drug": "Varenicline or Cytisine",
+      "drug_id": "varenicline",
+      "dose": "Varenicline: quit 1-2w (or <=5w) | Cytisine: 25-day regimen, quit <=Day 5 (exact doses in Part 2 Table 4.21)",
+      "duration": "12 weeks (varenicline) / 25 days (cytisine)",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "BUPROPION — SECOND-LINE OPTION WITH CRITICAL INTERACTIONS & CONTRAINDICATIONS (p.527): Dopaminergic/adrenergic antidepressant & nicotinic antagonist (>18yo; Cochrane RR 1.60 vs placebo, ≈ single NRT, < varenicline/combo NRT; 3-4x quit odds in SMI; quit within first 2w). CONTRAINDICATED in seizure disorders, eating disorders, and alcohol dependence; caution manic switch in bipolar disorder (very low risk). Common AEs: dizziness, taste changes, GI upset, insomnia (avoid bedtime dose). INTERACTIONS (unlike NRT/varenicline): metabolised by CYP2B6 (caution with inducers carbamazepine/phenytoin & inhibitors e.g. valproate); bupropion & hydroxybupropion INHIBIT CYP2D6 -> raise levels of imipramine, risperidone, haloperidol & narrow-TI CYP2D6 substrates (use lower starting doses).",
+      "drug": "Bupropion",
+      "drug_id": "bupropion",
+      "dose": "Quit within first 2 weeks (exact doses in Part 2 Table 4.21)",
+      "duration": "Up to 9 weeks (63 days)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient takes clozapine, olanzapine or other CYP1A2 substrate and quits smoking",
+      "action": "Stopping tobacco removes CYP1A2 induction and can cause rapid toxic increases in plasma drug levels — monitor levels closely and adjust dose proactively (see Chapter 11)."
+    },
+    {
+      "condition": "Patient has seizure disorder, eating disorder or alcohol dependence",
+      "action": "Bupropion is CONTRAINDICATED — choose combination NRT, varenicline, cytisine, or nicotine vaping."
+    },
+    {
+      "condition": "Patient is pregnant or breastfeeding",
+      "action": "Offer NRT (licensed & first-line); AVOID varenicline and cytisine (contraindicated in pregnancy/breastfeeding)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.20: Nicotine Replacement Therapy (NRT) Preparations and Doses (p.525)",
+      "headers": [
+        "Preparation",
+        "Smoking <20 cigs/day",
+        "Smoking >20 cigs/day or within 30 min of waking"
+      ],
+      "rows": [
+        ["Topical patch: 24h (21, 14, 7mg) or 16h (25, 15, 10mg)", "14mg (24h) or 15mg (16h) patch (see Table 4.21); no efficacy difference 16h vs 24h; remove 16h patch at bedtime", "21mg (24h) or 25mg (16h) patch; remove 16h patch at bedtime"],
+        ["Nasal spray (0.5mg/spray)", "1 spray each nostril when craving; <=2x/hour; max 64 sprays/day", "1 spray each nostril when craving; <=2x/hour; max 64 sprays/day"],
+        ["Oral spray (1mg/spray)", "1-2 sprays when craving; <=2/episode; <=4 sprays/h; max 64 sprays/day", "1-2 sprays when craving; <=2/episode; <=4 sprays/h; max 64 sprays/day"],
+        ["Lozenge (1mg, 2mg, 4mg)", "One 1mg lozenge hourly to prevent craving", "One 2mg or 4mg lozenge hourly; usually <=15 lozenges/day"],
+        ["Gum (2mg, 4mg, 6mg)", "One 2mg piece hourly to prevent craving", "One 4mg or 6mg piece hourly; <=15 pieces of 4mg/day"],
+        ["Inhalator (15mg)", "No more than 6 cartridges of 15mg/day", "No more than 6 cartridges of 15mg/day"],
+        ["Sublingual tablet", "1-2 tablets hourly to prevent craving", "2 tablets hourly; max 40 tablets/day"],
+        ["Mouth strips (2.5mg)", "1 strip hourly to prevent craving", "1 strip hourly; max 15 strips/day"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "CYP1A2 psychotropic levels (e.g. clozapine, olanzapine) on smoking cessation",
+      "when": "Before and shortly after stopping/reducing tobacco smoking",
+      "action_threshold": "Stopping smoking reverses CYP1A2 induction — proactively reduce doses/check levels to prevent toxicity."
+    },
+    {
+      "test": "CYP2D6 & CYP2B6 drug interaction review (bupropion)",
+      "when": "Prior to initiating bupropion",
+      "action_threshold": "Use lower starting doses of CYP2D6 substrates (imipramine, risperidone, haloperidol); monitor efficacy/AEs with carbamazepine/phenytoin/valproate."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "NRT is indicated in pregnancy; AVOID varenicline and cytisine (contraindicated).",
+    "breastfeeding": "NRT is indicated in breastfeeding; AVOID varenicline and cytisine (contraindicated).",
+    "elderly": "",
+    "children": "NRT is licensed in UK for smokers >12 years; varenicline, cytisine & bupropion are indicated for >18 years.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Varenicline is more effective than placebo in cardiovascular disease and COPD.",
+    "substance_use": "Bupropion is CONTRAINDICATED in alcohol dependence; varenicline efficacy in AUD/SUD is inconclusive; smoking cessation works well across SMI (varenicline 4-5x, bupropion 3-4x vs placebo)."
+  },
+  "warnings": [
+    "Stopping tobacco smoking removes CYP1A2 induction and can cause toxic plasma rises of clozapine, olanzapine and other CYP1A2 substrates.",
+    "Bupropion is CONTRAINDICATED in seizure disorders, eating disorders, and alcohol dependence, and strongly inhibits CYP2D6 (raising imipramine, risperidone, haloperidol).",
+    "Coffee and carbonated drinks block buccal absorption of oral NRT products.",
+    "Cytisine should NOT be co-administered with antituberculous drugs and is contraindicated in pregnancy/breastfeeding."
+  ],
+  "notes": [
+    "In 2021 Pfizer recalled varenicline due to N-nitroso-varenicline impurity limits; generic versions are available in some countries.",
+    "NRT and varenicline have NO known pharmacokinetic interactions with psychotropic medications."
+  ],
+  "verify_flags": [
+    "Typo (Book p.523 | PDF p.547, para 4): prints 'component network mental analysis' instead of 'component network meta-analysis'.",
+    "Typo (Book p.527 | PDF p.551, Bupropion Adverse effects): prints 'metabolised by CY2D6' instead of 'CYP2D6'."
+  ],
+  "status": "approved"
+}

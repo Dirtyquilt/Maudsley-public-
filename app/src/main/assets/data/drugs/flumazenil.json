@@ -1,0 +1,18 @@
+{
+  "id": "flumazenil",
+  "generic_name": "Flumazenil",
+  "drug_class": "Benzodiazepine Antagonist",
+  "brands": [
+    "Anexate"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-acutely-disturbed-or-violent-behaviour-p2",
+    "ch01-acutely-disturbed-or-violent-behaviour-p3",
+    "ch03-benzodiazepines-and-disinhibition",
+    "ch03-benzodiazepines-in-the-treatment-of-psychiatric-disorders",
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch05-rapid-tranquillisation-rt-in-children-and-adolescents"
+  ],
+  "is_example": false
+}

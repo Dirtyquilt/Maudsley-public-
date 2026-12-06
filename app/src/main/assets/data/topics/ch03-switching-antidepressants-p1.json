@@ -1,0 +1,248 @@
+{
+  "id": "ch03-switching-antidepressants-p1",
+  "title": "Switching antidepressants (Part 1): general principles, serotonin syndrome & Table 3.7 (Agomelatine to Reboxetine)",
+  "is_example": false,
+  "type": "switching",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "switching-stopping-antidepressants",
+    "major-depressive-disorder",
+    "antidepressant-adverse-effects-interactions"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "bupropion",
+    "citalopram",
+    "clomipramine",
+    "desvenlafaxine",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluvoxamine",
+    "imipramine",
+    "mirtazapine",
+    "moclobemide",
+    "paroxetine",
+    "phenelzine",
+    "reboxetine",
+    "selegiline",
+    "sertraline",
+    "tranylcypromine",
+    "trazodone",
+    "venlafaxine",
+    "vortioxetine"
+  ],
+  "drug_roles": {
+    "agomelatine": "no known discontinuation syndrome (slow withdrawal still advised); does NOT mitigate withdrawal of other antidepressants; DO NOT co-administer with fluvoxamine or viloxazine (CYP1A2 inhibition)",
+    "bupropion": "CYP2D6 inhibitor (unlicensed for depression in UK); cross-taper cautiously with low-dose clomipramine/TCA; wait 2 weeks before MAOIs",
+    "citalopram": "worked cross-taper example (citalopram 40mg -> 20mg -> 10mg -> 5mg -> 2.5mg over 4 weeks while introducing mirtazapine)",
+    "clomipramine": "taper & stop before SSRIs/SNRIs/vortioxetine (start low dose; fluoxetine 10mg/day); wait 3 weeks before MAOIs and 1 week before moclobemide",
+    "desvenlafaxine": "SNRI target/source in Table 3.7 switching matrix",
+    "duloxetine": "SNRI target/source in Table 3.7 switching matrix",
+    "escitalopram": "SSRI target/source in Table 3.7 switching matrix",
+    "fluoxetine": "active metabolite norfluoxetine persists 5 weeks after stopping — wait 4-7 days before SSRI/SNRI/TCA/bupropion, 2 weeks before clomipramine, 5-6 weeks before MAOIs/moclobemide; steady state takes 1-2 weeks so direct switch to fluoxetine risks 80% activity drop without brief overlap",
+    "fluvoxamine": "potent CYP1A2 inhibitor (also CYP2C/3A4); wait 4 days before agomelatine, 1 week before MAOIs/moclobemide; direct switch possible to other SSRIs/vortioxetine/SNRIs",
+    "imipramine": "3-week washout specified in footnote j with MAOIs",
+    "mirtazapine": "worked cross-taper example (15mg -> 30mg -> 45mg if needed over 4 weeks); wait 2 weeks before MAOIs, 1 week before moclobemide",
+    "moclobemide": "taper and stop then wait 24 hours before switching to ANY other antidepressant (including irreversible MAOIs); severe serotonin syndrome risk if combined with SSRIs",
+    "paroxetine": "example of direct stop-start switch risk to fluoxetine (80% effective activity drop on day 1)",
+    "phenelzine": "irreversible MAOI — wait 2 weeks before all other antidepressants (3 weeks before clomipramine/imipramine per Table 3.7), except cross-taper cautiously to agomelatine",
+    "reboxetine": "wait 1 week before MAOIs/moclobemide; switching to reboxetine monotherapy is no longer recommended (footnote e)",
+    "selegiline": "MAOI — follow Table 3.7 MAOI washout rules (2 weeks before most antidepressants; 3 weeks before clomipramine/imipramine; cross-taper cautiously to agomelatine)",
+    "sertraline": "SSRI target/source in Table 3.7 switching matrix",
+    "tranylcypromine": "irreversible MAOI — follow Table 3.7 MAOI washout rules (2 weeks before most antidepressants; 3 weeks before clomipramine/imipramine; cross-taper cautiously to agomelatine)",
+    "trazodone": "target/source in Table 3.7 switching matrix",
+    "venlafaxine": "SNRI target/source in Table 3.7 switching matrix",
+    "vortioxetine": "long half-life SSRI-like multimodal target/source; probable exception to needing overlap when switching directly to fluoxetine"
+  },
+  "synonyms": [
+    "Table 3.7",
+    "cross-taper",
+    "antidepressant switch",
+    "washout",
+    "serotonin syndrome",
+    "fluoxetine washout",
+    "MAOI washout"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Switching antidepressants",
+    "book_pages": "366-369",
+    "pdf_pages": "390-393",
+    "tables_figures": [
+      "Worked cross-taper example (p.366)",
+      "Table 3.7 Antidepressant switching guide: Agomelatine to Reboxetine (pp.368-369)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DEFAULT STRATEGY — CAUTIOUS CROSS-TAPERING (over 2-4 weeks): Avoid abrupt withdrawal unless a serious adverse event mandates immediate cessation. Gradually reduce the first antidepressant while slowly introducing the second; judge speed by tolerability (extended hyperbolic tapering may be needed if withdrawal emerges). Absent inhibitory PK interactions, keep the combined dose below 100% of maximum dose (e.g. 50% max of Drug A + 50% max of Drug B).",
+      "drug": "Cross-taper example: Citalopram -> Mirtazapine",
+      "drug_id": "citalopram",
+      "dose": "Citalopram 40mg -> Wk1 20mg -> Wk2 10mg -> Wk3 5mg -> Wk4 2.5mg | Mirtazapine Nil -> Wk1 15mg -> Wk2 30mg -> Wk3 30mg -> Wk4 45mg (if required)",
+      "duration": "Usually 2-4 weeks (longer if withdrawal emerges)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "WHEN DIRECT SWITCHING MAY BE POSSIBLE: (1) Treatment duration <3-4 weeks (usually safe to stop abruptly and start the new antidepressant the next day). (2) Switching between SSRIs or drugs with a similar mode of action — usually reduce the first drug to its minimum effective dose before direct switch to the minimum effective dose of the second.",
+      "drug": "Within-class SSRI / SNRI direct switch",
+      "drug_id": "sertraline",
+      "dose": "Reduce Drug A to minimum effective dose -> direct switch to minimum effective dose of Drug B",
+      "duration": "Immediate (except fluoxetine — see Step 3)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "FLUOXETINE STOP-START WARNING: Fluoxetine takes 1-2 weeks to reach steady state. After a single 20mg dose (e.g. direct switch from paroxetine 20mg), fluoxetine plasma concentration is only ~20% of steady state — effectively an 80% drop in antidepressant activity, making withdrawal almost inevitable. Some overlap of a few days is advisable when switching directly TO fluoxetine (vortioxetine is a probable exception due to its long half-life). When switching FROM fluoxetine, active metabolite interactions persist for 5 weeks.",
+      "drug": "Fluoxetine",
+      "drug_id": "fluoxetine",
+      "dose": "Allow a few days' overlap when switching TO fluoxetine; washout 4-7 days (SSRI/SNRI/TCA/bupropion), 2 weeks (clomipramine), or 5-6 weeks (MAOIs/moclobemide) when switching FROM fluoxetine",
+      "duration": "Overlap a few days (to fluoxetine); 4 days to 6 weeks washout (from fluoxetine)",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "CONTRAINDICATED CO-ADMINISTRATION & MANDATORY WASHOUTS: Never co-administer MAOIs (including moclobemide) with SSRIs, SNRIs, clomipramine, or other high-serotonin agents (severe/fatal serotonin syndrome). Never co-administer agomelatine with fluvoxamine or viloxazine (potent CYP1A2 inhibition).",
+      "drug": "MAOIs / Moclobemide / Fluvoxamine / Agomelatine",
+      "drug_id": "phenelzine",
+      "dose": "Follow exact Table 3.7 washout intervals before starting target antidepressant",
+      "duration": "24 hours (from moclobemide) up to 5-6 weeks (from fluoxetine to MAOI/moclobemide)",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching FROM or TO Agomelatine",
+      "action": "Agomelatine is a melatonin agonist / 5-HT2C antagonist with no monoamine uptake inhibition — it will NOT mitigate withdrawal from other antidepressants (still taper agomelatine slowly as precaution). Absolutely avoid co-administration with fluvoxamine (wait 4 days after stopping fluvoxamine) or viloxazine (wait 48 hours after stopping viloxazine)."
+    },
+    {
+      "condition": "Emergent Serotonin Syndrome during switching",
+      "action": "Stop all serotonergic agents immediately and assess severity: Mild (insomnia, anxiety, nausea, diarrhoea, hypertension, tachycardia, hyper-reflexia); Moderate (agitation, myoclonus, tremor, mydriasis, flushing, diaphoresis, low fever <38.5°C); Severe (severe hyperthermia, confusion, rigidity, respiratory failure, coma, death — medical emergency)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.7 (Part 1): Switching Antidepressants — FROM Agomelatine to Reboxetine (pp.368-369)",
+      "headers": [
+        "From antidepressant",
+        "Direct switch / Cross-taper cautiously",
+        "Stop & washout / Special low-dose start",
+        "Key PK & footnote cautions"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "Cross-taper cautiously: Bupropion, Clomipramine, Fluoxetine, MAOIs (phenelzine, tranylcypromine, selegiline), Moclobemide, Mirtazapine, Reboxetine, Trazodone, Other SSRIs & Vortioxetine, SNRIs, TCAs",
+          "Stop agomelatine then start: Fluvoxamine; Viloxazine",
+          "No monoamine uptake effect; does NOT prevent withdrawal of other drugs; avoid co-administration with CYP1A2 inhibitors (fluvoxamine, viloxazine)."
+        ],
+        [
+          "Bupropion",
+          "Cross-taper cautiously: Agomelatine, Fluoxetine, Fluvoxamine, Mirtazapine, Reboxetine, Trazodone, Other SSRIs & Vortioxetine, SNRIs, Viloxazine",
+          "Cross-taper cautiously with low-dose: Clomipramine, TCAs. Taper & stop then start: Moclobemide. Taper & stop then wait 2 weeks then start: MAOIs",
+          "CYP2D6 inhibitor (caution with CYP2D6 substrates like TCAs/clomipramine/vortioxetine); unlicensed for depression in UK."
+        ],
+        [
+          "Clomipramine",
+          "Cross-taper cautiously: Agomelatine, Bupropion, Mirtazapine, Reboxetine, Trazodone, TCAs, Viloxazine",
+          "Taper & stop then start: Fluoxetine at 10mg/day; low-dose Fluvoxamine; low-dose Other SSRIs/Vortioxetine; low-dose SNRI. Taper & stop then wait 1 week: Moclobemide. Taper & stop then wait 3 weeks: MAOIs",
+          "Potent SRI — do NOT cross-taper with SSRIs, SNRIs, or MAOIs (serotonin toxicity risk)."
+        ],
+        [
+          "Fluoxetine",
+          "Cross-taper cautiously: Agomelatine, Mirtazapine, Reboxetine, Trazodone, Viloxazine",
+          "Stop fluoxetine then wait 4-7 days then start: Bupropion; Fluvoxamine; low-dose Other SSRIs/Vortioxetine; SNRIs; low-dose TCAs. Wait 2 weeks: low-dose Clomipramine. Wait 5-6 weeks: MAOIs; Moclobemide",
+          "Active metabolite (norfluoxetine) persists 5 weeks after stopping; CYP2D6 inhibitor."
+        ],
+        [
+          "Fluvoxamine",
+          "Direct switch possible: Fluoxetine^, Other SSRIs & Vortioxetine, SNRIs. Cross-taper cautiously: Bupropion, Reboxetine, Trazodone, Viloxazine; Mirtazapine (start 15mg — see verify flag); TCAs (with low-dose TCA)",
+          "Taper & stop then start low-dose: Clomipramine. Taper & stop then wait 4 days: Agomelatine. Taper & stop then wait 1 week: MAOIs; Moclobemide",
+          "Potent CYP1A2 inhibitor (also CYP2C/3A4) — high interaction risk. ^Allow a few days' overlap when switching directly to fluoxetine."
+        ],
+        [
+          "MAOIs (Phenelzine, Tranylcypromine, Selegiline)",
+          "Cross-taper cautiously: Agomelatine",
+          "Taper & stop then wait 2 weeks then start: Bupropion, Fluoxetine, Fluvoxamine, other MAOIs, Moclobemide, Mirtazapine, Reboxetine, Trazodone, Other SSRIs & Vortioxetine, SNRIs, TCAs (wait 3 weeks for Imipramine — footnote j). Wait 3 weeks: Clomipramine",
+          "Severe/fatal serotonin syndrome & hypertensive crisis risk; verify 2-week vs 3-week clomipramine/imipramine note (see verify_flags)."
+        ],
+        [
+          "Moclobemide",
+          "None (washout required for all switches)",
+          "Taper & stop then wait 24 hours then start: ALL antidepressants (Agomelatine, Bupropion, Clomipramine, Fluoxetine, Fluvoxamine, MAOIs, Mirtazapine, Reboxetine, Trazodone, Other SSRIs & Vortioxetine, SNRIs, TCAs, Viloxazine)",
+          "Reversible inhibitor of MAO-A (RIMA); 24-hour washout sufficient before all agents including irreversible MAOIs."
+        ],
+        [
+          "Mirtazapine",
+          "Cross-taper cautiously: Agomelatine, Bupropion, Clomipramine, Fluoxetine, Fluvoxamine, Reboxetine, Trazodone, Other SSRIs & Vortioxetine, SNRIs, TCAs, Viloxazine",
+          "Taper & stop then wait 1 week: Moclobemide. Taper & stop then wait 2 weeks: MAOIs",
+          "No direct switch listed; cautious cross-taper over 2-4 weeks with all non-MAOI classes."
+        ],
+        [
+          "Reboxetine",
+          "Cross-taper cautiously: Agomelatine, Bupropion, Clomipramine, Fluoxetine, Fluvoxamine, Mirtazapine, Trazodone, Other SSRIs & Vortioxetine, SNRIs, TCAs, Viloxazine",
+          "Taper & stop then wait 1 week: MAOIs; Moclobemide",
+          "Footnote e: Switching TO reboxetine as antidepressant monotherapy is no longer recommended."
+        ]
+      ]
+    },
+    {
+      "title": "Serotonin Syndrome Severity Spectrum (p.367)",
+      "headers": [
+        "Severity",
+        "Clinical features"
+      ],
+      "rows": [
+        [
+          "Mild",
+          "Insomnia, anxiety, nausea, diarrhoea, hypertension, tachycardia, hyper-reflexia"
+        ],
+        [
+          "Moderate",
+          "Agitation, myoclonus, tremor, mydriasis, flushing, diaphoresis, low fever (<38.5°C)"
+        ],
+        [
+          "Severe",
+          "Severe hyperthermia, confusion, rigidity, respiratory failure, coma, death"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Tolerability, withdrawal symptoms & early signs of serotonin syndrome",
+      "when": "Throughout cross-taper / washout period (typically 2-4 weeks or longer if withdrawal occurs)",
+      "action_threshold": "Slow taper if withdrawal emerges; stop all serotonergic agents immediately if myoclonus, hyper-reflexia, agitation, diaphoresis, or fever develops."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Co-administration of MAOIs (including moclobemide) with SSRIs, SNRIs, or clomipramine is absolutely contraindicated due to severe/fatal serotonin syndrome.",
+    "Do NOT co-administer agomelatine with fluvoxamine or viloxazine (potent CYP1A2 inhibition).",
+    "Fluoxetine active metabolite (norfluoxetine) persists 5 weeks after stopping — wait 5-6 weeks before starting an MAOI or moclobemide.",
+    "Keep combined antidepressant dose below 100% of maximum licensed dose during cross-tapering (provided no inhibitory PK interaction exists)."
+  ],
+  "notes": [
+    "Table 3.7 advice is partly derived from manufacturers' information and published data and partly theoretical; exercise caution in every individual switch.",
+    "See ch03-switching-antidepressants-p2 for the remainder of Table 3.7 (FROM Trazodone, Other SSRIs & Vortioxetine, SNRIs, Tricyclics, and Viloxazine) and full footnotes a-k.",
+    "Viloxazine is a selective NRI licensed for ADHD in the US (not indexed as a standalone drug in this app; included in Table 3.7 text for completeness)."
+  ],
+  "verify_flags": [
+    "Ambiguous wording in Table 3.7 (Book p.369 | PDF p.393): row 'Fluvoxamine' -> column 'Mirtazapine' prints 'Cross-taper cautiously then start mirtazapine at 15mg' — contradictory phrasing because cross-tapering already involves starting mirtazapine while tapering fluvoxamine (likely intended 'Taper and stop then start mirtazapine at 15mg' or 'Cross-taper cautiously starting mirtazapine at 15mg').",
+    "Asymmetric/possibly transposed washout footnotes in Table 3.7 (Book pp.368-369 | PDF pp.392-393): row 'MAOIs' -> 'Clomipramine' specifies 'wait for 3 weeks' and row 'MAOIs' -> 'TCAs' carries footnote j ('Wait 3 weeks in the case of imipramine'), whereas a 2-week washout governs MAOI enzyme regeneration and the 3-week washout classically applies in the reverse direction (from clomipramine/imipramine -> MAOIs) due to TCA half-lives; reproduced verbatim for fidelity."
+  ],
+  "status": "approved"
+}

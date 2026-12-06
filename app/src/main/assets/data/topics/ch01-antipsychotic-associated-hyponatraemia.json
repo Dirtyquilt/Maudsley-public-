@@ -1,0 +1,193 @@
+{
+  "id": "ch01-antipsychotic-associated-hyponatraemia",
+  "title": "Antipsychotic-Associated Hyponatraemia: Water Intoxication, Drug-Induced SIADH, Pseudohyponatraemia & Management (Table 1.42)",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-hyponatraemia-bp-vte",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "bupropion",
+    "carbamazepine",
+    "cariprazine",
+    "clonidine",
+    "clozapine",
+    "fluoxetine",
+    "haloperidol",
+    "lithium",
+    "mianserin",
+    "naloxone",
+    "naltrexone",
+    "olanzapine",
+    "paliperidone",
+    "pimozide",
+    "propranolol",
+    "quetiapine",
+    "risperidone",
+    "trazodone",
+    "valbenazine"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Implicated in case reports/series of antipsychotic-induced SIADH",
+    "bupropion": "Listed among miscellaneous off-label agents tried for psychogenic polydipsia/water intoxication (limited data)",
+    "carbamazepine": "Major concomitant anticonvulsant implicated in SIADH (additive hyponatraemia risk with antipsychotics); also listed among limited-data polydipsia trials",
+    "cariprazine": "Implicated in case reports/series of antipsychotic-induced SIADH",
+    "clonidine": "Listed among miscellaneous agents tried for psychogenic polydipsia/water intoxication (limited data)",
+    "clozapine": "DUAL ROLE: Implicated in SIADH case reports AND desmopressin used for clozapine enuresis can cause severe hyponatraemia; HOWEVER, clozapine is the BEST-EVIDENCED antipsychotic to TREAT water intoxication / psychogenic polydipsia (normalises plasma osmolality and raises urine osmolality independent of mental state improvement)",
+    "fluoxetine": "Antidepressant class adds to SIADH risk; also listed among limited-data trials for psychogenic polydipsia",
+    "haloperidol": "High-D2-affinity FGA implicated in SIADH (FGAs carry stronger SIADH association than SGAs in Swedish & FAERS data) and associated with water intoxication/polydipsia via D2 supersensitivity hypothesis",
+    "lithium": "SIADH option (Table 1.42): May be effective for SIADH, BUT is potentially toxic AND hyponatraemia itself predisposes to lithium toxicity",
+    "mianserin": "Listed among miscellaneous agents tried for psychogenic polydipsia (limited data)",
+    "naloxone": "Listed among miscellaneous agents tried for psychogenic polydipsia (limited data)",
+    "naltrexone": "Listed among miscellaneous agents tried for psychogenic polydipsia (limited data)",
+    "olanzapine": "Implicated in SIADH case reports; mixed positive and negative reports for treating water intoxication/polydipsia (weak evidence vs clozapine)",
+    "paliperidone": "Implicated in case reports/series of antipsychotic-induced SIADH (including fatal/NMS-associated cases)",
+    "pimozide": "Implicated in case reports/series of antipsychotic-induced SIADH",
+    "propranolol": "Listed among miscellaneous agents tried for psychogenic polydipsia (limited data)",
+    "quetiapine": "Implicated in SIADH case reports; one positive case report for polydipsia/water intoxication (weak evidence vs clozapine)",
+    "risperidone": "Implicated in SIADH case reports; mixed positive and negative reports for water intoxication/polydipsia (weak evidence vs clozapine)",
+    "trazodone": "Listed among miscellaneous agents tried for psychogenic polydipsia (limited data)",
+    "valbenazine": "Implicated in severe SIADH (additive risk when co-prescribed with antipsychotics)"
+  },
+  "synonyms": [
+    "antipsychotic SIADH",
+    "psychogenic polydipsia",
+    "water intoxication",
+    "pseudohyponatraemia",
+    "tolvaptan",
+    "demeclocycline",
+    "osmotic demyelination syndrome",
+    "Table 1.42"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotic-associated hyponatraemia",
+    "book_pages": "186-189",
+    "pdf_pages": "210-213",
+    "tables_figures": [
+      "Table 1.42 Treatment of hyponatraemia associated with antipsychotic treatment (pp.187-188)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Differentiate Water Intoxication (Low Serum & Low Urine Osmolality), SIADH (Low Serum, High Urine Osmolality), and Pseudohyponatraemia; Fluid Restrict if Mild, Refer Urgently if Na <125 mmol/L (Avoid Rapid Correction -> ODS), and Consider Clozapine for Polydipsia",
+      "drug_id": "clozapine",
+      "dose": "URGENT medical referral if serum Na <125 mmol/L; monitor diurnal Na variation in polydipsia (Na falls across the day); avoid over-rapid Na correction (causes irreversible osmotic demyelination syndrome)",
+      "evidence": "Maudsley 15e (pp.186–188, Table 1.42): Drug-induced SIADH is ~5× more likely than water intoxication as the cause of hyponatraemia (FGAs > SGAs), with additive risk from carbamazepine, antidepressants, desmopressin, valbenazine, diuretics, ACEi/ARBs, and PPIs."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIFFERENTIATE THE THREE MECHANISMS & EXCLUDE PSEUDOHYPONATRAEMIA (p.186): Obtain serum sodium, serum osmolality, urine osmolality, glucose, and fasting lipids whenever confusion, nausea, headache, or lethargy appear (severe falls cause SEIZURES and COMA). (1) WATER INTOXICATION (POLYDIPSIA) -> Water intake exceeds renal clearance; BOTH SERUM AND URINE OSMOLALITY ARE LOW (prevalence 6–17% in chronically hospitalised psychiatric patients; 10% episodic in longitudinal schizophrenia cohort; linked to anticholinergic thirst or D2 receptor supersensitivity on long-term high-D2-affinity antipsychotics). (2) DRUG-INDUCED SIADH -> Excessive renal solute-free water retention; SERUM OSMOLALITY LOW, URINE OSMOLALITY RELATIVELY HIGH (up to 11% in acutely ill psychiatric patients; usually develops in FIRST FEW WEEKS but can appear later; antipsychotic treatment is ~5× more likely than water intoxication; FGAs show stronger association than SGAs in Swedish & FAERS data; ALL antipsychotics implicated including phenothiazines, haloperidol, pimozide, risperidone, paliperidone, quetiapine, olanzapine, aripiprazole, cariprazine, clozapine). Note classic antidepressant SIADH risk factors (age, female sex, medical comorbidity) are LESS predictive for antipsychotic SIADH. (3) PSEUDOHYPONATRAEMIA -> Severe hyperlipidaemia and/or hyperglycaemia (both commoner on antipsychotics) artificially lower measured Na — ALWAYS EXCLUDE.",
+      "drug": "Measure serum Na, serum & urine osmolality, glucose, and lipids in any antipsychotic patient with confusion, nausea, headache, or lethargy",
+      "drug_id": "haloperidol",
+      "dose": "Low serum + low urine osmolality = water intoxication | Low serum + relatively high urine osmolality = SIADH | Check glucose/lipids to rule out pseudohyponatraemia",
+      "duration": "Prompt diagnostic work-up on presentation; ongoing Na surveillance",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "REVIEW ADDITIVE CO-PRESCRIPTIONS & URGENT SAFETY THRESHOLD (pp.186–187): Hyponatraemia risk is ADDITIVE with concomitant medications: DESMOPRESSIN (when used for clozapine-induced nocturnal enuresis!), antidepressants, anticonvulsants (especially CARBAMAZEPINE), VALBENAZINE, diuretics, ACE inhibitors, ARBs, and PPIs. EMERGENCY THRESHOLD: REFER URGENTLY TO SPECIALIST MEDICAL CARE IF SERUM SODIUM <125 mmol/L (or if severe symptoms such as seizures/coma occur). CRITICAL WARNING: Over-rapid sodium correction causes irreversible OSMOTIC DEMYELINATION SYNDROME (ODS).",
+      "drug": "Audit additive hyponatraemic co-medications (desmopressin, carbamazepine, SSRIs, valbenazine, diuretics, ACEi/ARBs, PPIs) and refer urgently if Na <125 mmol/L",
+      "drug_id": "carbamazepine",
+      "dose": "Na <125 mmol/L -> urgent specialist medical referral; never correct chronic hyponatraemia rapidly (ODS risk)",
+      "duration": "Immediate risk review",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MANAGEMENT OF WATER INTOXICATION / PSYCHOGENIC POLYDIPSIA (p.187, Table 1.42): (1) FLUID RESTRICTION with careful serum sodium monitoring — specifically track DIURNAL VARIATION (serum Na drops progressively as the day goes on). (2) CONSIDER CLOZAPINE -> Best-evidenced antipsychotic: normalises plasma osmolality and raises urine osmolality (consistent with reduced fluid intake, independent of psychotic symptom improvement). Evidence for olanzapine, risperidone, and quetiapine is weak/mixed; dose adjustment lacks evidence (though lowering antipsychotic burden may reduce D2 supersensitivity). (3) ADJUNCTIVE OPTIONS -> TOLVAPTAN (non-peptide AVP/vaptan 'aquaretic') shows promise in both psychogenic polydipsia and drug-related SIADH; DEMECLOCYCLINE is included in some guidelines, but blocks renal ADH/vasopressin action (already maximally suppressed in pure water intoxication) and a small RCT showed no benefit; ACETAZOLAMIDE has positive case reports; other agents (naloxone, enalapril, clonidine, naltrexone, captopril, propranolol, losartan, carbamazepine, fluoxetine, bupropion, trazodone, mianserin) have very limited data.",
+      "drug": "Fluid restrict with diurnal Na monitoring and consider switching to clozapine for refractory psychogenic polydipsia/water intoxication",
+      "drug_id": "clozapine",
+      "dose": "Consider tolvaptan (specialist supervision) where appropriate; demeclocycline rationale in pure polydipsia without SIADH is debatable",
+      "duration": "Long-term polydipsia management with regular Na checks",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "MANAGEMENT OF ANTIPSYCHOTIC-INDUCED SIADH (pp.187–188, Table 1.42): (1) If mild -> FLUID RESTRICTION with careful serum sodium monitoring (refer urgently if Na <125 mmol/L). (2) DOSE REDUCTION -> Suggested in consensus guidelines, but supporting evidence is lacking. (3) SWITCH ANTIPSYCHOTIC -> Insufficient data to guide specific drug choice; BE AWARE OF CROSS-SENSITIVITY (the patient may be inherently predisposed regardless of antipsychotic chosen). (4) PHARMACOLOGICAL OPTIONS -> Consider TOLVAPTAN (shows promise in drug-induced SIADH) or DEMECLOCYCLINE (per formal prescribing information). LITHIUM may be effective, BUT IS POTENTIALLY TOXIC AND HYPONATRAEMIA PREDISPOSES TO LITHIUM TOXICITY.",
+      "drug": "Manage mild SIADH with fluid restriction and Na monitoring; consider switching antipsychotic (watching for cross-sensitivity), demeclocycline, or tolvaptan; avoid lithium unless closely supervised",
+      "drug_id": "lithium",
+      "dose": "Fluid restriction; refer urgently if Na <125 mmol/L; beware hyponatraemia-induced lithium toxicity",
+      "duration": "Until serum sodium stabilises, with ongoing monitoring after any switch",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on an antipsychotic presents with serum Na <125 mmol/L, seizures, or severe confusion/coma",
+      "action": "Refer URGENTLY to specialist acute medical services for controlled sodium correction (avoiding over-rapid correction to prevent irreversible osmotic demyelination syndrome)."
+    },
+    {
+      "condition": "Patient with schizophrenia has recurrent water intoxication / psychogenic polydipsia (low serum & low urine osmolality) with afternoon/evening Na drops",
+      "action": "Implement structured fluid restriction with diurnal Na monitoring and consider initiating clozapine (strongest evidence for restoring water balance independent of psychosis improvement); consider specialist tolvaptan if refractory."
+    },
+    {
+      "condition": "Patient on clozapine receiving desmopressin for nocturnal enuresis develops confusion or lethargy",
+      "action": "Check serum sodium urgently — desmopressin can precipitate severe hyponatraemia in clozapine-treated patients; withhold desmopressin and manage hyponatraemia promptly."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.42 Treatment of Hyponatraemia Associated With Antipsychotic Treatment (pp.187–188)",
+      "headers": [
+        "Cause & Osmolality Pattern",
+        "Antipsychotic Drugs Implicated",
+        "Recommended Management & Clinical Notes"
+      ],
+      "rows": [
+        [
+          "Water intoxication / psychogenic polydipsia (serum osmolality LOW; urine osmolality LOW)",
+          "Only speculative evidence for drugs as primary cause; core illness feature in a minority (D2 supersensitivity / anticholinergic thirst proposed)",
+          "Fluid restriction + careful serum Na monitoring (track diurnal drop as day progresses); refer urgently if Na <125 mmol/L (avoid over-rapid correction -> ODS). Consider CLOZAPINE (normalises plasma osmolality & raises urine osmolality). Olanzapine/risperidone/quetiapine evidence weak. Dose adjustment lacks evidence (reducing antipsychotic burden may reduce D2 supersensitivity). Tolvaptan shows promise. Demeclocycline debatable without SIADH (small RCT negative). Limited data for acetazolamide & miscellaneous agents."
+        ],
+        [
+          "SIADH (serum osmolality LOW; urine osmolality RELATIVELY HIGH)",
+          "ALL antipsychotic drugs (FGAs > SGAs in Swedish & FAERS data; phenothiazines, haloperidol, pimozide, risperidone, paliperidone, quetiapine, olanzapine, aripiprazole, cariprazine, clozapine)",
+          "If mild: fluid restriction + careful serum Na monitoring (refer urgently if Na <125 mmol/L). Dose reduction lacks evidence. Switch to a different antipsychotic (insufficient data to guide choice; cross-sensitivity may occur). Consider tolvaptan or demeclocycline (per formal prescribing guidance). Lithium may be effective but is potentially toxic (hyponatraemia predisposes to lithium toxicity)."
+        ],
+        [
+          "Pseudohyponatraemia (normal/high measured serum osmolality)",
+          "Secondary to severe hyperlipidaemia and/or hyperglycaemia (commoner on antipsychotics)",
+          "Always exclude via fasting lipids and plasma glucose before diagnosing true hypotonic hyponatraemia."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Serum sodium (plus serum & urine osmolality, plasma glucose, and lipids if low or symptomatic)",
+      "when": "Desirable at baseline and periodically for all patients receiving antipsychotics (especially in the first few weeks, with multiple hyponatraemic drugs, or with diurnal monitoring in polydipsia) and immediately upon confusion, nausea, headache, or lethargy",
+      "action_threshold": "Serum Na <125 mmol/L -> urgent specialist medical referral; mild hyponatraemia -> differentiate SIADH vs water intoxication vs pseudohyponatraemia, review additive medications, and start fluid restriction."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Unlike antidepressant-induced SIADH (where older age, female sex, medical comorbidity, and polypharmacy are major risk factors), those risk factors appear less specifically predictive for antipsychotic-induced SIADH — maintain vigilance across all adult age groups.",
+    "children": "",
+    "renal": "Water intoxication occurs when water consumption exceeds maximal renal free-water clearance; SIADH reflects impaired renal free-water excretion.",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "URGENT MEDICAL REFERRAL AT Na <125 mmol/L & OSMOTIC DEMYELINATION RISK: Severe hyponatraemia causes seizures and coma; however, over-rapid correction of serum sodium can cause irreversible osmotic demyelination syndrome (ODS).",
+    "LITHIUM TOXICITY IN HYPONATRAEMIA: Although lithium can antagonise ADH in SIADH, hyponatraemia directly predisposes to severe lithium toxicity.",
+    "DESMOPRESSIN + CLOZAPINE & ADDITIVE DRUGS: Desmopressin used for clozapine-induced enuresis can cause severe hyponatraemia; risk is also additive with carbamazepine, antidepressants, valbenazine, diuretics, ACEi/ARBs, and PPIs."
+  ],
+  "notes": [
+    "Reported overall prevalence of antipsychotic-induced hyponatraemia ranges wildly from 0.004% (drug surveillance) to 26.1% (cross-sectional clozapine cohorts); true prevalence lies between these extremes.",
+    "Always check urine osmolality alongside serum osmolality: antipsychotic-induced SIADH (concentrated urine) is estimated to be ~5× more common than pure water intoxication (dilute urine)."
+  ],
+  "verify_flags": [
+    "CRITICAL BIOCHEMICAL ERROR — 'ADH' MIS-EXPANDED AS 'ALCOHOL DEHYDROGENASE' (Book p.187, Table 1.42 | PDF p.211): Under Demeclocycline in Table 1.42, Maudsley 15e states that demeclocycline 'exerts its effect by interfering with alcohol dehydrogenase and increasing water excretion'. This is an erroneous expansion of the abbreviation ADH — demeclocycline antagonises renal collecting-duct responsiveness to ANTIDIURETIC HORMONE (arginine vasopressin), NOT alcohol dehydrogenase!",
+    "MINOR CITATION ERROR IN TABLE 1.42 (Book pp.187, 189 | PDF pp.211, 213): Table 1.42 (p.187) prints a stray superscript on 'both^7' and cites Ref 54 (Kawai et al., 2002: 'Risperidone failed to improve polydipsia-hyponatremia') for 'positive and negative reports' of risperidone."
+  ],
+  "status": "approved"
+}

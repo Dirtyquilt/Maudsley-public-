@@ -1,0 +1,293 @@
+{
+  "id": "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p2",
+  "title": "Psychotropic Medication Doses in Older Adults (Part 2 of 3): Oral Antipsychotics (Olanzapine–Haloperidol) & Conventional/Atypical LAIs (Flupentixol–Paliperidone 6-Monthly)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "older-adults-depression-dosing",
+    "bpsd-inappropriate-sexual-behaviour"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "olanzapine",
+    "paliperidone",
+    "pimavanserin",
+    "pipotiazine",
+    "quetiapine",
+    "risperidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "aripiprazole": "LAI (no detectable age PK effect): 1-inj start 400mg (+10-20mg oral x14d) -> 400mg/m (300mg if AEs/frail/CYP2D6 PM); 200mg/m if CYP2D6 PM AND strong CYP3A4 inhibitor (source typo says 'or'); 2-inj start 2x400mg (or 2x300mg if frail/CYP2D6 PM) + single oral dose (CONTRAINDICATED in CYP2D6 PM + strong CYP3A4 inhibitor)",
+    "flupentixol": "Decanoate LAI: test dose 5-10mg -> after >=7d: 10-20mg q2-4w* (+5-10mg q2w*) -> max 40mg q2w* (extend to q3-4w if EPSE; occasionally 50-60mg q2w* if tolerated)",
+    "fluphenazine": "Decanoate LAI (CAUTION high EPSE risk): test dose 6.25mg -> after 4-7d: 12.5-25mg q2-4w (+12.5mg q2-4w) -> max 50mg q4w*",
+    "haloperidol": "Oral/IM (AVOID in older adults EXCEPT delirium — QTc risk): psychosis/mania/delirium 0.25-0.5mg -> 1-3.5mg/d (caution >3.5mg, ECG); agitation 0.25-0.5mg* -> 0.5-1.5mg od/bd -> max 5mg/d oral & 5mg/d IM (>5mg only if previously tolerated + reassessment). Decanoate LAI (EPSE/QTc risk): no test dose; 12.5-25mg q4w -> max 50mg q4w*",
+    "olanzapine": "Oral: schizophrenia 2.5mg nocte* -> 5-10mg/d* -> max 15mg nocte; BPSD 2.5mg nocte* -> 2.5-10mg/d* -> max 10mg nocte* (optimal 5mg/d). Olanzapine/samidorphan: no formal elderly dosing. Pamoate LAI: not recommended unless established oral regimen (consider 150mg/4w start in >=65y; NOT recommended to initiate in >75y)",
+    "paliperidone": "Palmitate LAIs (dose elderly as mild renal impairment even if renal tests normal*): 1-monthly load day 1 100mg, day 8 75mg (lower may suit) -> 25-100mg/m* (max 100mg/m*); 3-monthly from 1-monthly 50->175mg, 75->263mg, 100->350mg (max 350mg q3m*; none for 25mg); 6-monthly from 100mg q1m (>=4m) or 350mg q3m (>=1 cycle) -> 700mg q6m* (none for lower doses)",
+    "pimavanserin": "Parkinson's disease psychosis (hallucinations/delusions): 34mg daily (no titration) -> max 34mg/d; REDUCE to 10mg daily with strong CYP3A4 inhibitors; monitor for reduced efficacy with strong CYP3A4 inducers",
+    "pipotiazine": "Palmitate LAI: test dose 5-10mg -> 25-100mg q4w -> max 100mg q4w*",
+    "quetiapine": "Schizophrenia: 12.5-25mg/d -> 75-125mg/d -> max 200-300mg/d; BPSD: 12.5-25mg/d* -> 50-100mg/d* -> max 100-300mg/d",
+    "risperidone": "Psychosis: 0.5mg bd (or 0.25-0.5mg/d) -> 1-2.5mg/d -> max 4mg/d; Late-onset psychosis: 0.5mg* -> 1mg* -> max 2mg/d* (optimal 1mg/d); BPSD: 0.25mg od*/bd -> 0.5mg bd -> max 2mg/d (optimal 1mg/d). See Part 3 for Risperidone LAI",
+    "zuclopenthixol": "Decanoate LAI: test dose 25-50mg -> after >=7d: 50-200mg q2-4w* -> max 200mg q2w*"
+  },
+  "synonyms": [
+    "elderly depot doses",
+    "geriatric LAI dosing",
+    "paliperidone elderly loading",
+    "aripiprazole LAI elderly",
+    "pimavanserin dose",
+    "olanzapine pamoate elderly"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "A guide to medication doses of commonly used psychotropics in older adults",
+    "book_pages": "705-708",
+    "pdf_pages": "729-732",
+    "tables_figures": [
+      "Oral Antipsychotics (Olanzapine–Haloperidol) dosing table in older adults (pp.705-706)",
+      "Long-acting conventional & atypical antipsychotic LAIs dosing table in older adults (pp.706-708)"
+    ]
+  },
+  "provenance": "verbatim",
+  "first_line": [
+    {
+      "drug": "Optimal older-adult oral targets & mild-renal LAI rules",
+      "drug_id": "risperidone",
+      "dose": "Risperidone optimal 1mg/d (BPSD & late-onset psychosis); Olanzapine optimal 5mg/d (BPSD); Paliperidone LAI dosed as mild renal impairment (100mg d1 / 75mg d8, max 100mg/m)",
+      "evidence": "Compiled from BNF October 2023, UK SmPCs, US prescribing information and geriatric psychiatry clinical trials (Refs 15-27, pp.711-712)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ORAL ANTIPSYCHOTICS (OLANZAPINE TO HALOPERIDOL) IN OLDER ADULTS (pp.705-706): Note lurasidone renal note carried from p.704 (CrCl >=80mL/min = adult dosing; adjust in renal impairment). OLANZAPINE: schizophrenia 2.5 -> 5-10 -> max 15mg nocte; BPSD 2.5 -> 2.5-10 -> max 10mg nocte* (optimal 5mg/d); olanzapine/samidorphan has no formal elderly recommendations. PIMAVANSERIN (PD psychosis): 34mg daily (no titration); 10mg daily with strong CYP3A4 inhibitors; monitor reduced efficacy with strong CYP3A4 inducers. QUETIAPINE: schizophrenia 12.5-25 -> 75-125 -> max 200-300mg/d; BPSD 12.5-25* -> 50-100* -> max 100-300mg/d. RISPERIDONE: psychosis 0.5mg bd (or 0.25-0.5mg/d) -> 1-2.5 -> max 4mg/d; late-onset psychosis 0.5* -> 1* -> max 2mg/d* (optimal 1mg/d); BPSD 0.25mg od*/bd -> 0.5mg bd -> max 2mg/d (optimal 1mg/d). HALOPERIDOL (AVOID in older adults EXCEPT delirium due to QTc risk): psychosis/mania/delirium 0.25-0.5 -> 1-3.5mg/d (caution >3.5mg — check ECG/tolerability); agitation 0.25-0.5* -> 0.5-1.5mg od/bd -> max 5mg/d oral & 5mg/d IM (>5mg only if previously tolerated + benefit-risk reassessment).",
+      "drug": "Olanzapine / Pimavanserin / Quetiapine / Risperidone / Haloperidol",
+      "drug_id": "risperidone",
+      "dose": "See Table 1 below for exact starting, maintenance, optimal & max doses",
+      "duration": "Check ECG (haloperidol >3.5mg) & review BPSD cessation at 4-6 weeks",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "LONG-ACTING CONVENTIONAL ANTIPSYCHOTIC INJECTIONS (p.706): Always use lower elderly test & maintenance doses and watch closely for EPSE & QTc prolongation: FLUPENTIXOL decanoate (test 5-10mg -> >=7d later 10-20mg q2-4w*, +5-10mg q2w* -> max 40mg q2w*, extend to q3-4w if EPSE; occ. 50-60mg q2w* if tolerated); FLUPHENAZINE decanoate (HIGH EPSE risk: test 6.25mg -> 4-7d later 12.5-25mg q2-4w, +12.5mg q2-4w -> max 50mg q4w*); HALOPERIDOL decanoate (EPSE & QTc risk: NO test dose; 12.5-25mg q4w -> max 50mg q4w*); PIPOTIAZINE palmitate (test 5-10mg -> 25-100mg q4w -> max 100mg q4w*); ZUCLOPENTHIXOL decanoate (test 25-50mg -> >=7d later 50-200mg q2-4w* -> max 200mg q2w*).",
+      "drug": "Conventional depot LAIs (Flupentixol, Fluphenazine, Haloperidol, Pipotiazine, Zuclopenthixol)",
+      "drug_id": "flupentixol",
+      "dose": "Give mandatory test dose (except haloperidol decanoate) and observe 4-7+ days before maintenance",
+      "duration": "Extend interval (e.g. q3-4w) or reduce dose immediately if EPSE develop",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "LONG-ACTING ATYPICAL ANTIPSYCHOTIC INJECTIONS (pp.707-708): (1) ARIPIPRAZOLE LAI (no detectable age PK effect): 1-inj start 400mg (+10-20mg oral x14d) -> 400mg/m (reduce to 300mg/m for AEs, frailty, or CYP2D6 PM); 200mg/m ONLY for CYP2D6 PM + concomitant strong CYP3A4 inhibitor (see verify_flags!); 2-inj start 2x400mg (or 2x300mg if frail/CYP2D6 PM) at separate sites + 1 single oral dose (NOT for CYP2D6 PM + strong CYP3A4 inhibitor). (2) OLANZAPINE PAMOATE: not systematically studied >65y; avoid unless well-tolerated oral olanzapine established; consider lower 150mg/4w start in >=65y; NOT recommended to start in >75y. (3) PALIPERIDONE PALMITATE (dose ALL elderly as mild renal impairment even if tests appear normal*): 1-monthly load day 1 100mg, day 8 75mg (lower may suit) -> 25-100mg/m* (max 100mg/m*); 3-monthly transition from 1-monthly 50->175mg, 75->263mg, 100->350mg (max 350mg q3m*; NO equivalent for 25mg); 6-monthly transition ONLY from 100mg q1m (>=4m) or 350mg q3m (>=1 cycle) -> 700mg q6m* (NO equivalents for lower doses).",
+      "drug": "Atypical LAIs (Aripiprazole, Olanzapine pamoate, Paliperidone 1m/3m/6m)",
+      "drug_id": "paliperidone",
+      "dose": "Paliperidone 1m load 100mg d1 / 75mg d8 -> max 100mg/m*; Aripiprazole 300-400mg/m; Olanzapine pamoate avoid starting >75y",
+      "duration": "Verify renal function (paliperidone) & CYP2D6/3A4 status (aripiprazole) before loading",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient >75 years being considered for Olanzapine pamoate LAI",
+      "action": "NOT recommended to start olanzapine pamoate in patients >75 years (and in 65-75y, only if well-tolerated effective oral olanzapine established; consider lower 150mg/4w start)."
+    },
+    {
+      "condition": "Older adult on Paliperidone palmitate 1-monthly 25mg (or 50/75mg) wanting 3-monthly or 6-monthly switch",
+      "action": "There is NO 3-monthly equivalent for 25mg 1-monthly; there is NO 6-monthly equivalent for 25, 50 or 75mg 1-monthly (or 175/263mg 3-monthly) — only 100mg 1-monthly (>=4m) or 350mg 3-monthly (>=1 cycle) can convert to 700mg 6-monthly."
+    },
+    {
+      "condition": "Frail elderly patient or CYP2D6 poor metaboliser starting Aripiprazole LAI",
+      "action": "Use 300mg monthly (1-inj start: 300mg + oral x14d; 2-inj start: 2x300mg + 1 oral dose). If BOTH CYP2D6 poor metaboliser AND on a strong CYP3A4 inhibitor -> use 1-inj start 200mg monthly (do NOT use 2-injection start)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Oral Antipsychotics (Olanzapine–Haloperidol): Older-Adult Dosing Guide (pp.705-706)",
+      "headers": [
+        "Drug & Indication",
+        "Starting Dose",
+        "Usual Maintenance",
+        "Maximum Dose & Notes"
+      ],
+      "rows": [
+        [
+          "Olanzapine — Schizophrenia",
+          "2.5mg nocte*",
+          "5-10mg daily*",
+          "15mg nocte (Olanzapine/samidorphan: no formal elderly dosing)"
+        ],
+        [
+          "Olanzapine — Dementia agitation/psychosis",
+          "2.5mg nocte*",
+          "2.5-10mg daily*",
+          "10mg nocte* (optimal dose 5mg daily)"
+        ],
+        [
+          "Pimavanserin — Parkinson's disease psychosis",
+          "34mg daily (10mg w/ strong CYP3A4 inhibitor; no titration)",
+          "34mg daily (10mg w/ strong CYP3A4 inhibitor)",
+          "34mg daily (10mg w/ strong CYP3A4 inhibitor; watch reduced efficacy w/ strong CYP3A4 inducers)"
+        ],
+        [
+          "Quetiapine — Schizophrenia",
+          "12.5-25mg daily",
+          "75-125mg daily",
+          "200-300mg daily"
+        ],
+        [
+          "Quetiapine — Dementia agitation/psychosis",
+          "12.5-25mg daily*",
+          "50-100mg daily*",
+          "100-300mg daily"
+        ],
+        [
+          "Risperidone — Psychosis",
+          "0.5mg bd (0.25-0.5mg/d in some)",
+          "1-2.5mg daily",
+          "4mg daily"
+        ],
+        [
+          "Risperidone — Late-onset psychosis",
+          "0.5mg daily*",
+          "1mg daily*",
+          "2mg daily* (optimal dose 1mg daily)"
+        ],
+        [
+          "Risperidone — Dementia agitation/psychosis",
+          "0.25mg daily* or bd",
+          "0.5mg bd",
+          "2mg daily (optimal dose 1mg daily)"
+        ],
+        [
+          "Haloperidol — Psychosis / bipolar mania / delirium",
+          "0.25-0.5mg daily",
+          "1-3.5mg daily",
+          "Caution >3.5mg (assess tolerability & ECG); AVOID in older adults except delirium (QTc)"
+        ],
+        [
+          "Haloperidol — Agitation",
+          "0.25-0.5mg daily*",
+          "0.5-1.5mg daily or bd",
+          "Max 5mg/day oral & 5mg/day IM (>5mg only if previously tolerated + reassessment)"
+        ]
+      ]
+    },
+    {
+      "title": "Long-Acting Injectable (LAI) Antipsychotics in Older Adults (pp.706-708)",
+      "headers": [
+        "LAI Drug",
+        "Test / Loading Dose",
+        "Usual Maintenance",
+        "Maximum Dose & Key Notes"
+      ],
+      "rows": [
+        [
+          "Flupentixol decanoate",
+          "Test: 5-10mg",
+          ">=7d post-test: 10-20mg q2-4w* (+5-10mg q2w*)",
+          "40mg q2w* (extend to q3-4w if EPSE; occ. 50-60mg q2w* if tolerated)"
+        ],
+        [
+          "Fluphenazine decanoate",
+          "Test: 6.25mg",
+          "4-7d post-test: 12.5-25mg q2-4w (+12.5mg q2-4w)",
+          "50mg q4w* (CAUTION: high risk of EPSE)"
+        ],
+        [
+          "Haloperidol decanoate",
+          "No test dose (start 12.5-25mg q4w)",
+          "12.5-25mg q4w",
+          "50mg q4w* (risk of EPSE & QTc prolongation)"
+        ],
+        [
+          "Pipotiazine palmitate",
+          "Test: 5-10mg",
+          "25-100mg q4w",
+          "100mg q4w*"
+        ],
+        [
+          "Zuclopenthixol decanoate",
+          "Test: 25-50mg",
+          ">=7d post-test: 50-200mg q2-4w*",
+          "200mg q2w*"
+        ],
+        [
+          "Aripiprazole LAI (1-inj start)",
+          "400mg (+10-20mg oral x14d); 300mg if frail/CYP2D6 PM; 200mg if CYP2D6 PM + strong CYP3A4i",
+          "400mg monthly (300mg if AEs, frail or CYP2D6 PM)",
+          "400mg monthly (300mg if frail/CYP2D6 PM; 200mg if PM + strong 3A4i)"
+        ],
+        [
+          "Aripiprazole LAI (2-inj start)",
+          "2x400mg (or 2x300mg if frail/CYP2D6 PM) separate sites + 1 oral dose",
+          "400mg monthly (300mg if AEs/frail/CYP2D6 PM)",
+          "Do NOT use 2-inj start in CYP2D6 PM + strong CYP3A4 inhibitor"
+        ],
+        [
+          "Olanzapine pamoate",
+          "Consider 150mg/4w in >=65y only if oral established",
+          "Not systematically studied >65y",
+          "NOT recommended to start in patients >75 years"
+        ],
+        [
+          "Paliperidone palmitate 1-monthly",
+          "Day 1: 100mg, Day 8: 75mg (lower may suit)*",
+          "25-100mg monthly*",
+          "100mg monthly* (dose elderly as mild renal impairment even if tests normal*)"
+        ],
+        [
+          "Paliperidone palmitate 3-monthly",
+          "From 1-monthly: 50->175mg; 75->263mg; 100->350mg",
+          "175mg / 263mg / 350mg q3m",
+          "350mg 3-monthly* (NO equivalent for 25mg 1-monthly)"
+        ],
+        [
+          "Paliperidone palmitate 6-monthly",
+          "From 100mg q1m (>=4m) or 350mg q3m (>=1 cycle)",
+          "700mg every 6 months*",
+          "700mg q6m* (NO equivalent for 25/50/75mg q1m or 175/263mg q3m)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (QTc) & EPSE review",
+      "when": "Before and during haloperidol (especially >3.5mg/day) and conventional depot LAIs",
+      "action_threshold": "Avoid haloperidol in older adults except delirium; extend depot interval (e.g. flupentixol q3-4w) if EPSE emerge."
+    },
+    {
+      "test": "Renal function (CrCl/eGFR) & CYP3A4/CYP2D6 interaction screen",
+      "when": "Before loading paliperidone LAI, aripiprazole LAI or pimavanserin",
+      "action_threshold": "Dose elderly on paliperidone LAI as mild renal impairment even with normal lab values*; cut pimavanserin to 10mg/d with strong CYP3A4 inhibitors."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Dose paliperidone LAI as mild renal impairment even if labs normal*; do NOT initiate olanzapine pamoate in >75y; use 300mg aripiprazole LAI in frail older adults; avoid haloperidol except delirium.",
+    "children": "",
+    "renal": "Paliperidone LAIs require mild-renal-impairment dosing in older adults (load 100mg/75mg, max 100mg/m, 350mg q3m, 700mg q6m); adjust lurasidone if CrCl <80mL/min.",
+    "hepatic": "Check strong CYP3A4 inhibitors/inducers for pimavanserin (cut to 10mg/d with strong 3A4 inhibitors) and aripiprazole LAI.",
+    "cardiac": "Haloperidol (oral/IM/depot) carries high QTc prolongation risk — avoid in older adults except delirium; check ECG if >3.5mg/day.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "ALL antipsychotics carry boxed warnings for increased mortality in elderly patients with dementia.",
+    "AVOID haloperidol in older adults (except delirium) due to QTc prolongation; exercise caution above 3.5mg/day (assess ECG & tolerability) and cap oral/IM at 5mg/day.",
+    "Do NOT initiate olanzapine pamoate LAI in patients >75 years.",
+    "Dose ALL elderly patients on paliperidone palmitate LAIs as mild renal impairment even when laboratory renal tests appear normal*."
+  ],
+  "notes": [
+    "Lurasidone renal note at top of Book p.705 continues from p.704: elderly with normal renal function (CrCl >=80mL/min) receive standard adult doses; adjust in diminished renal function.",
+    "See Part 3 (pp.709-712) for Risperidone LAI, Mood Stabilisers, Anxiolytics/Hypnotics and full footnotes/References 1-32."
+  ],
+  "verify_flags": [
+    "CRITICAL clinical logic error in source table (Book p.707 | PDF p.731, Aripiprazole LAI – One injection start, paragraph 3): Prints 'One injection of 200mg used for patients known to be CYP2D6 poor metabolisers OR concomitantly use a strong CYP3A4 inhibitor' — MUST be 'AND' (per Abilify Maintena SmPC Ref 24, CYP2D6 PMs alone receive 300mg as stated in paragraph 2 right above, and the Two-injection-start box directly below correctly states 'CYP2D6 poor metabolisers AND concomitantly use a strong CYP3A4 inhibitor')."
+  ],
+  "status": "approved"
+}

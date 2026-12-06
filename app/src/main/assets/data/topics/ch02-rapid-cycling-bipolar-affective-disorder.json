@@ -1,0 +1,192 @@
+{
+  "id": "ch02-rapid-cycling-bipolar-affective-disorder",
+  "title": "Rapid-cycling bipolar affective disorder: 4-step treatment strategy (Table 2.8)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "rapid-cycling-bipolar"
+  ],
+  "drug_tags": [
+    "lithium",
+    "valproate",
+    "lamotrigine",
+    "carbamazepine",
+    "quetiapine",
+    "aripiprazole",
+    "olanzapine",
+    "lurasidone",
+    "risperidone",
+    "clozapine",
+    "topiramate"
+  ],
+  "drug_roles": {
+    "lithium": "less likely to be effective in rapid cycling than in non-rapid cycling, but optimise plasma levels or combine (lithium + valproate or lithium + lamotrigine)",
+    "valproate": "Step 3 mood-stabiliser optimisation / combination option (lithium + valproate or valproate + carbamazepine)",
+    "lamotrigine": "Step 3 combination option (lithium + lamotrigine) and Step 4 option (up to 225mg/day)",
+    "carbamazepine": "Step 3 combination option (valproate + carbamazepine)",
+    "quetiapine": "PREFERRED Step 4 option (300-600mg/day) — probably has the best supporting data (similar efficacy to aripiprazole or olanzapine)",
+    "aripiprazole": "PREFERRED Step 4 option (15-30mg/day) — similar efficacy to quetiapine and olanzapine",
+    "olanzapine": "PREFERRED Step 4 option (usual doses) — similar efficacy to quetiapine and aripiprazole",
+    "lurasidone": "Step 4 option (40-120mg/day)",
+    "risperidone": "Step 4 option (up to 6mg/day)",
+    "clozapine": "Step 4 option (usual doses) — clear role in treatment-resistant bipolar disorder including rapid cycling (acute & long-term efficacy)",
+    "topiramate": "Step 4 option (up to 300mg/day; relatively limited supporting data)"
+  },
+  "synonyms": [
+    "rapid cycling",
+    "Table 2.8",
+    "four episodes in 12 months",
+    "antithyroid antibodies",
+    "high-dose thyroxine",
+    "nimodipine",
+    "rTMS"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Rapid-cycling bipolar affective disorder",
+    "book_pages": "316-318",
+    "pdf_pages": "340-342",
+    "tables_figures": [
+      "Table 2.8 (p.317)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Quetiapine (preferred Step 4 option — bolded in Table 2.8)",
+      "drug_id": "quetiapine",
+      "start_dose": "Standard titration",
+      "usual_dose": "300-600mg/day",
+      "max_dose": "600mg/day (Table 2.8)",
+      "route": "PO",
+      "frequency": "Daily",
+      "notes": "No formal single first-choice drug exists for rapid cycling; quetiapine probably has the best supporting data, with similar efficacy to aripiprazole and olanzapine."
+    },
+    {
+      "drug": "Aripiprazole (preferred Step 4 option — bolded in Table 2.8)",
+      "drug_id": "aripiprazole",
+      "start_dose": "15mg/day",
+      "usual_dose": "15-30mg/day",
+      "max_dose": "30mg/day",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Preferred Table 2.8 option alongside quetiapine and olanzapine."
+    },
+    {
+      "drug": "Olanzapine (preferred Step 4 option — bolded in Table 2.8)",
+      "drug_id": "olanzapine",
+      "start_dose": "Usual doses",
+      "usual_dose": "Usual doses",
+      "max_dose": "20mg/day",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Preferred Table 2.8 option alongside quetiapine and aripiprazole."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEP 1 — WITHDRAW ANTIDEPRESSANTS: Withdraw antidepressants in ALL rapid-cycling patients (note: some controversial evidence supports continuation of SSRIs in selected patients, particularly bipolar II, but withdrawal is standard Step 1).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Taper and discontinue antidepressants",
+      "duration": "First priority",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "STEP 2 — EVALUATE PRECIPITANTS: Screen for and address reversible precipitants — alcohol/substance misuse, thyroid dysfunction INCLUDING antithyroid antibodies, and external psychosocial stressors (note also recent ECT is associated with greater rapid-cycling risk).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Check TFTs, antithyroid antibodies, alcohol/substance history",
+      "duration": "Assessment",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "STEP 3 — OPTIMISE & COMBINE MOOD STABILISERS: Optimise current mood stabiliser treatment using plasma levels (drug doses tend to be somewhat higher in rapid-cycling than non-rapid-cycling bipolar patients; note lithium is less likely to be effective in rapid cycling). Consider combining mood stabilisers — e.g. lithium + valproate, lithium + lamotrigine, or valproate + carbamazepine — OR proceed directly to Step 4.",
+      "drug": "Lithium + Valproate / Lithium + Lamotrigine / Valproate + Carbamazepine",
+      "drug_id": "lithium",
+      "dose": "Optimise to therapeutic plasma levels",
+      "duration": "Adequate trial",
+      "if_no_response": "Proceed to Step 4 preferred adjunctive/monotherapy options."
+    },
+    {
+      "n": 4,
+      "action": "STEP 4 — OTHER (USUALLY ADJUNCTIVE) OPTIONS (Table 2.8): Preferred options (bolded) = Quetiapine (300-600mg/day — best supporting data), Aripiprazole (15-30mg/day), and Olanzapine (usual doses). Other evidence-based options = Clozapine (usual doses — clear role in treatment-resistant bipolar disorder/rapid cycling), Lamotrigine (up to 225mg/day), Lurasidone (40-120mg/day), Risperidone (up to 6mg/day), ECT, and rTMS. Options with relatively limited supporting data = Levetiracetam (up to 2000mg/day), Nimodipine (180mg/day), Thyroxine (150-400mcg/day), and Topiramate (up to 300mg/day).",
+      "drug": "Quetiapine / Aripiprazole / Olanzapine / Clozapine",
+      "drug_id": "quetiapine",
+      "dose": "See Table 2.8 doses",
+      "duration": "Individualised — response is often idiosyncratic",
+      "if_no_response": "Consider Clozapine, ECT, or rTMS for refractory rapid cycling."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Treatment-resistant rapid cycling",
+      "action": "Clozapine has a clear role in treatment-resistant bipolar disorder (which may include rapid cycling), demonstrating both acute and long-term efficacy."
+    },
+    {
+      "condition": "Prognosis & natural course",
+      "action": "Response to individual drugs is frequently idiosyncratic; spontaneous or treatment-related remissions occur in around one-third of rapid cyclers, and rapid cycling often comes and goes over time."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.8 Step 4 treatment options for rapid-cycling bipolar disorder (alphabetical; preferred options marked, p.317)",
+      "headers": [
+        "Drug / Treatment",
+        "Suggested dose",
+        "Evidence tier in Table 2.8"
+      ],
+      "rows": [
+        ["Aripiprazole", "15-30mg/day", "PREFERRED option (similar efficacy to quetiapine & olanzapine)"],
+        ["Clozapine", "Usual doses", "Clear role in treatment-resistant bipolar disorder / rapid cycling (acute & long-term efficacy)"],
+        ["ECT", "Standard course", "Step 4 option (note: recent ECT is also associated with rapid cycling in observational data)"],
+        ["Lamotrigine", "Up to 225mg/day", "Step 4 option (also Step 3 combination with lithium)"],
+        ["Levetiracetam", "Up to 2000mg/day", "Relatively limited supporting data"],
+        ["Lurasidone", "40-120mg/day", "Step 4 option"],
+        ["Nimodipine", "180mg/day", "Relatively limited supporting data"],
+        ["Olanzapine", "Usual doses", "PREFERRED option (similar efficacy to quetiapine & aripiprazole)"],
+        ["Quetiapine", "300-600mg/day", "PREFERRED option — probably best supporting data"],
+        ["Risperidone", "Up to 6mg/day", "Step 4 option"],
+        ["Thyroxine (levothyroxine)", "150-400mcg/day", "Relatively limited supporting data (supraphysiological dosing)"],
+        ["Topiramate", "Up to 300mg/day", "Relatively limited supporting data"],
+        ["Transcranial magnetic stimulation (rTMS)", "Protocol", "Step 4 non-pharmacological option"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Thyroid function tests INCLUDING antithyroid antibodies & mood-stabiliser plasma levels",
+      "when": "At diagnosis of rapid cycling and during Step 2-3 optimisation",
+      "action_threshold": "Correct thyroid dysfunction / address alcohol & stressors; verify mood-stabiliser levels (doses often trend higher in rapid cycling)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Apply standard teratogenicity restrictions for valproate and carbamazepine if selecting Step 3 combinations.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Alcohol and addiction are significantly more common in rapid cycling and act as key precipitants — screen and treat actively in Step 2."
+  },
+  "warnings": [
+    "Rapid-cycling bipolar disorder (>=4 mood episodes or polarity switches in 12 months) carries high depressive morbidity, poorer functioning, higher obesity/anxiety/addiction/bulimia/BPD comorbidity, and elevated SUICIDE risk.",
+    "Withdraw antidepressants in all rapid-cycling patients as Step 1 (antidepressants can worsen cycling).",
+    "Lithium is less likely to be effective in rapid cycling than in non-rapid-cycling bipolar disorder.",
+    "NICE concluded there is no evidence to manage rapid cycling differently from conventional bipolar disorder — no single formal first-choice agent exists."
+  ],
+  "notes": [
+    "Clinical features of rapid-cycling depression often include atypical features, irritability, risky behaviour, impulsivity, and agitation.",
+    "Book pp.317-318 contain References."
+  ],
+  "verify_flags": [
+    "Typographical error in Table 2.8 title (Book p.317 | PDF p.341): printed as 'Recommended treatment strategy fo rapid-cycling bipolar disorder' ('fo' instead of 'for').",
+    "Reference-number offset inside Table 2.8 (Book p.317 | PDF p.341): inline citations inside Table 2.8 are shifted by -4 relative to the printed reference list on pp.317-318 (e.g. Step 1 antidepressant withdrawal cites Refs 10-11 instead of Refs 14-15 Wehr/El-Mallakh; Step 2 antithyroid antibodies cites Ref 14 instead of Ref 18 Gan; Table footnote cites Ref 46 instead of Ref 50)."
+  ],
+  "status": "approved"
+}

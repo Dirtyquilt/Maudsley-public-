@@ -1,0 +1,162 @@
+{
+  "id": "ch01-effects-of-antipsychotic-medications-on-plasma-lipids",
+  "title": "Effects of Antipsychotic Medications on Plasma Lipids: Risk Hierarchy, Pancreatitis Threshold, Monitoring & Management",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-metabolic-adverse-effects",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "brexpiprazole",
+    "cariprazine",
+    "clozapine",
+    "haloperidol",
+    "iloperidone",
+    "lumateperone",
+    "lurasidone",
+    "metformin",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Minimal adverse lipid effect; may modestly reverse prior antipsychotic dyslipidaemia; treatment of choice in prior antipsychotic dyslipidaemia (with other D2 partial agonists); adjunctive aripiprazole improves cholesterol & triglycerides on clozapine/olanzapine",
+    "brexpiprazole": "Relatively limited effects on plasma lipids; D2 partial agonist option in prior antipsychotic dyslipidaemia",
+    "cariprazine": "Relatively limited effects on plasma lipids; D2 partial agonist option in prior antipsychotic dyslipidaemia",
+    "clozapine": "GREATEST propensity for dyslipidaemia (with olanzapine): mean triglycerides DOUBLE (almost double FGAs) and cholesterol rises ≥10% over 5 years; monitor fasting lipids baseline, q3m ×1 year, then annually; caution if obese/diabetic/hyperlipidaemic",
+    "haloperidol": "Minimal effect on plasma lipid profiles (unlike phenothiazines, which raise TG/LDL and lower HDL)",
+    "iloperidone": "Causes some weight gain but may not have an equivalent impact on cholesterol or triglycerides",
+    "lumateperone": "Early RCTs show no significant short-term effects on cholesterol or triglycerides vs placebo; option outside UK for prior dyslipidaemia",
+    "lurasidone": "Minimal adverse effect on blood lipids and may modestly reverse prior antipsychotic dyslipidaemia",
+    "metformin": "Adjunctive metformin added to antipsychotic medication may improve total cholesterol and triglyceride levels (meta-analysis)",
+    "olanzapine": "GREATEST propensity for dyslipidaemia (with clozapine): rises can start within 4 WEEKS; TG +40% at 12 wk/16 mo, up to 2/3 have raised TG, <10% severe hypertriglyceridaemia (can occur INDEPENDENT of weight gain!); 5× risk vs unexposed / 3× vs FGAs; monitor fasting lipids baseline, q3m ×1 year, then annually",
+    "quetiapine": "MODERATE propensity to raise lipids (more modest than olanzapine, though data conflict)",
+    "risperidone": "MODERATE propensity to raise lipids (UK case–control found no excess vs unexposed/FGAs; TG rose 32 mg/dL vs 105 mg/dL on olanzapine; switching clozapine -> risperidone reversed hypertriglyceridaemia, though NOT recommended in TRS)",
+    "ziprasidone": "Minimal adverse effect on blood lipids; may modestly reverse prior antipsychotic dyslipidaemia; option outside UK for prior dyslipidaemia"
+  },
+  "synonyms": [
+    "antipsychotic dyslipidaemia",
+    "antipsychotic hypertriglyceridaemia",
+    "olanzapine clozapine lipids",
+    "pancreatitis triglycerides 5 mmol/L",
+    "fasting lipids monitoring schedule"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Effects of antipsychotic medications on plasma lipids",
+    "book_pages": "169-173",
+    "pdf_pages": "193-197",
+    "tables_figures": [
+      "Summary of monitoring table (p.171)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Monitor Fasting Lipids at Baseline, Every 3 Months for Year 1 Then Annually (Clozapine & Olanzapine), or Baseline, 3 Months & Annually (All Others); Switch to D2 Partial Agonist (Aripiprazole) or Manage Actively With Statins/Lifestyle",
+      "drug_id": "aripiprazole",
+      "dose": "Severe hypertriglyceridaemia (>5 mmol/L) carries acute PANCREATITIS risk and can occur INDEPENDENT OF WEIGHT GAIN; treat cholesterol to ≤4 mmol/L in secondary prevention and offer statins if >10% 10-year CV risk (NICE)",
+      "evidence": "Maudsley 15e (pp.169–171, Summary of monitoring): Schizophrenia carries elevated CV mortality and 2–3× diabetes prevalence; dyslipidaemia is widespread across long-term antipsychotics yet systematically under-monitored."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ANTIPSYCHOTIC LIPID RISK HIERARCHY & WEIGHT-INDEPENDENT TOXICITY (pp.169–170): The most profound antipsychotic lipid effect is on TRIGLYCERIDES (though total/LDL cholesterol also rise and HDL drops). RISK HIERARCHY: (1) HIGHEST -> CLOZAPINE (mean TG DOUBLES, cholesterol ≥+10% over 5 years) & OLANZAPINE (dyslipidaemia can emerge in FIRST 4 WEEKS; TG +40% by 12 weeks, rising up to 1 year; up to 2/3 develop raised TG, ~10% SEVERE hypertriglyceridaemia; UK risk 5× unexposed & 3× FGAs; severe hypertriglyceridaemia CAN OCCUR INDEPENDENTLY OF WEIGHT GAIN!). Exercise particular care before starting clozapine/olanzapine in obese, diabetic, or hyperlipidaemic patients. (2) MODERATE -> QUETIAPINE, RISPERIDONE, and PHENOTHIAZINES (raise TG/LDL, lower HDL; magnitude poorly quantified). (3) MINIMAL / NEUTRAL -> ARIPIPRAZOLE, LURASIDONE, ZIPRASIDONE (may even modestly REVERSE prior dyslipidaemia!), HALOPERIDOL, BREXPIPRAZOLE, CARIPRAZINE, LUMATEPERONE, and ILOPERIDONE (weight gain without equivalent lipid rise).",
+      "drug": "Avoid clozapine/olanzapine first-line in patients with pre-existing dyslipidaemia, obesity, or diabetes when lower-risk agents (aripiprazole, lurasidone, brexpiprazole, cariprazine, haloperidol) are appropriate",
+      "drug_id": "olanzapine",
+      "dose": "Do NOT skip lipid tests in lean patients on olanzapine/clozapine — severe hypertriglyceridaemia occurs independently of weight gain",
+      "duration": "Lipid changes can appear within 4 weeks on olanzapine",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "MANDATORY FASTING LIPID MONITORING SCHEDULE & PANCREATITIS ALERT (pp.170–171): Lipid monitoring in psychiatry & primary care is widely insufficient. MANDATORY SCHEDULE: (1) CLOZAPINE & OLANZAPINE -> Fasting lipids at BASELINE, EVERY 3 MONTHS FOR THE FIRST YEAR, then ANNUALLY; (2) ALL OTHER ANTIPSYCHOTICS -> Fasting lipids at BASELINE, 3 MONTHS, then ANNUALLY. CRITICAL THRESHOLD: Fasting triglycerides >5 mmol/L (severe hypertriglyceridaemia) is a direct RISK FACTOR FOR ACUTE PANCREATITIS and can escalate dramatically in the short term.",
+      "drug": "Enforce quarterly Year-1 fasting lipids on clozapine and olanzapine (and 3-month/annual on all others); act urgently on fasting triglycerides >5 mmol/L",
+      "drug_id": "clozapine",
+      "dose": "Fasting lipids q3m ×1 year then annually (clozapine/olanzapine); baseline, 3 mo, annually (others)",
+      "duration": "Lifelong annual monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CLINICAL MANAGEMENT OF DYSLIPIDAEMIA — SWITCHING, ADJUNCTS & LIPID-LOWERING THERAPY (pp.170–171): (1) ANTIPSYCHOTIC SWITCH (FIRST CONSIDERATION IN MODERATE–SEVERE HYPERLIPIDAEMIA) -> Switch to an agent less likely to raise lipids: ARIPIPRAZOLE and other D2 PARTIAL AGONISTS are treatments of choice in prior antipsychotic dyslipidaemia (lurasidone, lumateperone, and ziprasidone are also strong options). WARNING: Do NOT switch off clozapine in TRS (even though switching clozapine -> risperidone reversed hypertriglyceridaemia in case reports). (2) ADJUNCTIVE STRATEGIES FOR CLOZAPINE / OLANZAPINE -> Adjunctive ARIPIPRAZOLE improves cholesterol & triglycerides on clozapine/olanzapine; adjunctive METFORMIN also improves total cholesterol & triglycerides. (3) CARDIOVASCULAR / LIPID-LOWERING THERAPY -> Diet/lifestyle + STATINS (effective in schizophrenia; check PK/PD interactions): NICE advises statins for >10% 10-year CV risk (primary prevention) and total cholesterol ≤4 mmol/L (secondary prevention; lowering to 3.5 mmol/L cuts CHD/stroke by 1/3). For ISOLATED HYPERTRIGLYCERIDAEMIA -> low-saturated-fat diet, FISH OIL, and FIBRATES (no proven mortality benefit) AND SCREEN FOR IMPAIRED GLUCOSE TOLERANCE / DIABETES (2–3× higher prevalence in schizophrenia).",
+      "drug": "Switch toward aripiprazole/D2 partial agonist (if non-TRS) OR add adjunctive aripiprazole / metformin (if staying on clozapine/olanzapine) + initiate NICE statin/fibrate/lifestyle therapy",
+      "drug_id": "metformin",
+      "dose": "Screen all hypertriglyceridaemic patients for diabetes; offer statins if >10% 10-year CV risk or secondary prevention (cholesterol ≤4 mmol/L)",
+      "duration": "Coordinate aggressive cardiovascular risk reduction with primary care",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient develops moderate-to-severe dyslipidaemia on olanzapine, quetiapine, or risperidone (non-TRS)",
+      "action": "Consider switching first to a lipid-neutral agent — aripiprazole (or another D2 partial agonist, lurasidone, lumateperone, or ziprasidone) — alongside diet/lifestyle and NICE-guided statin therapy."
+    },
+    {
+      "condition": "Patient on clozapine for treatment-resistant schizophrenia develops severe hypertriglyceridaemia (>5 mmol/L)",
+      "action": "Do NOT routinely stop clozapine in TRS; act promptly for pancreatitis risk (low-saturated-fat diet, fish oil/fibrates, screen for diabetes, consider adjunctive aripiprazole or metformin, and coordinate urgent lipid-lowering therapy)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antipsychotic Lipid Risk Stratification & Suggested Fasting Lipid Monitoring Schedule (pp.169–171)",
+      "headers": [
+        "Risk Tier / Medication",
+        "Lipid Profile Effect",
+        "Suggested Fasting Lipid Schedule"
+      ],
+      "rows": [
+        [
+          "High risk: Clozapine, Olanzapine",
+          "Greatest propensity (clozapine TG doubles, chol +10% at 5 yr; olanzapine rises by wk 4, TG +40%, up to 10% severe hyperTG even without weight gain)",
+          "Fasting lipids at baseline, EVERY 3 MONTHS for 1 year, then annually"
+        ],
+        [
+          "Moderate risk: Quetiapine, Risperidone, Phenothiazines",
+          "Moderate elevation of TG/LDL (and ↓HDL with phenothiazines)",
+          "Fasting lipids at baseline, 3 months, then annually"
+        ],
+        [
+          "Minimal / neutral: Aripiprazole, Lurasidone, Ziprasidone, Brexpiprazole, Cariprazine, Lumateperone, Haloperidol, Iloperidone",
+          "Minimal adverse lipid impact; aripiprazole, lurasidone & ziprasidone may modestly reverse prior dyslipidaemia",
+          "Fasting lipids at baseline, 3 months, then annually"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Fasting plasma lipids (total cholesterol, LDL, HDL, triglycerides) + impaired glucose tolerance / diabetes screening",
+      "when": "Clozapine & olanzapine: baseline, every 3 months × 1 year, then annually | All other antipsychotics: baseline, 3 months, then annually",
+      "action_threshold": "Fasting triglycerides >5 mmol/L (pancreatitis risk!) -> urgent lipid/diabetes intervention; 10-year CV risk >10% or secondary prevention cholesterol >4 mmol/L -> statin + lifestyle + consider antipsychotic switch/adjunct."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Most people with schizophrenia carry multiple cardiometabolic risk factors (high CV risk); aggressive statin and dyslipidaemia management is critical especially with comorbid diabetes (2–3× prevalence).",
+    "substance_use": "Smoking compounds cardiovascular risk alongside antipsychotic dyslipidaemia."
+  },
+  "warnings": [
+    "PANCREATITIS RISK AT TRIGLYCERIDES >5 mmol/L: Triglycerides can surge dramatically in the short term (within 4 weeks on olanzapine) — check fasting lipids routinely even in patients who have NOT gained weight.",
+    "DO NOT STOP CLOZAPINE FOR DYSLIPIDAEMIA IN TRS: Manage with lipid-lowering therapy, lifestyle, and adjunctive aripiprazole or metformin rather than risking severe psychotic relapse.",
+    "SCREEN HYPERTRIGLYCERIDAEMIC PATIENTS FOR DIABETES: Isolated raised triglycerides strongly track impaired glucose tolerance and diabetes."
+  ],
+  "notes": [
+    "Statins are effective in schizophrenia (check for pharmacokinetic/pharmacodynamic interactions with antipsychotics).",
+    "Lowering total cholesterol to 3.5 mmol/L can reduce coronary heart disease and stroke risk by one-third."
+  ],
+  "verify_flags": [
+    "MISCITED REFERENCE IN MONITORING TABLE & RATIO APPROXIMATION (Book pp.170–171 | PDF pp.194–195): Summary of monitoring table (p.171) cites ref 68 (Jiang 2020 on adjunctive metformin) for routine lipid monitoring instead of NICE/BAP guidance (refs 48–49). Also p.170 describes olanzapine's triglyceride increase (105 mg/dL) as 'four times as much' as risperidone (32 mg/dL) — exact ratio is 3.3×."
+  ],
+  "status": "approved"
+}

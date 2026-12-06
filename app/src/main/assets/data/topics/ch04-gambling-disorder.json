@@ -1,0 +1,156 @@
+{
+  "id": "ch04-gambling-disorder",
+  "title": "Gambling Disorder: Off-Label Naltrexone Protocol & Dopaminergic/Aripiprazole Impulse-Control Risk",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "first_line",
+  "condition_tags": [
+    "gambling-disorder"
+  ],
+  "drug_tags": [
+    "acamprosate",
+    "aripiprazole",
+    "bupropion",
+    "carbamazepine",
+    "haloperidol",
+    "lithium",
+    "memantine",
+    "modafinil",
+    "nalmefene",
+    "naltrexone",
+    "olanzapine",
+    "topiramate"
+  ],
+  "drug_roles": {
+    "acamprosate": "Evaluated glutamatergic agent in problem gambling — lacks likely effectiveness (naltrexone is the only agent with likely benefit)",
+    "aripiprazole": "IATROGENIC RISK: Known risk of causing or worsening impulse-control disorders / problem gambling (MHRA 2023 alert; applies to dopamine partial agonists)",
+    "bupropion": "Evaluated in problem gambling — lacks likely effectiveness",
+    "carbamazepine": "Evaluated mood stabiliser in problem gambling — lacks likely effectiveness",
+    "haloperidol": "Evaluated in problem gambling — lacks likely effectiveness",
+    "lithium": "Evaluated mood stabiliser in problem gambling — lacks likely effectiveness",
+    "memantine": "Evaluated glutamatergic agent in problem gambling — lacks likely effectiveness",
+    "modafinil": "Evaluated in problem gambling — lacks likely effectiveness",
+    "nalmefene": "Evaluated opioid antagonist in problem gambling — lacks likely effectiveness compared with naltrexone",
+    "naltrexone": "ONLY drug with likely effectiveness (off-label, specialist-initiated alongside psychological therapy): start 25 mg -> 50 mg, review at 4–6 weeks, 6-monthly LFT/renal checks",
+    "olanzapine": "Evaluated in problem gambling — lacks likely effectiveness",
+    "topiramate": "Evaluated mood stabiliser in problem gambling — lacks likely effectiveness"
+  },
+  "synonyms": [
+    "gambling disorder",
+    "problem gambling",
+    "harmful gambling",
+    "pathological gambling",
+    "naltrexone",
+    "impulse control disorder",
+    "aripiprazole gambling"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Gambling disorder",
+    "book_pages": "560",
+    "pdf_pages": "584",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Naltrexone (Off-Label, Specialist Clinic Initiation Alongside Psychological Therapy)",
+      "drug_id": "naltrexone",
+      "dose": "Baseline U&Es/LFTs first -> start 25 mg daily, increase to 50 mg daily; review efficacy at 4–6 weeks; transfer to primary care if beneficial with 6-monthly renal & liver monitoring",
+      "evidence": "Maudsley 15e (p.560): No licensed medicines; international guidelines, draft NICE guidance, and a 2017 meta-analysis support off-label naltrexone (only agent with likely effectiveness)."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "OFF-LABEL NALTREXONE INITIATION IN SPECIALIST CLINICS (p.560): No medicines are licensed for problem gambling, but international guidelines and draft NICE guidance recommend off-label NALTREXONE to reduce gambling severity. A 2017 meta-analysis showed greater reduction in gambling when naltrexone was added to psychological therapy vs placebo. Naltrexone is the ONLY medication with likely effectiveness (other evaluated agents — nalmefene, SRIs, N-acetylcysteine, acamprosate, memantine, topiramate, carbamazepine, lithium, modafinil, olanzapine, haloperidol, tolcapone, and bupropion — lack established effectiveness). Initiate ONLY in specialist gambling clinics after discussing efficacy, adverse effects, and the critical interaction with concomitant OPIOIDS.",
+      "drug": "Initiate off-label naltrexone in a specialist gambling clinic alongside psychological therapy",
+      "drug_id": "naltrexone",
+      "dose": "Check baseline biochemistry (exclude severe renal or hepatic impairment); start 25 mg daily, increase to 50 mg daily",
+      "duration": "Review efficacy at 4–6 weeks",
+      "if_no_response": "Discontinue if no clinical benefit at 4–6 weeks; avoid unproven alternative pharmacotherapies"
+    },
+    {
+      "n": 2,
+      "action": "CONTINUATION, SHARED CARE & MONITORING (p.560): If the patient reports benefit at the 4–6 week review, prescriptions may be transferred to primary care and continued for as long as the person continues to report benefit, alongside 6-MONTHLY monitoring of renal and liver function.",
+      "drug": "Continue naltrexone 50 mg via shared/primary care while beneficial",
+      "drug_id": "naltrexone",
+      "dose": "50 mg daily",
+      "duration": "For as long as ongoing benefit is reported, with 6-monthly U&E and LFT monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "SCREEN FOR DRUG-INDUCED GAMBLING & IMPULSE-CONTROL DISORDERS (p.560): Actively review all dopaminergic medications and ARIPIPRAZOLE (and probably other dopamine partial agonists), which carry well-established risks of inducing or worsening problem gambling and impulse-control disorders (MHRA 2023 safety alert), particularly in individuals at elevated baseline risk.",
+      "drug": "Audit and reconsider aripiprazole, other dopamine partial agonists, and dopaminergic agents",
+      "drug_id": "aripiprazole",
+      "dose": "Reduce dose or switch away from offending dopaminergic / partial-agonist agent if gambling emerges or worsens",
+      "duration": "Screen at baseline and follow-up in every patient prescribed aripiprazole or dopaminergic therapy",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient takes regular opioids or requires acute opioid analgesia",
+      "action": "Counsel explicitly and avoid naltrexone — opioid antagonism precipitates acute withdrawal in opioid-dependent patients and blocks opioid analgesia."
+    },
+    {
+      "condition": "Problem gambling develops or worsens in a patient prescribed aripiprazole or dopaminergic medication",
+      "action": "Recognise drug-induced impulse-control disorder (MHRA 2023 warning) and review switching/discontinuing the offending agent."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Off-Label Naltrexone Protocol for Problem Gambling (p.560)",
+      "headers": [
+        "Stage",
+        "Action / Parameter"
+      ],
+      "rows": [
+        [
+          "Setting & counselling",
+          "Specialist gambling clinic only; off-label consent; discuss efficacy, adverse effects, and concomitant opioid interaction; combine with psychological therapy"
+        ],
+        [
+          "Baseline checks",
+          "Biochemistry to exclude severe renal or hepatic impairment"
+        ],
+        [
+          "Dosing & titration",
+          "Start 25 mg daily, increase to 50 mg daily"
+        ],
+        [
+          "Review & maintenance",
+          "Review efficacy at 4–6 weeks -> transfer to primary care if beneficial; continue while benefit persists with 6-monthly renal & liver function tests"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Renal function (U&Es) and liver function tests (LFTs), plus gambling severity review",
+      "when": "Baseline before starting naltrexone, efficacy review at 4–6 weeks, then renal & liver function every 6 months",
+      "action_threshold": "Exclude severe renal or hepatic impairment before initiation; stop naltrexone if no benefit at 4–6 weeks or if significant organ toxicity develops."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Perform baseline biochemistry to exclude severe renal impairment before starting naltrexone; monitor renal function every 6 months.",
+    "hepatic": "Perform baseline biochemistry to exclude severe hepatic impairment before starting naltrexone; monitor liver function every 6 months.",
+    "cardiac": "",
+    "substance_use": "Explicitly counsel patients on the interaction between naltrexone and concomitant opioids (precipitated withdrawal / blocked analgesia)."
+  },
+  "warnings": [
+    "CONCOMITANT OPIOID INTERACTION: Patients starting naltrexone must be warned about opioid blockade and precipitated withdrawal with concomitant opioids.",
+    "SEVERE RENAL OR HEPATIC IMPAIRMENT: Exclude via baseline biochemistry prior to initiating naltrexone and recheck every 6 months.",
+    "ARIPIPRAZOLE & DOPAMINERGIC IMPULSE-CONTROL RISK (MHRA 2023): Aripiprazole (and likely other dopamine partial agonists) and dopaminergic agents can trigger or worsen severe problem gambling."
+  ],
+  "notes": [
+    "Naltrexone is off-label for gambling disorder; no pharmacotherapy holds a formal licence at the time of Maudsley 15e publication."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

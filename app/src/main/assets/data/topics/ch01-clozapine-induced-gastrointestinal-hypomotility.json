@@ -1,0 +1,149 @@
+{
+  "id": "ch01-clozapine-induced-gastrointestinal-hypomotility",
+  "title": "Clozapine-induced gastrointestinal hypomotility (CIGH): prevention, laxatives & acute red flags",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "clozapine-adverse-effects",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine"
+  ],
+  "drug_roles": {
+    "clozapine": "slows gut transit ~4x (80% affected; >30% constipated; greater threat to life than agranulocytosis; severe CIGH CFR 18-30%); prevent aggressively with stimulant + softener laxatives (Porirua protocol) and AVOID bulk-forming laxatives"
+  },
+  "synonyms": [
+    "CIGH",
+    "clozapine constipation",
+    "Porirua protocol",
+    "Box 1.4",
+    "senna",
+    "docusate",
+    "bisacodyl",
+    "prucalopride",
+    "bethanechol",
+    "ileus"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Clozapine-induced gastrointestinal hypomotility",
+    "book_pages": "263-266",
+    "pdf_pages": "287-290",
+    "tables_figures": [
+      "Box 1.4 (p.263)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Stimulant + Softener Laxative (Porirua Protocol: e.g. Senna + Docusate, or Bisacodyl +/- Macrogols)",
+      "drug_id": "clozapine",
+      "start_dose": "Senna 15mg at night + Docusate 100mg TDS (after abdominal exam rules out obstruction)",
+      "usual_dose": "Escalate laxative doses every 24 hours until symptoms resolve; consider adding polyethylene glycol (e.g. Movicol) or lactulose",
+      "max_dose": "Usual daily maximums: Senna 30mg/day; Bisacodyl 20mg/day; Docusate 500mg/day",
+      "route": "PO (glycerin or bisacodyl suppositories act in ~30 min, though no CIGH-specific trial data)",
+      "frequency": "Daily / continuous prophylaxis & treatment",
+      "notes": "AVOID bulk-forming laxatives (ineffective in slow-transit constipation and risk obstruction). Do NOT withhold long-term stimulant laxatives in CIGH. Lactulose takes up to 72h (not for urgent relief); stimulants act in 6-10h."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PRE-INITIATION SCREENING & PREVENTION: Take a GI history and perform an abdominal examination BEFORE starting clozapine — do NOT start clozapine until any pre-existing constipation is resolved. Use slow titration (increments <=25mg/day or <=100mg/week), dietary fibre >=20-25g/day WITH adequate fluid 1.5-2L/day (mandatory when raising fibre to prevent obstruction), and regular exercise (150 min/week). Use daily food/fluid charts during titration and stool charts daily for the first 4 weeks, then weekly or monthly.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Increments <=25mg/day or <=100mg/week",
+      "duration": "Highest severity in first 4 months (any time thereafter)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ACTIVE QUESTIONING & PORIRUA PROTOCOL LAXATIVES: Never rely on patient self-report (sensitivity only 18%; Rome criteria raises this only to 50%). Any change from baseline bowel habit or <3 bowel movements/week requires an abdominal examination. Once obstruction is excluded, start BOTH a stimulant and a stool softener (Porirua protocol: e.g. senna 15mg ON + docusate 100mg TDS; or bisacodyl), plus polyethylene glycol (Movicol) or lactulose if needed. Increase doses every 24h until resolved (usual max: senna 30mg/day, bisacodyl 20mg/day, docusate 500mg/day). AVOID bulk-forming laxatives. Reduce concurrent anticholinergic burden; clozapine dose reduction alone is NOT sufficient treatment.",
+      "drug": "Senna + Docusate / Bisacodyl / Macrogols",
+      "drug_id": "clozapine",
+      "dose": "Senna 15-30mg/day; Bisacodyl up to 20mg/day; Docusate 100mg TDS up to 500mg/day",
+      "duration": "Continuous as long as on clozapine",
+      "if_no_response": "Escalate urgently to emergency medical assessment if conservative laxatives fail or red flags appear."
+    },
+    {
+      "n": 3,
+      "action": "EMERGENCY MANAGEMENT OF SUSPECTED ACUTE CIGH: Up to 30% on long-term clozapine develop severe CIGH without prevention, and fatalities can occur WITHIN HOURS of symptom onset. RED FLAGS requiring IMMEDIATE medical/surgical referral AND cessation of clozapine: abdominal pain, distension, vomiting, overflow diarrhoea, absent bowel sounds, acute abdomen, feculent vomitus, or sepsis signs.",
+      "drug": "",
+      "drug_id": "clozapine",
+      "dose": "STOP clozapine + emergency medical/surgical transfer",
+      "duration": "Immediate emergency",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clozapine rechallenge after severe CIGH (or refractory chronic CIGH — specialist GI involvement)",
+      "action": "Minimise constipating co-medications, optimise fibre/fluid/exercise, and start regular adequate prophylactic conventional laxatives. Specialist/experimental options (consult SPC & gastroenterologist first): (1) Orlistat (small RCT improved constipation vs placebo, though 47/54 still needed conventional laxatives — MUST monitor clozapine plasma levels due to reduced GI drug absorption); (2) Bethanechol 30mg/day (cholinergic agonist; up to 200mg/day in gastrostomy case — ONLY after other options fail & with GI specialist); (3) Prucalopride (5-HT4 agonist licensed for chronic constipation; case reports & open-label trial superior to lactulose in CIGH); (4) Linaclotide / plecanatide (guanylate cyclase C agonists; single case report for linaclotide only)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Box 1.4 Risk factors for developing clozapine-induced constipation (p.263)",
+      "headers": [
+        "Domain",
+        "Risk factors"
+      ],
+      "rows": [
+        ["Demographics & dosing", "Increasing age; Female sex (note: male sex, older age & higher daily doses linked to fatal CIGH); Higher clozapine dose / plasma concentration"],
+        ["Medications & lifestyle", "Concurrent anticholinergic medication; Low-fibre diet; Poor bowel habit; Dehydration (exacerbated by hypersalivation); Diaphoresis; Sedation/sedentary lifestyle"],
+        ["Medical comorbidities", "GI disease; Obesity; Diabetes; Hypercalcaemia; Hypothyroidism; Parkinson's disease; Multiple sclerosis"]
+      ]
+    },
+    {
+      "title": "Laxative speed, maximum doses & specialist CIGH options (pp.264-265)",
+      "headers": [
+        "Agent / Class",
+        "Dosing / Speed of action",
+        "Clinical guidance in CIGH"
+      ],
+      "rows": [
+        ["Senna (stimulant)", "Start 15mg ON; escalate q24h; usual max 30mg/day (acts 6-10h)", "First-line (Porirua protocol); long-term stimulant use is essential — do NOT withhold"],
+        ["Bisacodyl (stimulant)", "Escalate q24h; usual max 20mg/day (oral 6-10h; suppository ~30min)", "First-line stimulant (alone or with senna)"],
+        ["Docusate (softener)", "Start 100mg TDS; escalate q24h; usual max 500mg/day", "First-line alongside stimulant (Porirua protocol)"],
+        ["Macrogols / PEG (e.g. Movicol) & Lactulose", "Lactulose takes up to 72h (useless for urgent relief)", "Add to stimulant + softener combination as needed"],
+        ["Bulk-forming laxatives", "CONTRAINDICATED / AVOID", "Ineffective in slow-transit constipation; risk worsening obstruction"],
+        ["Prucalopride (5-HT4 agonist)", "Specialist / refractory CIGH", "Licensed for refractory chronic constipation; open-label study beat lactulose in CIGH"],
+        ["Orlistat", "Specialist / refractory CIGH", "Small RCT benefit (47/54 still needed laxatives); MUST monitor clozapine plasma levels"],
+        ["Bethanechol (cholinergic agonist)", "30mg/day (up to 200mg/day in gastrostomy report)", "LAST RESORT only after other options fail & with gastroenterologist"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Stool chart, direct questioning (Rome criteria) & abdominal exam",
+      "when": "Pre-initiation; daily stool charts for first 4 weeks, then weekly/monthly and at every routine FBC",
+      "action_threshold": "Change from baseline or <3 bowel movements/week -> abdominal exam & Porirua laxatives. Pain, distension, vomiting, overflow diarrhoea, absent bowel sounds, feculent vomitus, or sepsis -> STOP clozapine & emergency medical referral"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Increasing age increases risk of both CIGH and fatal CIGH.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CIGH is a MUCH GREATER threat to life than clozapine-induced agranulocytosis (severe CIGH case fatality 18-30%; 7/10,000 clozapine patients die from constipation; fatalities can occur within HOURS of symptom onset).",
+    "NEVER start clozapine in a constipated patient until constipation has resolved.",
+    "AVOID bulk-forming laxatives in CIGH; prevent aggressively with stimulant laxatives (senna/bisacodyl) + docusate/macrogols.",
+    "Do NOT rely on self-reported constipation (only 18% sensitivity) — question directly and use stool charts.",
+    "STOP clozapine and refer IMMEDIATELY to emergency medical/surgical care for abdominal pain, distension, vomiting, overflow diarrhoea, absent bowel sounds, feculent vomitus, or sepsis.",
+    "If starting orlistat for refractory CIGH, monitor clozapine plasma levels closely (orlistat can reduce GI absorption)."
+  ],
+  "notes": [
+    "Clozapine slows mean gut transit time ~4-fold (80% show reduced transit time; >30% experience constipation — 3x higher than other antipsychotics) via anticholinergic, antihistaminergic, and 5-HT3 antagonist effects.",
+    "Key message (p.265): Prevent clozapine-related constipation by aggressive use of stimulant laxatives. Book p.266 contains References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

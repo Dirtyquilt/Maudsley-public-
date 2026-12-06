@@ -1,0 +1,179 @@
+{
+  "id": "ch01-treatment-algorithms-for-schizophrenia",
+  "title": "Treatment algorithms for schizophrenia (first-episode & relapse)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "schizophrenia",
+    "treatment-resistant-schizophrenia",
+    "antipsychotic-lai-depots"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "olanzapine",
+    "risperidone",
+    "quetiapine",
+    "amisulpride"
+  ],
+  "drug_roles": {
+    "clozapine": "treatment-resistant schizophrenia pathway (after >=2 failed adequate antipsychotic trials, including in FEP)",
+    "olanzapine": "preferred option after prior treatment failure (better than quetiapine); trial before clozapine unless contraindicated",
+    "risperidone": "preferred option after prior treatment failure (better than quetiapine)",
+    "quetiapine": "may be less effective than olanzapine or risperidone after prior treatment failure",
+    "amisulpride": "one RCT (OPTiMiSE) showed continuing amisulpride was as effective as switching to olanzapine"
+  },
+  "synonyms": [
+    "FEP algorithm",
+    "first-episode schizophrenia",
+    "relapse algorithm",
+    "acute exacerbation",
+    "schizophrenia pathway",
+    "OPTiMiSE",
+    "poor adherence algorithm"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Treatment algorithms for schizophrenia",
+    "book_pages": "45-48",
+    "pdf_pages": "69-72",
+    "tables_figures": [
+      "Treatment algorithm: First-episode schizophrenia (p.45)",
+      "Treatment algorithm: Relapse or acute exacerbation – full adherence confirmed (p.46)",
+      "Treatment algorithm: Relapse or acute exacerbation – adherence doubtful or poor (p.47)"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [
+    {
+      "drug": "Second-generation antipsychotic (patient-agreed choice; prefer one available as an LAI)",
+      "drug_id": "",
+      "start_dose": "Start low and titrate as necessary to minimum effective dose (see Table 1.1)",
+      "usual_dose": "Minimum effective dose adjusted by response and tolerability",
+      "max_dose": "See Tables 1.2–1.3 (avoid high-dose prescribing)",
+      "route": "Oral initially; switch to depot/LAI early (before discharge in FEP)",
+      "frequency": "Per chosen agent",
+      "notes": "Agree choice with patient and/or carer based on comparative adverse-effect profile; if agreement not possible, start an SGA available in LAI formulation. Reserve FGAs for 2nd/3rd-line or avoid due to movement disorder/TD risk."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "FIRST-EPISODE SCHIZOPHRENIA (p.45): Agree antipsychotic choice with patient and/or carer; if not possible, start an SGA available in LAI formulation. Titrate as necessary to minimum effective dose (Table 1.1) and adjust for response and tolerability/safety.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Minimum effective dose (see Table 1.1)",
+      "duration": "Assess over 2–3 weeks",
+      "if_no_response": "If NO effect by 2–3 weeks, increase dose or change drug. If SOME response detected, continue for a total of 10 weeks before abandoning treatment.",
+      "branches": {
+        "Effective": "Continue at established effective dose; switch to depot/LAI before discharge (vastly reduces relapse and readmission).",
+        "No effect": "Change drug and repeat titration/2–3 week assessment; if still not effective -> start Clozapine early.",
+        "Not tolerated / poor adherence": "Discuss with patient; change to drug with more favourable adverse-effect profile; once efficacy & tolerability established, switch to LAI."
+      }
+    },
+    {
+      "n": 2,
+      "action": "RELAPSE OR ACUTE EXACERBATION — FULL ADHERENCE CONFIRMED (p.46): Investigate social or psychological precipitants, provide appropriate support/therapy, and continue usual drug treatment.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Continue usual regimen",
+      "duration": "",
+      "if_no_response": "If acute drug treatment is required, proceed to Step 3."
+    },
+    {
+      "n": 3,
+      "action": "RELAPSE (ADHERENT) — ACUTE DRUG TREATMENT: Add a short-term sedative OR switch to a different, more acceptable antipsychotic medication if appropriate (discuss choice with patient and/or carer; after prior failure, olanzapine or risperidone may outperform quetiapine).",
+      "drug": "Olanzapine or Risperidone (if switching after prior failure)",
+      "drug_id": "olanzapine",
+      "dose": "Standard therapeutic dose",
+      "duration": "Assess over 6–8 weeks",
+      "if_no_response": "If treatment ineffective (confirmed adherence to >=2 adequate trials) -> switch to Clozapine."
+    },
+    {
+      "n": 4,
+      "action": "CONFIRMED TREATMENT RESISTANCE (p.45–46): Confirm prior adherence (via depot/LAI or oral plasma levels), ensure olanzapine has been tried unless contraindicated, then switch to Clozapine without delay.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "Use dedicated clozapine initiation & titration protocol",
+      "duration": "",
+      "if_no_response": "Delaying clozapine diminishes response and worsens outcomes."
+    },
+    {
+      "n": 5,
+      "action": "RELAPSE — ADHERENCE DOUBTFUL OR KNOWN TO BE POOR (p.47): Investigate reasons for poor adherence and match intervention to root cause.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": "",
+      "branches": {
+        "Forgetful or disorganised": "Simplify drug regimen; reduce anticholinergic load; consider compliance aids (e.g. Medi-Dose); consider depot/LAI.",
+        "Lack of insight or support": "Discuss with patient; consider depot/LAI antipsychotic medication.",
+        "Poorly tolerated treatment": "Discuss with patient; switch to antipsychotic with more favourable adverse-effect profile; use LAI if patient agrees."
+      }
+    }
+  ],
+  "branches": [
+    {
+      "condition": "First-episode schizophrenia: no response vs partial response at 2–3 weeks",
+      "action": "Most improvement occurs within 2–3 weeks of an effective dose. If NO effect at 2–3 weeks -> increase dose or switch drug. If SOME response -> continue up to 10 weeks total before abandoning."
+    },
+    {
+      "condition": "Prior treatment failure (not yet confirmed TRS)",
+      "action": "Olanzapine or risperidone may be better options than quetiapine. Trial olanzapine before clozapine unless contraindicated (note: one RCT found continuing amisulpride as effective as switching to olanzapine)."
+    },
+    {
+      "condition": "Suspected treatment resistance on oral antipsychotics",
+      "action": "Verify true adherence before declaring TRS using an LAI/depot trial or oral plasma drug level monitoring — covert non-adherence (zero plasma level) is surprisingly common."
+    },
+    {
+      "condition": "FGAs vs SGAs in schizophrenia pathways",
+      "action": "Reserve FGAs for 2nd- or 3rd-line use (or avoid) due to potentially slightly lower efficacy vs some SGAs and higher risk of movement disorders, especially tardive dyskinesia."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Decision timeframes across schizophrenia algorithms (pp.45–47)",
+      "headers": [
+        "Clinical scenario",
+        "Initial assessment window",
+        "Action if inadequate response"
+      ],
+      "rows": [
+        ["First-episode schizophrenia (no effect)", "2–3 weeks at effective dose", "Increase dose or change drug; if 2nd drug fails -> Clozapine"],
+        ["First-episode schizophrenia (partial response)", "Continue up to 10 weeks total", "Assess full response before abandoning treatment"],
+        ["Relapse / acute exacerbation (adherent)", "6–8 weeks", "Switch to Clozapine if confirmed failure of >=2 adequate trials"],
+        ["Relapse (adherence doubtful / poor)", "Immediate root-cause review", "Address forgetfulness/insight/tolerability; prioritise LAI"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Oral antipsychotic plasma drug levels (or LAI confirmation)",
+      "when": "Before diagnosing treatment-resistant schizophrenia / initiating clozapine",
+      "action_threshold": "Zero or subtherapeutic plasma level indicates covert non-adherence rather than true treatment resistance"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Delaying clozapine in treatment-resistant schizophrenia diminishes clozapine response and is associated with poor outcomes.",
+    "Non-adherence to oral antipsychotics frequently goes undetected; absolute non-compliance (blood levels of zero) is surprisingly common — verify adherence before diagnosing TRS.",
+    "Compliance aids (e.g. Medi-Dose) are NOT a substitute for patient education, are of little use unless the patient is clearly motivated, and some medicines are unsuitable for storage in them.",
+    "Time to response is longer and total response is smaller in multi-episode exacerbations compared with first-episode schizophrenia."
+  ],
+  "notes": [
+    "Early use of depot/LAI antipsychotics in first-episode schizophrenia vastly reduces relapse and readmission rates; patients generally hold positive views of depot medication when discussed collaboratively.",
+    "Confirmed treatment resistance = failure to respond to adequate trials of at least two antipsychotic medications; evidence supporting clozapine (and only clozapine) is overwhelming."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

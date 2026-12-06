@@ -1,0 +1,272 @@
+{
+  "id": "ch11-smoking-and-psychotropic-drugs",
+  "title": "Smoking and Psychotropic Drugs: PAH-Mediated CYP1A2 Induction, De-Induction Kinetics, NRT/Vaping Rules & Table 11.7 Dose Adjustments",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "cyp-smoking-alcohol-interactions",
+    "nicotine-smoking-cessation"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "amitriptyline",
+    "carbamazepine",
+    "chlorpromazine",
+    "clozapine",
+    "diazepam",
+    "duloxetine",
+    "escitalopram",
+    "fluphenazine",
+    "fluvoxamine",
+    "haloperidol",
+    "loxapine",
+    "mirtazapine",
+    "nicotine-replacement-therapy",
+    "olanzapine",
+    "paliperidone",
+    "risperidone",
+    "trazodone",
+    "valproate",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 11.7: Plasma levels reduced by smoking -> monitor closely & may need dose reduction on stopping; consider restoring smoking dose on restarting",
+    "amitriptyline": "Table 11.7 (TCAs): Plasma levels reduced 25–50% (some studies smaller) -> monitor closely, consider 10–25% reduction over 1 week on stopping (further reductions if needed)",
+    "carbamazepine": "Table 11.7: Unclear, smoking may reduce levels slightly -> monitor adverse effects on stopping; monitor plasma levels on restarting",
+    "chlorpromazine": "Table 11.7: Plasma levels reduced (varied estimates) -> monitor closely & consider dose reduction on stopping; consider restarting smoking dose on relapse",
+    "clozapine": "Table 11.7 CRITICAL: Smoking cuts levels up to 50% (MAXIMAL at just 2–5 cigarettes/day!); worse drop/relapse w/ valproate; reversed by fluvoxamine. Stop smoking: baseline level -> cut gradually over 1 week to ~75% (25% reduction) -> repeat level at 1 week & expect further cuts! Restart: baseline level -> restore over 1 week -> repeat level",
+    "diazepam": "Table 11.7 (Benzodiazepines): Plasma levels reduced 0–50% -> monitor closely, consider reducing up to 25% over 1 week on stopping",
+    "duloxetine": "Table 11.7: Plasma levels reduced up to 50% -> monitor closely, dose reduction may be needed on stopping",
+    "escitalopram": "Table 11.7: Levels reduced up to 50% (possibly CYP2C19 induction) despite higher smoker doses -> consider 25% reduction on stopping; reinstate smoking dose on restarting",
+    "fluphenazine": "Table 11.7: Plasma levels reduced up to 50% -> reduce dose by 25% on stopping, monitor carefully over 4–8 weeks & consider further cuts; restore on restarting",
+    "fluvoxamine": "Table 11.7: Plasma levels reduced by ~1/3 -> monitor closely & may need reduction on stopping; ALSO reverses smoking-induced clozapine drop (Ref 13)!",
+    "haloperidol": "Table 11.7: Plasma levels reduced ~25–50% -> reduce dose by ~25% on stopping, monitor carefully & consider further cuts; restore on restarting",
+    "loxapine": "Table 11.7 (inhaled): Half-life reduced from 15.7 to 13.6 hours -> monitor on stopping & restarting",
+    "mirtazapine": "Table 11.7: Unclear, effect probably minimal -> monitor",
+    "nicotine-replacement-therapy": "CRITICAL RULE (pp.892-893): NRT, vaping & e-cigarettes contain NO polycyclic aromatic hydrocarbons (PAHs) and have ZERO effect on CYP induction -> switching from cigarettes to NRT/vaping STILL causes full de-induction & drug toxicity!",
+    "olanzapine": "Table 11.7 CRITICAL: Smoking cuts levels up to 50% (scales w/ cigarette count). Stop smoking: baseline level -> reduce dose 25% -> repeat level at 1 week & consider further cuts! Restart: baseline level -> restore over 1 week -> repeat level",
+    "paliperidone": "Table 11.7 (under Risperidone): Smoking may NOT affect paliperidone plasma concentrations (Ref 28)",
+    "risperidone": "Table 11.7: Active moiety probably slightly lower in smokers (minor effect, possibly CYP3A4) -> monitor closely on stopping/restarting",
+    "trazodone": "Table 11.7: Plasma levels reduced ~25% -> monitor for increased sedation & consider dose reduction on stopping; consider increasing on restarting",
+    "valproate": "Table 11.7 (under Clozapine): Smoking-related clozapine drop & relapse risk may be GREATER in patients co-prescribed valproate (Ref 12)",
+    "zuclopenthixol": "Table 11.7: Unclear, effect probably minimal -> monitor"
+  },
+  "synonyms": [
+    "Table 11.7",
+    "smoking cessation clozapine",
+    "smoking cessation olanzapine",
+    "polycyclic aromatic hydrocarbons",
+    "vaping clozapine",
+    "NRT CYP1A2",
+    "cannabis tobacco joints"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Smoking and psychotropic drugs",
+    "book_pages": "892-894",
+    "pdf_pages": "916-918",
+    "tables_figures": [
+      "Table 11.7 Effect of smoking on psychotropic drugs (pp.892-893)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Mandatory Smoking-Cessation Protocol for Clozapine & Olanzapine: Baseline Level -> 25% Dose Reduction -> Repeat Level at 1 Week",
+      "drug_id": "clozapine",
+      "dose": "Clozapine: reduce gradually over 1 week to ~75% of original dose (anticipate further reductions); Olanzapine: reduce by 25% on stopping, repeat level at 1 week (consider further cuts)",
+      "evidence": "Maudsley 15e (pp.892-893, Table 11.7): Tobacco smoke PAHs cut clozapine & olanzapine levels up to 50% (clozapine induction is maximal at as few as 2–5 cigarettes/day!). On quitting, CYP1A2 activity HALVES roughly every 2 days."
+    },
+    {
+      "drug": "NRT, Vaping & E-Cigarettes Do NOT Prevent De-Induction — Only Tobacco Smoke (Including Cannabis/Tobacco Joints) Induces CYPs!",
+      "drug_id": "nicotine-replacement-therapy",
+      "dose": "Treat switching from cigarettes to NRT or vaping identically to complete smoking cessation -> proactively reduce Clozapine/Olanzapine/Haloperidol/Fluphenazine doses!",
+      "evidence": "Maudsley 15e (pp.892-893, Refs 34–35): Polycyclic aromatic hydrocarbons (PAHs) from combusted tobacco — NOT nicotine — drive CYP1A2/2C19/3A4/UGT/2E1 induction."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MECHANISM & DE-INDUCTION TIMELINE (pp.892-893): Polycyclic aromatic hydrocarbons (PAHs) in combusted TOBACCO SMOKE (cigarettes AND cannabis/tobacco 'joints') induce CYP1A2 (predominantly), CYP2C19, possibly CYP3A4, certain UGT variants, and CYP2E1 (altering alcohol metabolism). Induction scales with cigarette count, type and inhalation depth — EXCEPT for CLOZAPINE where induction may be MAXIMAL at as few as 2–5 cigarettes/day! When a patient stops smoking (e.g. admission to a smoke-free ward or switching to NRT/vaping), enzyme activity HALVES ROUGHLY EVERY 2 DAYS -> plasma concentrations surge rapidly over the first week. Conversely, restarting smoking re-induces enzymes and drops plasma levels, frequently causing psychotic deterioration if doses are not promptly restored.",
+      "drug": "CYP1A2 de-induction halves every ~2 days after stopping tobacco (including NRT/vaping switches & smoke-free admissions)",
+      "drug_id": "clozapine",
+      "dose": "Ask explicitly about BOTH cigarettes AND cannabis/tobacco joints, plus intermittent quitting/restarting",
+      "duration": "Monitor levels, mental state & toxicity intensively across first 1–4+ weeks after any smoking change",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HIGH-RISK ANTIPSYCHOTICS ON STOPPING / RESTARTING SMOKING (pp.892-893, Table 11.7): (1) CLOZAPINE (up to 50% lower in smokers; maximal at 2–5 cig/day; worse drop/relapse w/ valproate; reversed by fluvoxamine): STOP -> take baseline level, reduce gradually over 1 week to ~75% (25% cut), repeat level at 1 week, ANTICIPATE FURTHER REDUCTIONS; RESTART -> take baseline level, increase back to smoking dose over 1 week, repeat level (relapse common if levels fall!). (2) OLANZAPINE (up to 50% lower; scales w/ cigarette count): STOP -> baseline level, reduce 25%, repeat level at 1 week, consider further cuts; RESTART -> baseline level, increase back over 1 week, repeat level. (3) FLUPHENAZINE (up to 50% lower): STOP -> reduce 25%, monitor carefully over 4–8 weeks, consider further cuts; RESTART -> restore smoking dose. (4) HALOPERIDOL (25–50% lower): STOP -> reduce ~25%, monitor & consider further cuts; RESTART -> restore smoking dose. (5) CHLORPROMAZINE (reduced, variable): STOP -> monitor closely & consider dose reduction. (6) RISPERIDONE (minor drop; PALIPERIDONE probably unaffected), LOXAPINE inhaled (t1/2 15.7->13.6 h), ZUCLOPENTHIXOL (minimal): monitor.",
+      "drug": "Proactive 25% cut on stopping smoking for Clozapine, Olanzapine, Fluphenazine & Haloperidol",
+      "drug_id": "olanzapine",
+      "dose": "Repeat TDM at 1 week for clozapine & olanzapine; monitor fluphenazine 4–8 weeks (long depot/oral clearance)",
+      "duration": "Restore previous smoking dose (over 1 week for clozapine/olanzapine) if patient resumes tobacco",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ANTIDEPRESSANTS, BENZODIAZEPINES & MOOD STABILISERS (pp.892-893, Table 11.7): (1) ESCITALOPRAM: Up to 50% lower in smokers (possibly CYP2C19) -> STOP: monitor closely, consider 25% dose reduction; RESTART: reinstate smoking dose. (2) DULOXETINE: Up to 50% lower -> STOP: monitor closely, may need dose reduction. (3) FLUVOXAMINE: ~1/3 lower -> STOP: monitor closely, may need reduction. (4) TCAs: 25–50% lower (some studies smaller) -> STOP: consider reducing 10–25% over 1 week & further cuts if needed. (5) TRAZODONE: ~25% lower -> STOP: monitor increased sedation & consider reduction. (6) AGOMELATINE: Reduced -> STOP: monitor closely, may need reduction. (7) BENZODIAZEPINES: 0–50% lower -> STOP: monitor closely, consider reducing up to 25% over 1 week. (8) CARBAMAZEPINE (slight/unclear) & MIRTAZAPINE (minimal): monitor.",
+      "drug": "Consider dose reduction on smoking cessation for Escitalopram (25%), Duloxetine, Fluvoxamine, TCAs (10–25%), Trazodone, Agomelatine & Benzodiazepines (up to 25%)",
+      "drug_id": "escitalopram",
+      "dose": "Watch closely for increased sedation, anticholinergic/serotonergic toxicity or QTc effects after quitting",
+      "duration": "Reassess whenever smoking resumes or fluctuates intermittently",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on clozapine or olanzapine is admitted to a smoke-free inpatient ward and started on NRT or a vape",
+      "action": "Act IMMEDIATELY as full smoking cessation: draw baseline plasma level, reduce clozapine gradually over 1 week by 25% (or olanzapine by 25%), repeat plasma level at 1 week, and anticipate further dose reductions — NRT and vaping do NOT maintain CYP1A2 induction!"
+    },
+    {
+      "condition": "Patient discharged from a smoke-free ward resumes smoking cigarettes or cannabis/tobacco joints",
+      "action": "Draw baseline clozapine/olanzapine level, increase dose back towards previous smoking dose over 1 week, and repeat level — psychiatric deterioration is common if levels are allowed to drop."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 11.7: Effect of Smoking on Psychotropic Drugs & Required Dose Actions (pp.892-893)",
+      "headers": [
+        "Drug",
+        "Effect of Smoking",
+        "Action on Stopping Smoking",
+        "Action on Restarting Smoking"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "Plasma levels reduced",
+          "Monitor closely; dose may need reduction",
+          "Consider reintroducing smoking dose"
+        ],
+        [
+          "Benzodiazepines",
+          "Reduced 0–50% (drug & smoking dependent)",
+          "Monitor closely; consider reducing up to 25% over 1 week",
+          "Monitor closely; consider restarting smoking dose"
+        ],
+        [
+          "Carbamazepine",
+          "Unclear; may reduce slightly",
+          "Monitor changes in adverse effects",
+          "Monitor plasma levels"
+        ],
+        [
+          "Chlorpromazine",
+          "Reduced (varied estimates)",
+          "Monitor closely; consider dose reduction",
+          "Monitor closely; consider smoking dose"
+        ],
+        [
+          "Clozapine",
+          "Reduced up to 50% (maximal at 2–5 cig/day!; greater drop/relapse w/ valproate; reversed by fluvoxamine)",
+          "Baseline level -> reduce gradually over 1 week to ~75% (25% cut) -> repeat level at 1 week -> anticipate further cuts",
+          "Baseline level -> increase to smoking dose over 1 week -> repeat level (relapse common if levels fall)"
+        ],
+        [
+          "Duloxetine",
+          "Reduced up to 50%",
+          "Monitor closely; dose may need reduction",
+          "Consider reintroducing smoking dose"
+        ],
+        [
+          "Escitalopram",
+          "Reduced up to 50% (possibly CYP2C19)",
+          "Monitor closely; consider 25% reduction",
+          "Monitor closely; reinstate smoking dose"
+        ],
+        [
+          "Fluphenazine",
+          "Reduced up to 50%",
+          "Reduce dose 25%; monitor carefully 4–8 weeks; consider further cuts",
+          "Increase dose to previous smoking dose"
+        ],
+        [
+          "Fluvoxamine",
+          "Reduced by ~1/3",
+          "Monitor closely; dose may need reduction",
+          "Dose may need increase to previous level"
+        ],
+        [
+          "Haloperidol",
+          "Reduced ~25–50%",
+          "Reduce dose ~25%; monitor carefully; consider further cuts",
+          "Increase dose to previous smoking dose"
+        ],
+        [
+          "Loxapine (inhaled)",
+          "Half-life reduced 15.7 -> 13.6 hours",
+          "Monitor",
+          "Monitor"
+        ],
+        [
+          "Mirtazapine",
+          "Unclear; probably minimal",
+          "Monitor",
+          "Monitor"
+        ],
+        [
+          "Olanzapine",
+          "Reduced up to 50% (scales w/ cigarettes)",
+          "Baseline level -> reduce dose 25% -> repeat level at 1 week -> consider further cuts",
+          "Baseline level -> increase to smoking dose over 1 week -> repeat level"
+        ],
+        [
+          "Risperidone (Paliperidone)",
+          "Active moiety probably slightly lower (minor, ?CYP3A4); paliperidone likely unaffected",
+          "Monitor closely",
+          "Monitor closely"
+        ],
+        [
+          "Trazodone",
+          "Reduced ~25%",
+          "Monitor increased sedation; consider reduction",
+          "Monitor closely; consider increasing dose"
+        ],
+        [
+          "Tricyclic antidepressants",
+          "Reduced 25–50% (some studies smaller)",
+          "Monitor closely; consider 10–25% cut over 1 week & further cuts",
+          "Monitor closely; consider smoking dose"
+        ],
+        [
+          "Zuclopenthixol",
+          "Unclear; probably minimal",
+          "Monitor",
+          "Monitor"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Smoking/cannabis-joint status check + baseline & 1-week post-change plasma levels (clozapine, olanzapine) + clinical toxicity/relapse review",
+      "when": "Before and 1 week after stopping/restarting smoking, on every smoke-free admission, and on discharge",
+      "action_threshold": "Reduce clozapine/olanzapine/haloperidol/fluphenazine by 25% on smoking cessation; anticipate further reductions at 1 week if clozapine/olanzapine levels continue rising."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Abrupt clozapine or TCA plasma surges after smoking cessation increase tachycardia, hypotension, QTc/arrhythmia & seizure risks.",
+    "substance_use": "Cannabis/tobacco 'joints' contain combusted tobacco PAHs and induce CYP1A2 identically to cigarettes! Smoking also induces CYP2E1, affecting alcohol metabolism."
+  },
+  "warnings": [
+    "NRT & VAPING DO NOT MAINTAIN ENZYME INDUCTION: Nicotine patches/gums, vapes & e-cigarettes lack PAHs — stopping cigarettes while vaping STILL triggers dangerous clozapine/olanzapine toxicity!",
+    "CLOZAPINE INDUCTION MAXIMAL AT 2–5 CIGARETTES/DAY: Even light smokers experience up to 50% clozapine reduction — and sudden cessation (e.g. hospital admission) can double levels within days as CYP1A2 activity halves every ~2 days!",
+    "CANNABIS/TOBACCO JOINTS COUNT AS TOBACCO SMOKING: Always ask about rolled joints when assessing smoking status.",
+    "INTERMITTENT SMOKING & RELAPSE: Restarting tobacco after discharge rapidly lowers clozapine/olanzapine levels and frequently triggers psychotic relapse unless doses are promptly re-escalated."
+  ],
+  "notes": [
+    "Fluvoxamine reverses smoking-induced clozapine level reduction (Ref 13); concomitant valproate may worsen smoking-related clozapine drops and relapse risk (Ref 12)."
+  ],
+  "verify_flags": [
+    "Minor biochemical terminology inconsistency (Book p.892 | PDF p.916): Expands UGT as '(glycosyltransferases)' rather than 'UDP-glucuronosyltransferases' (a specific subclass, accurately named on p.883)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,245 @@
+{
+  "id": "ch04-alcohol-dependence-p3",
+  "title": "Alcohol dependence (Part 3): somatic symptoms (Table 4.7), relapse prevention (acamprosate, naltrexone, nalmefene, disulfiram — Boxes 4.1–4.3, Table 4.8), baclofen, antiseizure meds & special populations",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "alcohol-dependence",
+    "substance-misuse-in-pregnancy",
+    "benzodiazepine-misuse",
+    "opioid-dependence"
+  ],
+  "drug_tags": [
+    "acamprosate",
+    "baclofen",
+    "chlordiazepoxide",
+    "diazepam",
+    "disulfiram",
+    "gabapentin",
+    "nalmefene",
+    "naltrexone",
+    "topiramate",
+    "valproate"
+  ],
+  "drug_roles": {
+    "acamprosate": "First-line relapse prevention (NICE Box 4.1, NNT 9-11): 1998mg/day (666mg TDS) if >60kg, 1332mg/day if <60kg; start ASAP post-abstinence (or during detox per BAP); up to 6 months (SPC 1 year); stop if drinking continues 4-6 weeks; contraindicated in severe renal/hepatic impairment",
+    "baclofen": "Unlicensed second-line GABA-B agonist for relapse prevention if unresponsive/contraindicated to acamprosate/naltrexone (2023 Cochrane: may maintain abstinence esp. post-detox; higher AE: depression, vertigo, somnolence, numbness, muscle rigidity)",
+    "chlordiazepoxide": "Pregnancy detox (in-patient with antenatal team; unlikely substantial risk though dose-dependent malformations observed; consult UKTIS); youth & elderly (adjusted/lower doses); coexisting alcohol + BZD dependence (single BZD over 2-3 weeks in-patient)",
+    "diazepam": "Coexisting alcohol + benzodiazepine dependence: manage with one BZD (diazepam or chlordiazepoxide) covering both alcohol withdrawal + daily BZD equivalent over 2-3 weeks in-patient",
+    "disulfiram": "Second-line relapse prevention (NICE Box 4.3): start >=24h after last drink, supervised by family/carer; first dose usually 800mg -> maintenance 100-200mg/day (500mg/day in comorbid cocaine/alcohol); sudden death more prevalent >1000mg; Table 4.8 reaction & contraindications",
+    "gabapentin": "Antiseizure option studied for AUD elsewhere, but NOT routinely used in UK owing to lack of evidence and safety profile concerns",
+    "nalmefene": "Opioid antagonist recommended by NICE for reducing alcohol consumption in dependence; efficacy better than placebo but controversial (conflicting meta-analyses; place in therapy not yet established)",
+    "naltrexone": "First-line relapse prevention adjunct (NICE Box 4.2): UK usual 50mg/day (trial 25mg x 2 days; US studies 100mg/day; 150mg/day reduced cocaine+alcohol in men only); can start while drinking/detox; NO opioid analgesics (48-72h washout); avoid in acute liver failure; best-supported in 16-19yo (unlicensed <18)",
+    "topiramate": "Most studied antiseizure drug in AUD (GABA/glutamate modulator; reduces heavy drinking, may equal naltrexone in AUD); seems ineffective in comorbid cocaine/alcohol dependence",
+    "valproate": "Fewer studies in AUD; NOT routinely used in UK owing to lack of evidence and safety profile concerns"
+  },
+  "synonyms": [
+    "Table 4.7",
+    "Table 4.8",
+    "Box 4.1",
+    "Box 4.2",
+    "Box 4.3",
+    "Antabuse",
+    "Campral",
+    "alcohol-disulfiram reaction",
+    "relapse prevention",
+    "UKTIS"
+  ],
+  "source": {
+    "chapter": 4,
+    "section": "Alcohol dependence",
+    "book_pages": "489-493",
+    "pdf_pages": "513-517",
+    "tables_figures": [
+      "Table 4.7 Treatment of somatic symptoms (p.489)",
+      "Box 4.1 Acamprosate: NICE CG115 (p.489)",
+      "Box 4.2 Naltrexone: NICE CG115 (p.490)",
+      "Table 4.8 The alcohol-disulfiram reaction (p.491)",
+      "Box 4.3 Disulfiram: NICE CG115 (p.492)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Acamprosate (+ psychosocial treatment)",
+      "drug_id": "acamprosate",
+      "dose": ">60kg: 1998mg/day (666mg TDS); <60kg: 1332mg/day. Up to 6 months (NICE; SPC 1 year). Stop if drinking continues for 4-6 weeks.",
+      "evidence": "NICE CG115 first-line for moderate-to-severe dependence; NNT 9-11 for abstinence maintenance (Box 4.1)"
+    },
+    {
+      "drug": "Naltrexone (+ psychosocial treatment)",
+      "drug_id": "naltrexone",
+      "dose": "UK usual 50mg/day (trial dose 25mg for 2 days; later US studies 100mg/day). Up to 6 months. Stop if drinking continues 4-6 weeks or patient feels unwell.",
+      "evidence": "NICE CG115 adjunct for moderate-to-severe dependence; significantly reduces relapse to heavy drinking (Box 4.2; document informed consent where unlicensed)"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TREAT SOMATIC WITHDRAWAL SYMPTOMS (Table 4.7, p.489): Maintain hydration & electrolytes (dehydration can precipitate life-threatening cardiac arrhythmia); Pain -> paracetamol (acetaminophen); Nausea/vomiting -> metoclopramide 10mg or prochlorperazine 5mg 4-6 hourly; Diarrhoea -> diphenoxylate/atropine (Lomotil) or loperamide; Skin itching (common even without liver disease) -> oral antihistamines. NEVER continue benzodiazepines beyond acute alcohol withdrawal.",
+      "drug": "Targeted somatic symptom support (Table 4.7)",
+      "drug_id": "",
+      "dose": "Metoclopramide 10mg or prochlorperazine 5mg 4-6h for N/V; paracetamol for pain; Lomotil/loperamide for diarrhoea; oral antihistamine for itching",
+      "duration": "During acute withdrawal only",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "INITIATE FIRST-LINE RELAPSE PREVENTION — ACAMPROSATE OR NALTREXONE (pp.489-490, Boxes 4.1–4.2): Specialist initiation with psychosocial treatment (transfer to primary care possible after 12 weeks). Acamprosate (NMDA antagonist/GABA enhancer, NNT 9-11): 1998mg/day (666mg TDS) if >60kg or 1332mg/day if <60kg; start ASAP after abstinence (BAP: can start during detox for neuroprotection); baseline LFTs & U&E (contraindicated in severe renal/hepatic impairment). Naltrexone (opioid antagonist): 25mg x 2 days trial -> 50mg/day (US studies up to 100mg/day); can start while still drinking or during detox; baseline medical exam + LFTs & U&E; avoid in acute liver failure; NO opioid analgesics (need 48-72h washout). Review monthly; stop either drug if patient continues drinking for 4-6 weeks.",
+      "drug": "Acamprosate OR Naltrexone",
+      "drug_id": "acamprosate",
+      "dose": "Acamprosate 1998mg/day (>60kg) or 1332mg/day (<60kg) | Naltrexone 25mg x 2d -> 50mg/day",
+      "duration": "Up to 6 months (longer if perceived benefit; acamprosate SPC 1 year)",
+      "if_no_response": "Offer supervised disulfiram (second-line) or consider off-label baclofen / nalmefene."
+    },
+    {
+      "n": 3,
+      "action": "SECOND-LINE & EMERGING RELAPSE PREVENTION — DISULFIRAM, NALMEFENE, BACLOFEN & ANTISEIZURE DRUGS (pp.490-492, Table 4.8, Box 4.3): Disulfiram (aldehyde dehydrogenase inhibitor) is second-line for patients aiming for abstinence when acamprosate/naltrexone are unsuitable or patient prefers it: start >=24h after last drink under family/carer supervision; first dose usually 800mg -> maintenance 100-200mg/day (500mg/day in comorbid cocaine/alcohol; sudden death risk increases >1000mg); monitor every 2 weeks (months 1-2), monthly (months 3-6), then 6-monthly. Nalmefene (NICE option to reduce drinking) has conflicting meta-analyses and unestablished place. Baclofen (unlicensed GABA-B agonist) may help post-detox abstinence (2023 Cochrane) but causes depression, vertigo, somnolence, numbness & muscle rigidity. Antiseizure drugs have insufficient evidence overall (topiramate most studied; gabapentin & valproate not routinely used in UK due to limited evidence & safety concerns).",
+      "drug": "Disulfiram (supervised) or Baclofen / Nalmefene",
+      "drug_id": "disulfiram",
+      "dose": "Disulfiram: 800mg first dose -> 100-200mg/day maintenance (start >=24h post-alcohol)",
+      "duration": "Ongoing with scheduled medical monitoring (2-weekly -> monthly -> 6-monthly)",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "SPECIAL POPULATIONS & CONCURRENT SUBSTANCE USE DISORDERS (pp.492-493): Pregnancy: NO alcohol (even 1-2 units/day raises preterm/LBW/SGA risk); offer in-patient detox with antenatal team (chlordiazepoxide unlikely substantial risk but dose-dependent malformations reported; consult UKTIS & specialist; NO relapse prevention drug evaluated in pregnancy). Children/adolescents: lower threshold for admission, full health screen, adjusted chlordiazepoxide; relapse prevention meds unlicensed <18 (naltrexone best supported in 16-19yo). Older adults: lower admission threshold, full health screen, lower/shorter-acting BZD doses. Concurrent SUDs: treat both actively — Alcohol + BZD: single BZD (chlordiazepoxide or diazepam) covering both needs over 2-3 weeks in-patient; Alcohol + Cocaine: naltrexone 150mg/day helped men (not women), topiramate ineffective; Alcohol + Opioid: treat both, beware increased mortality withdrawing from both.",
+      "drug": "Population-adjusted Chlordiazepoxide / Diazepam / Naltrexone",
+      "drug_id": "chlordiazepoxide",
+      "dose": "Individualised in-patient protocol for pregnancy, youth, elderly & coexisting BZD/opioid dependence",
+      "duration": "2-3 weeks+ in-patient for coexisting alcohol + BZD dependence",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient on naltrexone requires opioid analgesia",
+      "action": "Do NOT give opioid agonists while on naltrexone — use non-opioid analgesics. If opioid analgesia is essential, institute 48-72 hours after stopping naltrexone."
+    },
+    {
+      "condition": "Sudden onset of jaundice on disulfiram",
+      "action": "STOP disulfiram immediately (signals rare hepatotoxicity) and seek urgent medical attention."
+    },
+    {
+      "condition": "Coexisting alcohol and benzodiazepine dependence",
+      "action": "Manage with ONE benzodiazepine (chlordiazepoxide or diazepam) with starting dose covering both alcohol withdrawal and daily equivalent BZD dose, in-patient over 2-3 weeks (or longer)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 4.7: Treatment of Somatic Symptoms During Alcohol Withdrawal (p.489)",
+      "headers": [
+        "Symptom",
+        "Recommended treatment"
+      ],
+      "rows": [
+        ["Dehydration", "Ensure adequate fluid intake to maintain hydration & electrolyte balance (dehydration can precipitate life-threatening cardiac arrhythmia)"],
+        ["Pain", "Paracetamol (acetaminophen)"],
+        ["Nausea and vomiting", "Metoclopramide 10mg or prochlorperazine 5mg 4-6 hourly"],
+        ["Diarrhoea", "Diphenoxylate and atropine (Lomotil) or loperamide"],
+        ["Skin itching", "Occurs commonly (not only in alcoholic liver disease): use oral antihistamines"]
+      ]
+    },
+    {
+      "title": "Table 4.8: The Alcohol–Disulfiram Reaction & Contraindications (p.491)",
+      "headers": [
+        "Mild reaction",
+        "Severe reaction",
+        "Contraindications"
+      ],
+      "rows": [
+        [
+          "Facial flushing, sweating, nausea, hyperventilation, dyspnoea, tachycardia, hypotension",
+          "Acute heart failure, myocardial infarction, arrhythmias, bradycardia, respiratory depression, severe hypotension (sudden death risk rises >1000mg)",
+          "Alcohol within previous 24h; cardiac failure; coronary artery disease; hypertension; cerebrovascular disease; pregnancy; breastfeeding; liver disease; peripheral neuropathy; severe mental illness"
+        ]
+      ]
+    },
+    {
+      "title": "Relapse Prevention Comparison (Boxes 4.1–4.3, pp.489-492)",
+      "headers": [
+        "Drug",
+        "Line & dose",
+        "Start / stop rules",
+        "Key contraindications & AEs"
+      ],
+      "rows": [
+        [
+          "Acamprosate",
+          "1st-line (NNT 9-11): >60kg 1998mg/day (666mg TDS); <60kg 1332mg/day; up to 6m (SPC 1y)",
+          "Start ASAP post-abstinence (or during detox per BAP); stop if still drinking at 4-6 weeks",
+          "CI: severe renal/hepatic impairment; avoid pregnancy/breastfeeding. AE: diarrhoea, abdo pain, N/V, pruritus"
+        ],
+        [
+          "Naltrexone",
+          "1st-line adjunct: 25mg x 2d trial -> 50mg/day (US up to 100mg/day); up to 6m",
+          "Can start while drinking or during detox; stop if still drinking at 4-6w or feels unwell",
+          "Avoid acute liver failure; NO opioid analgesics (48-72h washout). AE: early nausea, headache, abdo pain, low appetite, tiredness"
+        ],
+        [
+          "Disulfiram",
+          "2nd-line (supervised): 800mg first dose -> 100-200mg/day maintenance (500mg in cocaine+AUD)",
+          "Start >=24h post-alcohol; ZERO alcohol allowed; monitor 2-weekly (2m) -> monthly (4m) -> 6-monthly",
+          "CI: Table 4.8 (cardiac/vascular/liver/neuropathy/pregnancy/breastfeeding/severe mental illness). AE: halitosis, rare hepatotoxicity (jaundice -> stop)"
+        ],
+        [
+          "Nalmefene",
+          "NICE option to reduce drinking (place not yet established)",
+          "Conflicting meta-analyses; better than placebo",
+          "Opioid antagonist"
+        ],
+        [
+          "Baclofen",
+          "Unlicensed 2nd-line GABA-B agonist",
+          "May help maintain abstinence post-detox (2023 Cochrane)",
+          "Higher AE: depression, vertigo, somnolence, numbness, muscle rigidity"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Baseline LFTs and renal function (U&E)",
+      "when": "Before starting acamprosate or naltrexone (plus comprehensive medical assessment & follow-up LFTs for naltrexone)",
+      "action_threshold": "Acamprosate contraindicated in severe renal/hepatic impairment; avoid naltrexone in acute liver failure."
+    },
+    {
+      "test": "Monthly clinical review (acamprosate / naltrexone)",
+      "when": "Monthly for up to 6 months (transfer to primary care possible after 12 weeks)",
+      "action_threshold": "Stop if patient continues drinking for 4-6 weeks after initiation (or feels unwell on naltrexone)."
+    },
+    {
+      "test": "Disulfiram medical monitoring & jaundice vigilance",
+      "when": "Every 2 weeks (first 2 months), monthly (next 4 months), then 6-monthly",
+      "action_threshold": "Stop urgently if sudden jaundice develops (hepatotoxicity); ensure strict alcohol abstinence & family/carer supervision."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "DoH advises ZERO alcohol (even 1-2 units/day increases preterm, LBW, SGA). Offer in-patient detox with antenatal team (chlordiazepoxide unlikely substantial risk, but dose-dependent malformations observed; consult UKTIS & specialist). Avoid acamprosate & disulfiram; NO relapse prevention drug has been evaluated in pregnancy.",
+    "breastfeeding": "Avoid acamprosate and disulfiram (contraindicated in Table 4.8).",
+    "elderly": "Lower threshold for hospital admission for detox; full routine health screen; lower/shorter-acting BZD doses; limited evidence for AUD pharmacotherapy.",
+    "children": "Lower threshold for hospital admission; full health screen; adjust chlordiazepoxide doses; relapse prevention meds unlicensed <18 (naltrexone best supported in 16-19yo).",
+    "renal": "Acamprosate is contraindicated in severe renal impairment (check baseline U&E); check baseline renal function before naltrexone.",
+    "hepatic": "Acamprosate contraindicated in severe hepatic impairment; disulfiram contraindicated in liver disease (stop urgently if jaundice); avoid naltrexone in acute liver failure (high-dose hepatotoxicity).",
+    "cardiac": "Disulfiram contraindicated in cardiac failure, coronary artery disease, hypertension, and cerebrovascular disease; dehydration during withdrawal can precipitate life-threatening cardiac arrhythmia.",
+    "substance_use": "Treat comorbid SUDs actively: Alcohol+BZD -> single BZD (chlordiazepoxide/diazepam) in-patient 2-3+ weeks; Alcohol+Cocaine -> naltrexone 150mg/day reduced use in men only (topiramate ineffective; disulfiram 500mg/day also used); Alcohol+Opioid -> increased mortality during dual withdrawal."
+  },
+  "warnings": [
+    "There is NO place for continued benzodiazepine prescribing beyond acute alcohol withdrawal.",
+    "Patients on naltrexone must NOT receive opioid agonist analgesics — use non-opioid analgesia, or wait 48-72 hours after stopping naltrexone if opioids are essential.",
+    "Disulfiram: NEVER start within 24 hours of alcohol; sudden death is more prevalent at doses >1000mg; stop immediately and seek urgent medical help if sudden jaundice appears.",
+    "Dual alcohol and opioid withdrawal carries increased mortality — treat both conditions actively under specialist supervision.",
+    "Dehydration during withdrawal can precipitate life-threatening cardiac arrhythmia."
+  ],
+  "notes": [
+    "Long-acting injectable naltrexone improves adherence with similar AE to oral, but NICE concluded evidence was insufficient to support routine UK use.",
+    "Where naltrexone lacks marketing authorisation for AUD, seek and document informed consent before commencing."
+  ],
+  "verify_flags": [
+    "Typo (Book p.490 | PDF p.514, Acamprosate para 1): prints 'pruritis' instead of 'pruritus'.",
+    "Typo (Book p.491 | PDF p.515, Table 4.8 column 1): prints 'Hypotenision' instead of 'Hypotension'.",
+    "Minor boundary omission (Book p.489 | PDF p.513, Box 4.1 Acamprosate): lists 1998mg/day for 'over 60kg' and 1332mg/day for 'under 60kg' without specifying exact 60kg (UK SPC threshold is >=60kg vs <60kg)."
+  ],
+  "status": "approved"
+}

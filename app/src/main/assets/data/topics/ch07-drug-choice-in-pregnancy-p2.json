@@ -1,0 +1,219 @@
+{
+  "id": "ch07-drug-choice-in-pregnancy-p2",
+  "title": "Drug Choice in Pregnancy (Part 2 of 4): Depression & Antidepressants (TCAs, SSRIs, SNRIs, Others, ECT & Box 7.3) plus Bipolar Disorder & Lithium in Pregnancy",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "second_line",
+  "condition_tags": [
+    "pregnancy-prescribing",
+    "major-depressive-disorder",
+    "bipolar-prophylaxis-monitoring"
+  ],
+  "drug_tags": [
+    "amitriptyline",
+    "bupropion",
+    "carbamazepine",
+    "clomipramine",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "lamotrigine",
+    "lithium",
+    "mirtazapine",
+    "moclobemide",
+    "paroxetine",
+    "reboxetine",
+    "sertraline",
+    "trazodone",
+    "valproate",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "amitriptyline": "TCA widely used in pregnancy without apparent major fetal detriment; high fetal exposure via umbilicus/amniotic fluid; preterm birth & mild self-limiting 3rd-trimester neonatal withdrawal; 1 case of Timothy syndrome (severe QT) after early exposure",
+    "bupropion": "Limited safety data; not linked to overall malformations, but 1st-trimester exposure linked to slightly elevated VSD risk & in utero exposure linked to childhood ADHD; possible spontaneous abortion signal (may reflect maternal illness)",
+    "carbamazepine": "Causal link with fetal abnormalities, especially neural tube defects (spina bifida) — AVOID in pregnancy and prescribe an antipsychotic instead (see Part 3)",
+    "clomipramine": "Weak association with cardiovascular defects cannot be excluded; EU Anafranil SmPC advises against use in pregnancy (neonatal dyspnoea/lethargy/irritability/tremor/spasms; 1 case neonatal QT prolongation & torsades)",
+    "duloxetine": "Population study (Sweden/Denmark) & prospective cohort (n=233) showed NO increased major/minor malformations or stillbirth; small increased risk of postpartum haemorrhage & case report of neonatal withdrawal requiring admission",
+    "escitalopram": "ACOG recommends sertraline or escitalopram as reasonable 1st-line SSRIs in treatment-naive pregnant women with depression (Box 7.3)",
+    "fluoxetine": "SSRI not a major teratogen; some older studies reported higher congenital heart defect signal with fluoxetine & paroxetine, though other large studies found no association with septal or other cardiac defects",
+    "lamotrigine": "Covered alongside carbamazepine/valproate on p.723 — safer in pregnancy than carbamazepine/valproate (full dosing & clearance guidance in Part 3)",
+    "lithium": "Completely equilibrates across placenta; increased 1st-trimester congenital anomalies (dose-dependent; Ebstein's anomaly risk much smaller than historically thought, max window 2-6w post-conception, possible ASD/VSD). Avoid if possible (slow pre-conception taper — postpartum relapse up to 70% if stopped!), OR support continuation if best drug with fetal echo/US, rising 3rd-trimester dose, hospital delivery & fluid balance monitoring",
+    "mirtazapine": "Limited data; 2022 Danish study showed NO association with major malformations, spontaneous abortion, stillbirth or neonatal death (earlier data noted possible miscarriage link likely due to psychiatric illness)",
+    "moclobemide": "Very limited data suggest absence of teratogenic potential (unlike irreversible MAOIs which must be AVOIDED due to malformation & hypertensive crisis risk)",
+    "paroxetine": "SSRI not a major teratogen; some studies reported higher congenital heart defect signal (alongside fluoxetine), though other large studies found no cardiac defect link",
+    "reboxetine": "Very limited data suggest absence of teratogenic potential",
+    "sertraline": "Preferred 1st-line SSRI for treatment-naive pregnant women (Box 7.3; ACOG/COPE): LEAST placental exposure, possibly LOWER PPHN risk and LOWER poor neonatal adaptation risk than other SSRIs",
+    "trazodone": "Limited data; 2023 observational study showed NO difference in major congenital anomalies vs SSRIs after 1st-trimester exposure",
+    "valproate": "Clear causal link with major malformations (~10%, esp. spina bifida/NTDs) & neurodevelopmental harm — AVOID in women of child-bearing age except when all else fails with long-term contraception (folate does not prevent AED NTDs if started after conception, though beneficial for neurodevelopment; see Part 3)",
+    "venlafaxine": "2022 meta-analysis concluded SNRIs are NOT major teratogens (despite earlier cleft/anencephaly/cardiac reports); linked to neonatal withdrawal/PNAS, SGA, postpartum haemorrhage (UK MHRA warning in final month) & low absolute PPHN risk"
+  },
+  "synonyms": [
+    "Box 7.3",
+    "SSRIs in pregnancy",
+    "sertraline pregnancy",
+    "lithium Ebstein anomaly",
+    "PPHN",
+    "postpartum haemorrhage SSRI",
+    "ECT in pregnancy"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in pregnancy",
+    "book_pages": "719-723",
+    "pdf_pages": "743-747",
+    "tables_figures": [
+      "Box 7.3 Recommendations – depression in pregnancy (p.722)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue effective well-tolerated antidepressant in women at high risk of relapse (Box 7.3)",
+      "drug_id": "",
+      "dose": "Maintain current effective agent (stopping during pregnancy led to 68% relapse vs 26% continuing)",
+      "evidence": "Depression affects ~10% of pregnant women; stopping effective antidepressants sharply increases relapse (68% vs 26%), and untreated depression risks miscarriage, LBW/preterm birth, poor self-care & infanticide."
+    },
+    {
+      "drug": "Sertraline (or Escitalopram) — 1st-line SSRI in previously untreated moderate-to-severe antenatal depression (Box 7.3)",
+      "drug_id": "sertraline",
+      "dose": "Standard lowest effective dose (if prior response history exists, choose the antidepressant that previously worked best)",
+      "evidence": "ACOG & COPE recommend SSRIs 1st-line (SNRIs reasonable alternative; ACOG names sertraline or escitalopram if drug-naive). Sertraline has the least placental transfer and possibly lower PPHN & PNAS risk."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DEPRESSION EPIDEMIOLOGY & RELAPSE RISK IN PREGNANCY (p.719): ~10% of pregnant women have pre-existing or new depression; ~1/3 of postpartum depression begins before birth, with a sharp surge in new episodes in the first 3 months postpartum (>=80% mood disorders). Relapse is highest in bipolar disorder (mania/mixed risk). Discontinuing antidepressants during pregnancy caused 68% relapse vs 26% continuing (highest in severe/recurrent depression; tapering speed matters). Large 2022 cohorts show NO causal association between prenatal antidepressant use and neurodevelopmental disorders (ADHD/ASD) once maternal illness is controlled — successful treatment can even benefit child behavioural outcomes.",
+      "drug": "Maintain effective antidepressant in high-relapse depression",
+      "drug_id": "sertraline",
+      "dose": "Lowest effective dose; never abruptly stop in severe/recurrent depression",
+      "duration": "Throughout pregnancy and high-risk first 3 months postpartum",
+      "if_no_response": "Review dosing for 3rd-trimester PK changes or consider ECT if severe/life-threatening (Step 3)."
+    },
+    {
+      "n": 2,
+      "action": "ANTIDEPRESSANT CLASS SAFETY PROFILES (pp.719-722, Box 7.3): (1) SSRIs — NOT major teratogens; conflicting heart-defect signals for fluoxetine/paroxetine (likely confounded by maternal mood disorder & 10x higher fetal alcohol exposure); SERTRALINE has least placental transfer & possibly lower PPHN/PNAS; watch small increased risks of preterm/LBW, poor neonatal adaptation syndrome (PNAS; higher w/ prematurity & higher dose), PPHN (very low absolute risk, late pregnancy), gestational HTN/pre-eclampsia, and POSTPARTUM HAEMORRHAGE (UK MHRA warning for SSRI/SNRI use in month before delivery). (2) SNRIs (VENLAFAXINE, DULOXETINE) — 2022 MA confirms NOT major teratogens; watch PNAS, SGA (venlafaxine), postpartum haemorrhage (MHRA) & low absolute PPHN risk. (3) TCAs — widely used without major fetal harm, but high placental exposure, preterm birth & mild self-limiting 3rd-trimester withdrawal; weak cardiac signal & EU SmPC caution for CLOMIPRAMINE (1 neonatal QT/TdP case; 1 amitriptyline Timothy syndrome case). (4) OTHERS — TRAZODONE (2023 study = SSRIs) & MIRTAZAPINE (2022 Danish study negative) reassuring in limited data; BUPROPION slight 1st-trimester VSD & childhood ADHD signals; MOCLOBEMIDE & REBOXETINE limited reassuring data; AVOID IRREVERSIBLE MAOIs (suspected malformations & hypertensive crisis). (5) ACOG suggests considering BREXANOLONE for moderate-to-severe perinatal depression with 3rd-trimester onset.",
+      "drug": "SSRIs (Sertraline/Escitalopram 1st-line) or SNRIs — AVOID irreversible MAOIs",
+      "drug_id": "sertraline",
+      "dose": "Prefer prior effective agent; screen for alcohol, hypertension/pre-eclampsia & postpartum haemorrhage; NICE advises extra newborn monitoring",
+      "duration": "Antenatal through delivery & neonatal observation",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "ECT IN PREGNANCY (p.722): No evidence that electroconvulsive therapy (ECT) harms mother or fetus (general anaesthesia carries standard risks). NICE recommends ECT in pregnancy for severe depression, severe mixed affective states or mania, or catatonia when maternal or fetal physical health is at serious risk.",
+      "drug": "Electroconvulsive therapy (ECT) for severe/life-threatening perinatal illness",
+      "drug_id": "",
+      "dose": "Obstetric-anaesthetic supervised ECT protocol",
+      "duration": "Acute course as clinically indicated",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "BIPOLAR DISORDER & LITHIUM IN PREGNANCY (pp.722-723): Mood-stabiliser discontinuation carries very high antenatal & massive postpartum relapse risk (up to 70% postpartum relapse if lithium stopped pre-conception!). LITHIUM equilibrates 100% across the placenta: raises 1st-trimester congenital anomalies (dose-dependent; Ebstein's anomaly risk much smaller than historically feared, peak window 2-6 weeks post-conception; possible ASD/VSD; 5.6M-birth study linked Ebstein's partly to maternal mental illness). Avoid lithium if possible via SLOW pre-conception taper, OR support continuation if lithium is the best drug to keep the mother well -> arrange high-resolution fetal ultrasound & echocardiography. In 3rd trimester, expanding total body water requires HIGHER lithium doses to maintain levels, then requirements plummet ABRUPTLY immediately after delivery -> MUST deliver in hospital with strict fluid-balance monitoring (also watch preterm birth/LGA, neonatal goitre, hypotonia, lethargy, arrhythmia, respiratory symptoms, low Apgar; does NOT appear to impair brain development). AVOID VALPROATE (~10% major malformations, NTDs) & CARBAMAZEPINE (NTDs) -> prescribe an antipsychotic instead (see Part 3 for full Box 7.4).",
+      "drug": "Lithium (slow pre-conception taper if safe, OR supervised continuation with fetal echo & hospital delivery)",
+      "drug_id": "lithium",
+      "dose": "Adjust upward in 3rd trimester per plasma levels (every 4w -> weekly from 36w, see Part 3 Box 7.4); cut abruptly back to pre-pregnancy dose after delivery",
+      "duration": "High-resolution fetal US + echocardiography; hospital delivery with fluid balance monitoring",
+      "if_no_response": "See Part 3 (Box 7.4) for antipsychotic switching & lamotrigine/anticonvulsant guidance."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Woman taking an SSRI or SNRI in the month before delivery",
+      "action": "Alert obstetrics to the small UK MHRA-flagged increased risk of postpartum haemorrhage, screen for gestational HTN/pre-eclampsia, and arrange NICE-recommended additional newborn monitoring for poor neonatal adaptation syndrome (PNAS) & very rare PPHN."
+    },
+    {
+      "condition": "Woman with bipolar disorder stable on lithium wants to conceive or discovers pregnancy",
+      "action": "If low relapse risk, taper SLOWLY pre-conception (never abruptly — postpartum relapse up to 70%). If lithium is the best drug to keep her well, support continuation with high-resolution fetal ultrasound & echocardiography, 3rd-trimester dose titration, and mandatory hospital delivery for fluid balance."
+    },
+    {
+      "condition": "Pregnant woman with severe depression, severe mania/mixed state or catatonia endangering maternal/fetal health",
+      "action": "NICE recommends ECT — no evidence of maternal or fetal harm from ECT itself (manage general anaesthesia risks with obstetrics)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antidepressants & Lithium in Pregnancy: Comparative Risk & Bedside Summary (pp.719-723)",
+      "headers": [
+        "Drug / Class",
+        "Teratogenicity & Obstetric Profile",
+        "Neonatal & Clinical Action"
+      ],
+      "rows": [
+        [
+          "Sertraline (1st-line SSRI)",
+          "Not major teratogen; LEAST placental transfer; small PPH & pre-eclampsia risk",
+          "Preferred in drug-naive pregnancy (ACOG/Box 7.3); possibly lower PPHN & PNAS than other SSRIs"
+        ],
+        [
+          "Other SSRIs (escitalopram, fluoxetine, paroxetine)",
+          "Not major teratogens (conflicting cardiac signals w/ fluoxetine/paroxetine; alcohol confounding)",
+          "Escitalopram also ACOG 1st-line; NICE extra newborn monitoring; MHRA PPH awareness in final month"
+        ],
+        [
+          "SNRIs (venlafaxine, duloxetine)",
+          "2022 MA: NOT major teratogens; SGA (venlafaxine) & small PPH risk (MHRA)",
+          "Reasonable ACOG alternative; watch PNAS, PPH & low-risk PPHN"
+        ],
+        [
+          "TCAs (amitriptyline, clomipramine)",
+          "High placental transfer; preterm birth; weak CV signal & EU SmPC caution w/ clomipramine",
+          "3rd-trimester mild self-limiting withdrawal; rare neonatal QT prolongation (clomipramine/amitriptyline)"
+        ],
+        [
+          "Trazodone / Mirtazapine / Bupropion",
+          "Limited data: trazodone & mirtazapine reassuring; bupropion slight 1st-tri VSD & ADHD signals",
+          "Avoid initiating de novo unless clear rationale; continue if uniquely effective"
+        ],
+        [
+          "Irreversible MAOIs",
+          "Suspected congenital malformations & maternal hypertensive crisis",
+          "AVOID in pregnancy (limited reassuring data for moclobemide & reboxetine)"
+        ],
+        [
+          "Lithium",
+          "100% placental equilibration; 1st-tri dose-dependent anomalies (Ebstein's window 2-6w, ASD/VSD — smaller than historically feared); does NOT impair brain development",
+          "Fetal US + echocardiography; higher doses needed in 3rd trimester -> abrupt drop post-delivery -> mandatory hospital delivery & fluid balance; watch neonatal goitre/hypotonia/lethargy"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Blood pressure / pre-eclampsia screen, alcohol screen & newborn monitoring (SSRIs/SNRIs)",
+      "when": "Throughout pregnancy (BP/alcohol), final month (PPH alert) & post-delivery (NICE newborn monitoring)",
+      "action_threshold": "Monitor for gestational HTN/pre-eclampsia, postpartum haemorrhage (MHRA) and neonatal PNAS/PPHN."
+    },
+    {
+      "test": "Fetal high-resolution ultrasound & echocardiography + Maternal lithium levels & fluid balance",
+      "when": "2nd-trimester fetal echo/US; lithium levels every 4w -> weekly from 36w -> during labour & immediately postpartum (see Box 7.4)",
+      "action_threshold": "Increase lithium dose as total body water expands in 3rd trimester; drop promptly back to pre-pregnancy dose after delivery to prevent toxicity."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Full depression (Box 7.3), ECT, and lithium antenatal/intrapartum guidance.",
+    "breastfeeding": "See Chapter 7 Breastfeeding topics (pp.734-752); lithium poses infant toxicity risk in breastfeeding.",
+    "elderly": "",
+    "children": "Neonate: monitor for PNAS/discontinuation (SSRIs/SNRIs/TCAs), rare PPHN, and lithium neonatal goitre/hypotonia/lethargy/arrhythmia/respiratory symptoms.",
+    "renal": "Lithium clearance rises in pregnancy with increased GFR/total body water and drops abruptly at delivery.",
+    "hepatic": "",
+    "cardiac": "Lithium 1st-trimester exposure requires fetal echocardiography (Ebstein's anomaly, ASD/VSD); rare neonatal QT reported with clomipramine/amitriptyline.",
+    "substance_use": "Screen all pregnant women with depression for alcohol use (fetal alcohol disorders were 10x commoner in SSRI-exposed pregnancies, confounding cardiac defect studies)."
+  },
+  "warnings": [
+    "Discontinuing antidepressants in pregnancy resulted in 68% relapse vs 26% continuing; stopping lithium pre-conception carries up to 70% postpartum relapse risk.",
+    "UK MHRA warns of a small increased risk of postpartum haemorrhage with SSRI/SNRI use in the month before delivery.",
+    "AVOID irreversible MAOIs in pregnancy (malformations & hypertensive crisis risk).",
+    "Lithium dose requirements rise in the 3rd trimester and plummet ABRUPTLY immediately after delivery — hospital delivery with fluid balance monitoring is mandatory."
+  ],
+  "notes": [
+    "Pre-conception folate may help prevent NTDs (neural tube closes by ~8 weeks), and folate should always be offered for early neurodevelopment even though folate started AFTER conception does not prevent anticonvulsant-induced NTDs.",
+    "See Part 3 (pp.724-728) for anticonvulsant mood stabilisers (valproate, carbamazepine, lamotrigine, topiramate, pregabalin), Box 7.4, benzodiazepines/Z-drugs and ADHD medications."
+  ],
+  "verify_flags": [
+    "Source typos (Book p.722 | PDF p.746): Prints 'Monamine oxidase inhibitors' (missing 'o' -> Monoamine) in main text AND Box 7.3 bottom bullet prints 'SRRI or SNRI' instead of 'SSRI or SNRI'.",
+    "Wrong citations in source (Book pp.721-723 | PDF pp.745-747): (1) p.721 venlafaxine birth-defect sentence cites Ref 111 (Brown AS 2016 on SSRIs & speech/scholastic/motor outcomes); (2) p.722 bupropion ADHD sentence cites Ref 137 (Forsberg 2010 on antiepileptic school performance); (3) p.723 lithium ASD/VSD sentence cites Ref 28 (Reis 2008 on early-pregnancy antipsychotics)."
+  ],
+  "status": "approved"
+}

@@ -1,0 +1,245 @@
+{
+  "id": "ch01-initiation-of-clozapine-in-the-community",
+  "title": "Initiation of Clozapine in the Community: Suitability, Work-Up, Dual Titration Protocols (Table 1.55) & Safety Escalation",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "clozapine-adverse-effects"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "pimozide",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "clozapine": "Community initiation achieves ~60% titration success (equivalent to inpatient initiation) using slower schedules (Table 1.55: Low-frequency vs Standard-frequency protocols); slower community titration probably LOWERS myocarditis risk; mandatory registration, weekly FBC ×18 weeks, baseline & weekly Month-1 CRP/CK/troponin/BNP",
+    "pimozide": "QT-prolonging antipsychotic that MUST BE STOPPED BEFORE starting clozapine (do not cross-taper)",
+    "ziprasidone": "QT-prolonging antipsychotic that MUST BE STOPPED BEFORE starting clozapine (do not cross-taper)"
+  },
+  "synonyms": [
+    "community clozapine initiation",
+    "outpatient clozapine titration",
+    "Table 1.55",
+    "GASS for Clozapine",
+    "clozapine low-frequency monitoring"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Initiation of clozapine in the community",
+    "book_pages": "236-240",
+    "pdf_pages": "260-264",
+    "tables_figures": [
+      "Table 1.55 Suggested titration regimens for initiation of clozapine in the community (p.238)",
+      "Recommended additional monitoring table (p.239)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Screen Eligibility, Complete Full Baseline Work-Up & Registration, Start Early in the Week (Monday) Using Slow Community Titration (Table 1.55 Low- or Standard-Frequency Protocol), and Monitor Weekly for Myocarditis, Hypotension & Constipation",
+      "drug_id": "clozapine",
+      "dose": "Low-frequency protocol (most patients): Day 1 0/6.25 mg -> Day 7 12.5/37.5 mg -> Day 14 37.5/87.5 mg -> Day 21 50/150 mg -> Day 28 75/175 mg (250 mg/day) | Standard-frequency (AE-sensitive e.g. female non-smokers): Day 1 6.25/6.25 mg -> Day 28 75/225 mg (300 mg/day)",
+      "evidence": "Maudsley 15e (pp.236–240, Table 1.55): Community initiation achieves ~60% successful titration (matching inpatient initiation), and slower community titration schedules probably reduce myocarditis risk."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEP 1 — SCREEN CONTRAINDICATIONS & ESSENTIAL SUITABILITY CRITERIA (p.236): (1) RELATIVE CONTRAINDICATIONS to community initiation (inpatient monitoring may still be possible): uncontrolled seizures, significant cardiac disease, unstable diabetes, paralytic ileus, significant blood dyscrasia, NMS, or other disorder raising serious AE risk; previous severe AE on titration of clozapine/antipsychotics; unreliable/chaotic lifestyle impairing adherence/monitoring; significant alcohol or illicit drug abuse (e.g. cocaine). (2) ESSENTIAL SUITABILITY CHECKLIST (all must be confirmed): likely adherent with oral medication & monitoring (or supported); understands need for regular physical & blood monitoring; understands serious/rare AEs and actions; readily contactable for follow-up; can be seen ≥weekly during early titration; can collect medication weekly (or receive home delivery); able to seek OUT-OF-HOURS help for myocarditis/infection symptoms (fever, malaise, chest pain); understands RED blood result action (daily FBC until normalisation).",
+      "drug": "Confirm all 8 suitability criteria and exclude relative medical/behavioural contraindications before authorising outpatient clozapine titration",
+      "drug_id": "clozapine",
+      "dose": "Estimate individual target dose BEFORE starting (genetic testing is the most accurate method)",
+      "duration": "Pre-initiation assessment",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "STEP 2 — BASELINE WORK-UP, MANDATORY REGISTRATION & SWITCHING RULES (pp.236–237, 239): (1) BASELINE TESTS -> Physical exam, FBC (WBC + differential), LFTs, U&Es, lipids, glucose/HbA1c, CRP, CK, troponin, B-type natriuretic peptide (BNP), and ECG (screen past MI/ventricular abnormality); echocardiogram if clinically indicated; BEN work-up / genetic testing if baseline neutrophils are low. (2) MANDATORY REGISTRATION -> Register with clozapine monitoring service, perform baseline FBC, inform patient's GP; schedule FBC WEEKLY × 18 weeks -> EVERY 2 WEEKS for rest of Year 1 -> MONTHLY thereafter. (3) STOPPING PRIOR ANTIPSYCHOTICS -> Taper oral antipsychotics slowly over Days 1–28 (100% Day 1 -> 75% Day 8 -> 50% Day 15 -> 25% Day 22 -> 0% Day 29); depots can usually be stopped at titration start; PIMOZIDE AND ZIPRASIDONE MUST BE STOPPED BEFORE STARTING CLOZAPINE; check ECG if co-prescribing QT-prolonging agents and review SSRI interactions.",
+      "drug": "Complete full cardiac/metabolic/haematological baseline, register patient, inform GP, and stop pimozide or ziprasidone prior to Day 1",
+      "drug_id": "pimozide",
+      "dose": "Baseline FBC, LFTs, U&Es, lipids, glucose/HbA1c, CRP, CK, troponin, BNP, ECG; weekly FBC ×18 wk -> q2w -> monthly",
+      "duration": "Pre-initiation through maintenance",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "STEP 3 — FIRST-DOSE APPROACH & DUAL COMMUNITY TITRATION PROTOCOLS (pp.237–238, Table 1.55): Always initiate EARLY IN THE WEEK (e.g. MONDAY) for staffing/monitoring cover. FIRST-DOSE OPTIONS: (a) Morning dose in clinic with ≥1-hour postural BP monitoring (1-hour monitoring can be omitted if no significant tolerability/hypotension concerns), then evening dose at home before bed; OR (b) First dose taken immediately before bed (avoids immediate post-dose monitoring). PROTOCOL CHOICE (Table 1.55): (1) LOW-FREQUENCY MONITORING (suitable for MOST patients; even lower frequency feasible in well-tolerated re-titration) -> Face-to-face obs (sitting/standing BP, HR, SpO2, temp, RR + AE/mental state) Mon/Wed/Fri in Wks 1–2, Mon/Thu in Wks 3–4, then weekly; reaches 50 mg (Day 7), 125 mg (Day 14), 200 mg (Day 21), 250 mg (Day 28). (2) STANDARD-FREQUENCY MONITORING (for AE-sensitive patients e.g. FEMALE NON-SMOKERS or adherence difficulties) -> Face-to-face obs Mon–Fri Wks 1–2, Mon/Wed/Fri Wk 3, Mon/Thu Wk 4, then weekly; reaches 75 mg (Day 7), 150 mg (Day 14), 225 mg (Day 21), 300 mg (Day 28). DAY 29+: Increase by 25–50 mg/day (generally 25 mg/day) using plasma levels — BEWARE SUDDEN PLASMA-LEVEL SURGE DUE TO SATURATION OF FIRST-PASS METABOLISM!",
+      "drug": "Start on a Monday using Table 1.55 Low-Frequency (most patients) or Standard-Frequency (female non-smokers / AE-sensitive) regimen; advance Day 29+ by 25 mg/day using plasma levels",
+      "drug_id": "clozapine",
+      "dose": "Low-frequency: 6.25 mg Day 1 -> 250 mg/day Day 28 | Standard-frequency: 12.5 mg Day 1 -> 300 mg/day Day 28 | Day 29+: +25–50 mg/day (usually +25 mg/day)",
+      "duration": "4-week initial titration, then individualised target-dose titration",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "STEP 4 — ADVERSE EFFECT ESCALATION TRIGGERS & MYOCARDITIS SURVEILLANCE (pp.239–240): Review patient AT LEAST WEEKLY during Month 1 (consider systematic rating with GASS for Clozapine). Formal carer/CPN MUST INFORM PRESCRIBER IF: (1) Temp >38°C (very common; NOT alone reason to stop); (2) Pulse >100 bpm (common; NOT alone reason to stop, but may signal myocarditis); (3) Postural BP drop >30 mmHg; (4) Clear over-sedation; (5) ANY SIGNS OF CONSTIPATION (INITIATE LAXATIVES EARLY!); (6) Flu-like symptoms (malaise, fatigue); (7) Chest pain, dyspnoea, tachypnoea; (8) Any intolerable AE; (9) CHANGES IN SMOKING HABIT. MYOCARDITIS MONITORING: Check CRP, CK, and troponin WEEKLY FOR FIRST 4 WEEKS (and whenever temp >38°C); if CRP and troponin exceed thresholds, obtain CK, BNP, and echocardiogram to confirm/rule out myocarditis. Warn patients to seek urgent/out-of-hours review for persistent tachycardia, palpitations, SOB, fever, arrhythmia, MI-like chest pain, unusually low BP, or heart failure signs.",
+      "drug": "Perform weekly Month-1 CRP, CK, and troponin checks alongside physical obs; initiate laxatives early for any constipation and escalate red-flag cardiac/febrile symptoms immediately",
+      "drug_id": "clozapine",
+      "dose": "Weekly CRP, CK, troponin ×4 weeks (and if temp >38°C); GASS for Clozapine; metabolic monitoring at Baseline, 1m, 3m (weight/BMI/waist), 4–6m, 12m",
+      "duration": "Intensive Month-1 cardiac surveillance + lifelong physical health & FBC monitoring",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Female non-smoker or patient sensitive to adverse effects / struggling with frequent dose adjustments starts community clozapine",
+      "action": "Select the Standard-Frequency monitoring protocol in Table 1.55 (5 days/week face-to-face physical obs in Weeks 1–2) rather than Low-Frequency monitoring, and consider slower dose increments if hypotension/sedation occur."
+    },
+    {
+      "condition": "Patient develops temperature >38°C, pulse >100 bpm, flu-like symptoms, or chest pain/dyspnoea during Weeks 1–4",
+      "action": "Inform prescriber immediately and obtain urgent FBC, CRP, CK, troponin (plus BNP and echocardiogram if CRP/troponin exceed thresholds) to rule out myocarditis or agranulocytosis — do not dismiss fever/tachycardia without cardiac & FBC assessment."
+    },
+    {
+      "condition": "Patient develops constipation or changes smoking habit during community titration",
+      "action": "Start prophylactic/early laxatives immediately for any constipation (prevent CIGH/ileus); if smoking decreases or stops, monitor closely for rising clozapine plasma levels and toxicity (reduce dose proactively)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.55 Suggested Community Clozapine Titration Regimens — Weekly Milestones & Monitoring (p.238)",
+      "headers": [
+        "Day / Week",
+        "Low-Frequency Protocol (AM / PM mg)",
+        "Low-Freq Visits",
+        "Standard-Frequency Protocol (AM / PM mg)",
+        "Std-Freq Visits",
+        "Previous Antipsychotic"
+      ],
+      "rows": [
+        [
+          "Day 1 (Mon)",
+          "0 / 6.25 (6.25 mg/day)",
+          "Mon*, Wed, Fri (3×/wk)",
+          "6.25 / 6.25 (12.5 mg/day)",
+          "Mon*–Fri (5×/wk)",
+          "100%"
+        ],
+        [
+          "Days 2–4 (Tue–Thu)",
+          "0/12.5 -> 6.25/12.5 -> 6.25/25",
+          "Wed",
+          "6.25/12.5 -> 12.5/12.5 -> 12.5/25",
+          "Tue, Wed, Thu",
+          "100%"
+        ],
+        [
+          "Days 5–7 (Fri–Sun)",
+          "12.5/25 -> 12.5/25 -> 12.5/37.5 (50 mg/day)",
+          "Fri",
+          "25/25 -> 25/25 -> 25/50 (75 mg/day)",
+          "Fri",
+          "100%"
+        ],
+        [
+          "Day 8 (Mon) -> Days 9–14",
+          "25/37.5 -> 25/50 -> 25/62.5 -> 25/75 -> 37.5/75 (×2) -> 37.5/87.5 (125 mg/day)",
+          "Mon*, Wed, Fri (3×/wk)",
+          "25/50 -> 50/50 (×2) -> 50/75 (×2) -> 75/75 (×2; 150 mg/day)",
+          "Mon*–Fri (5×/wk)",
+          "75%"
+        ],
+        [
+          "Day 15 (Mon) -> Days 16–21",
+          "50/87.5 -> 50/100 -> 50/125 (×4) -> 50/150 (200 mg/day)",
+          "Mon*, Thu (2×/wk)",
+          "75/100 (×2) -> 75/125 (×2) -> 75/150 (×3; 225 mg/day)",
+          "Mon*, Wed, Fri (3×/wk)",
+          "50%"
+        ],
+        [
+          "Day 22 (Mon) -> Days 23–28",
+          "50/150 (×3) -> 75/150 (×3) -> 75/175 (250 mg/day)",
+          "Mon*, Thu (2×/wk)",
+          "75/175 (×2) -> 75/200 (×2) -> 75/225 (×3; 300 mg/day)",
+          "Mon*, Thu (2×/wk)",
+          "25%"
+        ],
+        [
+          "Day 29+",
+          "Increase by 25–50 mg/day (generally 25 mg/day) using plasma levels; watch for first-pass saturation surge",
+          "Weekly",
+          "Increase by 25–50 mg/day (generally 25 mg/day) using plasma levels; watch for first-pass saturation surge",
+          "Weekly",
+          "0%"
+        ]
+      ]
+    },
+    {
+      "title": "Recommended Additional Physical & Metabolic Monitoring During Community Clozapine Initiation (p.239)",
+      "headers": [
+        "Parameter",
+        "Baseline",
+        "1 Month",
+        "3 Months",
+        "4–6 Months",
+        "12 Months"
+      ],
+      "rows": [
+        [
+          "Weight / BMI / Waist",
+          "Yes",
+          "Yes",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Plasma glucose & lipids",
+          "Yes",
+          "Yes",
+          "—",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "LFTs",
+          "Yes",
+          "—",
+          "—",
+          "Yes",
+          "—"
+        ],
+        [
+          "FBC + CRP, CK, Troponin (± BNP)",
+          "Yes",
+          "Weekly × 4 wk (FBC weekly × 18 wk)",
+          "Weekly FBC",
+          "FBC q2w after wk 18",
+          "Monthly FBC after 1 yr"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Face-to-face physical obs (sitting/standing BP, HR, SpO2, temp, RR), weekly FBC, weekly Month-1 CRP/CK/troponin (± BNP), GASS for Clozapine, and metabolic panel",
+      "when": "Baseline; Low-frequency obs Mon/Wed/Fri (Wks 1–2) & Mon/Thu (Wks 3–4), or Standard-frequency obs 5×/wk (Wks 1–2), 3×/wk (Wk 3), 2×/wk (Wk 4); weekly FBC ×18 wk -> q2w -> monthly",
+      "action_threshold": "Temp >38°C, HR >100 bpm, postural drop >30 mmHg, over-sedation, constipation, flu-like or cardiac symptoms, smoking change, or elevated CRP/troponin -> escalate immediately to prescriber / cardiac work-up."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Significant cardiac disease is a relative contraindication to community initiation; baseline ECG, CRP, CK, troponin, and BNP (plus echo if indicated) are mandatory, with weekly Month-1 myocarditis screening.",
+    "substance_use": "Significant alcohol or drug abuse (e.g. cocaine) is a relative contraindication to community initiation; monitor smoking status closely at every visit because smoking changes sharply alter clozapine plasma levels."
+  },
+  "warnings": [
+    "SATURATION OF FIRST-PASS METABOLISM: Beware sudden, disproportionate rises in clozapine plasma levels during Day 29+ dose increments — watch closely for sudden sedation or toxicity and guide titration with plasma levels.",
+    "STOP PIMOZIDE & ZIPRASIDONE BEFORE DAY 1: Do not cross-taper pimozide or ziprasidone with clozapine due to additive QT prolongation.",
+    "MYOCARDITIS SURVEILLANCE IN MONTH 1: Check weekly CRP, CK, and troponin for 4 weeks (and whenever temp >38°C); instruct patients/carers on out-of-hours escalation for chest pain, SOB, palpitations, or flu-like illness."
+  ],
+  "notes": [
+    "Table 1.55 footnote (*): Mondays during Weeks 1–4 include FBC plus consideration of CRP, CK, troponin, and BNP.",
+    "Genetic testing (see 'Genetic testing for clozapine treatment') is noted as the most accurate method of predicting individual clozapine target dose and identifying BEN."
+  ],
+  "verify_flags": [
+    "ABBREVIATION/NAME ERROR ('BETA-NATRIURETIC PEPTIDE [BEN]'), TYPO ('WEIGHT/BMI/WEIGHT') & WEEK-4 VISIT COUNT MISMATCH (Book pp.236–239 | PDF pp.260–263): Page 236 prints 'beta-natriuretic peptide (BEN)' instead of 'B-type (brain) natriuretic peptide (BNP)' — confusing BNP with BEN (benign ethnic neutropenia, discussed on p.237). Page 239 monitoring table prints 'Weight/BMI/weight' at 1 month instead of 'Weight/BMI/waist'. Additionally, p.237 describes Standard-frequency monitoring as 3 days/week during weeks 3 and 4, whereas Table 1.55 (p.238) marks only 2 visits in Week 4 (Mon Day 22 and Thu Day 25)."
+  ],
+  "status": "approved"
+}

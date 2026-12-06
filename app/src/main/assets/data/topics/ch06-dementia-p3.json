@@ -1,0 +1,194 @@
+{
+  "id": "ch06-dementia-p3",
+  "title": "Dementia (Part 3 of 5): memantine interactions (Table 6.2), DOMINO-AD continuation & stopping rules, NICE NG97 guidance (Box 6.2: AD, non-AD & anticholinergic burden) & uncertain/complementary agents",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "dementia-cognitive-decline"
+  ],
+  "drug_tags": [
+    "amantadine",
+    "baclofen",
+    "dantrolene",
+    "donepezil",
+    "galantamine",
+    "ketamine",
+    "memantine",
+    "rivastigmine",
+    "selegiline"
+  ],
+  "drug_roles": {
+    "amantadine": "Table 6.2 Memantine: AVOID concomitant use — increased risk of CNS toxicity (shared NMDA antagonism)",
+    "baclofen": "Table 6.2 Memantine: dosage adjustment of baclofen may be necessary when co-administered with memantine",
+    "dantrolene": "Table 6.2 Memantine: dosage adjustment of dantrolene may be necessary when co-administered with memantine",
+    "donepezil": "DOMINO-AD: continue even in severe AD (benefit down to MMSE 3; stopping doubled 12-month nursing home risk); NICE Box 6.2: 1st-line AD & mild-moderate DLB (consider severe DLB; do NOT offer in FTD or MS cognitive impairment)",
+    "galantamine": "NICE Box 6.2: 1st-line AD; ONLY consider in mild-moderate DLB if donepezil & rivastigmine not tolerated; do NOT offer in FTD or MS",
+    "ketamine": "Table 6.2 Memantine: AVOID concomitant use — increased risk of CNS toxicity (shared NMDA antagonism)",
+    "memantine": "Table 6.2 interactions: renal elimination reduced by urine alkalinisers (pH ~8: sodium bicarbonate, CAIs) and increased by cimetidine/ranitidine/procainamide/quinidine/quinine/nicotine/trimethoprim; avoid amantadine/ketamine/dextromethorphan; warfarin INR rises; NICE Box 6.2: GP can add memantine to existing AChE-I without specialist advice; consider in moderate AD, offer in severe AD, or DLB if AChE-I intolerant",
+    "rivastigmine": "NICE Box 6.2: 1st-line AD & mild-moderate DLB (consider severe DLB; do NOT offer in FTD or MS cognitive impairment)",
+    "selegiline": "Table 6.2 Memantine: effects of selegiline, L-dopa, dopaminergic agonists & anticholinergics may be enhanced"
+  },
+  "synonyms": [
+    "Box 6.2",
+    "Table 6.2 Memantine",
+    "DOMINO-AD",
+    "NICE NG97",
+    "TA217",
+    "stopping dementia drugs",
+    "anticholinergic burden",
+    "AEC scale",
+    "Ginkgo biloba",
+    "huperzine A",
+    "cerebrolysin"
+  ],
+  "source": {
+    "chapter": 6,
+    "section": "Dementia",
+    "book_pages": "640-644",
+    "pdf_pages": "664-668",
+    "tables_figures": [
+      "Table 6.2 Drug-drug interactions — Memantine (Continued, p.640)",
+      "Box 6.2 Summary of NICE guidance for the treatment of AD, non-AD dementia & medicines causing cognitive impairment (p.642)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue well-tolerated AChE-I regardless of MMSE score (DOMINO-AD & NICE NG97 Box 6.2); add Memantine in moderate-severe AD",
+      "drug_id": "donepezil",
+      "dose": "Do NOT stop AChE-Is based on cognitive score or severity alone; GPs may add memantine to an existing AChE-I without specialist advice",
+      "evidence": "DOMINO-AD RCT showed continued donepezil benefited patients down to MMSE 3 and reduced 12-month nursing home placement; 2021 Cochrane confirmed continuation benefits"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CHECK MEMANTINE DRUG INTERACTIONS (p.640, Table 6.2): Primarily non-hepatic, renally eliminated. Levels increased by cimetidine, ranitidine, procainamide, quinidine, quinine, nicotine, trimethoprim, and urine-alkalinising drugs (pH ~8: carbonic anhydrase inhibitors, sodium bicarbonate). May reduce hydrochlorothiazide serum levels; isolated INR rises with warfarin (monitor INR closely). AVOID concomitant AMANTADINE, KETAMINE or DEXTROMETHORPHAN (CNS toxicity). Enhances L-dopa, dopamine agonists, SELEGILINE and anticholinergics; may reduce barbiturate and antipsychotic effects; adjust DANTROLENE/BACLOFEN/antispasmodics if needed; case reports of toxicity with phenytoin and myoclonus/confusion with co-trimoxazole/trimethoprim.",
+      "drug": "Memantine interaction screen (Table 6.2)",
+      "drug_id": "memantine",
+      "dose": "Avoid amantadine/ketamine/dextromethorphan; monitor warfarin INR & urine pH",
+      "duration": "At initiation & every medication review",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CONTINUATION & STOPPING RULES — NO MMSE CUT-OFF (pp.640-641): DOMINO-AD demonstrated continued cognitive benefit from donepezil down to MMSE 3 (and stopping increased 12-month nursing home placement). Efficacy of AChE-Is is independent of severity, and memantine's functional benefit is actually GREATER in severe AD. Do NOT stop AChE-Is based on cognitive score, severity alone, or care-home admission. Legitimate reasons to stop: patient/carer informed choice; refusal (consider covert administration policy later in Ch 6); unresolvable non-adherence; drug worsens decline; intolerable AEs; risky/futile comorbidity (e.g. terminal illness); no clinically meaningful benefit on clinical judgement; or GDS stage 7 (swallowing difficulties). When stopping (other than intolerance), TAPER the dose and monitor closely for 1-3 months -> reinstate if significant decline occurs.",
+      "drug": "Individualised continuation or tapered withdrawal with 1-3 month review",
+      "drug_id": "donepezil",
+      "dose": "Taper dose when stopping (unless intolerable AEs); reinstate if marked decline in 1-3 months",
+      "duration": "Monitor 1-3 months post-discontinuation",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "APPLY NICE NG97 GUIDANCE FOR AD, NON-AD DEMENTIAS & ANTICHOLINERGIC BURDEN (p.642, Box 6.2): AD: 3 AChE-Is for mild-moderate AD (start lowest acquisition cost unless AEs/adherence/DDI dictate otherwise); memantine monotherapy for moderate AD intolerant/contraindicated to AChE-Is OR severe AD; for established AD already on an AChE-I, CONSIDER adding memantine in moderate disease and OFFER in severe disease (primary care prescribers may start memantine WITHOUT specialist advice once already on AChE-I!). Non-AD: DLB -> OFFER donepezil/rivastigmine (mild-moderate), CONSIDER in severe DLB, galantamine ONLY if both not tolerated, memantine if AChE-Is not tolerated/contraindicated; VaD -> ONLY consider AChE-Is/memantine if suspected comorbid AD/PDD/DLB; DO NOT OFFER AChE-Is or memantine in FTD or MS cognitive impairment. Minimise anticholinergic burden at referral and medication reviews (e.g. AEC scale at www.medichec.com).",
+      "drug": "NICE NG97 pathway (Box 6.2) & anticholinergic burden reduction",
+      "drug_id": "memantine",
+      "dose": "GPs can initiate first prescription after specialist decision, and can add memantine directly to existing AChE-I",
+      "duration": "Ongoing medication optimisation reviews",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "UNCERTAIN / COMPLEMENTARY / FAILED AGENTS — DO NOT ROUTINELY PRESCRIBE (pp.641, 643-644): Ginkgo biloba 240mg/d: mixed evidence (2009 Cochrane inconsistent vs 2015 MA/2022 umbrella review; bleeding risk). B-complex/folate, vitamin C, high-dose vitamin E, vitamin D: insufficient/inconclusive evidence. Omega-3 (Cochrane N=632) & ginseng (4 RCTs): no benefit/unproven. Hirudin (3g/d + donepezil): higher haemorrhage (11.9% vs 2.4%) & hypersensitivity. Huperzine A & saffron (Crocus sativus): insufficient high-quality trial evidence (Cochrane negative for huperzine A in VaD). Cerebrolysin: weak/heterogeneous evidence requiring large trials. Souvenaid (medical food): Cochrane found no convincing benefit. Idalopirdine (5-HT6 antagonist, 4 RCTs N=2803): ineffective + elevated LFTs & vomiting. NSAIDs/aspirin/prednisolone/hydroxychloroquine/statins/rosiglitazone: FAILED cognitive RCTs (2020 Cochrane: aspirin/NSAIDs cause death & major GI bleeding without preventing dementia).",
+      "drug": "Avoid unproven supplements, NSAIDs & failed agents for cognition",
+      "drug_id": "",
+      "dose": "Not recommended for treatment or prevention of dementia",
+      "duration": "N/A",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient with established AD already on an AChE-I progressing to moderate or severe disease",
+      "action": "Primary care prescribers can add memantine WITHOUT seeking specialist advice (NICE NG97 Box 6.2: consider in moderate AD, offer in severe AD)."
+    },
+    {
+      "condition": "Patient with Frontotemporal Dementia (FTD) or MS-related cognitive impairment",
+      "action": "Do NOT offer AChE-Is or memantine (NICE NG97 Box 6.2; AChE-Is may cause agitation in FTD)."
+    },
+    {
+      "condition": "Patient experiences rapid cognitive/behavioural decline within 1-3 months of stopping an AChE-I",
+      "action": "Consider prompt reinstatement of therapy."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 6.2 (Part 2): Memantine Drug-Drug Interactions (p.640)",
+      "headers": [
+        "Interaction Type",
+        "Interacting Agents & Clinical Effect"
+      ],
+      "rows": [
+        [
+          "Increased memantine levels",
+          "Cimetidine, ranitidine, procainamide, quinidine, quinine, nicotine, trimethoprim; urine-alkalinising agents (pH ~8: carbonic anhydrase inhibitors, sodium bicarbonate)."
+        ],
+        [
+          "Decreased co-drug levels / INR",
+          "Possible reduced serum hydrochlorothiazide; isolated INR increases with warfarin (close PT/INR monitoring advised)."
+        ],
+        [
+          "AVOID (CNS toxicity)",
+          "Amantadine, ketamine, dextromethorphan (avoid concomitant use); possible phenytoin interaction; case report of myoclonus/confusion with co-trimoxazole or trimethoprim."
+        ],
+        [
+          "Other pharmacodynamic effects",
+          "Enhances L-dopa, dopamine agonists, selegiline & anticholinergics; may reduce barbiturate & antipsychotic effects; may need dose adjustment of dantrolene, baclofen or antispasmodics."
+        ]
+      ]
+    },
+    {
+      "title": "Box 6.2: NICE NG97 Recommendations by Dementia Subtype (p.642)",
+      "headers": [
+        "Dementia Subtype",
+        "NICE NG97 Pharmacological Recommendation"
+      ],
+      "rows": [
+        ["Alzheimer's disease (mild-moderate)", "Offer donepezil, galantamine or rivastigmine (lowest acquisition cost first). Consider adding memantine in moderate AD (or memantine monotherapy if AChE-I intolerant/contraindicated)."],
+        ["Alzheimer's disease (severe)", "Offer memantine (monotherapy OR added to existing AChE-I; GPs may add memantine without specialist advice). Do NOT stop AChE-I for severity alone."],
+        ["Dementia with Lewy bodies (DLB)", "Offer donepezil or rivastigmine (mild-moderate); consider in severe DLB; galantamine ONLY if both not tolerated; memantine if AChE-Is not tolerated/contraindicated."],
+        ["Vascular dementia (VaD)", "ONLY consider AChE-Is or memantine if suspected comorbid AD, Parkinson's disease dementia or DLB."],
+        ["Frontotemporal dementia (FTD) / MS", "Do NOT offer AChE-Is or memantine."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Cognitive, functional & behavioural status post-discontinuation",
+      "when": "For 1-3 months after tapering off an AChE-I or memantine",
+      "action_threshold": "Consider reinstating medication if significant decline emerges."
+    },
+    {
+      "test": "Anticholinergic burden review (e.g. AEC scale)",
+      "when": "Before dementia referral and at every medication review",
+      "action_threshold": "Minimise or switch high-anticholinergic-burden medicines to preserve cognition."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Taper (rather than abruptly stop) dementia medications if ceasing for non-AE reasons; monitor for 1-3 months. Avoid aspirin/NSAIDs for dementia prevention (excess GI bleeding & mortality).",
+    "children": "",
+    "renal": "Memantine is renally eliminated; urine alkalinisation (pH ~8) impairs excretion.",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": "Nicotine may increase memantine plasma levels (Table 6.2)."
+  },
+  "warnings": [
+    "Do NOT stop AChE-Is solely because of a low MMSE score, disease severity, or care-home admission (DOMINO-AD showed benefit down to MMSE 3 and higher nursing-home risk on stopping).",
+    "AVOID combining memantine with amantadine, ketamine, or dextromethorphan (CNS toxicity risk).",
+    "Do NOT offer AChE-Is or memantine for frontotemporal dementia or MS cognitive impairment, and do NOT prescribe NSAIDs/aspirin for dementia prevention (bleeding & mortality harm)."
+  ],
+  "notes": [
+    "Anticholinergic Effect on Cognition (AEC) scale is available at www.medichec.com (Box 6.2).",
+    "See Part 4 (pp.645-649) for anti-amyloid antibodies (lecanemab, donanemab), VaD, DLB, MCI, FTD & BAP Table 6.3."
+  ],
+  "verify_flags": [
+    "Wrong reference citation (Book p.641 | PDF p.665): Cites Ref 77 ('The risks of discontinuation of dementia medication should be balanced against the adverse effects.77'), but Ref 77 on p.652 is the natural hirudin RCT (Li DQ et al. 2015), not a discontinuation guideline.",
+    "Wrong dose unit (Book p.644 | PDF p.668, Cerebrolysin): Prints 'cerebrolysin 30mg/day' — cerebrolysin is dosed in mL/day (30mL/day IV), not mg/day.",
+    "Source typos (Book pp.640, 644 | PDF pp.664, 668): Table 6.2 footnote prints 'inhibitors or enhancers' (instead of 'inducers'); p.644 prints 'aesthenia' (instead of 'asthenia')."
+  ],
+  "status": "approved"
+}

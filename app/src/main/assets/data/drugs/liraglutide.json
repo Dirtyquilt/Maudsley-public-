@@ -1,0 +1,16 @@
+{
+  "id": "liraglutide",
+  "generic_name": "Liraglutide",
+  "drug_class": "GLP-1 Receptor Agonist (Weight Gain)",
+  "brands": [
+    "Saxenda",
+    "Victoza"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-diabetes-and-impaired-glucose-tolerance-p2",
+    "ch01-treatment-of-antipsychotic-induced-weight-gain",
+    "ch09-eating-disorders"
+  ],
+  "is_example": false
+}

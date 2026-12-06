@@ -1,0 +1,30 @@
+{
+  "id": "tranylcypromine",
+  "generic_name": "Tranylcypromine",
+  "drug_class": "Antidepressant (MAOI)",
+  "brands": [
+    "Parnate"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch02-bipolar-depression-p2",
+    "ch03-antidepressant-induced-hyponatraemia",
+    "ch03-antidepressant-withdrawal-symptoms",
+    "ch03-antidepressants-and-hyperprolactinaemia",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-switching-antidepressants-p1",
+    "ch03-switching-antidepressants-p2",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch07-drug-choice-in-breastfeeding-p1",
+    "ch08-hepatic-impairment-p2",
+    "ch11-drug-interactions-with-alcohol",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch13-psychotropics-in-overdose-p1",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,201 @@
+{
+  "id": "ch01-alternative-routes-of-administration",
+  "title": "Alternative Routes of Antipsychotic Administration: Inhaled, IV, Sublingual, Buccal, Transdermal, Intranasal & Rectal (Table 1.26)",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "schizophrenia",
+    "acutely-disturbed-behaviour"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "asenapine",
+    "blonanserin",
+    "chlorpromazine",
+    "droperidol",
+    "haloperidol",
+    "loxapine",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "Proof-of-concept clinical trials of a once-weekly aripiprazole transdermal patch have been successfully conducted (not yet commercially available)",
+    "asenapine": "Only commercially available sublingual antipsychotic (Sycrest/Saphris: 5–10 mg BD; 35% sublingual vs 2% oral bioavailability; avoid food/drink ×10 min) AND US-licensed daily transdermal patch (Secuado: 3.8 -> 5.7 or 7.6 mg/24 h after 1 week)",
+    "blonanserin": "Commercially available daily transdermal patch (Lonasen: 40–80 mg/24 h) in China, Japan, and South Korea",
+    "chlorpromazine": "Rectal suppositories (special order UK: 25 mg & 100 mg; 100 mg q6–8h; unlicensed in adults; 100 mg rectal ≈ 20–25 mg IM or 40–50 mg oral); experimental transdermal systems not commercial",
+    "droperidol": "Off-label IV (5–10 mg; ECG monitoring recommended) for acute behavioural disturbance; pilot intranasal PK data similar to haloperidol",
+    "haloperidol": "Off-label IV (5–10 mg typical; 50–1500 mg reported; close ECG monitoring officially advised; EPS reported; large ICU delirium RCT n=566 showed NO benefit over placebo); pilot intranasal spray peaked in 15 min; experimental transdermal not commercial",
+    "loxapine": "Only licensed inhaled antipsychotic (Adasuve 9.1 mg [10 mg], repeatable after 2 h; onset ~10 min; requires patient cooperation; bronchospasm risk; available EU/USA with restrictions, DISCONTINUED IN UK)",
+    "olanzapine": "Off-label IV (1.25–30 mg; bolus 2.5–10 mg, max 30 mg/day; hypoxia, respiratory depression & bradycardia reported); hospital-compounded rectal suppositories (2.5–10 mg for delirium/nausea in palliative care, not psychosis); experimental transdermal not commercial",
+    "quetiapine": "Experimental transdermal delivery systems developed (not commercially available)",
+    "risperidone": "Experimental transdermal delivery systems developed (not commercially available)",
+    "ziprasidone": "Large ICU delirium RCT (n=566): IV ziprasidone (like IV haloperidol) showed NO benefit over placebo in ICU delirium"
+  },
+  "synonyms": [
+    "Table 1.26",
+    "Adasuve inhaled loxapine",
+    "Secuado asenapine patch",
+    "Lonasen blonanserin patch",
+    "IV haloperidol olanzapine droperidol",
+    "chlorpromazine suppositories",
+    "sublingual asenapine bioavailability"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Alternative routes of administration",
+    "book_pages": "115-118",
+    "pdf_pages": "139-142",
+    "tables_figures": [
+      "Table 1.26 Alternative formulations and routes of administration of antipsychotics (pp.115-116)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Use Alternative Routes Only When Oral and IM Routes Are Unsuitable (e.g. GI Surgery/Illness or Patient Preference) — Respect Route-Specific Bioavailability & Safety Controls",
+      "drug_id": "asenapine",
+      "dose": "Sublingual asenapine 5–10 mg BD (avoid food/drink ×10 min); US transdermal asenapine 3.8–7.6 mg/24 h; East Asian blonanserin patch 40–80 mg/24 h; off-label IV haloperidol/droperidol 5–10 mg (ECG monitoring) or IV olanzapine 2.5–10 mg (max 30 mg/day; respiratory/bradycardia monitoring)",
+      "evidence": "Maudsley 15e (pp.115–118, Table 1.26): Oral and IM routes remain standard; alternative routes have limited licensing, variable regional availability, and distinct toxicity profiles."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "INHALED, SUBLINGUAL & BUCCAL ROUTES (pp.115–117, Table 1.26): (1) INHALED LOXAPINE (Adasuve 9.1 mg [10 mg], repeatable after 2 h) -> Only licensed inhaled antipsychotic; rapid tranquilisation onset ~10 min for mild–moderate agitation in schizophrenia/bipolar in hospital; requires patient cooperation (impractical if medically unwell); RISK OF BRONCHOSPASM; DISCONTINUED IN THE UK (restricted EU/USA availability); unclear if repeated use gives sustained antipsychotic effect. (2) SUBLINGUAL ASENAPINE (Sycrest/Saphris 5 mg BD up to 10 mg BD) -> Only commercial sublingual antipsychotic; 35% sublingual vs ONLY 2% oral bioavailability -> MUST AVOID EATING OR DRINKING FOR 10 MINUTES AFTER DOSING (licensed UK for bipolar mania; USA for schizophrenia & bipolar; note sublingual dexmedetomidine is also used for acute agitation). (3) BUCCAL -> Slower absorption than sublingual; no licensed psychiatric buccal antipsychotic (UK buccal prochlorperazine is licensed for migraine nausea only; antipsychotic prochlorperazine doses 75–100 mg/day are rarely used psychiatrically).",
+      "drug": "Counsel strictly on 10-minute nil-by-mouth rule for sublingual asenapine (2% oral vs 35% sublingual bioavailability) and bronchospasm/cooperation limits of inhaled loxapine",
+      "drug_id": "asenapine",
+      "dose": "Asenapine SL 5–10 mg BD (no food/drink ×10 min); Loxapine inhaled 9.1 mg (10 mg), repeat after 2 h (EU/USA only)",
+      "duration": "Acute agitation (loxapine) or maintenance (asenapine)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "INTRAVENOUS & INTRANASAL ROUTES (pp.115–117, Table 1.26): (1) INTRAVENOUS (ALL OFF-LABEL FOR AGITATION/PSYCHOSIS) -> IV HALOPERIDOL 5–10 mg (50–1500 mg reported over hours–days; close ECG MONITORING officially advised even though 1 review saw no extra QT prolongation vs placebo; EPS reported; large ICU delirium RCT n=566 showed NO benefit of IV haloperidol or IV ziprasidone over placebo!). IV DROPERIDOL 5–10 mg (ECG monitoring recommended). IV OLANZAPINE 1.25–30 mg (boluses 2.5–10 mg, max 30 mg/day; HYPOXIA, RESPIRATORY DEPRESSION & BRADYCARDIA reported). (Low-dose IV prochlorperazine used in migraine). (2) INTRANASAL -> NO commercially available antipsychotic preparations (nanotechnology systems untested clinically; pilot compounded haloperidol/droperidol nasal sprays peaked in 15 min with oral-comparable bioavailability).",
+      "drug": "Apply mandatory ECG monitoring for off-label IV haloperidol/droperidol and continuous cardiorespiratory monitoring for off-label IV olanzapine; avoid IV antipsychotics routinely for ICU delirium",
+      "drug_id": "haloperidol",
+      "dose": "IV haloperidol or droperidol 5–10 mg (ECG); IV olanzapine bolus 2.5–10 mg (max 30 mg/day; watch hypoxia/bradycardia)",
+      "duration": "Acute hospital/emergency setting only",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "TRANSDERMAL & RECTAL ROUTES (pp.116–118, Table 1.26): (1) TRANSDERMAL PATCHES (bypass first-pass metabolism, smooth plasma levels; apply to upper arm, upper back, abdomen, or hip; showering OK, AVOID BATHING OR SWIMMING) -> ASENAPINE PATCH (Secuado, USA-licensed for schizophrenia: start 3.8 mg/24 h -> 5.7 or 7.6 mg/24 h after 1 week); BLONANSERIN PATCH (Lonasen, China/Japan/South Korea: start 40 mg/24 h up to 80 mg/24 h); once-weekly aripiprazole patch has proof-of-concept trials (chlorpromazine, haloperidol, olanzapine, prochlorperazine, quetiapine, risperidone patches not commercial). (2) RECTAL SUPPOSITORIES -> CHLORPROMAZINE (UK specials 25 mg & 100 mg, unlicensed in adults: 100 mg q6–8h; 100 mg rectal ≈ 20–25 mg IM or 40–50 mg oral; limited psychosis data); OLANZAPINE (hospital-compounded 2.5–10 mg suppositories used in palliative delirium/nausea, not psychosis); PROCHLORPERAZINE (25 mg q12h, single case report in ICU psychosis).",
+      "drug": "Use licensed regional transdermal patches (Secuado/Lonasen) where available; recognise rectal chlorpromazine equivalence (100 mg PR ≈ 40–50 mg PO ≈ 20–25 mg IM)",
+      "drug_id": "chlorpromazine",
+      "dose": "Asenapine patch 3.8–7.6 mg/24 h (USA); Blonanserin patch 40–80 mg/24 h (East Asia); Chlorpromazine PR 100 mg q6–8h (special order, unlicensed)",
+      "duration": "Until oral/IM route resumes or chronic patch maintenance",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient taking sublingual asenapine drinks water or eats immediately after placing the tablet under the tongue",
+      "action": "Swallowing drastically collapses absorption (oral bioavailability is only 2% vs 35% sublingual) — counsel patient to avoid eating and drinking for a full 10 minutes after every dose."
+    },
+    {
+      "condition": "Off-label IV olanzapine is considered for severe acute agitation",
+      "action": "Ensure continuous pulse oximetry, respiratory, and cardiac monitoring due to reported hypoxia, respiratory depression, and bradycardia (keep boluses 2.5–10 mg, max 30 mg/day)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.26 Alternative Formulations and Routes of Administration of Antipsychotics (pp.115–116, Corrected Subheader)",
+      "headers": [
+        "Route & Drug",
+        "Dosing Information",
+        "Availability / Status",
+        "Key Clinical Notes"
+      ],
+      "rows": [
+        [
+          "Inhaled: Loxapine (Adasuve)",
+          "9.1 mg (10 mg), repeatable after 2 h",
+          "EU & USA (restricted); discontinued in UK",
+          "Mild–moderate agitation (onset ~10 min); requires patient cooperation; bronchospasm risk"
+        ],
+        [
+          "Intravenous*: Droperidol IV",
+          "5–10 mg (higher used)",
+          "Off-label",
+          "Acute behavioural disturbance; ECG monitoring recommended"
+        ],
+        [
+          "Intravenous*: Haloperidol IV",
+          "5–10 mg (50–1500 mg reported)",
+          "Off-label",
+          "Close ECG monitoring advised; EPS reported; no benefit over placebo in ICU delirium RCT (n=566)"
+        ],
+        [
+          "Intravenous*: Olanzapine IV",
+          "1.25–30 mg (bolus 2.5–10 mg, max 30 mg/d)",
+          "Off-label",
+          "Acute disturbance; hypoxia, respiratory depression, and bradycardia reported"
+        ],
+        [
+          "Sublingual: Asenapine (Sycrest, Saphris)",
+          "5 mg BD up to 10 mg BD",
+          "Licensed UK (mania) & USA (schizophrenia/bipolar)",
+          "35% SL vs 2% oral bioavailability; avoid eating/drinking for 10 min after dose"
+        ],
+        [
+          "Transdermal: Asenapine (Secuado)",
+          "3.8 mg/24 h -> 5.7 or 7.6 mg/24 h after 1 wk",
+          "Licensed in USA",
+          "Upper arm/back/abdomen/hip; showering OK, avoid bathing/swimming"
+        ],
+        [
+          "Transdermal: Blonanserin (Lonasen)",
+          "40 mg/24 h up to 80 mg/24 h",
+          "Licensed China, Japan, South Korea",
+          "Upper arm/back/abdomen/hip; showering OK, avoid bathing/swimming"
+        ],
+        [
+          "Rectal: Chlorpromazine",
+          "100 mg every 6–8 h (25 mg & 100 mg)",
+          "UK special order (unlicensed in adults)",
+          "100 mg PR ≈ 20–25 mg IM or 40–50 mg oral; limited psychosis data"
+        ],
+        [
+          "Rectal: Olanzapine / Prochlorperazine",
+          "Olanzapine 2.5–10 mg; Prochlorperazine 25 mg q12h",
+          "Hospital-compounded / select countries",
+          "Olanzapine PR used in palliative delirium/nausea (not psychosis); prochlorperazine PR case report only"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "ECG (IV haloperidol/droperidol), pulse oximetry/respiratory rate/heart rate (IV olanzapine), bronchospasm observation (inhaled loxapine), patch site integrity",
+      "when": "Before and immediately after parenteral/inhaled doses, and during ongoing patch/SL therapy",
+      "action_threshold": "Hypoxia/bradycardia (IV olanzapine), QTc prolongation (IV haloperidol/droperidol), or bronchospasm (inhaled loxapine) require immediate emergency intervention."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "In ICU delirium (common in older hospitalised adults), large RCT evidence (n=566) showed no benefit of IV haloperidol or IV ziprasidone over placebo.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "ECG monitoring recommended for off-label IV haloperidol and IV droperidol; bradycardia reported with off-label IV olanzapine.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "IV OLANZAPINE CARDIORESPIRATORY TOXICITY: Off-label IV olanzapine carries documented risks of hypoxia, respiratory depression, and bradycardia.",
+    "INHALED LOXAPINE BRONCHOSPASM: Associated with bronchospasm (requires patient cooperation; discontinued in the UK).",
+    "ASENAPINE SUBLINGUAL 10-MINUTE RULE: Swallowing drops bioavailability from 35% to 2% — strictly avoid food and drink for 10 minutes after dosing."
+  ],
+  "notes": [
+    "No commercially available intranasal or psychiatric-licensed buccal antipsychotic products currently exist.",
+    "Transdermal patches (Secuado, Lonasen) tolerate showering, but patients must avoid bathing or swimming."
+  ],
+  "verify_flags": [
+    "CRITICAL SUBHEADER ERROR IN TABLE 1.26 (Book p.115 | PDF p.139): Prints 'Intranasal' as the section header directly above 'Droperidol IV', 'Haloperidol IV', and 'Olanzapine IV' — the subheader should read 'Intravenous' (text on p.116 confirms no commercially available intranasal antipsychotics exist).",
+    "UK LICENSING CONTRADICTION (Book pp.115–116 | PDF pp.139–140): Table 1.26 (p.115) states inhaled loxapine (Adasuve) is 'Licensed... in the UK and USA', whereas the main text on p.116 explicitly states it 'has since been discontinued in the UK'."
+  ],
+  "status": "approved"
+}

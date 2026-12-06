@@ -1,0 +1,267 @@
+{
+  "id": "ch03-treatment-resistant-depression-other-reported-treatments",
+  "title": "Treatment-Resistant Depression – Other Reported Treatments: Exceptional Off-Label & Specialist Options (Table 3.5)",
+  "is_example": false,
+  "type": "first_line_options",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-depression",
+    "major-depressive-disorder"
+  ],
+  "drug_tags": [
+    "buprenorphine",
+    "buspirone",
+    "clomipramine",
+    "hyoscine-hydrobromide",
+    "lithium",
+    "methylphenidate",
+    "modafinil",
+    "naltrexone",
+    "nortriptyline",
+    "phenelzine",
+    "risperidone",
+    "trimipramine",
+    "venlafaxine"
+  ],
+  "drug_roles": {
+    "buprenorphine": "Table 3.5: 0.8–2 mg/day? — reasonable evidence in TRD, but obvious contraindications (opioid dependence/respiratory risk)",
+    "buspirone": "Table 3.5: SSRI + buspirone up to 60 mg/day — higher required doses are poorly tolerated (dizziness common)",
+    "clomipramine": "Table 3.5: Venlafaxine + IV clomipramine — cardiac monitoring essential",
+    "hyoscine-hydrobromide": "Table 3.5: Hyoscine (scopolamine) 4 mcg/kg IV — growing evidence base of prompt and sizeable antidepressant effect",
+    "lithium": "Table 3.5: Nortriptyline ± lithium — re-emergent TRD treatment option",
+    "methylphenidate": "Table 3.5: Stimulants (amfetamine, methylphenidate) — varied outcomes (see Psychostimulants in depression)",
+    "modafinil": "Table 3.5: 100–400 mg/day (see Psychostimulants in depression)",
+    "naltrexone": "Table 3.5: 100 mg/day — no studies in non-opiate misusers",
+    "nortriptyline": "Table 3.5: Nortriptyline ± lithium — re-emergent TRD option",
+    "phenelzine": "Table 3.5: MAOI + TCA (e.g. trimipramine + phenelzine) — formerly very widely used, great care needed",
+    "risperidone": "Table 3.5: 0.5–3 mg/day add-on to antidepressant — good RCT support",
+    "trimipramine": "Table 3.5: MAOI + TCA (e.g. trimipramine + phenelzine) — formerly very widely used, great care needed",
+    "venlafaxine": "Table 3.5: >200 mg/day (BP monitoring essential; nausea/vomiting/discontinuation); very high dose up to 600 mg/day or + IV clomipramine (cardiac monitoring essential)"
+  },
+  "synonyms": [
+    "TRD other treatments",
+    "Table 3.5",
+    "psilocybin depression",
+    "pramipexole depression",
+    "high dose venlafaxine",
+    "dextromethorphan quinidine",
+    "scopolamine depression"
+  ],
+  "source": {
+    "chapter": 3,
+    "section": "Treatment-resistant depression – other reported treatments",
+    "book_pages": "353-356",
+    "pdf_pages": "377-380",
+    "tables_figures": [
+      "Table 3.5 Other reported treatments (alphabetical order – no preference implied) (pp.353-354)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Reserve Table 3.5 Strategies for Exceptional Refractory TRD After Reviewing Primary Literature",
+      "drug_id": "risperidone",
+      "dose": "Strongest emerging/re-emergent Table 3.5 options include risperidone add-on (0.5–3 mg/day), pramipexole (0.125–5 mg/day), nortriptyline ± lithium, dextromethorphan + quinidine (45/10 mg BD), specialist psychedelics (psilocybin 10/25 mg; ayahuasca), IV hyoscine (4 mcg/kg), high-dose venlafaxine (>200–600 mg/day with BP/cardiac monitoring), tryptophan (2–3 g TDS), and testosterone gel (if low testosterone)",
+      "evidence": "Maudsley 15e (pp.353–354, Table 3.5): Alphabetical summary of 30 reported TRD interventions with limited support; prescribers must consult primary literature before use."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BEST-SUPPORTED / PROMISING TABLE 3.5 OPTIONS (pp.353–354): No preference is implied in Table 3.5, and all are for exceptional TRD after standard options fail: (1) RISPERIDONE 0.5–3 mg/day add-on to antidepressant (good RCT support); (2) PRAMIPEXOLE 0.125–5 mg/day (probably effective); (3) NORTRIPTYLINE ± LITHIUM (re-emergent option); (4) DEXTROMETHORPHAN + QUINIDINE 45/10 mg BD (promising NMDA antagonist; quinidine inhibits CYP2D6 to prolong dextromethorphan); (5) HYOSCINE (scopolamine) 4 mcg/kg IV (growing evidence of prompt, sizeable effect); (6) PSILOCYBIN 10/25 mg 1 week apart & AYAHUASCA (effective, specialist use only); (7) TESTOSTERONE GEL (effective in patients with low testosterone); (8) TRYPTOPHAN 2–3 g TDS (long history of successful use); (9) ZINC 25 mg/day (one positive RCT n=60 + small studies); (10) FOLATE / METHYL FOLATE (possible benefit).",
+      "drug": "Consider better-supported specialist TRD options (risperidone add-on, pramipexole, nortriptyline ± lithium, dextromethorphan/quinidine, testosterone if deficient)",
+      "drug_id": "risperidone",
+      "dose": "Familiarise with primary literature and local governance/off-label approval before initiating any Table 3.5 regimen",
+      "duration": "Time-limited specialist trials with objective severity tracking",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HIGH-DOSE / COMBINATION & HIGH-MONITORING STRATEGIES (pp.353–354): Several historical or high-intensity combinations require strict cardiovascular surveillance: (1) VENLAFAXINE >200 mg/day -> nausea/vomiting & discontinuation reactions common; BP MONITORING ESSENTIAL; (2) VENLAFAXINE VERY HIGH DOSE (up to 600 mg/day) -> CARDIAC MONITORING ESSENTIAL; (3) VENLAFAXINE + IV CLOMIPRAMINE -> CARDIAC MONITORING ESSENTIAL; (4) HIGH-DOSE TCA -> formerly widely used, CARDIAC MONITORING ESSENTIAL; (5) MAOI + TCA (e.g. TRIMIPRAMINE + PHENELZINE) -> formerly widely used, GREAT CARE NEEDED (avoid serotonergic TCAs like clomipramine/imipramine with MAOIs); (6) SSRI + TCA -> formerly widely used.",
+      "drug": "Apply mandatory BP & cardiac monitoring for high-dose venlafaxine (>200–600 mg/day), high-dose TCAs, and venlafaxine + IV clomipramine",
+      "drug_id": "venlafaxine",
+      "dose": "Venlafaxine >200 mg/day (BP monitoring) up to 600 mg/day (cardiac monitoring); strict specialist oversight for MAOI + TCA",
+      "duration": "Continuous cardiovascular surveillance while on high-dose regimens",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "LIMITED, CONTRADICTORY, SHORT-LIVED OR HIGH-CAUTION OPTIONS (pp.353–354): (1) BUPRENORPHINE 0.8–2 mg/day? (reasonable evidence, obvious contraindications); (2) NALTREXONE 100 mg/day (no studies in non-opiate misusers); (3) MINOCYCLINE 200 mg/day (positive meta-analyses, but RECENT FAILED RCTs); (4) PINDOLOL 5 mg TDS or 7.5 mg OD (well tolerated, primary care; mainly accelerates response; refractory data contradictory); (5) SSRI + BUSPIRONE up to 60 mg/day (higher doses poorly tolerated — dizziness common); (6) OMEGA-3 EPA (many failed trials; therapeutic dose undefined); (7) SAMe 400 mg/day IM or 1600 mg/day oral (limited TRD data, weakly supported by Cochrane); (8) NITROUS OXIDE (short-lived effect); (9) DEXAMETHASONE 3–4 mg/day & OESTROGENS (limited data); (10) TIANEPTINE 25–50 mg/day (tiny database, unavailable in many countries, POTENTIAL FOR MISUSE); (11) MODAFINIL 100–400 mg/day & STIMULANTS (amfetamine, METHYLPHENIDATE — varied outcomes, see dedicated section). Note non-drug TRD modalities also include psychotherapy, rTMS, VNS, DBS, and psychosurgery.",
+      "drug": "Avoid poorly supported or misuse-prone agents (omega-3, failed minocycline RCTs, tianeptine misuse, non-opioid naltrexone) outside specialist trials",
+      "drug_id": "buprenorphine",
+      "dose": "Weigh abuse liability (buprenorphine, tianeptine, stimulants) and poor tolerability (high-dose buspirone) carefully",
+      "duration": "Stop promptly if no clear objective benefit",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "High-dose venlafaxine (>200–600 mg/day), high-dose TCA, or venlafaxine + IV clomipramine is considered in severe TRD",
+      "action": "Ensure mandatory blood pressure monitoring (venlafaxine >200 mg/day) and formal cardiac/ECG monitoring (venlafaxine up to 600 mg/day, high-dose TCAs, venlafaxine + IV clomipramine)."
+    },
+    {
+      "condition": "Male patient with refractory depression has confirmed low serum testosterone",
+      "action": "Testosterone gel supplementation has RCT evidence of effectiveness in men with low testosterone levels."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 3.5 Other Reported Treatments for Treatment-Resistant Depression (Alphabetical, pp.353–354)",
+      "headers": [
+        "Treatment & Reported Dose",
+        "Maudsley 15e Comments"
+      ],
+      "rows": [
+        [
+          "Ayahuasca",
+          "Effective but specialist use only"
+        ],
+        [
+          "Buprenorphine (0.8–2 mg/day?)",
+          "Reasonable evidence but obvious contraindications"
+        ],
+        [
+          "Dexamethasone (3–4 mg/day)",
+          "Limited data"
+        ],
+        [
+          "Dextromethorphan + quinidine (45/10 mg twice daily)",
+          "Promising novel NMDA antagonist; quinidine inhibits CYP2D6 to prolong dextromethorphan"
+        ],
+        [
+          "Folate / methyl folate",
+          "Possible benefit"
+        ],
+        [
+          "Hyoscine / scopolamine (4 mcg/kg IV)",
+          "Growing evidence base of prompt and sizeable effect"
+        ],
+        [
+          "MAOI + TCA (e.g. trimipramine + phenelzine)",
+          "Formerly very widely used, but great care needed"
+        ],
+        [
+          "Minocycline (200 mg/day)",
+          "Several positive meta-analyses (animal & human), but recent failed RCTs"
+        ],
+        [
+          "Modafinil (100–400 mg/day)",
+          "See section on psychostimulants in depression"
+        ],
+        [
+          "Naltrexone (100 mg/day)",
+          "No studies in non-opiate misusers"
+        ],
+        [
+          "Nitrous oxide",
+          "Short-lived effect"
+        ],
+        [
+          "Nortriptyline ± lithium",
+          "Re-emergent treatment option"
+        ],
+        [
+          "Oestrogens (various regimens)",
+          "Limited data"
+        ],
+        [
+          "Omega-3 triglycerides EPA",
+          "Many failed trials; therapeutic dose not defined"
+        ],
+        [
+          "Pindolol (5 mg TDS or 7.5 mg OD)",
+          "Well tolerated, primary care; mainly accelerates response; refractory data contradictory"
+        ],
+        [
+          "Pramipexole (0.125–5 mg/day)",
+          "Probably effective"
+        ],
+        [
+          "Psilocybin (10 / 25 mg 1 week apart)",
+          "Effective but specialist use only"
+        ],
+        [
+          "Risperidone (0.5–3 mg/day add-on)",
+          "Good RCT support as add-on to antidepressant"
+        ],
+        [
+          "S-adenosyl-L-methionine / SAMe (400 mg/day IM; 1600 mg/day oral)",
+          "Limited TRD data; weakly supported by Cochrane review"
+        ],
+        [
+          "SSRI + buspirone (up to 60 mg/day)",
+          "Higher doses required are poorly tolerated (dizziness common)"
+        ],
+        [
+          "SSRI + TCA",
+          "Formerly widely used"
+        ],
+        [
+          "Stimulants (amfetamine; methylphenidate)",
+          "Varied outcomes; see psychostimulants in depression section"
+        ],
+        [
+          "TCA – high dose",
+          "Formerly widely used; cardiac monitoring essential"
+        ],
+        [
+          "Testosterone gel",
+          "Effective in those with low testosterone levels"
+        ],
+        [
+          "Tianeptine (25–50 mg/day)",
+          "Tiny database; unavailable in many countries; potential for misuse"
+        ],
+        [
+          "Tryptophan (2–3 g three times daily)",
+          "Long history of successful use"
+        ],
+        [
+          "Venlafaxine (>200 mg/day)",
+          "Nausea/vomiting; discontinuation reactions more common; BP monitoring essential"
+        ],
+        [
+          "Venlafaxine – very high dose (up to 600 mg/day)",
+          "As above; cardiac monitoring essential"
+        ],
+        [
+          "Venlafaxine + IV clomipramine",
+          "Cardiac monitoring essential"
+        ],
+        [
+          "Zinc (25 mg Zn²⁺/day; printed 'Zn+')",
+          "One RCT (n=60) showed good results in refractory depression + few other small studies"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "BP monitoring (venlafaxine >200 mg/day), ECG/cardiac monitoring (venlafaxine up to 600 mg/day, high-dose TCA, venlafaxine + IV clomipramine), serum testosterone (before testosterone gel) & misuse screening",
+      "when": "Baseline and throughout high-dose or specialist off-label TRD regimens",
+      "action_threshold": "Hypertension, QTc/arrhythmia changes, serotonergic toxicity, or misuse signs (tianeptine/buprenorphine) mandate immediate review or cessation."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Cardiac monitoring is ESSENTIAL for high-dose TCAs, very high-dose venlafaxine (up to 600 mg/day), and venlafaxine + IV clomipramine; BP monitoring essential for venlafaxine >200 mg/day.",
+    "substance_use": "Buprenorphine carries obvious opioid contraindications, tianeptine has significant misuse potential ('Neptune's fix'), and naltrexone lacks TRD studies outside opiate misuse."
+  },
+  "warnings": [
+    "MANDATORY CARDIAC & BP MONITORING: Essential for venlafaxine >200 mg/day (BP), very high-dose venlafaxine up to 600 mg/day (cardiac), high-dose TCAs (cardiac), and venlafaxine + IV clomipramine (cardiac).",
+    "MAOI + TCA COMBINATIONS REQUIRE EXTREME CARE: Only non-serotonergic combinations (e.g. trimipramine + phenelzine) under specialist supervision — never combine strongly serotonergic TCAs (clomipramine/imipramine) with MAOIs.",
+    "MISUSE & DEPENDENCE HAZARDS: Buprenorphine has obvious opioid contraindications and tianeptine carries well-documented misuse/overdose risks."
+  ],
+  "notes": [
+    "Non-pharmacological TRD alternatives include psychological therapies, rTMS, VNS, deep brain stimulation (DBS), and psychosurgery."
+  ],
+  "verify_flags": [
+    "CHEMICAL NOTATION TYPO IN TABLE 3.5 (Book p.354 | PDF p.378): Under Zinc, prints '25mg Zn+/day' instead of divalent 'Zn2+/day' (elemental zinc ion is Zn²⁺)."
+  ],
+  "status": "approved"
+}

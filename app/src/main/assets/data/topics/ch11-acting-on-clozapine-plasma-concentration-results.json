@@ -1,0 +1,247 @@
+{
+  "id": "ch11-acting-on-clozapine-plasma-concentration-results",
+  "title": "Acting on Clozapine Plasma Concentration Results (Table 11.4 Decision Matrix, Seizure Prophylaxis & Constipation Management)",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "plasma-level-monitoring-tdm",
+    "treatment-resistant-schizophrenia",
+    "clozapine-adverse-effects"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "lamotrigine",
+    "topiramate",
+    "valproate"
+  ],
+  "drug_roles": {
+    "clozapine": "Table 11.4 4-band decision matrix (<350, 350–500, 500–1000, >1000 mcg/L) stratified by Response × Tolerability; applies to stable dose with confirmed good adherence; actively treat dose-related constipation in ALL patients",
+    "lamotrigine": "Preferred antiseizure prophylaxis for clozapine-induced seizures when clozapine RESPONSE IS POOR (seizure prophylaxis usually used if level >600 mcg/L unless EEG normal, or any clozapine-induced seizure)",
+    "topiramate": "Rarely used alternative antiseizure prophylaxis for clozapine-induced seizures; CONTRAINDICATED in women of childbearing age",
+    "valproate": "Preferred antiseizure prophylaxis for clozapine-induced seizures when AFFECTIVE SYMPTOMS are present; WARNING: increases risk of clozapine-induced NEUTROPENIA (Ref 6) and CONTRAINDICATED in women of childbearing age"
+  },
+  "synonyms": [
+    "Table 11.4",
+    "clozapine level action",
+    "clozapine seizure prophylaxis",
+    "clozapine plasma level algorithm",
+    "clozapine >1000 mcg/L",
+    "clozapine >600 mcg/L"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Acting on clozapine plasma concentration results",
+    "book_pages": "881-882",
+    "pdf_pages": "905-906",
+    "tables_figures": [
+      "Table 11.4 Recommended actions in response to clozapine concentrations (pp.881-882)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Apply Table 11.4 Only on Stable Dose with Confirmed Adherence — Balance Band (<350 / 350–500 / 500–1000 / >1000 mcg/L) × Response × Tolerability",
+      "drug_id": "clozapine",
+      "dose": "Response likelihood rises across concentrations up to ~1000 mcg/L (continuous curve, no step-change for seizures or efficacy); tolerance to early side effects often improves over time",
+      "evidence": "Maudsley 15e (pp.881-882, Table 11.4): Aid to clinical decision-making rather than rigid rule; always manage dose-related constipation with stimulant laxatives (e.g. senna) across ALL concentration bands."
+    },
+    {
+      "drug": "Antiseizure Prophylaxis When Clozapine >600 mcg/L (Unless EEG Normal) or After Any Clozapine-Induced Seizure",
+      "drug_id": "lamotrigine",
+      "dose": "Lamotrigine if response is POOR; Valproate if AFFECTIVE symptoms present (watch increased NEUTROPENIA risk!); Topiramate rarely — BOTH valproate & topiramate CONTRAINDICATED in women of childbearing age",
+      "evidence": "Maudsley 15e (p.882, Table 11.4 footnote † & Ref 6): Seizures are dose- and plasma-level-dependent; ALWAYS add an antiseizure drug if clozapine exceeds 1000 mcg/L."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PREREQUISITES & DEFINITIONS BEFORE USING TABLE 11.4 (pp.881-882): Table 11.4 applies ONLY to patients on a STABLE clozapine dose with CONFIRMED GOOD ADHERENCE. Both therapeutic likelihood (up to ~1000 mcg/L) and adverse effects (linearly or exponentially) increase continuously without any sudden step-change — and early adverse effects often lessen as tolerance develops. DEFINITIONS: (1) Poor response = no/unsatisfactory response (e.g. not well enough for discharge); (2) Good response = obvious clozapine-related improvement (likely suitable for community/supported discharge); (3) Poor tolerability = dose constrained by tachycardia, sedation, hypersalivation, hypotension, etc.; (4) Good tolerability = tolerates well with no serious toxicity; (5) Augmentation = adding another antipsychotic or mood stabiliser (see Chapter 1).",
+      "drug": "Confirm stable dose & good adherence; classify Response (Poor/Good) and Tolerability (Poor/Good)",
+      "drug_id": "clozapine",
+      "dose": "In ALL situations: monitor bowel chart & actively treat dose-related constipation (stimulant laxatives e.g. senna)",
+      "duration": "Reassess as tolerance to early adverse effects develops",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "BANDS 1 & 2 — <350 mcg/L AND 350–500 mcg/L (p.881, Table 11.4): (A) <350 mcg/L: Poor response + Poor tolerability -> increase dose VERY SLOWLY to reach 350 mcg/L; Poor response + Good tolerability -> increase dose to reach 350 mcg/L; Good response + Poor tolerability -> maintain dose, consider cautious reduction if tolerability fails to improve; Good response + Good tolerability -> continue to monitor, no action required. (B) 350–500 mcg/L: Poor response + Poor tolerability -> increase dose slowly per tolerability to >500 mcg/L, consider prophylactic anticonvulsant (>600 mcg/L unless normal EEG), consider augmentation if no improvement; Poor response + Good tolerability -> increase dose slowly per tolerability to >500 mcg/L (up to 1000 mcg/L if tolerated), consider prophylactic anticonvulsant, consider augmentation if no improvement; Good response + Poor tolerability -> maintain dose to see if tolerability improves, consider cautious reduction to ~350 mcg/L; Good response + Good tolerability -> continue to monitor, no action required.",
+      "drug": "<350 mcg/L -> titrate to 350 if poor response; 350–500 mcg/L -> titrate >500 (up to 1000 mcg/L if tolerated) if poor response",
+      "drug_id": "clozapine",
+      "dose": "Good response + Good tolerability at <350 or 350–500 mcg/L -> NO action required",
+      "duration": "Slow titration if poor tolerability; consider augmentation if still non-responsive",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "BANDS 3 & 4 — 500–1000 mcg/L AND >1000 mcg/L (pp.881-882, Table 11.4): (C) 500–1000 mcg/L: Poor response + Poor tolerability -> consider prophylactic antiseizure drug, consider augmentation, attempt dose reduction if augmentation succeeds; Poor response + Good tolerability -> consider prophylactic antiseizure drug, slowly increase dose up towards 1000 mcg/L if tolerated, also consider augmentation; Good response + Poor tolerability -> attempt slow dose reduction to 350–500 mcg/L UNLESS known non-response at lower level (if so, maintain dose, consider anticonvulsant & optimise adverse-effect treatment); Good response + Good tolerability -> consider prophylactic antiseizure drug (>600 mcg/L unless normal EEG), maintain dose if good tolerability continues. (D) >1000 mcg/L (ADD ANTISEIZURE DRUG IN ALL FOUR SCENARIOS!): Poor response + Poor tolerability -> add antiseizure drug, attempt augmentation, reduce dose to <1000 mcg/L, consider ABANDONING clozapine; Poor response + Good tolerability -> add antiseizure drug, attempt augmentation, if successful reduce to <1000 mcg/L, if unsuccessful consider ABANDONING clozapine; Good response + Poor tolerability -> add antiseizure drug, attempt slow dose reduction to <1000 mcg/L; Good response + Good tolerability -> add antiseizure drug, monitor closely, attempt dose reduction ONLY if tolerability declines.",
+      "drug": "500–1000 mcg/L -> antiseizure prophylaxis (>600) & augmentation/careful titration; >1000 mcg/L -> ALWAYS add antiseizure drug",
+      "drug_id": "clozapine",
+      "dose": "At >1000 mcg/L w/ poor response -> consider abandoning clozapine if augmentation fails",
+      "duration": "At >1000 mcg/L w/ good response & good tolerability -> add antiseizure drug & reduce ONLY if tolerability declines",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "ANTISEIZURE PROPHYLAXIS SELECTION & CONSTIPATION RULE (p.882): (1) WHEN TO ADD: Usually whenever clozapine plasma level EXCEEDS 600 mcg/L (unless EEG is normal), ALWAYS if >1000 mcg/L, and in any patient experiencing clozapine-induced seizures at lower levels. (2) WHICH AGENT: Use LAMOTRIGINE if response to clozapine is POOR; use VALPROATE if AFFECTIVE symptoms are present (CAUTION: sodium valproate INCREASES RISK OF CLOZAPINE-INDUCED NEUTROPENIA, Ref 6!); TOPIRAMATE is rarely used. CRITICAL TERATOGENICITY RULE: BOTH valproate AND topiramate are CONTRAINDICATED in women of childbearing age. (3) CONSTIPATION: In ALL situations, ensure adequate treatment for dose-related clozapine-induced constipation — record bowel function, ensure regular bowel movements, and use stimulant laxatives such as senna (see Chapter 1).",
+      "drug": "Antiseizure choice: Lamotrigine (poor response) vs Valproate (affective symptoms — raises neutropenia risk!) vs Topiramate (rare)",
+      "drug_id": "valproate",
+      "dose": "Both valproate & topiramate CONTRAINDICATED in women of childbearing age; stimulant laxatives (senna) for constipation in ALL patients",
+      "duration": "Continue seizure prophylaxis while clozapine level >600 mcg/L (unless normal EEG) or post-seizure",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clozapine level >600 mcg/L in a woman of childbearing potential needing seizure prophylaxis",
+      "action": "Use LAMOTRIGINE (or obtain an EEG — prophylaxis may be deferred if EEG is normal between 600–1000 mcg/L). BOTH valproate and topiramate are contraindicated in women of childbearing age."
+    },
+    {
+      "condition": "Clozapine level 500–1000 mcg/L with Good response but Poor tolerability",
+      "action": "Attempt slow dose reduction to achieve 350–500 mcg/L UNLESS there is documented prior non-response at lower levels — in that case, maintain dose, consider adding an antiseizure drug, and aggressively optimise adverse-effect management."
+    },
+    {
+      "condition": "Clozapine level >1000 mcg/L with Good response and Good tolerability",
+      "action": "Add an antiseizure drug and monitor closely; do NOT automatically cut the dose — attempt dose reduction ONLY if tolerability declines."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 11.4: Recommended Actions in Response to Clozapine Concentrations (pp.881-882)*",
+      "headers": [
+        "Plasma Concentration",
+        "Response",
+        "Tolerability",
+        "Suggested Action"
+      ],
+      "rows": [
+        [
+          "<350 mcg/L",
+          "Poor",
+          "Poor",
+          "Increase dose very slowly to give level of 350 mcg/L"
+        ],
+        [
+          "<350 mcg/L",
+          "Poor",
+          "Good",
+          "Increase dose to give level of 350 mcg/L"
+        ],
+        [
+          "<350 mcg/L",
+          "Good",
+          "Poor",
+          "Maintain dose. Consider cautious dose reduction if tolerability does not improve."
+        ],
+        [
+          "<350 mcg/L",
+          "Good",
+          "Good",
+          "Continue to monitor. No action required."
+        ],
+        [
+          "350–500 mcg/L",
+          "Poor",
+          "Poor",
+          "Increase dose slowly per tolerability to >500 mcg/L. Consider prophylactic anticonvulsant†. If no improvement, consider augmentation."
+        ],
+        [
+          "350–500 mcg/L",
+          "Poor",
+          "Good",
+          "Increase dose slowly per tolerability to >500 mcg/L (up to 1000 mcg/L* if tolerated). Consider prophylactic anticonvulsant†. If no improvement, consider augmentation."
+        ],
+        [
+          "350–500 mcg/L",
+          "Good",
+          "Poor",
+          "Maintain dose to see if tolerability improves. Consider cautious reduction to ~350 mcg/L."
+        ],
+        [
+          "350–500 mcg/L",
+          "Good",
+          "Good",
+          "Continue to monitor. No action required."
+        ],
+        [
+          "500–1000 mcg/L",
+          "Poor",
+          "Poor",
+          "Consider prophylactic antiseizure drug†. Consider augmentation. Attempt dose reduction if augmentation successful."
+        ],
+        [
+          "500–1000 mcg/L",
+          "Poor",
+          "Good",
+          "Consider prophylactic antiseizure drug†. Slowly increase dose (up towards 1000 mcg/L* if tolerated). Also consider augmentation."
+        ],
+        [
+          "500–1000 mcg/L",
+          "Good",
+          "Poor",
+          "Attempt slow dose reduction to 350–500 mcg/L unless known non-response at lower level (if so, maintain, consider anticonvulsant† & optimise AE treatment)."
+        ],
+        [
+          "500–1000 mcg/L",
+          "Good",
+          "Good",
+          "Consider prophylactic antiseizure drug†. Maintain dose if good tolerability continues."
+        ],
+        [
+          ">1000 mcg/L",
+          "Poor",
+          "Poor",
+          "Add antiseizure drug. Attempt augmentation. Reduce dose to <1000 mcg/L. Consider abandoning clozapine."
+        ],
+        [
+          ">1000 mcg/L",
+          "Poor",
+          "Good",
+          "Add antiseizure drug. Attempt augmentation. If successful, reduce to <1000 mcg/L. If unsuccessful, consider abandoning clozapine."
+        ],
+        [
+          ">1000 mcg/L",
+          "Good",
+          "Poor",
+          "Add antiseizure drug. Attempt slow dose reduction to <1000 mcg/L."
+        ],
+        [
+          ">1000 mcg/L",
+          "Good",
+          "Good",
+          "Add antiseizure drug. Monitor closely; attempt dose reduction ONLY if tolerability declines."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Trough clozapine plasma level, bowel function chart, EEG (if >600 mcg/L & considering deferring prophylaxis), and FBC/ANC (especially if adding valproate)",
+      "when": "On stable dose with confirmed adherence; whenever titrating >500 mcg/L or evaluating poor response/tolerability",
+      "action_threshold": ">600 mcg/L -> antiseizure prophylaxis unless EEG normal; >1000 mcg/L -> mandatory antiseizure prophylaxis; monitor neutropenia closely if co-prescribing valproate."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "BOTH valproate and topiramate are CONTRAINDICATED in women of childbearing age — use lamotrigine if antiseizure prophylaxis is required.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Tachycardia and hypotension are key dose-limiting adverse effects defining 'Poor tolerability' in Table 11.4.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "CRITICAL SOURCE UNIT TYPO CORRECTED (Table 11.4, p.881): Original text prints '1000mcg/mL' in two rows (350–500 & 500–1000 mcg/L, Poor response/Good tolerability) — a 1,000-fold error; intended upper limit is 1000 mcg/L!",
+    "VALPROATE + CLOZAPINE NEUTROPENIA RISK: Co-prescribing sodium valproate with clozapine increases the risk of clozapine-induced neutropenia (Ref 6); BOTH valproate & topiramate are CONTRAINDICATED in women of childbearing age.",
+    "CONSTIPATION IN ALL PATIENTS: Clozapine-induced constipation is dose-related — always record bowel function and treat actively with stimulant laxatives (e.g. senna).",
+    "SEIZURE PROPHYLAXIS: Add an antiseizure drug whenever clozapine exceeds 600 mcg/L (unless EEG is normal), ALWAYS above 1000 mcg/L, and after any clozapine-induced seizure at lower levels."
+  ],
+  "notes": [
+    "*Table 11.4 applies only to patients on a stable clozapine dose with confirmed good adherence; †antiseizure drugs usually indicated >600 mcg/L unless EEG is normal, or after any clozapine-induced seizure."
+  ],
+  "verify_flags": [
+    "CRITICAL 1,000-FOLD UNIT ERROR (Book p.881 | PDF p.905, Table 11.4): Two cells print '1000mcg/mL' instead of '1000mcg/L' — (1) '350–500mcg/L, Poor response, Good tolerability': '(up to 1000mcg/mL if tolerated)', and (2) '500–1000mcg/L, Poor response, Good tolerability': '(up towards 1000mcg/mL if tolerated)'. 1000 mcg/mL equals 1,000,000 mcg/L (1,000× lethal concentration); corrected to 1000 mcg/L in this protocol."
+  ],
+  "status": "approved"
+}

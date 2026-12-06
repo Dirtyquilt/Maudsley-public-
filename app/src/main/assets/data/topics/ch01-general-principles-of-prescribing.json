@@ -1,0 +1,125 @@
+{
+  "id": "ch01-general-principles-of-prescribing",
+  "title": "Antipsychotics: general principles of prescribing",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "schizophrenia",
+    "antipsychotic-lai-depots",
+    "treatment-resistant-schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "aripiprazole",
+    "promethazine"
+  ],
+  "drug_roles": {
+    "clozapine": "treatment-resistant schizophrenia — offer as soon as resistance is apparent",
+    "aripiprazole": "exceptional adjunct for antipsychotic-induced prolactin elevation",
+    "promethazine": "preferred general sedative for time-limited PRN sedation instead of PRN antipsychotics"
+  },
+  "synonyms": [
+    "antipsychotic prescribing principles",
+    "LAI first-line",
+    "polypharmacy",
+    "hyperbolic tapering",
+    "PRN sedation"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "General principles of prescribing",
+    "book_pages": "7",
+    "pdf_pages": "31",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use a single antipsychotic (with or without additional mood stabiliser or sedatives) at the lowest possible dose, titrated to the lowest dose known to be effective.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Lowest known effective dose",
+      "duration": "Assess for 1–2 weeks before any dose increase",
+      "if_no_response": "Increase dose only after 1–2 weeks of assessment showing clearly poor or no response."
+    },
+    {
+      "n": 2,
+      "action": "Use antipsychotic LAIs as first-line treatment to prevent relapse (better relapse protection than oral treatment; do not reserve only for patients who have already relapsed on oral therapy).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Preferred: establish efficacy/tolerability orally first, then switch to equivalent LAI dose; otherwise use clinical-trial optimal LAI dose",
+      "duration": "LAI plasma levels continue rising for at least 6–12 weeks without dose change",
+      "if_no_response": "Avoid premature LAI dose increases during the first 6–12 weeks while plasma levels are still rising."
+    },
+    {
+      "n": 3,
+      "action": "Assess treatment response using recognised rating scales and document outcomes in the patient's record.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": "Offer clozapine as soon as treatment resistance is apparent — earlier prescribing yields higher effectiveness."
+    },
+    {
+      "n": 4,
+      "action": "Offer clozapine as soon as treatment resistance is apparent.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "",
+      "duration": "",
+      "if_no_response": "Only consider antipsychotic combinations after response to a single antipsychotic (including clozapine) is clearly demonstrated to be inadequate."
+    },
+    {
+      "n": 5,
+      "action": "When withdrawing antipsychotics, reduce the dose slowly using a hyperbolic tapering regimen to minimise withdrawal symptoms and rebound psychosis.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Slow hyperbolic reduction",
+      "duration": "",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "When PRN ('when necessary') sedation is needed",
+      "action": "Avoid antipsychotics as PRN sedatives; prefer time-limited prescriptions of benzodiazepines or general sedatives (e.g. promethazine)."
+    },
+    {
+      "condition": "Antipsychotic polypharmacy / combination therapy",
+      "action": "Generally avoid due to increased adverse-effect burden, QT prolongation, and sudden cardiac death risk. Exceptions: clozapine augmentation or adjunctive aripiprazole for prolactin elevation. Only combine after single-agent therapy (including clozapine) has clearly failed; document target symptoms and adverse effects, and revert to monotherapy if there is no clear benefit."
+    }
+  ],
+  "tables": [],
+  "monitoring": [
+    {
+      "test": "Physical health monitoring (blood pressure, pulse, ECG, plasma glucose, plasma lipids)",
+      "when": "Close ongoing monitoring for all patients receiving antipsychotics (see detailed Monitoring section in Ch 1)",
+      "action_threshold": "Evaluate and document adverse effects alongside target-symptom rating scales."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Avoid routine antipsychotic polypharmacy: increases adverse-effect burden, QT prolongation, and risk of sudden cardiac death.",
+    "Do not use antipsychotics as 'when necessary' (PRN) sedatives in general; prefer time-limited benzodiazepines or general sedatives (e.g. promethazine).",
+    "Do not increase LAI doses prematurely during the first 6–12 weeks after initiation, as plasma levels continue rising without a dose change and response is difficult to evaluate.",
+    "Do not delay clozapine once treatment resistance is apparent; earlier initiation is more effective.",
+    "Avoid abrupt withdrawal; taper slowly in a hyperbolic regimen to minimise withdrawal symptoms and rebound psychosis."
+  ],
+  "notes": [
+    "Source states this overview page (p. 7) is not individually referenced; detailed referenced guidance is in the corresponding Chapter 1 sections."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

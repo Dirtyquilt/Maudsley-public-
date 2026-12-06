@@ -1,0 +1,24 @@
+{
+  "id": "trimipramine",
+  "generic_name": "Trimipramine",
+  "drug_class": "Antidepressant (TCA)",
+  "brands": [
+    "Surmontil"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressant-induced-arrhythmia",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-switching-antidepressants-p2",
+    "ch03-treatment-resistant-depression-other-reported-treatments",
+    "ch04-alcohol-dependence-p4",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p2",
+    "ch08-renal-impairment-p4",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1"
+  ],
+  "is_example": false
+}

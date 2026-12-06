@@ -1,0 +1,172 @@
+{
+  "id": "ch10-menopause-p2",
+  "title": "Menopause (Part 2 of 2): HRT Contraindications & Risks (Table 10.22), Regimens (Table 10.23), GSM (Table 10.24) & Adverse Effects (Table 10.25)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "cardiac-metabolic-endocrine-comorbidities",
+    "major-depressive-disorder",
+    "epilepsy-psychiatry"
+  ],
+  "drug_tags": [
+    "lamotrigine"
+  ],
+  "drug_roles": {
+    "lamotrigine": "Table 10.22 Precautions for HRT use: Epilepsy — lamotrigine interaction (oestrogen accelerates lamotrigine clearance, risking subtherapeutic levels/relapse/seizures)"
+  },
+  "synonyms": [
+    "HRT",
+    "hormone replacement therapy",
+    "GSM",
+    "genitourinary symptoms of menopause",
+    "transdermal estradiol",
+    "micronised progesterone",
+    "Table 10.22",
+    "Table 10.23",
+    "Table 10.24",
+    "Table 10.25"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Menopause",
+    "book_pages": "861-864",
+    "pdf_pages": "885-888",
+    "tables_figures": [
+      "Table 10.22 Summary of the risks of using hormone replacement therapy (HRT) (p.861)",
+      "Table 10.23 Hormone replacement therapy (HRT) products and regimens (p.862)",
+      "Table 10.24 Topical vaginal oestrogen or GSM treatment (p.862)",
+      "Table 10.25 Management of adverse effects of hormone replacement therapy (HRT) (p.863)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "HRT First-Line for Most Menopausal Women (Transdermal Oestrogen Preferred if VTE/Stroke Risk; Add Progestogen Unless Total Hysterectomy) + Check Lamotrigine Interaction",
+      "drug_id": "lamotrigine",
+      "dose": "Start at 25–50 mcg estradiol patch equivalent (1 mg oral estradiol or 1–2 pumps 0.6 mg/g gel), review & titrate after 6–8 weeks; sequential combined HRT in perimenopause (progestogen 12–14 days/cycle), continuous combined HRT post-menopause",
+      "evidence": "Maudsley 15e (pp.861–864, Tables 10.22–10.25): Safe & effective first-line option reducing osteoporosis & CVD risk; prescribers in psychiatry must also screen elderly agitated women for untreated GSM."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "ELDERLY CARE (GSM) & HRT CONTRAINDICATIONS / PRECAUTIONS (p.861, Table 10.22): (1) ELDERLY CARE: Genitourinary symptoms of menopause (GSM — vaginal atrophy, recurrent UTIs, recurrent candida, urinary leakage, vaginal discomfort) can drive AGITATION & AGGRESSION in older women -> screen actively and treat with localised vaginal oestrogen or oral ospemifene! (2) ABSOLUTE CONTRAINDICATIONS TO HRT: oestrogen-dependent malignancies, undiagnosed vaginal bleeding, pregnancy, active liver disease with abnormal LFTs, active/recent thromboembolic disorder (angina/MI), active or untreated idiopathic VTE, untreated endometrial hyperplasia. (3) PRECAUTIONS: symptomatic fibroids, untreated hypertension, migraine with aura (clot risk), EPILEPSY — LAMOTRIGINE INTERACTION (oestrogen lowers lamotrigine levels!), endometriosis, VTE/stroke history and heart disease (route/type selection critical). (4) KEY RISKS: endometrial hyperplasia/cancer (prevented by progestogen), VTE (route-dependent — oral oestrogen raises clot risk -> PREFER TRANSDERMAL OESTROGEN if VTE/stroke risk!), small breast cancer increase >50 y (counsel using Women's Health Concern [WHC] tools), irregular bleeding & transient AEs.",
+      "drug": "Screen contraindications, prefer transdermal estradiol if VTE/stroke risk, monitor lamotrigine levels & check GSM in agitated elderly women",
+      "drug_id": "lamotrigine",
+      "dose": "Combined oestrogen + progestogen is mandatory in ALL women with an intact uterus (oestrogen-only ONLY after total hysterectomy)",
+      "duration": "HRT is NOT a contraceptive — ensure separate contraception if perimenopausal",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "HRT REGIMENS, STARTING DOSES & TOPICAL GSM OPTIONS (pp.861–863, Tables 10.23–10.24): Prescribe HRT by BRAND NAME! (1) PERIMENOPAUSE -> SEQUENTIAL combined HRT (estradiol + luteal progestogen for 12–14 days/cycle: micronised progesterone 200 mg ON days 15–28, medroxyprogesterone acetate 10 mg OD days 16–27, or levonorgestrel 52 mg IUD) ± local vaginal oestrogen & testosterone. (2) POST-MENOPAUSE -> CONTINUOUS combined HRT (estradiol + continuous progestogen: micronised progesterone 100 mg ON, medroxyprogesterone acetate 2.5–5 mg OD, or levonorgestrel 52 mg IUD) ± local vaginal oestrogen & testosterone. (3) STARTING DOSE: begin at 25–50 mcg estradiol patch equivalent (1 mg oral estradiol tablet OR 1–2 pumps 0.6 mg/g estradiol gel; patches 25–100 mcg twice weekly; gel 1–4 pumps/day; sachets 0.5–1.5 mg/day; spray 1.53 mg 1–3 sprays/day; oral 1–2 mg/day). Increase after 6–8 weeks if symptomatic; HIGHER estradiol doses may need extra progestogen for endometrial protection. (4) LOCAL GSM OPTIONS (Table 10.24): estradiol 10 mcg vaginal tablets (1 PV daily × 14 d then twice weekly), estriol 0.03 mg pessary (1 PV daily × 21 d then twice weekly), estriol 1 mg/g cream (1 applicator daily × 4 wk then twice weekly), prasterone 6.5 mg pessary OD, or ospemifene 60 mg oral OD with food.",
+      "drug": "Start 25–50 mcg estradiol patch equivalent (prescribe by brand name), titrate at 6–8 weeks & add local vaginal therapy if GSM prominent",
+      "drug_id": "",
+      "dose": "Higher estradiol doses require increased progestogen for endometrial protection",
+      "duration": "Reassess symptoms & bleeding pattern at 6–8 weeks and 3–6 months",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MANAGING HRT ADVERSE EFFECTS & RED-FLAG BLEEDING (p.863, Table 10.25): (1) Breast tenderness, bloating, spotting: common in first 3–6 months or after dose change, usually transient. (2) Headaches, nausea: common in first 3 months of initiation/escalation -> may need slower titration. (3) Mood swings, increased PMS symptoms, increased anxiety/agitation: common during first month then transient — if persisting BEYOND 1 MONTH or SEVERE, consider PROGESTERONE INTOLERANCE! (4) Irregular bleeding: common in first 3 months — REFER FOR GYNAECOLOGICAL INVESTIGATION if NOT settled after 4–6 months OR if new-onset irregular bleeding occurs in a patient already established on HRT!",
+      "drug": "Reassure transient early AEs (<=3 months), evaluate progesterone intolerance if mood/anxiety persists >1 month, and refer persistent/new irregular bleeding",
+      "drug_id": "",
+      "dose": "Refer irregular bleeding persisting >4–6 months or newly emerging on established HRT",
+      "duration": "Monitor mood/anxiety closely during the first month after starting or changing progestogen",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Woman taking lamotrigine (for bipolar disorder or epilepsy) starts or adjusts oestrogen-containing HRT",
+      "action": "Anticipate a drop in lamotrigine plasma concentration (oestrogen interaction — Table 10.22); monitor clinical mood/seizure control and lamotrigine levels, and adjust dose if needed."
+    },
+    {
+      "condition": "Woman starting HRT develops mood swings, PMS-like symptoms or worsened anxiety/agitation lasting >1 month or severe",
+      "action": "Suspect PROGESTERONE INTOLERANCE (Table 10.25) rather than primary psychiatric deterioration — review progestogen formulation/route with GP or menopause specialist."
+    },
+    {
+      "condition": "Older woman in dementia/elderly care develops unexplained agitation or aggression with recurrent UTIs/candida/urinary leakage",
+      "action": "Evaluate for genitourinary symptoms of menopause (GSM / vaginal atrophy) and treat with localised vaginal oestrogen (Table 10.24) or ospemifene before resorting to sedating psychotropics."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 10.22 & Table 10.25: HRT Contraindications, Precautions & Adverse Effect Management (pp.861, 863)",
+      "headers": [
+        "Category",
+        "Key Clinical Items & Actions"
+      ],
+      "rows": [
+        [
+          "Contraindications (Table 10.22)",
+          "Oestrogen-dependent malignancy; undiagnosed vaginal bleeding; pregnancy; active liver disease + abnormal LFTs; active/recent angina/MI; active/untreated idiopathic VTE; untreated endometrial hyperplasia"
+        ],
+        [
+          "Precautions (Table 10.22)",
+          "Epilepsy – LAMOTRIGINE interaction; migraine with aura (clot risk); VTE/stroke or heart disease (prefer TRANSDERMAL oestrogen!); untreated hypertension; symptomatic fibroids; endometriosis"
+        ],
+        [
+          "Transient Early AEs (Table 10.25)",
+          "Breast tenderness/bloating/spotting (first 3–6 mo, transient); headaches/nausea (first 3 mo -> slower titration)"
+        ],
+        [
+          "Psychiatric & Bleeding Red Flags (Table 10.25)",
+          "Mood swings/PMS/anxiety/agitation >1 mo or severe -> consider PROGESTERONE INTOLERANCE | Irregular bleeding >4–6 mo or new on established HRT -> REFER for investigation"
+        ]
+      ]
+    },
+    {
+      "title": "Tables 10.23 & 10.24: Systemic HRT Regimens & Local GSM Treatments (p.862)",
+      "headers": [
+        "Regimen / Indication",
+        "Dosing Summary (Prescribe Systemic HRT by Brand Name)"
+      ],
+      "rows": [
+        [
+          "Estradiol options (start 25–50 mcg patch equiv., titrate 6–8 wk)",
+          "Patch 25–100 mcg twice weekly | Gel 0.6 mg/g 1–4 pumps/day | Gel sachets 0.5–1.5 mg/day | Spray 1.53 mg 1–3 sprays/day | Oral hemihydrate/valerate 1–2 mg/day"
+        ],
+        [
+          "Progestogen: Sequential (Perimenopause) vs Continuous (Post-menopause)",
+          "Sequential (12–14 d/cycle): micronised progesterone 200 mg ON days 15–28; MPA 10 mg OD days 16–27; LNG 52 mg IUD | Continuous: micronised progesterone 100 mg ON; MPA 2.5–5 mg OD; LNG 52 mg IUD (+ combined patch/tablet packs)"
+        ],
+        [
+          "Local GSM Treatments (Table 10.24)",
+          "Estradiol 10 mcg PV tab (daily ×14 d -> 2×/wk) | Estriol 0.03 mg pessary (daily ×21 d -> 2×/wk) | Estriol 1 mg/g cream (1 applicator daily ×4 wk -> 2×/wk) | Prasterone 6.5 mg pessary OD | Ospemifene 60 mg PO OD with food"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Symptom response, bleeding pattern, mood/progesterone tolerance, BP, VTE risk & lamotrigine levels (if co-prescribed)",
+      "when": "6–8 weeks after starting/adjusting HRT, at 3–6 months, and annually thereafter",
+      "action_threshold": "Refer irregular bleeding lasting >4–6 months or new bleeding on established HRT; investigate progesterone intolerance if mood/anxiety persists >1 month."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Pregnancy is an absolute contraindication to HRT; remember HRT is NOT a contraceptive.",
+    "breastfeeding": "",
+    "elderly": "Always consider genitourinary symptoms of menopause (GSM — vaginal atrophy, recurrent UTIs/candida, urinary leakage) as a treatable physical driver of agitation and aggression in older women.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Active liver disease with abnormal LFTs is a contraindication to HRT.",
+    "cardiac": "Active/recent angina/MI or untreated/active VTE are contraindications; oral oestrogen increases thrombus risk -> prefer transdermal oestrogen whenever VTE, stroke, migraine with aura or cardiac risk exists.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "HRT IS NOT A CONTRACEPTIVE: Perimenopausal women require separate contraception.",
+    "LAMOTRIGINE INTERACTION: Oestrogen-containing HRT interacts with lamotrigine (lowering serum levels) — monitor mood/seizure control carefully.",
+    "PROGESTERONE INTOLERANCE VS PSYCHIATRIC RELAPSE: Mood swings, anxiety or agitation persisting beyond 1 month (or severe) on HRT may reflect progesterone intolerance.",
+    "IRREGULAR BLEEDING REFERRAL & ENDOMETRIAL PROTECTION: All women without a total hysterectomy require adequate progestogen (increase progestogen with higher estradiol doses); refer irregular bleeding lasting >4–6 months or newly arising on established HRT."
+  ],
+  "notes": [
+    "See Part 1 (pp.857–860) for menopause diagnosis, psychiatric morbidity, oestrogen–CYP antipsychotic interactions (Table 10.21), raloxifene augmentation and Box 10.7 preferred antipsychotics."
+  ],
+  "verify_flags": [
+    "Table 10.23–10.24 formatting & unit ambiguity (Book p.862 | PDF p.886): (1) Table 10.23 lists both 'Micronised progesterone 200mg on' and 'Progesterone 200mg on' (and duplicates 100mg on under continuous HRT); (2) Combined patch entry mixes estradiol delivery rate ('50mcg/24h') with total patch norethisterone acetate drug content ('11.2mg', which delivers 170mcg/24h); (3) Table 10.24 prints 'Estriol 1mg cream' without '/g' (standard 1 mg/g = 0.1% cream delivers 0.5 mg per 0.5 g applicator)."
+  ],
+  "status": "approved"
+}

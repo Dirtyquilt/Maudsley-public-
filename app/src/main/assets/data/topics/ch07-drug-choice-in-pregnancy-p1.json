@@ -1,0 +1,222 @@
+{
+  "id": "ch07-drug-choice-in-pregnancy-p1",
+  "title": "Drug Choice in Pregnancy (Part 1 of 4): General Principles (Box 7.1), Perinatal Pharmacokinetics, Psychosis, FGAs & SGAs, Neurodevelopment & Recommendations (Box 7.2)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "first_line",
+  "condition_tags": [
+    "pregnancy-prescribing",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "carbamazepine",
+    "cariprazine",
+    "clozapine",
+    "haloperidol",
+    "lurasidone",
+    "olanzapine",
+    "quetiapine",
+    "risperidone",
+    "topiramate",
+    "valproate"
+  ],
+  "drug_roles": {
+    "aripiprazole": "SGA unlikely to be a major teratogen; may NOT increase gestational diabetes risk (unlike clozapine/olanzapine/quetiapine); 2022 cohort noted a neurodevelopmental safety signal requiring further study; prolactin-sparing if hyperprolactinaemia prevents conception",
+    "carbamazepine": "Contraindicated/avoid in women of child-bearing potential & pregnancy due to teratogenicity (NTDs); requires effective long-term contraception if unavoidable (Box 7.1; see Part 3)",
+    "cariprazine": "Manufacturers advise AGAINST use in pregnancy due to increased malformations in animal studies -> should probably be AVOIDED",
+    "clozapine": "Included by NICE among medications that may be prescribed in pregnancy; pharmacovigilance data do not show lower safety than other antipsychotics (though higher neonatal seizures vs other SGAs, gestational diabetes risk, theoretical neonatal agranulocytosis & lower infant adaptive scores/sleep lability); usually CONTINUE in pregnancy & monitor plasma levels (especially if smoking changes!)",
+    "haloperidol": "FGA unlikely to be a major teratogen; small case reports of limb defects not replicated in large studies; FGA class linked to preterm birth/LBW, neonatal dyskinesia, somnolence/jitteriness (20% if last week exposure) & neonatal withdrawal",
+    "lurasidone": "Available pregnancy registry data do NOT suggest lurasidone is a major teratogen",
+    "olanzapine": "SGA unlikely to be a major teratogen (2023 US/Nordic 6.5M study noted oral-cleft signal for further study); highest gestational diabetes risk (with clozapine/quetiapine) -> macrosomia, large head circumference, LBW & NICU admission reported -> offer OGTT",
+    "quetiapine": "SGA unlikely to be a major teratogen with RELATIVELY LOW placental passage; increased gestational diabetes risk (with clozapine/olanzapine) -> offer OGTT; Finnish study (mostly quetiapine) noted higher vaginal postpartum bleeding & longer neonatal stay",
+    "risperidone": "SGA unlikely to be a major teratogen; large US cohort saw small absolute malformation increase (interpret cautiously as possible safety signal); hyperprolactinaemia may prevent conception -> consider switching pre-conception if planning pregnancy",
+    "topiramate": "Contraindicated/avoid in women of child-bearing potential & pregnancy (orofacial clefts, SGA & neurodevelopmental disorders); requires effective long-term contraception (Box 7.1; see Part 3)",
+    "valproate": "CONTRAINDICATED in women of child-bearing potential & pregnancy (Box 7.1); if prescribed as a mood stabiliser and pregnancy is discovered, MUST BE STOPPED IMMEDIATELY (see Part 3)"
+  },
+  "synonyms": [
+    "Box 7.1",
+    "Box 7.2",
+    "perinatal psychosis",
+    "postpartum psychosis",
+    "antipsychotics in pregnancy",
+    "clozapine in pregnancy",
+    "NICE CG192"
+  ],
+  "source": {
+    "chapter": 7,
+    "section": "Drug choice in pregnancy",
+    "book_pages": "713-718",
+    "pdf_pages": "737-742",
+    "tables_figures": [
+      "Box 7.1 General principles of prescribing in pregnancy (pp.714-715)",
+      "Box 7.2 Recommendations – psychosis in pregnancy (p.718)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Continue stable, effective antipsychotic in severe mental illness (SMI) rather than abruptly stopping or switching",
+      "drug_id": "",
+      "dose": "Use the lowest effective dose & fewest drugs (simultaneously and in sequence); adjust upward if needed in 3rd trimester as blood volume expands ~30%",
+      "evidence": "Untreated psychiatric illness is an independent risk factor for congenital malformations, stillbirth, neonatal death, obstetric near misses & perinatal suicide (ACOG warns against stopping/withholding psychiatric meds due to pregnancy alone)."
+    },
+    {
+      "drug": "Initiating an antipsychotic in pregnancy -> choose the agent that previously worked best (avoid cariprazine & routine depots)",
+      "drug_id": "quetiapine",
+      "dose": "Lowest effective dose (quetiapine has relatively low placental passage; clozapine usually continued with TDM; avoid depots unless non-adherent on oral)",
+      "evidence": "2023 US/Nordic study (~6.5M women: 6,371 FGA, 21,751 SGA) confirmed neither FGAs nor SGAs are major teratogens; no causal link to ADHD/ASD/school test deficits after adjusting for maternal illness."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "GENERAL PRINCIPLES & BASELINE RISKS (pp.713-715, Box 7.1): Background spontaneous abortion is 10-20% and major newborn malformation is 2-3% (~1 in 40); lifestyle factors (smoking, alcohol, obesity) increase risk. Untreated psychiatric illness independently increases malformations, stillbirth, neonatal death, obstetric near misses & perinatal suicide (strongly tied to lack of psychotropic treatment). ACOG warns against withholding/stopping mental health meds solely due to pregnancy. Box 7.1 rules: (1) Discuss pregnancy with ALL women of child-bearing potential (~50% unplanned); AVOID VALPROATE, TOPIRAMATE & CARBAMAZEPINE (require effective long-term contraception if unavoidable); (2) Newly diagnosed in pregnancy -> try non-drug therapy & avoid 1st-trimester drugs unless benefits clearly outweigh risks; use established drug at lowest effective dose; (3) Planning pregnancy -> seek perinatal psychiatry advice for SMI; do NOT stop SMI meds if high relapse risk; switch if drug-induced hyperprolactinaemia prevents conception; (4) Unplanned pregnancy on psychotropics -> do NOT abruptly stop SMI meds (relapse is more harmful); prefer continuing current effective drug over switching (EXCEPT VALPROATE as mood stabiliser -> STOP IMMEDIATELY); (5) Smoking -> greatest excess risk of poor pregnancy outcomes; refer to NICE-mandated smoking cessation & encourage NRT (NRT probably safer than vaping; vaping probably safer than tobacco; stopping smoking raises CLOZAPINE plasma levels!).",
+      "drug": "Perinatal risk-benefit planning, smoking cessation & avoiding valproate/topiramate/carbamazepine",
+      "drug_id": "",
+      "dose": "Expect 3rd-trimester PK shifts: blood volume +30%, CYP2D6 +~50% by late pregnancy, CYP1A2 REDUCED by up to 70% -> adjust doses & use TDM",
+      "duration": "Pre-conception through delivery & neonatal monitoring",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "PSYCHOSIS & POSTPARTUM RISK PROFILE (p.715): Pregnancy does NOT protect against psychotic relapse, and psychosis during pregnancy predicts postpartum psychosis. Postpartum psychosis incidence: 0.1-0.25% general population (1-2 psychiatric admissions per 1000 births), rising to ~1 in 5 (20%) in bipolar disorder, and up to 50% with prior postpartum psychosis + bipolar 1 / schizoaffective disorder + family genetic loading. Untreated psychosis risks severe maternal harm and fetal/neonatal harm (neglect to infanticide).",
+      "drug": "Early perinatal psychiatry referral & relapse prevention plan",
+      "drug_id": "",
+      "dose": "Maintain effective antipsychotic prophylaxis across pregnancy & immediate postpartum",
+      "duration": "Continuous perinatal follow-up",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "FIRST-GENERATION (FGAs) & SECOND-GENERATION ANTIPSYCHOTICS (SGAs) IN PREGNANCY (pp.715-718): Neither FGAs nor SGAs are major teratogens (2023 US/Nordic 6.5M-woman study: 6,371 FGA, 21,751 SGA; prior >1M US cohort). Possible safety signals requiring study: chlorprothixene cardiac defects, risperidone small malformation rise, olanzapine oral clefts, SGA gastroschisis/brain anomalies (heavily confounded by obesity/smoking/alcohol/other meds). Specific agents: QUETIAPINE (low placental passage; GDM risk), OLANZAPINE (GDM, macrosomia, large head circumference, LBW/NICU), LURASIDONE (not major teratogen), ARIPIPRAZOLE (may NOT raise GDM; 2022 neurodev signal needs study), CLOZAPINE (NICE-permitted; usually CONTINUE with plasma level TDM esp. if smoking changes; watch GDM, neonatal seizures & theoretical agranulocytosis), CARIPRAZINE (AVOID — animal malformations). Obstetric/neonatal class risks: FGAs -> preterm birth/LBW > SGAs, neonatal dyskinesia, phenothiazine neonatal jaundice, 20% early somnolence/jitteriness if last-week exposure; SGAs -> higher C-section & LGA than FGAs, GDM (highest with clozapine/olanzapine/quetiapine); BOTH classes -> low absolute risk of mild/transient neonatal withdrawal (~15%), neurological symptoms, PPHN, postpartum vaginal bleeding & longer neonatal stay. Longer-term neurodevelopment: large cohorts (incl. n=667,517 schoolchildren) show NO causal link to IQ, language/maths, ADHD or ASD after adjusting for maternal illness.",
+      "drug": "Continue stable antipsychotic (or choose previously effective agent; AVOID Cariprazine)",
+      "drug_id": "clozapine",
+      "dose": "Lowest effective dose; avoid routine LAIs/depots per NICE unless well-controlled on depot with oral non-adherence history",
+      "duration": "Monitor gestational diabetes (OGTT), weight/diet, fetal ultrasound & neonatal withdrawal",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "DELIVERY, FETAL SCREENING & NEONATAL CARE (p.718, Box 7.2): (1) Advise on diet & monitor excessive weight gain; (2) Monitor for GESTATIONAL DIABETES — UK NICE recommends offering an oral glucose tolerance test (OGTT) to all pregnant women on antipsychotics; (3) Australian COPE recommends a 13-week or 18-20-week ultrasound for 1st-trimester antipsychotic exposure; (4) NICE advises AVOIDING depot/LAI preparations unless responding well to depot with prior oral non-adherence; (5) Antipsychotic neonatal discontinuation symptoms (crying, agitation, increased suckling) are a class effect -> deliver in a unit with access to paediatric intensive care facilities (some centres use mixed breast/bottle feeding to minimise withdrawal); (6) Inform obstetrics & neonatology and document all decisions.",
+      "drug": "Obstetric/neonatology liaison, OGTT & delivery in unit with PICU access",
+      "drug_id": "",
+      "dose": "OGTT screening + 13w or 18-20w ultrasound + post-birth neonatal observation",
+      "duration": "Antenatal through early neonatal period",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Pregnant woman with SMI taking clozapine (especially if stopping or reducing smoking)",
+      "action": "Usually CONTINUE clozapine in pregnancy (NICE-permitted; relapse risk outweighs uncertain risks). Monitor clozapine plasma levels closely — CYP1A2 activity drops by up to 70% in pregnancy AND stopping smoking sharply increases clozapine levels! Offer OGTT and monitor neonate for seizures/sedation."
+    },
+    {
+      "condition": "Woman planning pregnancy has antipsychotic-induced hyperprolactinaemia",
+      "action": "Hyperprolactinaemia can prevent conception -> consider switching pre-conception to a prolactin-sparing antipsychotic (e.g. aripiprazole or quetiapine) carefully weighing relapse history."
+    },
+    {
+      "condition": "Woman taking cariprazine becomes pregnant or plans pregnancy",
+      "action": "Manufacturers advise against cariprazine in pregnancy due to animal malformations -> avoid / switch under perinatal psychiatric guidance."
+    },
+    {
+      "condition": "Woman taking an antipsychotic depot/LAI plans pregnancy or becomes pregnant",
+      "action": "NICE advises avoiding depots in pregnancy/breastfeeding UNLESS the woman is responding well to the depot and has a documented history of non-adherence to oral medication."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antipsychotic Profiles & Perinatal Pharmacokinetic Shifts in Pregnancy (pp.714-718)",
+      "headers": [
+        "Agent / Factor",
+        "Key Pregnancy Risk & Evidence",
+        "Bedside Clinical Action (Box 7.1 / Box 7.2)"
+      ],
+      "rows": [
+        [
+          "Perinatal PK changes (3rd trimester)",
+          "Blood volume +~30%; CYP2D6 +~50%; CYP1A2 reduced up to 70%",
+          "Monitor symptoms & plasma levels; dose increases often needed in 3rd trimester (watch CYP1A2 drugs like clozapine/olanzapine)"
+        ],
+        [
+          "FGAs (e.g. haloperidol, phenothiazines)",
+          "Not major teratogens; more preterm/LBW than SGAs; neonatal dyskinesia, phenothiazine jaundice, 20% somnolence/jitteriness if late exposure",
+          "Continue if stable; deliver in unit with PICU access & observe neonate"
+        ],
+        [
+          "Quetiapine",
+          "Not major teratogen; relatively LOW placental passage; GDM risk",
+          "Strong option if previously effective; offer OGTT"
+        ],
+        [
+          "Olanzapine",
+          "Not major teratogen (oral cleft signal needs study); high GDM, macrosomia, LGA/C-section",
+          "Advise diet/weight monitoring; offer OGTT"
+        ],
+        [
+          "Clozapine",
+          "NICE-permitted; pharmacovigilance comparable to other SGAs; GDM, neonatal seizures, theoretical agranulocytosis",
+          "Usually CONTINUE; check plasma levels regularly (esp. if smoking changes); offer OGTT"
+        ],
+        [
+          "Aripiprazole & Lurasidone",
+          "Not major teratogens; aripiprazole may NOT raise GDM (2022 neurodev signal needs study)",
+          "Prolactin-sparing (aripiprazole) helpful pre-conception if hyperprolactinaemic"
+        ],
+        [
+          "Risperidone",
+          "Not major teratogen (small US malformation signal — interpret cautiously); raises prolactin",
+          "May impair fertility via hyperprolactinaemia; continue if stable in SMI"
+        ],
+        [
+          "Cariprazine",
+          "Malformations in animal studies; manufacturer advises against use",
+          "AVOID in pregnancy"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Oral glucose tolerance test (OGTT) & maternal weight",
+      "when": "During pregnancy for ALL women taking antipsychotics (NICE)",
+      "action_threshold": "Gestational diabetes risk is highest with clozapine, olanzapine & quetiapine -> screen proactively and counsel on diet/weight."
+    },
+    {
+      "test": "Fetal anomaly ultrasound (13w or 18-20w) & neonatal observation",
+      "when": "13w or 18-20w ultrasound (COPE) after 1st-trimester exposure; post-delivery monitoring in unit with PICU access",
+      "action_threshold": "Monitor neonate for withdrawal/discontinuation (crying, agitation, increased suckling), somnolence, jitteriness, dyskinesia or PPHN."
+    },
+    {
+      "test": "Psychotropic plasma levels (especially clozapine)",
+      "when": "Across trimesters (especially 3rd trimester) and immediately upon smoking cessation",
+      "action_threshold": "Adjust dose for +30% blood volume, +50% CYP2D6 and up to -70% CYP1A2 activity."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Full antenatal, delivery and neonatal prescribing framework for psychosis and antipsychotics (Boxes 7.1 & 7.2).",
+    "breastfeeding": "Mixed (breast/bottle) feeding is used in some centres to minimise neonatal antipsychotic withdrawal; see Breastfeeding topics (pp.734-752).",
+    "elderly": "",
+    "children": "Neonate: ~15% antipsychotic withdrawal symptoms (mild/transient); deliver in unit with PICU access; no causal link to childhood IQ, school performance, ADHD or ASD.",
+    "renal": "",
+    "hepatic": "Marked pregnancy hepatic CYP changes: CYP2D6 increases by almost 50% by late pregnancy while CYP1A2 drops by up to 70%.",
+    "cardiac": "",
+    "substance_use": "Smoking is the largest modifiable risk factor for poor pregnancy outcomes in SMI — refer to smoking cessation & offer NRT (safer than vaping; vaping safer than tobacco; stopping smoking elevates clozapine levels)."
+  },
+  "warnings": [
+    "NEVER abruptly stop antipsychotics in women with severe mental illness upon discovering pregnancy — relapse (up to 50% postpartum psychosis risk in high-risk bipolar 1/schizoaffective history) poses severe danger to mother and baby.",
+    "STOP valproate IMMEDIATELY if prescribed as a mood stabiliser when pregnancy is discovered; avoid valproate, topiramate and carbamazepine in women of child-bearing potential.",
+    "AVOID cariprazine in pregnancy (animal malformations) and avoid routine depots/LAIs unless prior oral non-adherence with good depot control.",
+    "CYP1A2 activity drops up to 70% in pregnancy AND stopping smoking raises clozapine levels — monitor clozapine TDM closely."
+  ],
+  "notes": [
+    "Background major malformation rate is 2-3% (~1 in 40 pregnancies) and spontaneous abortion rate is 10-20%.",
+    "Large observational cohorts (including 667,517 schoolchildren) show maternal mental illness — not prenatal antipsychotic exposure — explains observed associations with ADHD/ASD."
+  ],
+  "verify_flags": [
+    "Source typo (Book p.714 | PDF p.738, Box 7.1 subheading): Prints 'If a woman taking psychotopic drugs is planning a pregnancy' instead of 'psychotropic'.",
+    "Wrong citation in source (Book p.717 & p.728 | PDF pp.741 & 752, SGA neonatal withdrawal bullet): Cites Ref 37 (Heinonen 2022 Sweden gestational diabetes study) instead of Ref 25 (Heinonen 2022 BMJ Open neonatal morbidity study, correctly cited for the identical FGA sentence on p.716).",
+    "Minor grammar slips (Book p.717 | PDF p.741, Quetiapine bullet): Prints 'a relative low rate of placental passage' and 'antipsychotics use'."
+  ],
+  "status": "approved"
+}

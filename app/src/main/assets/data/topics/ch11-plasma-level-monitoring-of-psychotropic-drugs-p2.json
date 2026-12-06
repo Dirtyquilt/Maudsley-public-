@@ -1,0 +1,203 @@
+{
+  "id": "ch11-plasma-level-monitoring-of-psychotropic-drugs-p2",
+  "title": "Plasma Level Monitoring of Psychotropic Drugs (Part 2 of 3): Antipsychotic TDM Monographs (Amisulpride, Aripiprazole, Clozapine, Olanzapine, Quetiapine & Risperidone/Paliperidone)",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "plasma-level-monitoring-tdm",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "clozapine",
+    "fluvoxamine",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "risperidone",
+    "valproate"
+  ],
+  "drug_roles": {
+    "amisulpride": "Target 200–320 mcg/L (older adults: 20–60 mcg/L, often 50–100 mg/day); EPSEs above ~320 mcg/L (means 336–395 mcg/L); reserve TDM for poor response, adherence, interactions or physical illness",
+    "aripiprazole": "Linear dose–level relationship (response/D2 plateau >10 mg/day); putative target 150–210 mcg/L (lower threshold 100 mcg/L ≈ 10 mg/day oral or 2-monthly LAI min); adverse effects rise >210 mcg/L",
+    "clozapine": "Target 350–600 mcg/L (relapse prevention >=200 mcg/L; point of futility ~1000 mcg/L); lower in young/males/smokers, HIGHER in Asians & infection/inflammation; antiseizure prophylaxis >600 mcg/L; clozapine:norclozapine ratio (mean 1.25) has NO clinical utility",
+    "fluvoxamine": "Potent CYP1A2 inhibitor — overwhelms clozapine metabolism to norclozapine (saturates pathway, spikes clozapine:norclozapine ratio)",
+    "olanzapine": "Target 20–40 mcg/L (12-h sample; 40–80 mcg/L only if no other options); >40 mcg/L adds no benefit; weight gain >20 mcg/L; severe toxicity >100 mcg/L; deaths >160 mcg/L; higher in women, non-smokers & enzyme inhibitors",
+    "paliperidone": "1M LAI: loading 25–45 mcg/L, steady state 10–25 (100 mg) & 15–35 (150 mg), rising to ~35 mcg/L over year 1; 3M LAI steady state: 20–35 (263 mg), 25–55 (350 mg), 30–55 (525 mg); 6M LAI (700/1000 mg) matches 3M",
+    "quetiapine": "Routine TDM NOT recommended: short half-life compresses trough levels across 150–800 mg/day (IR peak ~4000 to ~0 mcg/L vs SR ~3000 to ~100 mcg/L); active metabolites loosely linked to parent; adjust by clinical response/tolerability",
+    "risperidone": "Target 20–60 mcg/L active moiety (risperidone + 9-OH risperidone; usually 3–6 mg/day oral); 20 mcg/L gives ~65% D2 occupancy; Risperidone ISM stays >20 mcg/L throughout dosing interval",
+    "valproate": "Historically added at clozapine 600 mg/day; antiseizure prophylaxis prudent when clozapine plasma level >600 mcg/L and certainly approaching 1000 mcg/L"
+  },
+  "synonyms": [
+    "amisulpride plasma level",
+    "aripiprazole plasma level",
+    "clozapine plasma level",
+    "norclozapine ratio",
+    "olanzapine plasma level",
+    "quetiapine plasma level",
+    "risperidone active moiety",
+    "paliperidone LAI plasma levels"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Plasma level monitoring of psychotropic drugs (Individual antipsychotic monographs)",
+    "book_pages": "869-873",
+    "pdf_pages": "893-897",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Clozapine TDM: Target 350–600 mcg/L (Antiseizure Prophylaxis >600 mcg/L; Point of Futility ~1000 mcg/L)",
+      "drug_id": "clozapine",
+      "dose": "Lower doses needed in East Asians, Indians & Bangladeshis; levels drop in young/males/smokers & SPIKE in infection/inflammation; relapse threshold >=200 mcg/L",
+      "evidence": "Maudsley 15e (pp.870-871): Precise prediction from dose alone is impossible; population algorithms recommended (genetic models even more accurate), but neither predicts adherence shifts, inflammation or infection."
+    },
+    {
+      "drug": "Olanzapine TDM: 12-Hour Target 20–40 mcg/L (Selective Use for Non-Adherence, Toxicity or Non-Response at Max Dose)",
+      "drug_id": "olanzapine",
+      "dose": "20% of patients on 20 mg/day are subtherapeutic (<20 mcg/L) & >40% exceed 40 mcg/L; >40 mcg/L rarely adds benefit; weight gain rises >20 mcg/L; severe toxicity >100 mcg/L, death >160 mcg/L",
+      "evidence": "Maudsley 15e (pp.871-872, Ref 100 & 103): 2023 systematic review supports 20–40 mcg/L (12-h sample); 40–80 mcg/L considered only when no other options remain."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "AMISULPRIDE (pp.869-870): Tight dose–level link makes routine TDM unnecessary (few labs offer assays). Women have higher levels with minimal clinical impact. Trough response threshold ~100 mcg/L (reached on 200 mg/day — likely too low for reliable efficacy; responders mean 367 mcg/L). EPSEs occur at mean 336–395 mcg/L and keeping <320 mcg/L predicts EPSE avoidance -> optimal adult range 200–320 mcg/L (consensus 100–320 mcg/L). OLDER ADULTS WITH PSYCHOSIS: 20–60 mcg/L gives optimal D2 occupancy & response (50–100 mg/day often sufficient!). Reserve TDM for poor response, questioned adherence, drug interactions or physical illness.",
+      "drug": "Amisulpride: 200–320 mcg/L adults (20–60 mcg/L older adults); reserve TDM for specific problems",
+      "drug_id": "amisulpride",
+      "dose": "EPSE avoidance threshold <320 mcg/L; older adults often need only 50–100 mg/day",
+      "duration": "Trough at steady state (3 days)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ARIPIPRAZOLE (p.870): Strong linear relationship between dose and plasma aripiprazole/metabolite/total moiety; clinical response & D2 occupancy plateau above ~10 mg/day. Published optimal ranges: 146–254 & 150–300 mcg/L, with adverse effects more frequent >210 mcg/L -> putative target 150–210 mcg/L (matches 300 & 400 mg monthly LAI concentrations). Some authorities cite lower threshold 100 mcg/L (≈10 mg/day oral and minimum level during 2-monthly LAI). Sex has little influence; age, CYP2D6 genotype & interacting drugs drive variation.",
+      "drug": "Aripiprazole: putative target 150–210 mcg/L (lower threshold 100 mcg/L; adverse effects >210 mcg/L)",
+      "drug_id": "aripiprazole",
+      "dose": "10 mg/day oral ≈ 100 mcg/L; 300–400 mg monthly LAI ≈ 150–210 mcg/L",
+      "duration": "Trough at steady state (15–16 days)",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CLOZAPINE & NORCLOZAPINE RATIO (pp.870-871): Levels are lower in younger patients, males & smokers; HIGHER in Asians (much lower doses needed in East Asians, Indians & Bangladeshis; higher poor-metaboliser rate in East Asians) and spike during INFLAMMATION & INFECTION. Acute-response thresholds range 200–550 mcg/L; >=200 mcg/L needed to prevent relapse; large intra-individual swings predict relapse (levels also drift slightly downward over time). Consensus target for non-responders or intolerance: 350–600 mcg/L. Upper limit around 600–800 mcg/L proposed; ~1000 mcg/L = point of futility (seizures & EEG changes rise sharply >1000 mcg/L). Prudent to add antiseizure prophylaxis >600 mcg/L and certainly approaching 1000 mcg/L. NORCLOZAPINE RATIO: Population mean clozapine:norclozapine = 1.25, varies widely by individual & sampling time (high early, lower late); falls w/ induction, rises w/ inhibition (e.g. fluvoxamine CYP1A2 saturation), non-trough draw, recent missed doses, or high-dose metabolic saturation -> SYSTEMATIC REVIEW CONCLUDED RATIO HAS NO CLINICAL UTILITY (Ref 87)!",
+      "drug": "Clozapine: 350–600 mcg/L; antiseizure prophylaxis >600 mcg/L; point of futility ~1000 mcg/L; ignore clozapine:norclozapine ratio",
+      "drug_id": "clozapine",
+      "dose": "Relapse prevention >=200 mcg/L; reduce dose for Asians & infection/inflammation; see Table 11.4 for action matrix",
+      "duration": "Trough at steady state (2–3 days)",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "OLANZAPINE (pp.871-872): Linear dose–level link with wide variation (higher in women, non-smokers, enzyme inhibitors). Response thresholds: 9.3 mcg/L (trough), 23.2 mcg/L (12-h), 23 mcg/L (13.5-h). Levels >40 mcg/L (12-h) give no added efficacy -> 2023 systematic review target 20–40 mcg/L (mania likely similar; 40–80 mcg/L only if no alternatives remain). Weight gain most likely >20 mcg/L; constipation, dry mouth & tachycardia are level-related; severe toxicity >100 mcg/L; occasional deaths >160 mcg/L. UK survey: on 20 mg/day, ~20% are <20 mcg/L & >40% are >40 mcg/L -> use TDM selectively for non-adherence, poor tolerability (tentatively reduce to <40 mcg/L), or non-response at max licensed dose (adjust to 20–40 mcg/L; dose changes give proportionate level changes).",
+      "drug": "Olanzapine: 12-h target 20–40 mcg/L (weight gain >20; toxicity >100; death >160 mcg/L)",
+      "drug_id": "olanzapine",
+      "dose": "Dose changes give proportionate level changes; 40–80 mcg/L only when no other options remain",
+      "duration": "12-hour post-dose sample at steady state (1 week)",
+      "if_no_response": ""
+    },
+    {
+      "n": 5,
+      "action": "QUETIAPINE & RISPERIDONE / PALIPERIDONE (pp.872-873): (1) QUETIAPINE: Weak dose–trough link (150–800 mg/day spans 27–387 mcg/L); female sex, older age & CYP3A4 inhibitors raise levels (conflicting data). Short half-life compresses troughs regardless of dose (IR peak ~4000 -> ~0 mcg/L vs SR ~3000 -> ~100 mcg/L) and active metabolites are loosely tied to parent levels -> NO valid target range (100–500 mcg/L proposed but unestablished); TDM NOT recommended — titrate by response/tolerability (well tolerated beyond licensed dose). (2) RISPERIDONE & PALIPERIDONE: Active moiety (risperidone + 9-OH risperidone) target 20–60 mcg/L (typically 3–6 mg/day oral; 20 mcg/L = ~65% D2 occupancy). Risperidone ISM remains >20 mcg/L across dosing interval. Paliperidone palmitate 1-monthly LAI: loading 25–45 mcg/L; steady state 10–25 mcg/L (100 mg/m) & 15–35 mcg/L (150 mg/m), rising gradually in year 1 to ~35 mcg/L (mean 138 mg/m) then stable. 3-monthly LAI steady state: 20–35 mcg/L (263 mg), 25–55 mcg/L (350 mg), 30–55 mcg/L (525 mg). 6-monthly LAI (700 & 1000 mg) matches corresponding 3-monthly levels.",
+      "drug": "Quetiapine: avoid TDM (short t1/2 & metabolites); Risperidone/Paliperidone: 20–60 mcg/L active moiety",
+      "drug_id": "paliperidone",
+      "dose": "Oral risperidone 3–6 mg/day ≈ 20–60 mcg/L; Paliperidone 1M/3M/6M LAI steady-state bands above",
+      "duration": "Routine TDM not recommended for risperidone, paliperidone or quetiapine",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clozapine patient develops acute infection or systemic inflammation",
+      "action": "Anticipate a sharp, toxic rise in clozapine plasma concentrations (not predicted by dose algorithms or genetics) — draw an immediate level and reduce dose temporarily if toxicity or elevated levels occur."
+    },
+    {
+      "condition": "Laboratory reports an altered clozapine:norclozapine ratio",
+      "action": "Do NOT over-interpret isolated ratio shifts — sampling time, metabolic saturation, inhibition/induction and missed doses confound it, and systematic review evidence concludes the ratio has no clinical utility (Ref 87)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antipsychotic TDM Quick-Reference Summary (pp.869-873)",
+      "headers": [
+        "Antipsychotic",
+        "Target Range",
+        "Toxicity / Upper Limit",
+        "Key Modifiers & Clinical Utility"
+      ],
+      "rows": [
+        [
+          "Amisulpride",
+          "200–320 mcg/L (Elderly: 20–60 mcg/L)",
+          "EPSEs rise >320 mcg/L (means 336–395)",
+          "Tight dose–level link; reserve TDM for poor response, adherence, interactions/illness"
+        ],
+        [
+          "Aripiprazole",
+          "150–210 mcg/L (Lower threshold: 100 mcg/L)",
+          "Adverse effects more frequent >210 mcg/L",
+          "Linear dose link; plateaus >10 mg/day; age, CYP2D6 & interactions cause variance"
+        ],
+        [
+          "Clozapine",
+          "350–600 mcg/L (Relapse floor >=200 mcg/L)",
+          "Seizure prophylaxis >600; futility & seizures ~1000 mcg/L",
+          "Lower in young/males/smokers; HIGHER in Asians & infection/inflammation; ignore norclozapine ratio"
+        ],
+        [
+          "Olanzapine (12-h)",
+          "20–40 mcg/L (40–80 only if no options)",
+          "Weight gain >20; severe toxicity >100; death >160 mcg/L",
+          "Higher in women, non-smokers, inhibitors; ~20% subtherapeutic & >40% >40 on 20 mg/day"
+        ],
+        [
+          "Quetiapine",
+          "No valid range (short t1/2)",
+          "IR peak ~4000->0 vs SR ~3000->100 mcg/L",
+          "TDM NOT recommended; titrate strictly on clinical response & tolerability"
+        ],
+        [
+          "Risperidone / Paliperidone",
+          "20–60 mcg/L active moiety (20 = ~65% D2)",
+          ">20 mcg/L threshold; higher adds AE not efficacy",
+          "Oral 3–6 mg ≈ 20–60; 1M/3M/6M paliperidone LAI & Risperidone ISM maintain therapeutic bands"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clozapine, olanzapine, aripiprazole or amisulpride plasma concentrations (when clinically indicated)",
+      "when": "Non-response, poor tolerability, suspected non-adherence, smoking/drug-interaction changes, or infection/inflammation (especially clozapine)",
+      "action_threshold": "Clozapine >600 mcg/L -> consider antiseizure prophylaxis (certainly approaching 1000 mcg/L); Olanzapine >40 mcg/L w/ poor tolerability -> reduce dose; >100 mcg/L -> toxicity risk."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Amisulpride 20–60 mcg/L (50–100 mg/day) gives optimal D2 occupancy & response in older adults with psychosis; older age also increases quetiapine concentrations.",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Olanzapine tachycardia (plus dry mouth & constipation) correlates with plasma concentration.",
+    "substance_use": "Smoking significantly lowers BOTH clozapine and olanzapine plasma concentrations; smoking cessation causes marked concentration rises."
+  },
+  "warnings": [
+    "CLOZAPINE INFECTION / INFLAMMATION TOXICITY: Acute infection or systemic inflammation sharply elevates clozapine plasma levels — NOT predicted by dosing algorithms or pharmacogenetics!",
+    "CLOZAPINE ETHNICITY DIFFERENCES: Much lower clozapine doses are required in East Asians, Indians & Bangladeshis (higher poor-metaboliser prevalence in East Asians).",
+    "OLANZAPINE TOXICITY: Severe toxicity may occur >100 mcg/L and occasional deaths >160 mcg/L; >40 mcg/L adds no efficacy over 20–40 mcg/L.",
+    "DO NOT RELY ON CLOZAPINE:NORCLOZAPINE RATIO: Systematic review (Ref 87) concludes the ratio has no clinical utility because sampling time, saturation & interactions confound interpretation."
+  ],
+  "notes": [
+    "See 'Acting on clozapine plasma concentration results' (Table 11.4, pp.881-882) for the full 16-cell clozapine dosing & antiseizure decision matrix."
+  ],
+  "verify_flags": [
+    "Corrupted unit typo (Book p.871 | PDF p.895, Clozapine): Prints 'certainly when levels approach 1000µmcg/L' mixing 'µ' and 'mcg' — clearly intended '1000mcg/L' (or '1000µg/L').",
+    "Typographical error (Book p.870 | PDF p.894, Clozapine): Prints 'Dose prediction using genetic analysis is more accurate that algorithm prediction' ('that' for 'than').",
+    "Mismatched reference inside citation range (Book p.870 & p.876 | PDF pp.894 & 900, Clozapine): Acute-response threshold '350mcg/L' cites Refs 63–65, where Ref 64 (Miller DD, 1991) is a two-patient phenytoin–clozapine drug interaction case report rather than an acute-response threshold study."
+  ],
+  "status": "approved"
+}

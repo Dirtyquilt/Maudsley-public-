@@ -1,0 +1,180 @@
+{
+  "id": "ch05-psychosis-in-children-and-adolescents",
+  "title": "Psychosis in children and adolescents (EOSS): avoiding FGAs, 1st-line SGAs, metformin for weight gain, olanzapine before clozapine in TRS, NICE CG155 & monitoring",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-depression-bipolar-psychosis"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "asenapine",
+    "clozapine",
+    "lurasidone",
+    "metformin",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "risperidone",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "1st-line SGA with youth RCT efficacy in EOSS; NO effect on QT interval in adolescents; still causes sedation in young people",
+    "asenapine": "Relatively less effective than other SGAs in meta-analysis of youth EOSS",
+    "clozapine": "Effective for treatment-resistant psychosis in adolescents (clearly superior to olanzapine), but youth may be more prone to neutropenia and seizures than adults",
+    "lurasidone": "1st-line SGA with youth RCT efficacy in EOSS; NO effect on QT interval in adolescents",
+    "metformin": "RCT-proven (IMPACT trial) to reduce antipsychotic-related overweight/obesity in children and adolescents with EOSS (whereas healthy lifestyle education alone did not)",
+    "olanzapine": "1st-line SGA with youth RCT efficacy; based on young-adult data, probably try olanzapine BEFORE moving to clozapine (though clozapine is clearly more effective in adolescents)",
+    "paliperidone": "1st-line SGA with RCT efficacy in adolescent schizophrenia",
+    "quetiapine": "1st-line SGA with youth RCT efficacy in EOSS",
+    "risperidone": "1st-line SGA with youth RCT efficacy in EOSS",
+    "ziprasidone": "Relatively less effective than other SGAs in meta-analysis of youth EOSS"
+  },
+  "synonyms": [
+    "EOSS",
+    "early-onset schizophrenia spectrum",
+    "paediatric psychosis",
+    "adolescent schizophrenia",
+    "NICE CG155",
+    "IMPACT trial",
+    "ARMS",
+    "at-risk mental state"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Psychosis in children and adolescents",
+    "book_pages": "580-581",
+    "pdf_pages": "604-605",
+    "tables_figures": []
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Oral Second-Generation Antipsychotic (SGA) + family interventions, CBT & art therapy",
+      "drug_id": "aripiprazole",
+      "dose": "Start at the lower end of, or below, the adult starting dose range",
+      "evidence": "RCT-effective SGAs in EOSS: olanzapine, risperidone, aripiprazole, quetiapine, paliperidone, lurasidone (broadly comparable efficacy; ziprasidone & asenapine less effective); NICE CG155"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS & DO NOT PRESCRIBE FOR PSYCHOSIS PREVENTION (p.580): Schizophrenia is rare in children but incidence rises rapidly in adolescence. Always complete a detailed developmental and physical assessment before diagnosing early-onset schizophrenia spectrum (EOSS) disorder. Do NOT offer antipsychotics to decrease the risk of developing psychosis (at-risk mental state) — antipsychotics are indicated ONLY for treating established psychosis (NICE CG155).",
+      "drug": "Detailed developmental/physical assessment; no prophylactic antipsychotics",
+      "drug_id": "",
+      "dose": "Antipsychotics contraindicated solely for ARMS / psychosis prevention",
+      "duration": "Prior to prescribing",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "1ST-LINE ORAL SGA + PSYCHOSOCIAL CARE — AVOID FGAs (p.580): Overall algorithms mirror adult schizophrenia (Chapter 1), combining oral antipsychotics with family interventions, individual CBT and art therapy (NICE CG155). AVOID first-generation antipsychotics (FGAs) due to high rates of EPSEs, marked sedation and treatment-emergent dyskinesias (even at low doses). Choose among RCT-proven SGAs — ARIPIPRAZOLE, LURASIDONE, RISPERIDONE, OLANZAPINE, QUETIAPINE, or PALIPERIDONE (broadly comparable efficacy; ZIPRASIDONE & ASENAPINE are relatively less effective; neither aripiprazole nor lurasidone prolongs QT in adolescents). Start at the lower end of, or below, the adult range. Long-term treatment is usually required (limited RCTs >8w, supportive open-label data; no LAI RCTs, though a 2023 review of 119 adolescent LAI cases suggested good outcomes).",
+      "drug": "Aripiprazole / Lurasidone / Risperidone / Quetiapine / Paliperidone / Olanzapine",
+      "drug_id": "aripiprazole",
+      "dose": "Start at lower end of, or below, adult dose range",
+      "duration": "Long-term maintenance usually required in EOSS",
+      "if_no_response": "Follow adult sequential antipsychotic algorithm (consider olanzapine trial before clozapine — Step 4)."
+    },
+    {
+      "n": 3,
+      "action": "MANAGE ENHANCED PAEDIATRIC ADVERSE EFFECTS & METFORMIN FOR WEIGHT GAIN (p.580): Youth are at higher risk than adults for EPS, hyperprolactinaemia, sedation (even with aripiprazole), weight gain and metabolic effects. Offer METFORMIN for antipsychotic-related overweight/obesity — RCT-proven in youth with EOSS (IMPACT trial), whereas healthy lifestyle education alone was not effective.",
+      "drug": "Metformin (for antipsychotic-induced overweight/obesity)",
+      "drug_id": "metformin",
+      "dose": "Add metformin for antipsychotic-related overweight/obesity (per Chapter 1 metabolic guidance)",
+      "duration": "Ongoing alongside antipsychotic if weight/metabolic risk persists",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "TREATMENT-RESISTANT PSYCHOSIS — OLANZAPINE THEN CLOZAPINE (p.580): Based on young-adult data, OLANZAPINE should probably be tried before moving to CLOZAPINE because there is a palpable chance of response. However, CLOZAPINE is clearly more effective than olanzapine in treatment-resistant adolescent psychosis — monitor closely because adolescents may be somewhat more prone to neutropenia and seizures than adults.",
+      "drug": "Clozapine (after trying olanzapine)",
+      "drug_id": "clozapine",
+      "dose": "Start low and titrate cautiously per clozapine monitoring rules (see Chapter 1)",
+      "duration": "Long-term specialist management with haematological & seizure vigilance",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "At-risk mental state (ARMS) without established psychosis",
+      "action": "Do NOT prescribe antipsychotics to prevent transition to psychosis (NICE CG155)."
+    },
+    {
+      "condition": "Antipsychotic-induced overweight or obesity in youth with EOSS",
+      "action": "Offer metformin add-on (RCT-supported in IMPACT trial; healthy lifestyle education alone is insufficient) or consider antipsychotic switch."
+    },
+    {
+      "condition": "Treatment-resistant adolescent psychosis",
+      "action": "Ensure an adequate trial of olanzapine has been considered, then initiate clozapine with heightened vigilance for neutropenia and seizures."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Antipsychotic Selection & Safety Summary in Youth Psychosis (EOSS, p.580)",
+      "headers": [
+        "Category / Agent",
+        "Role & Key Paediatric Evidence"
+      ],
+      "rows": [
+        [
+          "1st-line SGAs: Olanzapine, Risperidone, Aripiprazole, Quetiapine, Paliperidone, Lurasidone",
+          "RCT-proven efficacy in EOSS (broadly comparable). Start at lower end of, or below, adult range. Aripiprazole & lurasidone have NO QT effect in adolescents (note aripiprazole can still sedate youth)."
+        ],
+        [
+          "Less effective SGAs: Ziprasidone, Asenapine",
+          "Relatively less effective on meta-analysis in youth EOSS."
+        ],
+        [
+          "First-generation antipsychotics (FGAs)",
+          "AVOID — high rates of EPSEs, marked sedation & treatment-emergent dyskinesias even at lower doses."
+        ],
+        [
+          "Clozapine (TRS)",
+          "Clearly more effective than olanzapine in adolescent TRS (probably try olanzapine first); adolescents may be more prone to neutropenia & seizures than adults."
+        ],
+        [
+          "Long-acting injections (LAIs)",
+          "No youth RCT evidence of added benefit, though 2023 review of 119 adolescent cases suggested good outcomes."
+        ],
+        [
+          "Metformin (metabolic adjunct)",
+          "RCT-proven (IMPACT trial) to reduce antipsychotic-related overweight/obesity in youth EOSS (lifestyle education alone ineffective)."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Full Chapter 1 antipsychotic baseline & follow-up monitoring + paediatric extras",
+      "when": "Baseline and regular intervals per Chapter 1 schizophrenia guidance",
+      "action_threshold": "In children & adolescents ALWAYS additionally include waist and hip circumference, formal assessment of movement disorders, and assessment of nutritional status, diet and physical activity (NICE CG155)."
+    },
+    {
+      "test": "FBC/neutrophils & seizure risk (if on clozapine)",
+      "when": "Mandatory clozapine monitoring schedule",
+      "action_threshold": "Heightened vigilance as adolescents may be more prone to clozapine-induced neutropenia and seizures than adults."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Higher vulnerability than adults to EPS, hyperprolactinaemia, sedation (even with aripiprazole), weight gain, metabolic effects, and clozapine-induced neutropenia/seizures. Start at or below the bottom of the adult dose range.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Neither aripiprazole nor lurasidone appears to affect QT interval in adolescents; still perform baseline ECG/cardiac monitoring per Chapter 1.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "AVOID first-generation antipsychotics (FGAs) in children and adolescents (high EPS, sedation & tardive/emergent dyskinesia risk even at low doses).",
+    "Do NOT prescribe antipsychotics to prevent psychosis in young people with at-risk mental states (NICE CG155).",
+    "Adolescents on clozapine may be more prone to neutropenia and seizures than adults."
+  ],
+  "notes": [
+    "References 1-33 appear on Book p.581 (PDF p.605).",
+    "Follow Chapter 1 adult schizophrenia monitoring schedule plus paediatric waist/hip circumference, movement disorder, and diet/physical activity checks."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

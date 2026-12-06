@@ -1,0 +1,141 @@
+{
+  "id": "ch01-depot-antipsychotics-summary-of-pharmacokinetics",
+  "title": "Depot & LAI antipsychotics: summary of pharmacokinetics",
+  "is_example": false,
+  "type": "dose_table",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "flupentixol",
+    "fluphenazine",
+    "haloperidol",
+    "olanzapine",
+    "paliperidone",
+    "pipotiazine",
+    "risperidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "aripiprazole": "LAI pharmacokinetics: 1-monthly (Abilify Maintena), 2-monthly (Abilify Maintena 960mg / Asimtufii), lauroxil (Aristada), nanocrystal (Aristada Initio)",
+    "flupentixol": "depot pharmacokinetics: flupentixol decanoate (Depixol)",
+    "fluphenazine": "depot pharmacokinetics: fluphenazine decanoate (Modecate)",
+    "haloperidol": "depot pharmacokinetics: haloperidol decanoate (Haldol)",
+    "olanzapine": "LAI pharmacokinetics: olanzapine pamoate (ZypAdhera)",
+    "paliperidone": "LAI pharmacokinetics: 1-monthly (Xeplion), 3-monthly (Trevicta), 6-monthly (Byannli)",
+    "pipotiazine": "depot pharmacokinetics: pipotiazine palmitate (Piportil)",
+    "risperidone": "LAI pharmacokinetics: RBP-7000 SC (Perseris), Rykindo, ISM (Okedi), microspheres (Risperdal Consta), TV-46000 SC (Uzedy)",
+    "zuclopenthixol": "depot pharmacokinetics: zuclopenthixol decanoate (Clopixol)"
+  },
+  "synonyms": [
+    "depot pharmacokinetics",
+    "LAI half-life",
+    "steady state LAI",
+    "Table 1.9",
+    "Xeplion",
+    "Trevicta",
+    "Byannli",
+    "Abilify Maintena",
+    "ZypAdhera",
+    "Risperdal Consta",
+    "Okedi",
+    "Uzedy",
+    "Perseris",
+    "Rykindo",
+    "Aristada"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Depot antipsychotics – summary of pharmacokinetics",
+    "book_pages": "81-82",
+    "pdf_pages": "105-106",
+    "tables_figures": [
+      "Table 1.9"
+    ]
+  },
+  "provenance": "direct",
+  "first_line": [],
+  "steps": [
+    {
+      "n": 1,
+      "action": "Use Table 1.9 to check time to peak, apparent plasma half-life, and time to steady state when initiating, loading, switching, or stopping any depot/LAI antipsychotic.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "See Table 1.9",
+      "duration": "~90% of steady state is reached after 3 half-lives (logarithmic attainment)",
+      "if_no_response": "Do not increase dose prematurely before adequate steady-state exposure — loading doses achieve prompt therapeutic levels, but do NOT shorten time to steady state."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Using loading doses vs low test doses",
+      "action": "Large loading doses often achieve therapeutic plasma levels before peak time; low test doses may remain subtherapeutic even at peak."
+    },
+    {
+      "condition": "Attempting to speed up steady-state attainment",
+      "action": "Time to steady state depends solely on half-life (independent of dose size or dosing frequency) — giving higher or more frequent doses does NOT shorten time to steady state."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.9 Depot antipsychotics – summary of pharmacokinetics",
+      "headers": [
+        "Drug",
+        "UK / US trade name",
+        "Time to peak (days)*",
+        "Plasma half-life (days)",
+        "Time to steady state**"
+      ],
+      "rows": [
+        ["Aripiprazole (1-monthly)", "Abilify Maintena", "Deltoid: 4; Gluteal: 5–7", "27", "~20 weeks"],
+        ["Aripiprazole 2-monthly injection", "Abilify Maintena (UK) / Asimtufii (US)", "28", "~29", "~6 months"],
+        ["Aripiprazole lauroxil", "Aristada in USA", "44–50", "~54–57", "~4 months"],
+        ["Aripiprazole lauroxil nanocrystal†", "Aristada Initio in USA", "4", "~15–18", "N/A (single initiation dose)"],
+        ["Flupentixol decanoate", "Depixol", "4–7", "8–17", "~8–12 weeks"],
+        ["Fluphenazine decanoate", "Modecate", "8–12d††", "7–10", "~8 weeks"],
+        ["Haloperidol decanoate", "Haldol", "3–9", "21", "~14 weeks"],
+        ["Olanzapine pamoate", "ZypAdhera", "2–6", "30", "~12 weeks"],
+        ["Paliperidone palmitate (monthly)", "Xeplion", "13", "25–49", "~20 weeks"],
+        ["Paliperidone palmitate (3-monthly)", "Trevicta", "25", "Deltoid: 84–95; Gluteal: 118–139", "~52 weeks"],
+        ["Paliperidone palmitate (6-monthly)", "Byannli", "700mg: 29; 1000mg: 32", "700mg: 148; 1000mg: 159", "Not known"],
+        ["Pipotiazine palmitate", "Piportil", "7–14", "15", "~9 weeks"],
+        ["RBP-7000 (risperidone SC monthly)", "Perseris in USA", "1st peak ~1; 2nd peak ~11", "~8–9", "~8 weeks"],
+        ["Risperidone extended-release injectable suspension", "Rykindo in USA", "25mg: 14; 50mg: 17", "3–6", "~4 weeks"],
+        ["Risperidone in situ microimplants (ISM)", "Okedi", "1st peak: 1–2; 2nd peak: 18–25", "7–9", "~4 weeks"],
+        ["Risperidone microspheres", "Risperdal Consta", "~28", "3–6", "~8 weeks"],
+        ["TV-46000 (risperidone SC)", "Uzedy in USA", "8–14", "14–22", "~2 months"],
+        ["Zuclopenthixol decanoate", "Clopixol", "4–7", "19", "~12 weeks"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Steady-state attainment is logarithmic (~90% at 3 half-lives) and CANNOT be accelerated by larger or more frequent doses.",
+    "Paliperidone 3-monthly (t1/2 up to 139 days, steady state ~52 weeks) and 6-monthly (t1/2 148–159 days) persist in plasma for many months after stopping.",
+    "Aristada Initio is strictly for single-dose initiation of Aristada (with one 30mg oral aripiprazole dose) and is NOT designed for repeat dosing."
+  ],
+  "notes": [
+    "* Time to peak is not identical to time to therapeutic concentration; both depend on dose.",
+    "** Steady-state concentration is typically above the minimum concentration needed for therapeutic response.",
+    "† Aristada Initio: used to initiate Aristada (IM injection + single 30mg oral aripiprazole), not for repeat dosing.",
+    "†† Fluphenazine decanoate likely produces two peaks: an early peak within hours on injection day and a second slightly higher peak ~1 week later."
+  ],
+  "verify_flags": [
+    "Table 1.9 (book p.81, PDF p.105): Row 2 lists UK trade name 'Abilify Maintena' for Aripiprazole 2-monthly injection (UK SPC name is Abilify Maintena 960mg; US brand in ref 4 is Abilify Asimtufii)."
+  ],
+  "status": "approved"
+}

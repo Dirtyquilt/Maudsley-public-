@@ -1,0 +1,216 @@
+{
+  "id": "ch02-prophylaxis-in-bipolar-disorder",
+  "title": "Prophylaxis in bipolar disorder: NICE & stepwise hierarchy (Boxes 2.1-2.2), lithium optimisation & Table 2.12",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "duration_maintenance",
+  "condition_tags": [
+    "bipolar-prophylaxis-monitoring"
+  ],
+  "drug_tags": [
+    "lithium",
+    "valproate",
+    "lamotrigine",
+    "carbamazepine",
+    "olanzapine",
+    "quetiapine",
+    "aripiprazole",
+    "risperidone",
+    "paliperidone",
+    "asenapine",
+    "lurasidone",
+    "ziprasidone",
+    "cariprazine",
+    "lumateperone",
+    "haloperidol",
+    "escitalopram",
+    "bupropion"
+  ],
+  "drug_roles": {
+    "lithium": "FIRST-LINE monotherapy (Boxes 2.1 & 2.2) — strongest monotherapy evidence preventing BOTH mania & depression + proven anti-suicidal effect; target 0.6-0.8mmol/L adults (0.4-0.6mmol/L elderly); early use may boost efficacy",
+    "valproate": "SECOND- or THIRD-LINE (not licensed for prophylaxis; BALANCE showed lithium > valproate monotherapy, though lithium + valproate > valproate alone; AVOID in women of childbearing potential & ensure contraception in men taking valproate)",
+    "lamotrigine": "THIRD-LINE mood stabiliser in combination (Box 2.2) & useful in bipolar II — prevents DEPRESSION only (Table 2.12: Mania No, Depression Yes)",
+    "carbamazepine": "THIRD-LINE mood stabiliser (somewhat less effective than lithium)",
+    "olanzapine": "SECOND-LINE with lithium/valproate (Box 2.2) or NICE alternative if lithium poorly tolerated; prevents BOTH mania & depression (Table 2.12); ranked #1 SGA in 2022 NMA",
+    "quetiapine": "SECOND-LINE with lithium/valproate (Box 2.2) or NICE alternative if effective acutely; prevents BOTH mania & depression (Table 2.12); ranked #2 SGA in 2022 NMA",
+    "aripiprazole": "SECOND-LINE with lithium/valproate (Box 2.2; aripiprazole + valproate numerically best in 41-study NMA); prevents MANIA only (Table 2.12: Mania Yes, Depression No); LAI also delays/reduces manic relapse",
+    "risperidone": "SECOND-LINE with lithium/valproate (Box 2.2); prevents MANIA only (Table 2.12: Mania Yes, Depression No); RLAI well supported by RCTs & naturalistic studies",
+    "paliperidone": "Table 2.12: prevents MANIA only (Depression No); ranked least effective SGA in 2022 NMA",
+    "asenapine": "THIRD-LINE alternative antipsychotic in combination (Box 2.2); Table 2.12 prints Mania Yes / Depression No (see verify_flag vs p.301)",
+    "lurasidone": "THIRD-LINE alternative antipsychotic in combination (Box 2.2); evidence as monotherapy & adjunct to lithium/valproate",
+    "ziprasidone": "THIRD-LINE alternative antipsychotic in combination (Box 2.2); may be effective",
+    "cariprazine": "may be INEFFECTIVE as maintenance treatment",
+    "lumateperone": "only acute data available — no maintenance evidence established",
+    "haloperidol": "NICE/BAP combination option with lithium/valproate, though FGAs have weak maintenance evidence & FGA depots may worsen depression",
+    "escitalopram": "recent study showed NO effect of escitalopram on preventing depressive relapse in bipolar disorder",
+    "bupropion": "recent study showed NO effect of bupropion on preventing depressive relapse in bipolar disorder"
+  },
+  "synonyms": [
+    "Box 2.1",
+    "Box 2.2",
+    "Table 2.12",
+    "bipolar maintenance",
+    "relapse prevention",
+    "ISBD IGSLI lithium",
+    "BALANCE study",
+    "STEP-BD",
+    "antipsychotic + mood stabiliser"
+  ],
+  "source": {
+    "chapter": 2,
+    "section": "Prophylaxis in bipolar disorder",
+    "book_pages": "326-330",
+    "pdf_pages": "350-354",
+    "tables_figures": [
+      "Box 2.1 (p.327)",
+      "Box 2.2 (p.328)",
+      "Table 2.12 (p.328)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Lithium monotherapy (First-line — Boxes 2.1 & 2.2)",
+      "drug_id": "lithium",
+      "start_dose": "Standard initiation (see Table 2.1)",
+      "usual_dose": "Adults: plasma level 0.6-0.8mmol/L (reduce to 0.4-0.6mmol/L if good response/poor tolerance; increase to 0.8-1.0mmol/L if poor response/good tolerance). Elderly: 0.4-0.6mmol/L (max 0.7-0.8mmol/L age 65-79; max 0.7mmol/L over age 80)",
+      "max_dose": "1.0mmol/L (adults); 0.7-0.8mmol/L (age 65-79); 0.7mmol/L (>80 years)",
+      "route": "PO",
+      "frequency": "Once daily at night",
+      "notes": "Most effective long-term treatment for bipolar disorder (prevents BOTH mania and depression; proven anti-suicidal effect; early use may improve efficacy). Always maintain successful acute regimens where appropriate."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "CONTINUE SUCCESSFUL ACUTE REGIMENS & AVOID LONG-TERM ANTIDEPRESSANTS: Any drug regimen effective during an acute episode should generally be continued as prophylaxis (residual mood symptoms strongly predict recurrence). Withdrawing antipsychotics from lithium/valproate combinations may worsen relapse risk. AVOID long-term antidepressants if possible — meta-analysis showed continued antidepressants are more likely to induce mania than prevent depression; STEP-BD showed no benefit & worse outcomes in rapid cycling; neither escitalopram nor bupropion prevented depressive relapse (though some individuals relapse on stopping).",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Maintain effective acute regimen; withdraw antidepressants after acute bipolar depression once mood stabiliser is established",
+      "duration": "Post-acute transition",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "FIRST-LINE PROPHYLAXIS — LITHIUM MONOTHERAPY (Boxes 2.1 & 2.2): Offer lithium first-line (prevents mania & depression; proven anti-suicide effect; early initiation may increase efficacy). Optimise plasma level per ISBD/IGSLI task force: adults 0.6-0.8mmol/L (option 0.4-0.6mmol/L if good response/poor tolerance, or 0.8-1.0mmol/L if insufficient response/good tolerance); elderly 0.4-0.6mmol/L (max 0.7-0.8mmol/L at age 65-79; max 0.7mmol/L over age 80). If lithium is poorly tolerated (NICE Box 2.1): consider valproate (NEVER women of childbearing potential; ensure contraception in men), olanzapine, or quetiapine (if effective acutely). Antipsychotic monotherapy may be considered if mood stabilisers are poorly tolerated or adherence cannot be assured (LAI SGAs such as aripiprazole LAI or risperidone LAI are generally encouraged despite labelling restrictions).",
+      "drug": "Lithium",
+      "drug_id": "lithium",
+      "dose": "Target 0.6-0.8mmol/L (adults); 0.4-0.6mmol/L (elderly)",
+      "duration": "Long-term maintenance",
+      "if_no_response": "If lithium monotherapy is insufficiently effective -> add an SGA or valproate (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "SECOND-LINE — COMBINATION THERAPY (Box 2.2): Combine Olanzapine, Aripiprazole, Risperidone, or Quetiapine WITH Lithium or Valproate (not valproate in women of childbearing potential). Lithium + an SGA is probably the polypharmacy regimen of choice (NICE also suggests adding valproate if lithium alone is insufficient; BALANCE showed lithium + valproate > valproate alone; 41-study NMA of 9,821 patients showed all antipsychotic + mood stabiliser combinations beat mood stabiliser alone, with aripiprazole + valproate numerically best). Balance superior relapse prevention against higher adverse-effect burden.",
+      "drug": "Olanzapine / Aripiprazole / Risperidone / Quetiapine + Lithium or Valproate",
+      "drug_id": "quetiapine",
+      "dose": "Therapeutic combination doses",
+      "duration": "Long-term maintenance",
+      "if_no_response": "Proceed to Step 4 (Third-line combinations)."
+    },
+    {
+      "n": 4,
+      "action": "THIRD-LINE COMBINATIONS (Box 2.2): Alternative antipsychotic (Lurasidone, Asenapine, or Ziprasidone) OR alternative mood stabiliser (Carbamazepine or Lamotrigine) in combination. Note: lamotrigine is useful in bipolar II but prevents depression only; carbamazepine is third-line; cariprazine may be ineffective in maintenance; lumateperone lacks maintenance data; FGA depots may worsen depression.",
+      "drug": "Lurasidone / Asenapine / Ziprasidone / Carbamazepine / Lamotrigine (in combination)",
+      "drug_id": "lamotrigine",
+      "dose": "Standard combination dosing",
+      "duration": "Long-term maintenance",
+      "if_no_response": "Proceed to Step 5 (Fourth-line triple therapy)."
+    },
+    {
+      "n": 5,
+      "action": "FOURTH-LINE — TRIPLE THERAPY (Box 2.2): Antipsychotic with TWO mood stabilisers. Naturalistic evidence supports triple combinations: in one cohort study, the two best-performing regimens were Lithium + Valproate + Quetiapine, followed by Lithium + Valproate + Olanzapine.",
+      "drug": "Lithium + Valproate + Quetiapine (or Olanzapine)",
+      "drug_id": "olanzapine",
+      "dose": "Individualised polypharmacy with close safety monitoring",
+      "duration": "Refractory bipolar maintenance",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Older adults (age 65-79 vs >80 years) on lithium prophylaxis",
+      "action": "Adopt a conservative lithium target of 0.4-0.6mmol/L, with option to increase to at most 0.7 or 0.8mmol/L at age 65-79 years, and ONLY to 0.7mmol/L over age 80 years."
+    },
+    {
+      "condition": "Poor adherence to oral maintenance medication",
+      "action": "Consider long-acting injectable (LAI) SGAs — aripiprazole LAI (delays & reduces manic relapse, well tolerated) or risperidone LAI (strong RCT & naturalistic support). Avoid FGA depots where possible as they may worsen depression."
+    },
+    {
+      "condition": "Valproate in men and women of reproductive potential (Box 2.1)",
+      "action": "Do NOT offer valproate to women of childbearing potential. Ensure adequate contraception in MEN taking valproate."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 2.12 Summary of maintenance treatment in bipolar disorder (polarity protection, p.328)",
+      "headers": [
+        "Drug / Regimen",
+        "Category",
+        "Prevents mania",
+        "Prevents depression"
+      ],
+      "rows": [
+        ["Aripiprazole", "Monotherapy — Antipsychotic", "Yes", "No"],
+        ["Asenapine", "Monotherapy — Antipsychotic", "Yes", "No"],
+        ["Olanzapine", "Monotherapy — Antipsychotic", "Yes", "Yes"],
+        ["Paliperidone", "Monotherapy — Antipsychotic", "Yes", "No"],
+        ["Risperidone", "Monotherapy — Antipsychotic", "Yes", "No"],
+        ["Quetiapine", "Monotherapy — Antipsychotic", "Yes", "Yes"],
+        ["Lamotrigine", "Monotherapy — Mood stabiliser", "No", "Yes"],
+        ["Lithium", "Monotherapy — Mood stabiliser", "Yes", "Yes"],
+        ["Valproate", "Monotherapy — Mood stabiliser", "Yes (?)", "Yes"],
+        ["Antidepressants", "Monotherapy — Antidepressant", "No", "No"],
+        ["Antipsychotic + Mood stabiliser", "Combination treatment", "Yes", "Yes"],
+        ["Valproate + Lamotrigine", "Combination treatment", "Yes (?)", "Yes"]
+      ]
+    },
+    {
+      "title": "Box 2.2 Stepwise summary of prophylaxis in bipolar disorder (p.328)",
+      "headers": [
+        "Line",
+        "Recommended regimen"
+      ],
+      "rows": [
+        ["First line", "Lithium monotherapy"],
+        ["Second line", "Olanzapine, aripiprazole, risperidone, or quetiapine in combination with valproate (not in women of childbearing potential) or lithium"],
+        ["Third line", "Alternative antipsychotic (lurasidone, asenapine, or ziprasidone) OR alternative mood stabiliser (carbamazepine or lamotrigine) in combination"],
+        ["Fourth line", "Antipsychotic with two mood stabilisers (e.g. lithium + valproate + quetiapine, or lithium + valproate + olanzapine)"]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Age-stratified plasma lithium levels & residual mood symptom review",
+      "when": "Ongoing maintenance (see Physical monitoring schedule pp.308-309)",
+      "action_threshold": "Adults 0.6-0.8mmol/L (0.4-0.6 if intolerant, 0.8-1.0 if partial response); age 65-79 max 0.7-0.8mmol/L; age >80 max 0.7mmol/L. Residual symptoms strongly predict recurrence."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Do NOT offer valproate to women of childbearing potential; NICE Box 2.1 also directs ensuring adequate contraception in MEN taking valproate.",
+    "breastfeeding": "",
+    "elderly": "ISBD/IGSLI lithium targets: 0.4-0.6mmol/L usually; max 0.7-0.8mmol/L at age 65-79 years; max 0.7mmol/L over age 80 years.",
+    "children": "No formal consensus exists for children and adolescents, though the majority of the ISBD/IGSLI task force endorsed the standard adult target (0.6-0.8mmol/L).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Do NOT offer valproate to women of childbearing potential, and ensure adequate contraception in MEN taking valproate (NICE Box 2.1). Valproate is unlicensed for prophylaxis and inferior to lithium as monotherapy.",
+    "Avoid long-term antidepressants in bipolar disorder if possible — more likely to trigger manic switch than prevent depression (no benefit for escitalopram or bupropion; worsens rapid cycling).",
+    "Withdrawing antipsychotics from lithium/valproate combinations may increase relapse risk — maintain successful acute regimens as prophylaxis.",
+    "Cariprazine may be ineffective as maintenance; FGA depots may worsen depression.",
+    "Residual mood symptoms after an acute episode are a strong predictor of recurrence."
+  ],
+  "notes": [
+    "2022 NMA effectiveness ranking for SGA monotherapy maintenance: olanzapine (most effective) > quetiapine > aripiprazole > risperidone > lurasidone > paliperidone (least effective).",
+    "Only olanzapine and quetiapine among licensed prophylactic SGAs reliably protect against depression as monotherapy (Table 2.12).",
+    "Book pp.329-330 contain References."
+  ],
+  "verify_flags": [
+    "Internal discrepancy across Chapter 2 on asenapine depression prophylaxis: Table 2.12 (Book p.328 | PDF p.352) marks Asenapine as 'Prevents depression: No', whereas Antipsychotic drugs in bipolar disorder (Book p.301 | PDF p.325) explicitly states asenapine has 'RCT evidence showing efficacy in preventing depression and manic episodes in people with bipolar I disorder' (citing Szegedi et al. 2018, also cited as Ref 31 here).",
+    "Minor grammatical typo on Book p.326 (PDF p.350): 'has been shown to delay the time to, and reduced the rate of recurrence of, manic episodes' ('reduced' instead of 'reduce')."
+  ],
+  "status": "approved"
+}

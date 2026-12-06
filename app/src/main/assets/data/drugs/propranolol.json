@@ -1,0 +1,23 @@
+{
+  "id": "propranolol",
+  "generic_name": "Propranolol",
+  "drug_class": "Beta-Blocker (Akathisia / Anxiety)",
+  "brands": [
+    "Inderal"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-akathisia",
+    "ch01-antipsychotic-associated-hyponatraemia",
+    "ch01-extrapyramidal-symptoms",
+    "ch01-treatment-of-tardive-dyskinesia",
+    "ch02-lithium-p1",
+    "ch03-anxiety-spectrum-disorders-p1",
+    "ch05-autism-spectrum-disorder-asd-in-children-and-adolescents-p2",
+    "ch10-huntingtons-disease",
+    "ch12-nicotine",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2",
+    "ch15-summary-of-psychiatric-adverse-effects-of-non-psychotropics"
+  ],
+  "is_example": false
+}

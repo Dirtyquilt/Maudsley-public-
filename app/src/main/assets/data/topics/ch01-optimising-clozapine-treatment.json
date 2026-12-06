@@ -1,0 +1,196 @@
+{
+  "id": "ch01-optimising-clozapine-treatment",
+  "title": "Optimising clozapine treatment: target plasma levels & augmentation options",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "second_line",
+  "condition_tags": [
+    "treatment-resistant-schizophrenia",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "clozapine",
+    "fluvoxamine",
+    "mirtazapine",
+    "memantine",
+    "amisulpride",
+    "aripiprazole",
+    "cariprazine",
+    "haloperidol",
+    "lamotrigine",
+    "lurasidone",
+    "risperidone",
+    "paliperidone",
+    "valproate",
+    "sulpiride",
+    "topiramate",
+    "ziprasidone",
+    "pimozide",
+    "olanzapine",
+    "sertindole",
+    "pimavanserin"
+  ],
+  "drug_roles": {
+    "clozapine": "optimise monotherapy first over 3-6 months (UK average ~450mg/day; response range 150-900mg/day; plasma response threshold 350-420mcg/L, up to 500mcg/L or rarely 500-1000mcg/L)",
+    "fluvoxamine": "metabolic inhibitor occasionally used with EXTREME CAUTION in male smokers unable to achieve therapeutic clozapine levels",
+    "mirtazapine": "largest effect size in clozapine-augmentation network meta-analyses, though supporting evidence is weak at best",
+    "memantine": "second largest effect size in clozapine-augmentation reviews (two small RCTs), though overall evidence is weak",
+    "amisulpride": "suggested clozapine adjunct (400-800mg/day) for residual positive/cognitive symptoms (consensus choice for positive symptoms); increases adverse/cardiac burden; may allow clozapine dose reduction",
+    "aripiprazole": "suggested clozapine adjunct (15-30mg/day; LAI also used) — consensus option for positive symptoms & reverses weight/LDL cholesterol, though therapeutic efficacy evidence is very limited",
+    "cariprazine": "suggested clozapine adjunct (case series & pilot study) — particular benefit for clozapine-unresponsive negative symptoms; 2 case reports of worsening psychosis",
+    "haloperidol": "suggested clozapine adjunct (2-3mg/day) — modest evidence of benefit (Table 1.52)",
+    "lamotrigine": "suggested clozapine adjunct (25-300mg/day) — equivocal evidence; may reduce alcohol consumption",
+    "lurasidone": "suggested clozapine adjunct (case series/chart review) — appears well tolerated (Table 1.52)",
+    "risperidone": "suggested clozapine adjunct (2-6mg/day; LAI also used) — 1 positive RCT vs 2 negative RCTs; rare reports of raised clozapine levels",
+    "paliperidone": "paliperidone LAI has been used as a clozapine adjunct (Table 1.52)",
+    "valproate": "suggested clozapine adjunct (sodium valproate 400-800mg/day) — low-quality RCTs; general Cochrane support for excitement/aggression",
+    "sulpiride": "suggested clozapine adjunct (400mg/day) — 1 English & 3 Chinese trials; modest overall effect",
+    "topiramate": "suggested clozapine adjunct (50-300mg/day) — mixed RCTs; substantial weight loss but psychomotor slowing/attention difficulties and can worsen psychosis in some",
+    "ziprasidone": "suggested clozapine adjunct (80-160mg/day) — 3 RCTs; QTc prolongation; rarely used",
+    "pimozide": "NOT recommended for clozapine augmentation — important cardiac toxicity & studies show no effect",
+    "olanzapine": "NOT recommended for clozapine augmentation — poorly supported & likely worsens metabolic adverse effects",
+    "sertindole": "NOT recommended for clozapine augmentation — important cardiac toxicity & study shows no effect",
+    "pimavanserin": "small case series (n=6) found benefit adding to clozapine"
+  },
+  "synonyms": [
+    "clozapine augmentation",
+    "Table 1.52",
+    "clozapine plasma level",
+    "350-420mcg/L",
+    "norclozapine ratio",
+    "clozapine resistance",
+    "ultra-resistant schizophrenia"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Optimising clozapine treatment",
+    "book_pages": "220-225",
+    "pdf_pages": "244-249",
+    "tables_figures": [
+      "Using clozapine alone summary table (p.220)",
+      "Table 1.52 (p.221)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Optimised Clozapine Monotherapy",
+      "drug_id": "clozapine",
+      "start_dose": "See Clozapine initiation schedules",
+      "usual_dose": "UK average ~450mg/day; clinical response usually within 150-900mg/day",
+      "max_dose": "900mg/day (guided by tolerability and plasma concentration)",
+      "route": "PO",
+      "frequency": "Daily (usually divided doses)",
+      "notes": "Optimise clozapine alone at maximum tolerated dose for 3-6 months targeting trough plasma concentration >=350-420mcg/L (some need up to 500mcg/L; a minority only respond between 500 and 1000mcg/L) BEFORE considering augmentation."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "OPTIMISE CLOZAPINE MONOTHERAPY FIRST (3-6 MONTHS): Adjust dose by tolerability and trough plasma level. Response usually occurs between 150-900mg/day (UK mean ~450mg/day). Lower doses are needed in elderly, females, Asian/Native American heritage, non-smokers, and with CYP inhibitors. Target trough plasma threshold 350-420mcg/L (some need up to 500mcg/L; a minority respond only at 500-1000mcg/L). Note: norclozapine clinical importance is unestablished and the clozapine/norclozapine ratio is NOT a reliable measure of partial adherence or metabolism.",
+      "drug": "Clozapine",
+      "drug_id": "clozapine",
+      "dose": "150-900mg/day (plasma target >=350-420mcg/L)",
+      "duration": "3-6 months at optimised dose before augmenting",
+      "if_no_response": "In male smokers unable to achieve therapeutic plasma levels, co-prescribing a metabolic inhibitor (e.g. fluvoxamine or cimetidine) can be considered with EXTREME CAUTION."
+    },
+    {
+      "n": 2,
+      "action": "TAILOR AUGMENTATION TO RESIDUAL SYMPTOM DOMAIN (after 3-6 months optimised monotherapy): Overall augmentation effect sizes are small/equivocal (large high-quality studies often show no benefit). International consensus recommends tailoring choice to residual symptoms: Amisulpride or Aripiprazole for positive symptoms; Antidepressants (or Cariprazine for negative symptoms per recent case/pilot data) for negative symptoms; Mood stabilisers for suicidal ideation or aggression (and where mood disturbance contributes).",
+      "drug": "Amisulpride / Aripiprazole / Cariprazine / Mood stabiliser / Antidepressant",
+      "drug_id": "amisulpride",
+      "dose": "See Table 1.52",
+      "duration": "Time-limited 3-6 month trial",
+      "if_no_response": "STOP augmenting agent after 3-6 months if no clear clinical benefit — continuing ineffective augmentation adds adverse-effect burden without benefit."
+    },
+    {
+      "n": 3,
+      "action": "AVOID CONTRAINDICATED OR UNSUPPORTED AUGMENTATION AGENTS: Do NOT add pimozide or sertindole (important cardiac toxicity + no efficacy in trials) or olanzapine (poorly supported + exacerbates metabolic burden). Minocycline and N-acetylcysteine are probably ineffective.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Male smokers unable to achieve therapeutic clozapine plasma levels",
+      "action": "Metabolic inhibitors (e.g. fluvoxamine or cimetidine) may be co-prescribed to raise clozapine plasma levels, but EXTREME CAUTION and close plasma-level monitoring are mandatory."
+    },
+    {
+      "condition": "Residual symptoms accompanied by clozapine metabolic adverse effects",
+      "action": "Adjunctive aripiprazole (15-30mg/day; or 5-15mg/day for weight gain) reduces body weight and LDL cholesterol and may permit clozapine dose reduction; adjunctive amisulpride may also allow clozapine dose reduction."
+    },
+    {
+      "condition": "Partial adherence to oral clozapine",
+      "action": "Adding an antipsychotic LAI (e.g. aripiprazole LAI, risperidone LAI, paliperidone LAI) may improve residual symptoms and reduce hospitalisations and appears well tolerated, BUT does NOT protect against relapse if clozapine itself is stopped."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Optimising clozapine monotherapy (p.220)",
+      "headers": [
+        "Parameter",
+        "Guidance"
+      ],
+      "rows": [
+        ["Target dose", "UK average ~450mg/day; response usually 150-900mg/day; lower doses in elderly, females, Asian/Native American heritage, non-smokers, and with enzyme inhibitors; CYP genetic testing accurately predicts therapeutic dose"],
+        ["Plasma levels", "Response threshold 350-420mcg/L (up to 500mcg/L in some; minority respond only at 500-1000mcg/L). Male smokers failing to reach therapeutic levels: fluvoxamine or cimetidine with EXTREME CAUTION. Norclozapine utility unestablished; clozapine:norclozapine ratio is NOT reliable for adherence or metabolism."]
+      ]
+    },
+    {
+      "title": "Table 1.52 Suggested options for augmenting clozapine after 3-6 months optimised monotherapy (alphabetical, p.221)",
+      "headers": [
+        "Augmentation option & dose",
+        "Evidence & clinical caveats"
+      ],
+      "rows": [
+        ["Amisulpride (400-800mg/day)", "Five small RCTs (mixed); largest showed benefit in positive symptoms & cognition, two showed increased adverse effects including cardiac; may allow clozapine dose reduction."],
+        ["Antipsychotic LAI", "Case series/observational data suggest lower residual symptoms & hospitalisations; well tolerated; does NOT protect against relapse if clozapine is stopped."],
+        ["Aripiprazole (15-30mg/day)", "Very limited therapeutic efficacy data (one meta-analysis suggests some effect); reduces weight & LDL cholesterol; LAI also used."],
+        ["Cariprazine", "Three small case series & one pilot study suggest benefit, especially for negative symptoms; 2 case reports of worsening psychosis."],
+        ["Haloperidol (2-3mg/day)", "Modest evidence of benefit."],
+        ["Lamotrigine (25-300mg/day)", "Equivocal trials (meta-analysis moderate effect largely driven by 2 outlying studies); may reduce alcohol consumption."],
+        ["Lurasidone", "One case series, one retrospective chart review, one case report; appears well tolerated."],
+        ["Omega-3 triglycerides (2-3g EPA daily)", "Modest and somewhat contested evidence in antipsychotic/clozapine non- or partial responders."],
+        ["Risperidone (2-6mg/day)", "One positive RCT vs two negative RCTs (minuscule response); rare increases in clozapine levels; risperidone LAI & paliperidone LAI also used."],
+        ["Sodium valproate (400-800mg/day)", "Pooled 5 Chinese RCTs (mostly poor quality) suggest positive-symptom gain; Cochrane supports valproate generally for excitement and aggression."],
+        ["Sulpiride (400mg/day)", "One English & three Chinese RCTs; modest overall effect."],
+        ["Topiramate (50-300mg/day)", "Two positive & two negative RCTs; can worsen psychosis in some; substantial weight loss but frequent psychomotor slowing and attention difficulties."],
+        ["Ziprasidone (80-160mg/day)", "Three RCTs; associated with QTc prolongation; rarely used."]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Trough clozapine plasma concentration & symptom response",
+      "when": "Before concluding monotherapy failure, during any metabolic-inhibitor co-prescription, and at 3-6 months of any augmentation trial",
+      "action_threshold": "Verify level >=350-420mcg/L (up to 500mcg/L if tolerated) before augmenting; discontinue any ineffective adjunct after 3-6 months"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "Lower clozapine doses required.",
+    "children": "",
+    "renal": "",
+    "hepatic": "Lower clozapine doses required in Asian/Native American heritage and with CYP inhibitors.",
+    "cardiac": "Avoid pimozide and sertindole augmentation (important cardiac toxicity); monitor cardiac adverse effects with amisulpride or ziprasidone augmentation.",
+    "substance_use": "Smoking lowers clozapine levels; lamotrigine augmentation may reduce comorbid alcohol consumption."
+  },
+  "warnings": [
+    "ABANDON any clozapine augmentation after 3-6 months if there is no clear clinical benefit — continuing ineffective polypharmacy increases adverse-effect burden.",
+    "Do NOT augment clozapine with pimozide or sertindole (serious cardiac toxicity, no efficacy) or olanzapine (poor evidence, worsens metabolic risk).",
+    "Do NOT rely on the clozapine/norclozapine ratio to judge partial adherence or clozapine metabolism.",
+    "Use EXTREME CAUTION if adding fluvoxamine or cimetidine in male smokers to elevate clozapine levels.",
+    "Adding an antipsychotic LAI does NOT protect against relapse if the patient stops taking clozapine."
+  ],
+  "notes": [
+    "Mirtazapine (largest NMA effect) and memantine (second largest; 2 RCTs) appear in systematic reviews, though overall evidence remains weak.",
+    "Other experimental agents noted on p.222: Ginkgo biloba (1 small RCT), acetyl-L-carnitine (1 study), thyroxine (case report), sodium benzoate (1 RCT), glycine (poor-quality studies), pimavanserin (case series n=6). Minocycline and N-acetylcysteine are probably ineffective.",
+    "Consider mood stabilisers and/or antidepressants especially where mood disturbance contributes to symptoms. Book pp.222-225 contain References."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

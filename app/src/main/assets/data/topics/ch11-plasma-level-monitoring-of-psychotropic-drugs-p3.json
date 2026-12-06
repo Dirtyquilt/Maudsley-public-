@@ -1,0 +1,319 @@
+{
+  "id": "ch11-plasma-level-monitoring-of-psychotropic-drugs-p3",
+  "title": "Plasma Level Monitoring of Psychotropic Drugs (Part 3 of 3): Table 11.2 Target Ranges for Other Antipsychotics & Antidepressants (33 Drugs) & Key Evidence Base",
+  "is_example": false,
+  "type": "monitoring",
+  "section_group": "monitoring",
+  "condition_tags": [
+    "plasma-level-monitoring-tdm"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "chlorpromazine",
+    "citalopram",
+    "desvenlafaxine",
+    "dosulepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "flupentixol",
+    "fluphenazine",
+    "fluvoxamine",
+    "haloperidol",
+    "iloperidone",
+    "levomilnacipran",
+    "lurasidone",
+    "melperone",
+    "mianserin",
+    "milnacipran",
+    "mirtazapine",
+    "moclobemide",
+    "paroxetine",
+    "reboxetine",
+    "sertraline",
+    "sulpiride",
+    "trazodone",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine",
+    "ziprasidone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 11.2 indicative range: 7–300 mcg/L (specialist assay; limited clinical utility)",
+    "asenapine": "Table 11.2 indicative range: 1–5 mcg/L (specialist assay; limited clinical utility)",
+    "brexpiprazole": "Table 11.2 indicative range: 40–140 mcg/L (specialist assay; limited clinical utility)",
+    "cariprazine": "Table 11.2 indicative range: 10–20 mcg/L (specialist assay; limited clinical utility)",
+    "chlorpromazine": "Table 11.2 indicative range: 30–300 mcg/L (specialist assay; limited clinical utility)",
+    "citalopram": "Table 11.2 indicative range: 50–110 mcg/L (specialist assay; limited clinical utility)",
+    "desvenlafaxine": "Table 11.2 indicative range: 100–400 mcg/L (specialist assay; limited clinical utility)",
+    "dosulepin": "Table 11.2 indicative range: 45–100 mcg/L (specialist assay; use ECG for TCA toxicity)",
+    "duloxetine": "Table 11.2 indicative range: 30–120 mcg/L (specialist assay; limited clinical utility)",
+    "escitalopram": "Table 11.2 indicative range: 15–80 mcg/L (specialist assay; limited clinical utility)",
+    "fluoxetine": "Table 11.2 indicative range: 120–500 mcg/L (fluoxetine + norfluoxetine active moiety; specialist assay)",
+    "flupentixol": "Table 11.2 indicative range: 0.5–5 mcg/L (cis-isomer; specialist assay; limited clinical utility)",
+    "fluphenazine": "Table 11.2 indicative range: 1–10 mcg/L (specialist assay; limited clinical utility)",
+    "fluvoxamine": "Table 11.2 indicative range: 60–230 mcg/L (specialist assay; limited clinical utility)",
+    "haloperidol": "Table 11.2 indicative range: 1–10 mcg/L (specialist assay; limited clinical utility)",
+    "iloperidone": "Table 11.2 indicative range: 5–10 mcg/L (specialist assay; limited clinical utility)",
+    "levomilnacipran": "Table 11.2 indicative range: 80–120 mcg/L (specialist assay; limited clinical utility)",
+    "lurasidone": "Table 11.2 indicative range: 15–40 mcg/L (specialist assay; limited clinical utility)",
+    "melperone": "Table 11.2 indicative range: 30–100 mcg/L (specialist assay; limited clinical utility)",
+    "mianserin": "Table 11.2 indicative range: 15–70 mcg/L (specialist assay; limited clinical utility)",
+    "milnacipran": "Table 11.2 indicative range: 100–150 mcg/L (specialist assay; limited clinical utility)",
+    "mirtazapine": "Table 11.2 indicative range: 30–80 mcg/L (specialist assay; limited clinical utility)",
+    "moclobemide": "Table 11.2 indicative range: 300–1000 mcg/L (specialist assay; limited clinical utility)",
+    "paroxetine": "Table 11.2 indicative range: 20–65 mcg/L (specialist assay; limited clinical utility)",
+    "reboxetine": "Table 11.2 indicative range: 60–350 mcg/L (specialist assay; limited clinical utility)",
+    "sertraline": "Table 11.2 indicative range: 10–150 mcg/L (specialist assay; limited clinical utility)",
+    "sulpiride": "Table 11.2 indicative range: 200–1000 mcg/L (specialist assay; limited clinical utility)",
+    "trazodone": "Table 11.2 indicative range: 700–1000 mcg/L (specialist assay; limited clinical utility)",
+    "venlafaxine": "Table 11.2 indicative range: 100–400 mcg/L (venlafaxine + O-desmethylvenlafaxine active moiety; specialist assay)",
+    "vilazodone": "Table 11.2 indicative range: 30–70 mcg/L (specialist assay; limited clinical utility)",
+    "vortioxetine": "Table 11.2 indicative range: 15–60 mcg/L (specialist assay; limited clinical utility)",
+    "ziprasidone": "Table 11.2 indicative range: 50–200 mcg/L (specialist assay; limited clinical utility)",
+    "zuclopenthixol": "Table 11.2 indicative range: 4–50 mcg/L (specialist assay; limited clinical utility)"
+  },
+  "synonyms": [
+    "Table 11.2",
+    "other psychotropics target ranges",
+    "antidepressant plasma levels",
+    "SSRI SNRI plasma levels",
+    "AGNP consensus ranges",
+    "specialist TDM assays"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Plasma level monitoring of psychotropic drugs — Target ranges for other psychotropics & References",
+    "book_pages": "873-878",
+    "pdf_pages": "897-902",
+    "tables_figures": [
+      "Table 11.2 Target ranges for other psychotropics (pp.873-874)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Table 11.2 Caveat: Indicative / Observational Ranges Only (Specialist Units; Dubious Routine Clinical Utility)",
+      "drug_id": "",
+      "dose": "Use strictly as contextual reference for suspected non-adherence, pharmacogenetic extremes, drug interactions or toxicity — NOT for routine dose titration",
+      "evidence": "Maudsley 15e (pp.873-874, Table 11.2; Refs 32, 98, 130): Many listed ranges simply reflect values observed in routine clinical use rather than proven concentration–response thresholds."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "TABLE 11.2 — OTHER ANTIPSYCHOTICS (13 DRUGS; pp.873-874, all values in mcg/L): Asenapine 1–5; Brexpiprazole 40–140; Cariprazine 10–20; Chlorpromazine 30–300; Flupentixol 0.5–5 (cis-isomer); Fluphenazine 1–10; Haloperidol 1–10; Iloperidone 5–10; Lurasidone 15–40; Melperone 30–100; Sulpiride 200–1000; Ziprasidone 50–200; Zuclopenthixol 4–50. Assays are generally available only in specialist laboratories and should be interpreted alongside clinical response & tolerability.",
+      "drug": "Other Antipsychotics indicative target ranges (Table 11.2, mcg/L)",
+      "drug_id": "haloperidol",
+      "dose": "Haloperidol 1–10 | Lurasidone 15–40 | Cariprazine 10–20 | Sulpiride 200–1000 | Zuclopenthixol 4–50 mcg/L (see full table below)",
+      "duration": "Not for routine TDM; use for adherence/interaction/toxicity troubleshooting",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "TABLE 11.2 — ANTIDEPRESSANTS (20 DRUGS; p.874, all values in mcg/L): Agomelatine 7–300; Citalopram 50–110; Desvenlafaxine 100–400; Dosulepin 45–100; Duloxetine 30–120; Escitalopram 15–80; Fluoxetine (+ norfluoxetine) 120–500; Fluvoxamine 60–230; Levomilnacipran 80–120; Mianserin 15–70; Milnacipran 100–150; Mirtazapine 30–80; Moclobemide 300–1000; Paroxetine 20–65; Reboxetine 60–350; Sertraline 10–150; Trazodone 700–1000; Venlafaxine (+ O-desmethylvenlafaxine) 100–400; Vilazodone 30–70; Vortioxetine 15–60. Note active-moiety sums for fluoxetine (+ norfluoxetine) and venlafaxine (+ O-desmethylvenlafaxine).",
+      "drug": "Antidepressants indicative target ranges (Table 11.2, mcg/L)",
+      "drug_id": "venlafaxine",
+      "dose": "Fluoxetine+norfluoxetine 120–500 | Venlafaxine+ODV 100–400 | Sertraline 10–150 | Mirtazapine 30–80 mcg/L (see full table below)",
+      "duration": "Not for routine TDM; specialist assays only",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "KEY TDM CONSENSUS & EVIDENCE ANCHORS (pp.875-878, Refs 1–130): Table 11.2 synthesises the AGNP 2017 TDM Consensus Guidelines (Schoretsanitis et al., World J Biol Psychiatry 2018, Ref 32), the Joint ASCP/AGNP Antipsychotic Blood-Level Consensus (Schoretsanitis et al., J Clin Psychiatry 2020, Ref 98), and Biso et al. (Pharmaceuticals 2024, Ref 130). Core chapter evidence anchors include: PET D2-occupancy systematic review (Hart 2024, Ref 3; Kapur 2000, Ref 4), clozapine individual-patient-data meta-analysis (Northwood 2023, Ref 80) & high-level feasibility study (Bogers 2023, Ref 79), clozapine:norclozapine ratio review finding no clinical utility (Schoretsanitis 2019, Ref 87), olanzapine 2023 TDM systematic review (Wesner 2023, Ref 100), and paliperidone 6-monthly LAI bridging data (T'Jollyn 2024, Ref 128).",
+      "drug": "Anchor interpretation on AGNP/ASCP consensus & clinical observation ('treat the patient, not the level')",
+      "drug_id": "",
+      "dose": "Always verify local laboratory units (mcg/L vs ng/mL [identical] vs nmol/L) and active-moiety reporting",
+      "duration": "Refer to Parts 1 & 2 (pp.865-873) for established TDM drugs",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Assay requested for fluoxetine or venlafaxine",
+      "action": "Ensure the laboratory reports the combined active moiety — fluoxetine + norfluoxetine (120–500 mcg/L) or venlafaxine + O-desmethylvenlafaxine (100–400 mcg/L) — and for flupentixol confirm cis-isomer reporting (0.5–5 mcg/L)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 11.2 (Part A): Target Ranges for Other Antipsychotics (pp.873-874)",
+      "headers": [
+        "Antipsychotic",
+        "Target range (mcg/L)"
+      ],
+      "rows": [
+        [
+          "Asenapine",
+          "1–5"
+        ],
+        [
+          "Brexpiprazole",
+          "40–140"
+        ],
+        [
+          "Cariprazine",
+          "10–20"
+        ],
+        [
+          "Chlorpromazine",
+          "30–300"
+        ],
+        [
+          "Flupentixol",
+          "0.5–5 (cis-isomer)"
+        ],
+        [
+          "Fluphenazine",
+          "1–10"
+        ],
+        [
+          "Haloperidol",
+          "1–10"
+        ],
+        [
+          "Iloperidone",
+          "5–10"
+        ],
+        [
+          "Lurasidone",
+          "15–40"
+        ],
+        [
+          "Melperone",
+          "30–100"
+        ],
+        [
+          "Sulpiride",
+          "200–1000"
+        ],
+        [
+          "Ziprasidone",
+          "50–200"
+        ],
+        [
+          "Zuclopenthixol",
+          "4–50"
+        ]
+      ]
+    },
+    {
+      "title": "Table 11.2 (Part B): Target Ranges for Antidepressants (p.874)",
+      "headers": [
+        "Antidepressant",
+        "Target range (mcg/L)"
+      ],
+      "rows": [
+        [
+          "Agomelatine",
+          "7–300"
+        ],
+        [
+          "Citalopram",
+          "50–110"
+        ],
+        [
+          "Desvenlafaxine",
+          "100–400"
+        ],
+        [
+          "Dosulepin",
+          "45–100"
+        ],
+        [
+          "Duloxetine",
+          "30–120"
+        ],
+        [
+          "Escitalopram",
+          "15–80"
+        ],
+        [
+          "Fluoxetine (+ norfluoxetine)",
+          "120–500"
+        ],
+        [
+          "Fluvoxamine",
+          "60–230"
+        ],
+        [
+          "Levomilnacipran",
+          "80–120"
+        ],
+        [
+          "Mianserin",
+          "15–70"
+        ],
+        [
+          "Milnacipran",
+          "100–150"
+        ],
+        [
+          "Mirtazapine",
+          "30–80"
+        ],
+        [
+          "Moclobemide",
+          "300–1000"
+        ],
+        [
+          "Paroxetine",
+          "20–65"
+        ],
+        [
+          "Reboxetine",
+          "60–350"
+        ],
+        [
+          "Sertraline",
+          "10–150"
+        ],
+        [
+          "Trazodone",
+          "700–1000"
+        ],
+        [
+          "Venlafaxine (+ O-desmethylvenlafaxine)",
+          "100–400"
+        ],
+        [
+          "Vilazodone",
+          "30–70"
+        ],
+        [
+          "Vortioxetine",
+          "15–60"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Specialist psychotropic TDM assay (only when clinically warranted)",
+      "when": "Suspected non-adherence, severe/unexplained toxicity, major CYP interactions, or non-response despite adequate trial",
+      "action_threshold": "Do not treat Table 11.2 ranges as rigid therapeutic cut-offs; combine with clinical assessment and check whether active metabolites (norfluoxetine, O-desmethylvenlafaxine) or specific isomers (cis-flupentixol) are included."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "For dosulepin (tricyclic), use ECG rather than plasma levels to evaluate cardiac toxicity risk.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "LIMITED CLINICAL UTILITY: Maudsley explicitly warns that Table 11.2 ranges have 'somewhat dubious usefulness' and often merely represent values observed in clinical practice; assays are typically specialist-only.",
+    "ACTIVE MOIETY / ISOMER REPORTING: Fluoxetine (120–500 mcg/L) includes norfluoxetine, Venlafaxine (100–400 mcg/L) includes O-desmethylvenlafaxine, and Flupentixol (0.5–5 mcg/L) measures the cis-isomer."
+  ],
+  "notes": [
+    "Book pages 875–878 (PDF pages 899–902) contain the complete 130-reference bibliography for 'Plasma level monitoring of psychotropic drugs'; Table 11.2 spans pp.873-874 and is consolidated here for rapid bedside lookup."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

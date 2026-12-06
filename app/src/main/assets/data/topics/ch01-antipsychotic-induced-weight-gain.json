@@ -1,0 +1,172 @@
+{
+  "id": "ch01-antipsychotic-induced-weight-gain",
+  "title": "Antipsychotic-Induced Weight Gain: Risk Stratification (Table 1.31), Time Course & Dose–Response Patterns",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-metabolic-adverse-effects",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "amisulpride",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "cariprazine",
+    "chlorpromazine",
+    "clozapine",
+    "haloperidol",
+    "iloperidone",
+    "lumateperone",
+    "lurasidone",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "risperidone",
+    "sertindole",
+    "sulpiride",
+    "trifluoperazine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "amisulpride": "Table 1.31: LOW risk/extent of weight gain",
+    "aripiprazole": "Table 1.31: LOW risk/extent of weight gain",
+    "asenapine": "Table 1.31: LOW risk/extent of weight gain",
+    "brexpiprazole": "Table 1.31: LOW risk/extent of weight gain",
+    "cariprazine": "Table 1.31: LOW risk/extent of weight gain",
+    "chlorpromazine": "Table 1.31: MODERATE risk/extent of weight gain (traditionally higher weight-gain risk among low-potency FGAs)",
+    "clozapine": "Table 1.31: HIGH risk/extent of weight gain; dose–response pattern shows INCREASING weight-gain risk up to and beyond maximum dose",
+    "haloperidol": "Table 1.31: MODERATE risk/extent of weight gain; dose–response pattern rises over lower doses then plateaus",
+    "iloperidone": "Table 1.31: MODERATE risk/extent of weight gain",
+    "lumateperone": "Table 1.31: LOW risk/extent of weight gain",
+    "lurasidone": "Table 1.31: LOW risk/extent of weight gain",
+    "olanzapine": "Table 1.31: HIGH risk/extent of weight gain; dose–response pattern shows INCREASING weight-gain risk up to and beyond maximum dose",
+    "paliperidone": "Table 1.31: MODERATE risk/extent of weight gain",
+    "quetiapine": "Table 1.31: MODERATE risk/extent of weight gain; dose–response pattern rises over lower doses then plateaus",
+    "risperidone": "Table 1.31: MODERATE risk/extent of weight gain; dose–response pattern rises over lower doses then plateaus",
+    "sertindole": "Table 1.31: MODERATE risk/extent of weight gain",
+    "sulpiride": "Table 1.31: LOW risk/extent of weight gain",
+    "trifluoperazine": "Table 1.31: LOW risk/extent of weight gain",
+    "ziprasidone": "Table 1.31: LOW risk/extent of weight gain"
+  },
+  "synonyms": [
+    "Table 1.31",
+    "antipsychotic weight gain hierarchy",
+    "olanzapine clozapine weight gain",
+    "low weight gain antipsychotics",
+    "weight gain dose response"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Antipsychotic-induced weight gain",
+    "book_pages": "141-143",
+    "pdf_pages": "165-167",
+    "tables_figures": [
+      "Table 1.31 Risk/extent of antipsychotic-induced weight gain (pp.141-142)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Stratify Weight-Gain Liability Before Prescribing (Table 1.31) — Prefer Low-Risk Agents (Aripiprazole, Amisulpride, Lurasidone, Cariprazine, Brexpiprazole, Lumateperone, Ziprasidone) When Metabolic Risk Is High",
+      "drug_id": "aripiprazole",
+      "dose": "Weight-gain risk begins even at SUBTHERAPEUTIC doses (no effective dose is risk-free), though dose reduction can still mitigate gain — especially for clozapine & olanzapine (linear risk up to/beyond max dose)",
+      "evidence": "Maudsley 15e (pp.141–142, Table 1.31): Almost all antipsychotics cause weight gain, most pronounced in antipsychotic-naive/early-stage patients (10-yr FEP mean gain 15 kg, 9 kg in year 1) and women."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "MECHANISMS, INDIVIDUAL VARIABILITY & HIGH-RISK PATIENTS (p.141): Antipsychotic weight gain reflects disrupted appetite/metabolic homeostasis (↑food intake, ↓energy expenditure) implicating 5-HT2C, H1, and D2 antagonism, elevated leptin (leptin desensitisation), genetic susceptibility, and possibly gut microbiota. Weight gain may correlate modestly with clinical response (likely too small to be clinically important). Risk is MOST PRONOUNCED in ANTIPSYCHOTIC-NAIVE patients, during EARLY stages of illness, and in WOMEN (greater risk than men). Almost all antipsychotics cause weight gain, but inter-individual variation is huge (some lose weight, some stay stable, some gain dramatically) — mean trial figures do NOT reliably predict individual weight trajectory.",
+      "drug": "Warn patients upfront, measure baseline weight/BMI, and monitor weekly early in antipsychotic-naive/FEP patients and women",
+      "drug_id": "olanzapine",
+      "dose": "Avoid high-risk agents (clozapine, olanzapine) first-line in antipsychotic-naive/metabolically vulnerable patients where low-risk options fit",
+      "duration": "Weekly early monitoring; rapid gain in first months predicts prolonged trajectory",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "THREE-TIER RISK HIERARCHY (Table 1.31, pp.141–142): (1) HIGH RISK -> CLOZAPINE, OLANZAPINE. (2) MODERATE RISK -> CHLORPROMAZINE, FGAs overall (20–30% gain >7% body weight in medium term; traditionally low-potency FGAs like chlorpromazine carry higher risk), HALOPERIDOL, ILOPERIDONE, PALIPERIDONE, QUETIAPINE, RISPERIDONE, SERTINDOLE. (3) LOW RISK -> AMISULPRIDE, ARIPIPRAZOLE, ASENAPINE, BREXPIPRAZOLE, CARIPRAZINE, LUMATEPERONE, LURASIDONE, SULPIRIDE, TRIFLUOPERAZINE, ZIPRASIDONE.",
+      "drug": "Use Table 1.31 to pick low-risk antipsychotics initially or as switch targets when weight gain occurs",
+      "drug_id": "lurasidone",
+      "dose": "Standard licensed dosing; pair with lifestyle/metabolic intervention (see dedicated Weight Gain Treatment protocol)",
+      "duration": "Ongoing weight surveillance",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "TIME COURSE & DOSE–RESPONSE PATTERNS (p.142): (1) TIME COURSE -> Occurs primarily in the FIRST FEW MONTHS but continues for months to years: in a 10-year FEP study, mean total gain was 15 kg, with MOST (9 kg) gained in YEAR 1; in the highest weight-gainers, gain continues at the SAME RATE for AT LEAST 2 YEARS. (2) DOSE–RESPONSE -> Two distinct patterns: (a) PLATEAU PATTERN (risperidone, haloperidol, quetiapine) — weight rises across lower doses then plateaus; (b) CONTINUOUSLY RISING PATTERN (clozapine, olanzapine) — weight-gain risk keeps increasing UP TO AND BEYOND maximum licensed dose! While dose reduction can help reverse/mitigate weight gain, risk emerges even at SUBTHERAPEUTIC doses — meaning NO effective antipsychotic dose is free of weight-gain risk.",
+      "drug": "Intervene early (first few months) before rapid Year 1–2 accumulation; consider dose optimisation (especially clozapine/olanzapine) or switching",
+      "drug_id": "clozapine",
+      "dose": "Lowest effective dose reduces risk (especially on olanzapine/clozapine), though subtherapeutic doses still carry weight-gain liability",
+      "duration": "Monitor weight rigorously across Years 1–2 and annually thereafter",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Antipsychotic-naive FEP patient shows rapid weight gain in the first 6–12 weeks",
+      "action": "Intervene immediately (most of the 15 kg 10-year FEP gain happens in Year 1, and top gainers continue at full speed for ≥2 years) — review switching to a Low-risk agent (Table 1.31), lifestyle intervention, or adjuncts (metformin/GLP-1 RA per treatment section)."
+    },
+    {
+      "condition": "Patient on high-dose olanzapine or clozapine experiences progressive weight gain",
+      "action": "Because olanzapine and clozapine show dose-dependent weight gain up to and beyond maximum doses, cautious dose reduction toward the minimum effective dose (or adjunctive therapy) may help mitigate further gain."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.31 Risk / Extent of Antipsychotic-Induced Weight Gain (pp.141–142)",
+      "headers": [
+        "Risk / Extent",
+        "Antipsychotic Drugs",
+        "Dose–Response Notes"
+      ],
+      "rows": [
+        [
+          "High",
+          "Clozapine, olanzapine",
+          "Increasing weight-gain risk continuously up to and beyond maximum dose"
+        ],
+        [
+          "Moderate",
+          "Chlorpromazine, FGAs* (20–30% gain >7% body weight), haloperidol, iloperidone, paliperidone, quetiapine, risperidone, sertindole",
+          "Risperidone, haloperidol, and quetiapine increase over lower doses then plateau"
+        ],
+        [
+          "Low",
+          "Amisulpride, aripiprazole, asenapine, brexpiprazole, cariprazine, lumateperone, lurasidone, sulpiride, trifluoperazine, ziprasidone",
+          "Preferred choices or switch targets when weight/metabolic risk is a priority (still no zero-risk effective dose)"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Body weight, BMI, waist circumference & metabolic bloods (fasting glucose/HbA1c/lipids)",
+      "when": "Baseline, weekly during initial 6 weeks (especially antipsychotic-naive/FEP), 12 weeks, and continuously through Years 1–2 and annually",
+      "action_threshold": "Rapid early weight gain (e.g. >7% body weight or steep early trajectory) mandates proactive intervention (switch to Low-risk Table 1.31 agent, dose review, or pharmacological/lifestyle weight management)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Antipsychotic-naive and early-stage patients experience the most pronounced weight gain (mean 9 kg in Year 1 / 15 kg over 10 years in FEP).",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Weight gain is a core driver of metabolic syndrome and cardiovascular morbidity in schizophrenia.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "MOST WEIGHT GAIN OCCURS IN YEAR 1: Mean gain in FEP is 15 kg over 10 years with 9 kg in Year 1 alone, and high gainers continue gaining at the same rate for ≥2 years — act early.",
+    "NO EFFECTIVE DOSE IS RISK-FREE: Weight-gain risk starts at subtherapeutic doses; olanzapine and clozapine carry progressively greater risk up to and beyond maximum doses.",
+    "WOMEN & ANTIPSYCHOTIC-NAIVE PATIENTS HIGHEST RISK: Monitor early weight trajectories closely in these groups."
+  ],
+  "notes": [
+    "See the dedicated Weight Gain Treatment section in Chapter 1 for lifestyle, switching, metformin, aripiprazole, and GLP-1 receptor agonist management.",
+    "Individual weight response varies dramatically — mean trial averages do not predict a given patient's outcome."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

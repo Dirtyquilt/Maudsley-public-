@@ -1,0 +1,224 @@
+{
+  "id": "ch01-akathisia",
+  "title": "Akathisia: prevention & stepwise treatment algorithm",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "extrapyramidal-symptoms",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "sertindole",
+    "quetiapine",
+    "haloperidol",
+    "lurasidone",
+    "amisulpride",
+    "risperidone",
+    "lumateperone",
+    "cariprazine",
+    "brexpiprazole",
+    "aripiprazole",
+    "olanzapine",
+    "clozapine",
+    "propranolol",
+    "mirtazapine",
+    "trazodone",
+    "mianserin",
+    "benztropine",
+    "biperiden",
+    "cyproheptadine",
+    "diazepam",
+    "clonazepam",
+    "clonidine",
+    "pregabalin",
+    "diphenhydramine",
+    "midazolam"
+  ],
+  "drug_roles": {
+    "sertindole": "minimal akathisia risk in 2023 dose–response meta-analysis",
+    "quetiapine": "minimal akathisia risk; preferred switch target",
+    "haloperidol": "high akathisia risk (plateaus at higher doses)",
+    "lurasidone": "high akathisia risk (increases beyond licensed dose range)",
+    "amisulpride": "akathisia risk plateaus at higher doses",
+    "risperidone": "akathisia risk plateaus at higher doses",
+    "lumateperone": "akathisia risk increases beyond licensed dose range",
+    "cariprazine": "highest akathisia risk among partial agonists; transient early akathisia may respond to brief rescue benzodiazepine",
+    "brexpiprazole": "lowest akathisia risk among partial agonists",
+    "aripiprazole": "transient early akathisia on initiation may respond to brief prophylactic/rescue benzodiazepine",
+    "olanzapine": "low akathisia liability; preferred switch target",
+    "clozapine": "low akathisia liability; option in treatment-resistant schizophrenia",
+    "propranolol": "Step 3 add-on: 30–80mg/day (start 10mg TDS); check asthma/bradycardia/hypotension",
+    "mirtazapine": "Step 4 add-on (5-HT2A antagonist): 15mg/day; among most efficacious in 2024 NMA",
+    "trazodone": "Step 4 add-on (5-HT2A antagonist): 50mg/day",
+    "mianserin": "Step 4 add-on (5-HT2A antagonist): 30mg/day",
+    "benztropine": "Step 5 antimuscarinic option (6mg/day; weak efficacy, mainly if other EPS present; try withdrawing after several months)",
+    "biperiden": "among most efficacious add-ons in 2024 NMA",
+    "cyproheptadine": "Step 6 add-on: 16mg/day",
+    "diazepam": "Step 7 benzodiazepine option: up to 15mg/day (slow withdrawal after 2–4 weeks)",
+    "clonazepam": "Step 7 benzodiazepine option: 0.5–3mg/day (slow withdrawal after 2–4 weeks)",
+    "clonidine": "Step 8 add-on: 0.2–0.8mg/day (withdraw very slowly)",
+    "pregabalin": "investigational option for acute/tardive akathisia",
+    "diphenhydramine": "investigational option for acute akathisia",
+    "midazolam": "parenteral 1.5mg prevented IV metoclopramide-induced akathisia"
+  },
+  "synonyms": [
+    "antipsychotic-induced akathisia",
+    "akathisia algorithm",
+    "motor restlessness",
+    "vitamin B6 akathisia",
+    "zolmitriptan akathisia"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Akathisia",
+    "book_pages": "131-134",
+    "pdf_pages": "155-158",
+    "tables_figures": [
+      "Treatment algorithm for persistent antipsychotic-induced akathisia (pp.132–133)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Antipsychotic dose reduction / monotherapy simplification (or switch to Quetiapine or Olanzapine)",
+      "drug_id": "quetiapine",
+      "start_dose": "Reduce current antipsychotic dose / stop polypharmacy / slow titration first",
+      "usual_dose": "If ineffective, switch to lowest effective dose of quetiapine or olanzapine (clozapine in TRS)",
+      "max_dose": "Lowest effective dose",
+      "route": "Oral",
+      "frequency": "Per chosen antipsychotic",
+      "notes": "Because medium/long-term evidence for add-on drugs is limited, Maudsley advises dose reduction or switching to a lower-liability antipsychotic BEFORE pharmacological add-ons."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "STEP 1: Reduce the dose of the current antipsychotic, switch from antipsychotic polypharmacy to monotherapy if possible, or slow the rate of dose escalation.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "Dose reduction / monotherapy",
+      "duration": "Evaluate over >=1 month if possible (some benefit within days)",
+      "if_no_response": "If ineffective or not appropriate -> Step 2."
+    },
+    {
+      "n": 2,
+      "action": "STEP 2: Switch to an antipsychotic with a lower liability for akathisia — such as Quetiapine or Olanzapine — at the lowest effective dose (Clozapine is also an option in treatment-resistant schizophrenia).",
+      "drug": "Quetiapine or Olanzapine (Clozapine in TRS)",
+      "drug_id": "quetiapine",
+      "dose": "Lowest effective dose",
+      "duration": "Evaluate over >=1 month if possible",
+      "if_no_response": "If ineffective or switch not appropriate -> Step 3."
+    },
+    {
+      "n": 3,
+      "action": "STEP 3: Add Propranolol (screen first for contraindications: asthma, bradycardia, hypotension).",
+      "drug": "Propranolol",
+      "drug_id": "propranolol",
+      "dose": "Start 10mg three times a day; range 30–80mg/day",
+      "duration": "Evaluate >=1 month if possible; withdraw if ineffective before trying next step",
+      "if_no_response": "If ineffective or contraindicated -> Step 4."
+    },
+    {
+      "n": 4,
+      "action": "STEP 4: Trial a 5-HT2A antagonist — Mirtazapine 15mg/day, Trazodone 50mg/day, or Mianserin 30mg/day. (In a 2024 NMA, mirtazapine, biperiden, and vitamin B6 ranked most efficacious, with vitamin B6 having the best efficacy/tolerability balance.)",
+      "drug": "Mirtazapine / Trazodone / Mianserin",
+      "drug_id": "mirtazapine",
+      "dose": "Mirtazapine 15mg/day OR Trazodone 50mg/day OR Mianserin 30mg/day",
+      "duration": "Evaluate >=1 month if possible; withdraw if ineffective",
+      "if_no_response": "If ineffective or not tolerated -> Step 5."
+    },
+    {
+      "n": 5,
+      "action": "STEP 5: Consider an antimuscarinic drug (e.g. Benzatropine 6mg/day) — weak efficacy support and risks anticholinergic/cognitive adverse effects, but may help when other EPS are co-present. If effective, attempt withdrawal after several months.",
+      "drug": "Benztropine (Benzatropine)",
+      "drug_id": "benztropine",
+      "dose": "e.g. 6mg/day",
+      "duration": "Attempt withdrawal after several months if effective",
+      "if_no_response": "If ineffective or no other EPS -> Step 6."
+    },
+    {
+      "n": 6,
+      "action": "STEP 6: Consider Cyproheptadine 16mg/day (continue if effective and no contraindications).",
+      "drug": "Cyproheptadine",
+      "drug_id": "cyproheptadine",
+      "dose": "16mg/day",
+      "duration": "Evaluate >=1 month if possible",
+      "if_no_response": "If ineffective -> Step 7."
+    },
+    {
+      "n": 7,
+      "action": "STEP 7: Consider a Benzodiazepine (e.g. Diazepam up to 15mg/day OR Clonazepam 0.5–3mg/day). If effective, attempt slow withdrawal after 2–4 weeks because of dependence risk.",
+      "drug": "Diazepam or Clonazepam",
+      "drug_id": "clonazepam",
+      "dose": "Diazepam up to 15mg/day OR Clonazepam 0.5–3mg/day",
+      "duration": "Attempt slow withdrawal after 2–4 weeks",
+      "if_no_response": "If ineffective -> Step 8."
+    },
+    {
+      "n": 8,
+      "action": "STEP 8: Consider Clonidine 0.2–0.8mg/day (continue if tolerated; MUST be withdrawn very slowly to prevent rebound hypertension).",
+      "drug": "Clonidine",
+      "drug_id": "clonidine",
+      "dose": "0.2–0.8mg/day",
+      "duration": "Withdraw very slowly when discontinuing",
+      "if_no_response": "For refractory cases, carefully monitored combinations of add-on treatments may be considered."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Transient akathisia on starting aripiprazole or cariprazine",
+      "action": "Short-term prophylactic or rescue benzodiazepine for a limited period can be effective in clinical practice."
+    },
+    {
+      "condition": "Partial agonist choice to minimise akathisia",
+      "action": "2023 dose–response meta-analysis confirmed akathisia risk among partial agonists is highest with cariprazine and lowest with brexpiprazole."
+    },
+    {
+      "condition": "Other investigated acute akathisia options (p.133)",
+      "action": "Vitamin B6 (most favourable efficacy/tolerability profile in 2024 NMA), pregabalin, diphenhydramine, and zolmitriptan (consult primary literature before use). Parenteral midazolam 1.5mg prevented IV metoclopramide-induced akathisia."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Akathisia add-on dosing summary (pp.132–133)",
+      "headers": [
+        "Step",
+        "Drug",
+        "Dose",
+        "Key precaution / exit rule"
+      ],
+      "rows": [
+        ["Step 3", "Propranolol", "Start 10mg TDS; 30–80mg/day", "Avoid in asthma, bradycardia, hypotension"],
+        ["Step 4", "Mirtazapine / Trazodone / Mianserin", "Mirtazapine 15mg/d; Trazodone 50mg/d; Mianserin 30mg/d", "5-HT2A antagonists; mirtazapine top-ranked in 2024 NMA"],
+        ["Step 5", "Benztropine (Benzatropine)", "6mg/day", "Weak efficacy; cognitive/anticholinergic risk; mainly if other EPS present; try stopping after several months"],
+        ["Step 6", "Cyproheptadine", "16mg/day", "Continue if effective & no contraindications"],
+        ["Step 7", "Diazepam / Clonazepam", "Diazepam <=15mg/d; Clonazepam 0.5–3mg/d", "Dependence risk -> slow withdrawal after 2–4 weeks"],
+        ["Step 8", "Clonidine", "0.2–0.8mg/day", "Withdraw VERY slowly (rebound hypertension)"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Screen for bradycardia and hypotension before propranolol or clonidine.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Always withdraw a previously ineffective akathisia add-on BEFORE starting the next step in the algorithm.",
+    "Check propranolol contraindications (asthma, bradycardia, hypotension) before initiating.",
+    "Withdraw benzodiazepines slowly after 2–4 weeks (dependence risk) and withdraw clonidine VERY slowly.",
+    "Prevention: avoid high-dose antipsychotics, antipsychotic polypharmacy, and rapid dose titration."
+  ],
+  "notes": [
+    "Chronic akathisia may take much longer than acute akathisia to respond — evaluate each option over at least 1 month where possible.",
+    "2023 meta-analysis (haloperidol + 16 SGAs excluding clozapine): minimal akathisia with sertindole and quetiapine; high with haloperidol and lurasidone."
+  ],
+  "verify_flags": [],
+  "status": "approved"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "ch05-bipolar-disorder-in-children-and-adolescents-p1",
+  "title": "Bipolar disorder in children and adolescents (Part 1 of 2): assessment, SGAs 1st-line for mania, avoiding valproate, monitoring, comorbidities & Table 5.3 mania trials",
+  "is_example": false,
+  "type": "algorithm",
+  "section_group": "first_line",
+  "condition_tags": [
+    "child-adolescent-depression-bipolar-psychosis"
+  ],
+  "drug_tags": [
+    "aripiprazole",
+    "asenapine",
+    "cariprazine",
+    "fluoxetine",
+    "lithium",
+    "lurasidone",
+    "melatonin",
+    "olanzapine",
+    "oxcarbazepine",
+    "quetiapine",
+    "risperidone",
+    "topiramate",
+    "valproate",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "aripiprazole": "1st-line SGA for acute mania (Table 5.3: 10 or 30mg/day > placebo at 4w & 30w; higher EPS esp. 30mg; 30w weight gain 6.5-6.6kg vs 3.0kg placebo)",
+    "asenapine": "1st-line SGA for acute mania (Table 5.3: 2.5, 5, or 10mg BD > placebo by Day 4; >=7% weight gain in 8-12% vs 1.1% placebo; metabolic rises & oral hypoaesthesia/paraesthesia)",
+    "cariprazine": "Limited evidence in children and adolescents (PK/safety data only)",
+    "fluoxetine": "Bipolar depression ONLY in combination with olanzapine (olanzapine/fluoxetine); avoid unopposed antidepressants in bipolar youth",
+    "lithium": "Add after failure of 2 SGA trials or consider early for maintenance if adherence assured (BD dosing needed in children due to faster clearance; 8w RCT > placebo, raised TSH, weight-neutral, reduced comorbid SUD; inferior to risperidone in TEAM/MA; INEFFECTIVE in DMDD)",
+    "lurasidone": "Preferred 1st-line agent for bipolar depression in 10-17-year-olds (multiple trials; better metabolic profile than olanzapine/fluoxetine)",
+    "melatonin": "6mg/day effective as adjunct in an adult acute mania trial, but insufficient evidence in children",
+    "olanzapine": "Effective SGA for acute mania (Table 5.3: 5-20mg/day > placebo at 3w) and with fluoxetine in bipolar depression, but causes severe weight gain (3.7kg vs 0.3kg at 3w) & dyslipidaemia/hyperglycaemia/transaminitis (topiramate halves weight gain)",
+    "oxcarbazepine": "Ineffective — mean 1515mg/day (N=116) was NO better than placebo in a 7-week youth mania RCT (Table 5.3)",
+    "quetiapine": "1st-line SGA for acute mania (Table 5.3: 400 or 600mg/day > placebo at 3w; weight gain 1.7kg vs 0.4kg & somnolence; effective adjunct to and comparable with valproate)",
+    "risperidone": "1st-line SGA for acute mania (Table 5.3: 0.5-2.5mg/day as effective as 3-6mg with fewer AEs; TEAM study showed risperidone mean 2.57mg superior to lithium 1.09mmol/L & divalproex 113.6mg/L, with more metabolic AEs)",
+    "topiramate": "Pilot RCT evidence showing adjunctive topiramate halves olanzapine-induced weight gain in manic adolescents (Table 5.3)",
+    "valproate": "COMPLETELY AVOID in ALL peri-/post-pubertal children and adolescents (teratogenicity/reproductive harms; furthermore divalproex ER 80-125mg/L was NO better than placebo in 4w youth mania RCT, N=150)",
+    "ziprasidone": "Effective SGA in youth acute mania (Table 5.3: 40-160mg/day > placebo in 2 RCTs, N=237 & N=171); metabolic-neutral and no QTc prolongation"
+  },
+  "synonyms": [
+    "Table 5.3",
+    "paediatric bipolar disorder",
+    "adolescent mania",
+    "TEAM study",
+    "YMRS",
+    "CGI-BD",
+    "DMDD",
+    "disruptive mood dysregulation disorder"
+  ],
+  "source": {
+    "chapter": 5,
+    "section": "Bipolar disorder in children and adolescents",
+    "book_pages": "573-576",
+    "pdf_pages": "597-600",
+    "tables_figures": [
+      "Table 5.3 Pharmacological treatments of mania in children and adolescents (pp.575-576)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Second-generation antipsychotic (SGA) — Risperidone, Aripiprazole, Quetiapine, Olanzapine, or Asenapine",
+      "drug_id": "risperidone",
+      "dose": "See Table 5.3 & Table 5.5 (Part 2): e.g. Risperidone 0.5-2.5mg/day, Aripiprazole 10mg/day, Quetiapine up to 400mg/day",
+      "evidence": "SGA effect size 0.65 vs placebo in youth acute mania (vs 0.20 for mood stabilisers); TEAM RCT showed risperidone superior to lithium and divalproex"
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "DIAGNOSIS, BASELINE SCALES & PHYSICAL/LAB WORKUP (p.573): Make a structured specialist diagnosis (avoid primary-care symptom checklists; use prospective mood and sleep diaries) and provide psychoeducation. Record baseline YMRS, parent YMRS, CDRS and CGI-BD. Obtain baseline height, weight, waist & hip circumference, pulse, BP, ECG, fasting glucose, HbA1c, fasting lipids, FBC, U&E, CK, LFTs, prolactin and TFTs. Document any family history of lithium response (familial).",
+      "drug": "Baseline structured assessment & metabolic/cardiac workup",
+      "drug_id": "",
+      "dose": "YMRS, parent YMRS, CDRS, CGI-BD + full anthropometrics, ECG & fasting bloods",
+      "duration": "Prior to prescribing",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ACUTE MANIA — 1ST-LINE SGA (pp.573-576, Table 5.3): NICE mirrors adults: prescribe an SGA first-line (ES = 0.65 vs placebo; significantly higher weight gain [especially olanzapine] and somnolence than in adults). Effective RCT-backed SGAs: RISPERIDONE (0.5-2.5mg/day = 3-6mg with fewer AEs; superior to lithium & divalproex in TEAM), ARIPIPRAZOLE (10mg/day; 30mg increases EPS), QUETIAPINE (400-600mg/day), ASENAPINE (2.5-10mg BD; rapid separation by Day 4), ZIPRASIDONE (40-160mg/day; metabolic-neutral, no QTc prolongation), OLANZAPINE (5-20mg/day; severe weight/metabolic toxicity — topiramate halves weight gain). NICE advises SGAs not be routinely offered for >12 weeks in youth (discuss with family). Allow a 3-5 week trial, but if there is complete absence of response at 2 weeks consider switching SGA or increasing dose.",
+      "drug": "Risperidone / Aripiprazole / Quetiapine / Asenapine / Olanzapine / Ziprasidone",
+      "drug_id": "risperidone",
+      "dose": "Risperidone 0.5-2.5mg/d; Aripiprazole 10mg/d; Quetiapine 400-600mg/d; Asenapine 2.5-10mg BD; Olanzapine 5-20mg/d",
+      "duration": "3-5 week trial (review at 2 weeks if zero response; NICE advises against routine SGA use >12 weeks)",
+      "if_no_response": "Switch to a second SGA; if 2 SGA trials fail, add a mood stabiliser (Step 3)."
+    },
+    {
+      "n": 3,
+      "action": "MOOD STABILISERS & MAINTENANCE — LITHIUM (AVOID VALPROATE) (pp.573-575, Table 5.3): Add a mood stabiliser (ES = 0.20) after failure of 2 SGA trials, or consider LITHIUM early (monotherapy or adjunct) for maintenance ONLY if adherence and blood monitoring are assured. Lithium is cleared faster in children -> requires BD dosing (especially liquid/IR); RCT-effective in acute mania & comorbid substance use (raised TSH, no weight gain), preferred over valproate for maintenance. COMPLETELY AVOID VALPROATE in ALL adolescents and peri-/post-pubertal children (also failed 4w youth mania RCT). OXCARBAZEPINE also failed RCT.",
+      "drug": "Lithium (BD dosing in children)",
+      "drug_id": "lithium",
+      "dose": "Twice-daily dosing in children (faster renal clearance); monitor levels, U&E & TFTs",
+      "duration": "Maintenance prophylaxis if adherence assured",
+      "if_no_response": ""
+    },
+    {
+      "n": 4,
+      "action": "BIPOLAR DEPRESSION, COMORBID ADHD & DMDD (pp.574-575): Bipolar depression: rarely use antidepressants — only short-term WITH an antimanic agent; LURASIDONE (10-17y RCTs) is preferable first-line over OLANZAPINE/FLUOXETINE due to metabolic toxicity (see Part 2 Tables 5.4 & 5.6). Comorbid ADHD: stimulants may be safe and effective AFTER mood stabilisation (specialist caution). DMDD: LITHIUM is INEFFECTIVE — consider SSRIs and parenting/psychological interventions. Add family-focused therapy, CBT or psychoeducation to cut depression relapse. Omega-3 + inositol has emerging data in 5-12y mania; rTMS failed in acute youth mania; melatonin 6mg/day lacks paediatric data.",
+      "drug": "Lurasidone (bipolar depression) / mood stabilisation before ADHD stimulants",
+      "drug_id": "lurasidone",
+      "dose": "See Part 2 Table 5.6 (Lurasidone 18.5-74mg [20-80mg] daily)",
+      "duration": "Ongoing specialist monitoring",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Complete absence of response to initial SGA at 2 weeks",
+      "action": "Consider switching to a different SGA (or dose increase); otherwise allow a full 3-5 week trial."
+    },
+    {
+      "condition": "Failure of 2 separate SGA trials in acute mania",
+      "action": "Add lithium (BD dosing in children) provided adherence and monitoring can be assured; avoid valproate completely."
+    },
+    {
+      "condition": "Comorbid ADHD in a young person with bipolar disorder",
+      "action": "Stabilise mood first; stimulants may then be introduced cautiously with specialist experience."
+    },
+    {
+      "condition": "Disruptive Mood Dysregulation Disorder (DMDD)",
+      "action": "Do NOT prescribe lithium (ineffective in RCT); consider SSRIs alongside parenting and psychological interventions."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 5.3: Pharmacological Treatments of Mania in Children and Adolescents (pp.575-576)",
+      "headers": [
+        "Drug",
+        "Youth RCT Dose / Level",
+        "Key Efficacy & Safety Findings"
+      ],
+      "rows": [
+        [
+          "Lithium",
+          "BD dosing (faster clearance in children); TEAM mean 1.09 mmol/L",
+          "8w RCT (N=81) > placebo (raised TSH, no weight gain); 6w RCT reduced comorbid SUD. Inferior to risperidone (and possibly quetiapine) on meta-analysis; preferred over valproate for maintenance."
+        ],
+        [
+          "Valproate",
+          "Divalproex ER 80-125 mg/L (N=150)",
+          "NO better than placebo at 4w; inferior to risperidone in TEAM (113.6 mg/L) and ages 3-7y. AVOID COMPLETELY in all peri-/post-pubertal children and adolescents."
+        ],
+        [
+          "Oxcarbazepine",
+          "Mean 1515mg/day (N=116)",
+          "NO better than placebo at 7 weeks."
+        ],
+        [
+          "Olanzapine",
+          "5-20mg/day (N=161)",
+          "> placebo at 3w, but +3.7kg weight gain vs +0.3kg placebo plus elevated fasting glucose, cholesterol, AST, ALT & uric acid (adjunctive topiramate halves weight gain)."
+        ],
+        [
+          "Risperidone",
+          "0.5-2.5mg/day or 3-6mg/day (N=169); TEAM mean 2.57mg/day",
+          "> placebo at 3w (0.5-2.5mg equally effective as 3-6mg with fewer AEs; weight gain 1.7kg low-dose / 1.4kg high-dose vs 0.7kg placebo). Superior to lithium & divalproex in TEAM (more metabolic AEs)."
+        ],
+        [
+          "Quetiapine",
+          "400 or 600mg/day (N=277)",
+          "> placebo at 3w (+1.7kg vs +0.4kg weight gain; somnolence/sedation); effective adjunct to valproate and comparable with valproate."
+        ],
+        [
+          "Aripiprazole",
+          "10 or 30mg/day (N=296 at 4w; N=210 at 30w)",
+          "> placebo at 4w & 30w; higher EPS (especially 30mg); 30w weight gain 6.5-6.6kg vs 3.0kg placebo."
+        ],
+        [
+          "Ziprasidone",
+          "40-160mg/day (2 RCTs: N=237 & N=171)",
+          "> placebo at 4w; metabolic-neutral and NO QTc prolongation."
+        ],
+        [
+          "Asenapine",
+          "2.5, 5, or 10mg BD (N=350)",
+          "> placebo by Day 4; >=7% weight gain in 8-12% vs 1.1% placebo; raised insulin, lipids & glucose; oral hypoaesthesia & paraesthesia."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Weight, height, waist & hip circumference",
+      "when": "Baseline and at EACH visit",
+      "action_threshold": "Combine with active diet/exercise interventions; consider switching away from high-metabolic SGAs (esp. olanzapine) if rapid weight gain occurs."
+    },
+    {
+      "test": "Fasting glucose, HbA1c, fasting lipids, FBC, U&E, CK, LFTs, prolactin, TFTs, pulse, BP & ECG",
+      "when": "Baseline; repeat all fasting bloods at 3 months then 6-monthly (plus lithium levels/renal/thyroid monitoring if on lithium)",
+      "action_threshold": "Address metabolic derangement, hyperprolactinaemia or lithium-induced TSH elevation promptly."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Valproate must be completely avoided in all adolescents and peri-/post-pubertal children.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Children clear lithium faster than adults and require BD dosing (especially liquid/IR preparations). SGAs produce markedly greater weight gain and somnolence in youth than in adults.",
+    "renal": "Baseline and regular U&E mandatory before and during lithium therapy.",
+    "hepatic": "Olanzapine significantly raises AST/ALT in manic adolescents; baseline and follow-up LFTs required.",
+    "cardiac": "Baseline ECG, pulse and BP before SGA initiation; ziprasidone showed no QTc prolongation in youth mania RCTs.",
+    "substance_use": "6-week RCT showed lithium reduced comorbid substance use in adolescent bipolar disorder."
+  },
+  "warnings": [
+    "Valproate should be COMPLETELY AVOIDED in ALL adolescents and peri-/post-pubertal children (and failed to beat placebo in a 4-week youth mania RCT).",
+    "SGAs cause substantially more weight gain (especially olanzapine: +3.7kg in 3 weeks) and somnolence in youth than in adults — monitor weight/waist at EVERY visit.",
+    "Avoid unopposed antidepressants in youth bipolar depression; if rarely used, keep short-term and always co-prescribe an antimanic agent."
+  ],
+  "notes": [
+    "See Part 2 (pp.577-579) for Table 5.4 (bipolar depression evidence), Table 5.5 (1st-line acute mania doses), Table 5.6 (1st-line bipolar depression doses) and References 1-60."
+  ],
+  "verify_flags": [
+    "Source wording error (Book p.573 | PDF p.597): 'What to prescribe' bullet 1 contains awkward duplication 'bipolar mania and depression and acute mania'.",
+    "Internal contradiction (Book p.575 | PDF p.599): rTMS bullet claims 'no RCT has been done in youth with either unipolar or bipolar depression', directly contradicting Book p.569 (6 pages earlier in the same chapter) which cites both a small positive rTMS RCT and a larger negative rTMS RCT (Ref 39) in adolescent depression.",
+    "Source wording omission (Book p.576 | PDF p.600, Table 5.3 Risperidone): Reads 'Mean weight increase in treatment groups was 0.7kg vs 1.7kg for the low-dose arm and 1.4kg for the high-dose arm' — omits 'placebo' for the 0.7kg figure."
+  ],
+  "status": "approved"
+}

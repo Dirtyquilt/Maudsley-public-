@@ -1,0 +1,20 @@
+{
+  "id": "levomepromazine",
+  "generic_name": "Levomepromazine",
+  "drug_class": "Antipsychotic (FGA)",
+  "brands": [
+    "Nozinan"
+  ],
+  "synonyms": [
+    "methotrimeprazine"
+  ],
+  "topic_ids": [
+    "ch01-ecg-changes-qt-prolongation-p1",
+    "ch01-quick-reference-for-licensed-maximum-doses",
+    "ch01-relative-adverse-effects-a-rough-guide",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

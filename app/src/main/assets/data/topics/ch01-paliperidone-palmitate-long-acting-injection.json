@@ -1,0 +1,199 @@
+{
+  "id": "ch01-paliperidone-palmitate-long-acting-injection",
+  "title": "Paliperidone palmitate long-acting injection (1-monthly, 3-monthly & 6-monthly)",
+  "is_example": false,
+  "type": "titration",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "antipsychotic-lai-depots",
+    "schizophrenia",
+    "switching-stopping-antipsychotics"
+  ],
+  "drug_tags": [
+    "paliperidone",
+    "risperidone",
+    "haloperidol",
+    "aripiprazole"
+  ],
+  "drug_roles": {
+    "paliperidone": "PP1M (Xeplion) deltoid loading & monthly maintenance, PP3M (Trevicta) conversion, PP6M (Byannli) gluteal conversion & switching rules",
+    "risperidone": "oral risperidone / Risperidone Consta equivalence to PP1M (Table 1.18); oral risperidone/paliperidone can stop at PP1M initiation",
+    "haloperidol": "compared with PP1M in loading RCT: equal relapse prevention; PP1M more prolactin/weight, haloperidol more akathisia/EPS/TD trend",
+    "aripiprazole": "compared with PP1M in 2 RCTs: no clear clinically meaningful overall superiority"
+  },
+  "synonyms": [
+    "PP1M",
+    "PP3M",
+    "PP6M",
+    "Xeplion",
+    "Invega Sustenna",
+    "Trevicta",
+    "Invega Trinza",
+    "Byannli",
+    "Invega Hafyera",
+    "Table 1.17",
+    "Table 1.18",
+    "Table 1.19",
+    "Table 1.20",
+    "Table 1.21",
+    "Table 1.22"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Paliperidone palmitate long-acting injection",
+    "book_pages": "93-98",
+    "pdf_pages": "117-122",
+    "tables_figures": [
+      "Table 1.17",
+      "Table 1.18",
+      "Table 1.19",
+      "Table 1.20",
+      "Table 1.21",
+      "Table 1.22"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Paliperidone palmitate 1-monthly (PP1M / Xeplion)",
+      "drug_id": "paliperidone",
+      "start_dose": "Day 1: 150mg IM (DELTOID ONLY); Day 8 (+/-4 days): 100mg IM (DELTOID ONLY)",
+      "usual_dose": "50–150mg IM monthly (+/-7 days); manufacturer recommends 75mg/month, modal clinical dose is 100mg/month",
+      "max_dose": "150mg IM monthly",
+      "route": "IM — Deltoid ONLY for both loading doses; Deltoid or Gluteal for maintenance",
+      "frequency": "Monthly (+/-7 days); NO oral supplementation needed pharmacokinetically",
+      "notes": "No test dose required, though prior tolerability/response to oral risperidone or paliperidone is ideal. Deltoid loading gives ~28% higher peak than gluteal. Clinical improvement seen as early as Day 4."
+    },
+    {
+      "drug": "Paliperidone palmitate 3-monthly (PP3M / Trevicta)",
+      "drug_id": "paliperidone",
+      "start_dose": "3.5x the stable PP1M dose (50->175mg, 75->263mg, 100->350mg, 150->525mg), given in place of next scheduled PP1M (+/-7 days)",
+      "usual_dose": "175mg, 263mg, 350mg, or 525mg IM every 3 months",
+      "max_dose": "525mg every 3 months",
+      "route": "IM (deltoid or gluteal; deltoid Cmax 11–12% higher)",
+      "frequency": "Every 3 months; shake prefilled syringe vigorously vertically for >=15 seconds",
+      "notes": "Only for clinically stable patients treated with PP1M for >=4 months with the last two PP1M doses identical."
+    },
+    {
+      "drug": "Paliperidone palmitate 6-monthly (PP6M / Byannli)",
+      "drug_id": "paliperidone",
+      "start_dose": "From 100mg PP1M or 350mg PP3M -> 700mg IM; From 150mg PP1M or 525mg PP3M -> 1000mg IM",
+      "usual_dose": "700mg or 1000mg IM every 6 months",
+      "max_dose": "1000mg every 6 months",
+      "route": "IM — UPPER-OUTER QUADRANT OF GLUTEAL MUSCLE ONLY (never other routes)",
+      "frequency": "Every 6 months; shake vial vigorously for >=30 seconds",
+      "notes": "Only for stable patients on 100mg or 150mg PP1M (>=4 months, last 2 doses identical) OR >=1 dose of 350mg or 525mg PP3M. Large volume (3.5mL or 5mL) commonly causes injection-site pain."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "INITIATE PP1M (Table 1.17): Give Day 1: 150mg IM into DELTOID ONLY, then Day 8 (+/-4 days): 100mg IM into DELTOID ONLY. No oral supplementation is required pharmacokinetically (though some patients switching from oral benefit from a 1–2 week oral taper).",
+      "drug": "Paliperidone palmitate 1-monthly (PP1M)",
+      "drug_id": "paliperidone",
+      "dose": "Day 1: 150mg IM deltoid; Day 8 (+/-4d): 100mg IM deltoid",
+      "duration": "Loading week 1",
+      "if_no_response": "Exception: when switching directly from ANOTHER DEPOT antipsychotic, OMIT loading doses and start PP1M directly at maintenance dose when next depot is due (Table 1.19)."
+    },
+    {
+      "n": 2,
+      "action": "MAINTAIN PP1M (Table 1.17 & Table 1.18): Start monthly maintenance 1 month after Day 1 loading (50–150mg IM every month +/-7 days; deltoid or gluteal). Match dose to equivalent oral risperidone/paliperidone (e.g. 4mg oral risperidone ≈ 100mg PP1M). Continue deltoid for first 6 months if switching from high oral doses.",
+      "drug": "Paliperidone palmitate 1-monthly (PP1M)",
+      "drug_id": "paliperidone",
+      "dose": "50–150mg/month (modal clinical dose 100mg/month; manufacturer default 75mg/month)",
+      "duration": "Monthly (>=12 injections/year critical to prevent relapse)",
+      "if_no_response": "Adjust dose monthly if needed, noting full clinical effect of a dose change may take several months."
+    },
+    {
+      "n": 3,
+      "action": "TRANSITION TO PP3M (Table 1.20): Once stable on PP1M for >=4 months with the last two PP1M doses identical, give PP3M in place of the next scheduled PP1M (+/-7 days) at 3.5x the PP1M dose. Shake syringe vigorously vertically for >=15 seconds before injecting.",
+      "drug": "Paliperidone palmitate 3-monthly (PP3M)",
+      "drug_id": "paliperidone",
+      "dose": "175mg, 263mg, 350mg, or 525mg IM every 3 months",
+      "duration": "Every 3 months",
+      "if_no_response": "Dose changes can be made at 3-monthly intervals; full response to a new dose may take several months."
+    },
+    {
+      "n": 4,
+      "action": "TRANSITION TO PP6M (Tables 1.21–1.22): Only for stable patients on 100mg or 150mg PP1M (>=4 months, last 2 doses identical) OR >=1 injection of 350mg or 525mg PP3M. Give 700mg or 1000mg into the UPPER-OUTER GLUTEAL QUADRANT ONLY (+/-7 days of PP1M due date, or +/-14 days of PP3M due date). Shake vigorously for >=30 seconds.",
+      "drug": "Paliperidone palmitate 6-monthly (PP6M)",
+      "drug_id": "paliperidone",
+      "dose": "700mg (3.5mL) or 1000mg (5mL) IM gluteal only",
+      "duration": "Every 6 months",
+      "if_no_response": "No PP6M equivalent exists for 25mg, 50mg, or 75mg PP1M or for 175mg or 263mg PP3M."
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Switching from oral risperidone / oral paliperidone to PP1M (Table 1.19)",
+      "action": "Give both initiation doses (150mg Day 1, 100mg Day 8 deltoid) then equivalent maintenance dose (Table 1.18). Oral risperidone/paliperidone may be stopped at initiation (or tapered gradually if preferred)."
+    },
+    {
+      "condition": "Switching from another oral antipsychotic to PP1M (Table 1.19)",
+      "action": "Give both PP1M initiation doses (150mg Day 1, 100mg Day 8 deltoid) and taper off the prior oral antipsychotic over 1–2 weeks after the first PP1M injection."
+    },
+    {
+      "condition": "Switching from another depot antipsychotic to PP1M (Table 1.19)",
+      "action": "NO initiation/loading doses required. Start PP1M at maintenance dose when next depot injection is due (100–150mg often needed from FGA depots; use Table 1.18 if switching from Risperidone Consta). If on depot + oral polypharmacy, omit loading doses and taper oral antipsychotic over 1–2 weeks."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.18 Approximate dose equivalence for paliperidone & risperidone",
+      "headers": [
+        "Risperidone oral (bioavail. 70%)",
+        "Paliperidone oral (bioavail. 28%)",
+        "Risperidone Consta (mg/2 weeks)",
+        "PP1M (mg/monthly; bioavail. 100%)"
+      ],
+      "rows": [
+        ["2mg/day", "3mg/day", "25mg/2 weeks", "50mg/month"],
+        ["3mg/day", "6mg/day", "37.5mg/2 weeks", "75mg/month"],
+        ["4mg/day", "9mg/day", "50mg/2 weeks", "100mg/month"],
+        ["6mg/day", "12mg/day", "–", "150mg/month"]
+      ]
+    },
+    {
+      "title": "Table 1.20 & Table 1.21 Conversion across PP1M, PP3M & PP6M",
+      "headers": [
+        "PP1M (monthly)",
+        "PP3M (3-monthly; 3.5x)",
+        "PP6M (6-monthly; gluteal only)",
+        "Switch timing window"
+      ],
+      "rows": [
+        ["50mg", "175mg", "No PP6M equivalent", "PP1M->PP3M: +/-7 days of due date"],
+        ["75mg", "263mg", "No PP6M equivalent", "PP1M->PP3M: +/-7 days of due date"],
+        ["100mg", "350mg", "700mg (3.5mL)", "From PP1M: +/-7d | From PP3M: +/-14d"],
+        ["150mg", "525mg", "1000mg (5mL)", "From PP1M: +/-7d | From PP3M: +/-14d"]
+      ]
+    }
+  ],
+  "monitoring": [],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "",
+    "substance_use": ""
+  },
+  "warnings": [
+    "PP1M loading doses (150mg Day 1, 100mg Day 8) MUST be injected into the DELTOID muscle ONLY.",
+    "Do NOT give PP1M loading doses when switching from another depot antipsychotic — start directly at the maintenance dose when the previous depot is due.",
+    "PP6M MUST be injected ONLY into the upper-outer quadrant of the gluteal muscle, and shaken vigorously for >=30 seconds (PP3M requires >=15 seconds vigorous vertical shaking) to avoid incomplete administration.",
+    "Receiving fewer than 12 PP1M injections per year increases relapse risk — maintain regular schedules.",
+    "Do NOT reduce clinical contact frequency simply because injections are spaced to 3- or 6-monthly intervals."
+  ],
+  "notes": [
+    "Pharmacokinetics: PP1M Tmax 13 days, t1/2 25–49 days (continuous release >=4 months after single dose). PP3M Tmax 30–33 days, t1/2 84–95 days (deltoid) or 118–139 days (gluteal). PP6M t1/2 148–159 days or longer.",
+    "Doses in Maudsley are expressed as paliperidone base mg (EU/UK convention: 50/75/100/150mg PP1M, 175/263/350/525mg PP3M, 700/1000mg PP6M).",
+    "Refer to manufacturer product information for detailed missed-dose and re-initiation schedules."
+  ],
+  "verify_flags": [
+    "Source prose contradiction (book p.96, PDF p.120 under PP6M): Text prints 'There are no corresponding PP6M doses for 25mg, 50mg, 75mg of PP1M or for 263mg and 350mg of PP3M.' This is an apparent typographical error for '175mg and 263mg of PP3M', because the preceding sentence, Table 1.21 (p.96), and Table 1.22 (p.97) all explicitly convert 350mg PP3M -> 700mg PP6M."
+  ],
+  "status": "approved"
+}

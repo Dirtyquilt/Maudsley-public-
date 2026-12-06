@@ -1,0 +1,215 @@
+{
+  "id": "ch10-bariatric-surgery-p1",
+  "title": "Bariatric Surgery (Part 1 of 2): PK Mechanisms, Formulations, Antidepressants (Table 10.16), Antipsychotics (Table 10.17) & Mood Stabilisers (Table 10.18)",
+  "is_example": false,
+  "type": "special_population",
+  "section_group": "doses_titration",
+  "condition_tags": [
+    "cardiac-metabolic-endocrine-comorbidities"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "aripiprazole",
+    "asenapine",
+    "brexpiprazole",
+    "bupropion",
+    "carbamazepine",
+    "cariprazine",
+    "clozapine",
+    "dextromethorphan-bupropion",
+    "duloxetine",
+    "esketamine",
+    "fluoxetine",
+    "haloperidol",
+    "iloperidone",
+    "lamotrigine",
+    "lithium",
+    "lumateperone",
+    "lurasidone",
+    "mirtazapine",
+    "olanzapine",
+    "paliperidone",
+    "quetiapine",
+    "risperidone",
+    "sertraline",
+    "valproate",
+    "venlafaxine",
+    "vortioxetine",
+    "ziprasidone"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 10.16: No bariatric absorption data — follow general post-bariatric monitoring recommendations",
+    "aripiprazole": "Table 10.17: Subtherapeutic levels post-RYGB on tablets corrected by switching to ORAL SUSPENSION; also available as LAI",
+    "asenapine": "Table 10.17 GOOD OPTION: Primarily absorbed via oral/sublingual mucosa -> bariatric malabsorption NOT expected (successful post-RYGB case report)",
+    "brexpiprazole": "Table 10.17: No data available on absorption after bariatric surgery",
+    "bupropion": "Table 10.16: In vitro model showed significantly HIGHER dissolution after RYGB -> potential INCREASED bioavailability",
+    "carbamazepine": "Table 10.18: CR levels can BOTH rise & fall post-surgery (50% fell in 8-case sleeve series w/ 2 relapses; 1 rose -> agranulocytosis) -> baseline & serial TDM, FBC, renal & LFTs",
+    "cariprazine": "Table 10.17: No absorption data — CRITICAL: oral contraceptive absorption may drop post-bariatric surgery -> use NON-ORAL highly effective contraception!",
+    "clozapine": "Table 10.17: 2 relapse cases post-RYGB -> pre-op & serial post-op TDM; actively treat common post-op CONSTIPATION; check pre-op SMOKING CESSATION & adjust dose!",
+    "dextromethorphan-bupropion": "Table 10.16: No studies of combined product; dextromethorphan liquid PK unchanged; bupropion in vitro dissolution HIGHER post-RYGB",
+    "duloxetine": "Table 10.16 — SUGGEST AVOID: Significant reduction in plasma levels post-bariatric surgery & high risk of discontinuation syndrome",
+    "esketamine": "Table 10.16 GOOD OPTION: Primarily absorbed via nasal mucosa -> problems after bariatric surgery NOT expected",
+    "fluoxetine": "Table 10.16: Among SSRIs, fluoxetine absorption appears the LEAST affected by bariatric surgery (though monitor all SSRIs)",
+    "haloperidol": "Table 10.17: Single case report shows post-RYGB plasma levels similar to standard literature",
+    "iloperidone": "Table 10.17: No data available on absorption after bariatric surgery",
+    "lamotrigine": "Table 10.18: Increased, decreased OR unchanged levels all possible post-surgery -> monitor closely for toxicity & loss of efficacy",
+    "lithium": "Table 10.18 CRITICAL TOXICITY RISK: Toxicity cases post-RYGB & sleeve -> switch to equivalent LITHIUM CITRATE SOLUTION in divided doses; fluid shifts, diet & weight loss alter clearance (see Part 2 weekly monitoring protocol!)",
+    "lumateperone": "Table 10.17: No data available on absorption after bariatric surgery",
+    "lurasidone": "Table 10.17 — CONSIDER SWITCHING PRE-OP: Must be taken with >=350 kcal food (perioperative intake restricted) -> marked drop in bioavailability & relapse post-GRDS/RYGB",
+    "mirtazapine": "Table 10.16: Plasma levels may drop significantly after RYGB or sleeve -> dose increase often needed (also watch appetite/weight gain)",
+    "olanzapine": "Table 10.17: Lower dose-adjusted levels & reduced in vitro dissolution post-RYGB reported (though 1 case stable without dose change)",
+    "paliperidone": "Table 10.17: Consider switching stable oral risperidone patients to equivalent PALIPERIDONE LAI",
+    "quetiapine": "Table 10.17: Dose-adjusted levels fall post-surgery -> switch to IMMEDIATE-RELEASE & divide doses >300 mg",
+    "risperidone": "Table 10.17: Consider switching stable patients to paliperidone LAI; RISPERIDONE LAI successfully used when oral tolerated poorly post-surgery",
+    "sertraline": "Table 10.16: Along with vortioxetine, sertraline absorption appears MOST affected by bariatric surgery (initial drop may rebound over months)",
+    "valproate": "Table 10.18: Reduced absorption post-malabsorptive surgery (case report) & weight loss may later necessitate dose reduction -> switch to LIQUID before surgery / avoid CR; baseline & ongoing TDM, FBC & LFTs; NON-ORAL contraception!",
+    "venlafaxine": "Table 10.16: Absorption of VENLAFAXINE MR CAPSULES appears NOT to be altered by RYGB",
+    "vortioxetine": "Table 10.16: Along with sertraline, vortioxetine absorption appears MOST affected by bariatric surgery",
+    "ziprasidone": "Table 10.17 — CONSIDER SWITCHING PRE-OP: Must be taken with >=500 kcal food -> high malabsorption risk perioperatively"
+  },
+  "synonyms": [
+    "RYGB",
+    "sleeve gastrectomy",
+    "gastric bypass psychotropics",
+    "Table 10.16",
+    "Table 10.17",
+    "Table 10.18"
+  ],
+  "source": {
+    "chapter": 10,
+    "section": "Bariatric surgery",
+    "book_pages": "849-852",
+    "pdf_pages": "873-876",
+    "tables_figures": [
+      "Table 10.16 Antidepressants in bariatric surgery (p.850)",
+      "Table 10.17 Antipsychotics in bariatric surgery (pp.851-852)",
+      "Table 10.18 Mood stabilisers in bariatric surgery (p.852)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Pre-Op Formulation Switch: Convert Modified-Release / Enteric-Coated -> Immediate-Release (IR), Liquid or Orodispersible (Avoid Tablets >10 mm)",
+      "drug_id": "",
+      "dose": "Switch MR/EC -> IR/liquid BEFORE surgery (exception: Venlafaxine MR capsules appear unaffected by RYGB); switch Lithium -> Lithium Citrate liquid; consider switching Lurasidone & Ziprasidone pre-op",
+      "evidence": "Prolonged-disintegration formulations fail reliably after restrictive/malabsorptive surgery (RYGB, GRDS, sleeve gastrectomy), and tablets >10 mm can obstruct restrictive pouches (pp.849-852)."
+    },
+    {
+      "drug": "Non-Oral / Mucosal Routes Bypass Malabsorption (Asenapine, Esketamine, Antipsychotic LAIs) + NON-ORAL Contraception for Teratogens",
+      "drug_id": "asenapine",
+      "dose": "Asenapine (sublingual) & Esketamine (intranasal) unaffected; Paliperidone/Risperidone/Aripiprazole LAIs avoid GI loss when oral malabsorption occurs",
+      "evidence": "Tables 10.16–10.18 (pp.850-852): Oral contraceptive absorption drops post-bariatric surgery — women on cariprazine or teratogenic mood stabilisers MUST use non-oral contraception."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "PROCEDURE TYPES, PK CHANGES & FORMULATION RULES (p.849): >1/3 of bariatric candidates take psychotropics. Procedures are: RESTRICTIVE (sleeve gastrectomy, gastric banding), MALABSORPTIVE (biliopancreatic diversion, jejunoileal bypass) or MIXED (Roux-en-Y gastric bypass [RYGB — most data], gastric reduction duodenal switch [GRDS]); malabsorptive/mixed procedures alter absorption most. PK shifts include altered gastric pH/mixing/emptying, smaller absorptive area, adipose loss (lipid-soluble Vd), improved liver function & altered renal clearance — plus bypassed bile salts, enzymes/transporters & intestinal-wall metabolism in malabsorptive surgery. FORMULATION RULES: Switch MR/EC to IMMEDIATE-RELEASE before surgery; prefer LIQUID or ORODISPERSIBLE preparations if malabsorption suspected; AVOID VERY LARGE TABLETS (>10 mm diameter — risk of pouch obstruction).",
+      "drug": "Switch MR/EC to IR/liquid/orodispersible & avoid tablets >10 mm",
+      "drug_id": "",
+      "dose": "Baseline validated mental-state scales & TDM before surgery (do NOT pre-emptively escalate doses)",
+      "duration": "Monitor closely post-op — early malabsorption can later normalise!",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "ANTIDEPRESSANTS & ANTIPSYCHOTICS AFTER BARIATRIC SURGERY (pp.850-852, Tables 10.16–10.17): (1) ANTIDEPRESSANTS: SSRIs often drop initially post-RYGB/sleeve (discontinuation/relapse risk) then REBOUND within months -> dose increases may be temporary! SERTRALINE & VORTIOXETINE are MOST affected; FLUOXETINE LEAST. SUGGEST AVOIDING DULOXETINE (marked level drop + withdrawal); VENLAFAXINE MR capsules appear UNAFFECTED by RYGB; MIRTAZAPINE drops significantly (often needs higher dose; watch weight gain); TCAs may RISE after major weight loss -> monitor levels/reduce dose; BUPROPION shows HIGHER in vitro dissolution post-RYGB; ESKETAMINE nasal spray unaffected. WARNING: Serotonergic antidepressants likely increase post-bariatric GASTRIC BLEEDING risk! (2) ANTIPSYCHOTICS: CONSIDER SWITCHING LURASIDONE (needs 350 kcal) & ZIPRASIDONE (needs 500 kcal) BEFORE surgery! ASENAPINE unaffected (sublingual). ARIPIPRAZOLE switch to suspension or LAI if subtherapeutic. CLOZAPINE: pre/post TDM, aggressively manage common post-op CONSTIPATION, & adjust for pre-op SMOKING CESSATION! QUETIAPINE: switch to IR & divide doses >300 mg. RISPERIDONE: consider paliperidone LAI or risperidone LAI (avoid routine pre-op depot switch unless stable/malabsorbing). Perform PRE- AND POST-OP ECGs (bariatric surgery adds cardiac stressors for QTc prolongation!).",
+      "drug": "Avoid Duloxetine; switch Lurasidone/Ziprasidone pre-op; monitor Clozapine TDM/constipation/smoking & ECG",
+      "drug_id": "clozapine",
+      "dose": "Quetiapine: IR & divide >300 mg; Aripiprazole: suspension/LAI if low levels; Cariprazine: non-oral contraception",
+      "duration": "Pre-op & post-op ECG + close relapse/withdrawal surveillance",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "MOOD STABILISERS AFTER BARIATRIC SURGERY (p.852, Table 10.18): (1) LITHIUM (NARROW TI — TOXICITY CASES POST-RYGB & SLEEVE!): Switch to equivalent LITHIUM CITRATE SOLUTION in divided doses; pre-op diet changes, post-op malabsorption, fluid shifts & weight loss (obesity raises lithium clearance -> weight loss LOWERS clearance -> TOXICITY!) require weekly post-op monitoring (see Part 2!). (2) VALPROATE: Switch to LIQUID before surgery (or if malabsorption on EC tablets), AVOID CR preparations; baseline & ongoing TDM, FBC & LFTs; dose REDUCTIONS may be required after weight loss; monitor clinical toxicity even at normal total levels. (3) CARBAMAZEPINE: CR levels unpredictably fall (50% in sleeve series -> relapse) OR rise (agranulocytosis case) -> baseline & ongoing TDM, FBC, renal & LFTs. (4) LAMOTRIGINE: Levels may rise, fall or stay unchanged -> close clinical monitoring. (5) CONTRACEPTION: Oral contraceptive absorption drops post-surgery -> MANDATORY NON-ORAL CONTRACEPTION for women on teratogenic mood stabilisers (or cariprazine)!",
+      "drug": "Switch Lithium -> Lithium Citrate liquid & Valproate -> Liquid (avoid CR); use NON-ORAL contraception",
+      "drug_id": "lithium",
+      "dose": "Baseline & serial TDM, FBC & LFTs for valproate/carbamazepine; strict weekly lithium/renal protocol (Part 2)",
+      "duration": "See Part 2 (pp.853-856) for Perioperative Lithium Protocol, Table 10.19, Boxes 10.5–10.6, Weight Regain & Alcohol/Suicide Risks",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Patient stable on lurasidone or ziprasidone is scheduled for bariatric surgery",
+      "action": "Proactively consider switching to an alternative antipsychotic BEFORE surgery — lurasidone requires >=350 kcal and ziprasidone requires >=500 kcal with each dose for adequate absorption, which is impossible during perioperative caloric restriction and risks rapid psychotic relapse."
+    },
+    {
+      "condition": "Patient on clozapine is preparing for bariatric surgery",
+      "action": "Measure baseline clozapine plasma levels pre-op, aggressively monitor and treat constipation (common post-surgery -> CIGH risk), check for pre-op smoking cessation (requires clozapine dose reduction!), and perform serial post-op TDM and ECGs."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Tables 10.16–10.18: Psychotropic Adjustments for Bariatric Surgery (pp.850-852)",
+      "headers": [
+        "Class & Drug",
+        "Expected Post-Op Change",
+        "Practical Action"
+      ],
+      "rows": [
+        [
+          "SSRIs (Sertraline/Vortioxetine most; Fluoxetine least)",
+          "Initial drop -> withdrawal/relapse; may rebound over months",
+          "Monitor closely (dose increases may be temporary); watch post-op GI bleeding"
+        ],
+        [
+          "Duloxetine / Venlafaxine MR",
+          "Duloxetine drops markedly; Venlafaxine MR unaffected by RYGB",
+          "AVOID duloxetine (discontinuation risk); venlafaxine MR acceptable"
+        ],
+        [
+          "Mirtazapine / TCAs / Bupropion / Esketamine",
+          "Mirtazapine drops; TCAs rise post-weight loss; Bupropion higher dissolution; Esketamine unaffected",
+          "Watch TCA toxicity post-weight loss; esketamine nasal spray unaffected"
+        ],
+        [
+          "Lurasidone / Ziprasidone",
+          "High malabsorption (need 350 / 500 kcal food!)",
+          "CONSIDER SWITCHING BEFORE SURGERY"
+        ],
+        [
+          "Clozapine / Quetiapine / Aripiprazole / Risperidone / Asenapine",
+          "Clozapine relapses; Quetiapine/Olanzapine/Aripiprazole levels drop; Asenapine unaffected",
+          "Clozapine: TDM + constipation + smoking check; Quetiapine: IR & divide >300mg; Aripiprazole: suspension/LAI; Asenapine sublingual unaffected; pre/post ECG"
+        ],
+        [
+          "Lithium / Valproate / Carbamazepine / Lamotrigine",
+          "Lithium TOXICITY (weight/fluid shifts); Valproate drops then weight-loss rise; CBZ/LTG unpredictable",
+          "Lithium -> citrate liquid + weekly TDM (Part 2); Valproate -> liquid, avoid CR; CBZ/VPA: TDM+FBC+LFTs; NON-ORAL contraception!"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Pre-op & post-op ECG (QTc), TDM (clozapine, lithium, valproate, carbamazepine, TCAs), FBC, LFTs, renal function, bowel chart & smoking status",
+      "when": "Pre-operatively and closely throughout first post-operative year",
+      "action_threshold": "Act promptly on withdrawal symptoms, relapse, toxicity (especially lithium & weight-loss TCA/valproate rises), constipation (clozapine) or GI bleeding (SSRIs)."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "Oral contraceptive absorption is reduced after bariatric surgery — women taking cariprazine or teratogenic mood stabilisers (valproate, carbamazepine, topiramate, lithium) MUST use NON-ORAL highly effective contraception.",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "Renal function shifts after weight loss alter lithium & renally cleared drug levels.",
+    "hepatic": "Hepatic function often improves after weight loss, altering drug metabolism.",
+    "cardiac": "Bariatric surgery adds cardiac stressors for QTc prolongation — perform ECG BEFORE and AFTER surgery (Ref 36).",
+    "substance_use": "Pre-op smoking cessation markedly elevates clozapine levels — adjust clozapine dose accordingly!"
+  },
+  "warnings": [
+    "LITHIUM TOXICITY POST-BARIATRIC SURGERY: Switch to lithium citrate liquid in divided doses & follow strict weekly post-op level/renal monitoring (Part 2) — weight loss reduces lithium clearance and dehydration spikes levels!",
+    "AVOID DULOXETINE (marked drop + withdrawal) and CONSIDER SWITCHING LURASIDONE (350 kcal) & ZIPRASIDONE (500 kcal) BEFORE SURGERY.",
+    "NON-ORAL CONTRACEPTION MANDATORY for women on cariprazine or teratogenic mood stabilisers (oral contraceptive absorption fails post-surgery!).",
+    "SEROTONERGIC ANTIDEPRESSANTS increase post-bariatric gastric bleeding risk; CLOZAPINE carries heightened post-op constipation, relapse & smoking-cessation toxicity risks; monitor PRE- & POST-OP ECGs."
+  ],
+  "notes": [
+    "See Part 2 (pp.853-856) for the step-by-step Perioperative Lithium Protocol, Miscellaneous Agents (Table 10.19), Boxes 10.5–10.6, Weight Regain, Alcohol PK & Post-Op Suicide/Opioid Risks."
+  ],
+  "verify_flags": [
+    "Mismatched reference citations (Book pp.851-852 & 856 | PDF pp.875-876 & 880): Table 10.17 Clozapine cites Refs 23-25 where Ref 23 is an IV VALPROATE post-bypass case report (Kaltsounis 2000), and Table 10.18 Valproate cites Refs 7, 41, 42 where Ref 41 is a LITHIUM toxicity post-sleeve gastrectomy review (Dahan 2019)."
+  ],
+  "status": "approved"
+}

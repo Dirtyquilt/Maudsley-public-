@@ -1,0 +1,347 @@
+{
+  "id": "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+  "title": "Psychotropic Drugs and Cytochrome (CYP) Function (Part 1 of 2): CYP1A2–3A4 Pathways (Table 11.5), P-Glycoprotein & UGT Conjugation",
+  "is_example": false,
+  "type": "interaction",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "cyp-smoking-alcohol-interactions"
+  ],
+  "drug_tags": [
+    "agomelatine",
+    "alprazolam",
+    "amitriptyline",
+    "aripiprazole",
+    "asenapine",
+    "atomoxetine",
+    "blonanserin",
+    "brexpiprazole",
+    "buprenorphine",
+    "bupropion",
+    "buspirone",
+    "carbamazepine",
+    "cariprazine",
+    "chlorpromazine",
+    "citalopram",
+    "clomipramine",
+    "clonazepam",
+    "clozapine",
+    "deutetrabenazine",
+    "dexamfetamine",
+    "diazepam",
+    "disulfiram",
+    "donepezil",
+    "dosulepin",
+    "doxepin",
+    "duloxetine",
+    "escitalopram",
+    "fluoxetine",
+    "fluphenazine",
+    "fluvoxamine",
+    "galantamine",
+    "haloperidol",
+    "iloperidone",
+    "imipramine",
+    "lamotrigine",
+    "lemborexant",
+    "levomepromazine",
+    "lumateperone",
+    "lurasidone",
+    "melatonin",
+    "memantine",
+    "methadone",
+    "mianserin",
+    "midazolam",
+    "mirtazapine",
+    "moclobemide",
+    "modafinil",
+    "nitrazepam",
+    "nortriptyline",
+    "olanzapine",
+    "paliperidone",
+    "paroxetine",
+    "perphenazine",
+    "pimavanserin",
+    "pimozide",
+    "quetiapine",
+    "reboxetine",
+    "risperidone",
+    "sertindole",
+    "sertraline",
+    "st-johns-wort",
+    "suvorexant",
+    "topiramate",
+    "tranylcypromine",
+    "trazodone",
+    "trifluoperazine",
+    "trimipramine",
+    "valbenazine",
+    "valproate",
+    "venlafaxine",
+    "vilazodone",
+    "vortioxetine",
+    "zaleplon",
+    "ziprasidone",
+    "zolpidem",
+    "zopiclone",
+    "zuclopenthixol"
+  ],
+  "drug_roles": {
+    "agomelatine": "Table 11.5: PREDOMINANT CYP1A2 substrate (minor 2C9*, 2C19*)",
+    "alprazolam": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "amitriptyline": "Table 11.5: PREDOMINANT CYP2D6 inhibitor; substrate of 2C9, 2C19, 2D6, 3A4 (minor 1A2*)",
+    "aripiprazole": "Table 11.5: PREDOMINANT CYP2D6 & CYP3A4 substrate",
+    "asenapine": "Table 11.5: PREDOMINANT CYP1A2 & CYP2D6 inhibitor (Ref 4); possible CYP3A4 inducer ('Asenapine?')",
+    "atomoxetine": "Table 11.5: PREDOMINANT CYP2D6 substrate; also CYP2C19 substrate; minor CYP3A4 inhibitor*",
+    "blonanserin": "Table 11.5: PREDOMINANT CYP3A4 substrate (spelled 'Blonaserin' in source)",
+    "brexpiprazole": "Table 11.5: PREDOMINANT CYP2D6 & CYP3A4 substrate",
+    "buprenorphine": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor CYP2B7*)",
+    "bupropion": "Table 11.5: PREDOMINANT CYP2B6 substrate & PREDOMINANT CYP2D6 inhibitor; also 2E1 substrate (minor 1A2*, 2A6*, 2C9*, 3A4*)",
+    "buspirone": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "carbamazepine": "Table 11.5: PREDOMINANT CYP1A2 & CYP3A4 inducer (also induces 2C9, 2C19; minor 2B6*); PREDOMINANT CYP3A4 substrate (minor 2C19*)",
+    "cariprazine": "Table 11.5: PREDOMINANT CYP3A4 substrate; also CYP2D6 substrate",
+    "chlorpromazine": "Table 11.5: Substrate of 1A2, 2D6, 3A4; inhibitor of CYP2D6",
+    "citalopram": "Table 11.5: Substrate of 2C19, 2D6, 3A4; minor CYP2D6 inhibitor*",
+    "clomipramine": "Table 11.5: PREDOMINANT CYP2D6 substrate (minor 1A2*, 2C19*, 3A4*); CYP2D6 inhibitor",
+    "clonazepam": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "clozapine": "Table 11.5: PREDOMINANT CYP1A2 substrate (minor 2D6*, 3A4*); CYP2D6 inhibitor; CYP3A4 inducer (Ref 6)",
+    "deutetrabenazine": "Table 11.5: PREDOMINANT CYP2D6 substrate",
+    "dexamfetamine": "Table 11.5: 'Amfetamines' listed as PREDOMINANT CYP2D6 substrates",
+    "diazepam": "Table 11.5: Substrate of CYP2C19 & CYP3A4",
+    "disulfiram": "Table 11.5: PREDOMINANT CYP2E1 inhibitor",
+    "donepezil": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor CYP2D6*)",
+    "dosulepin": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "doxepin": "Table 11.5: Substrate of CYP2C9 & CYP2D6; CYP2D6 inhibitor",
+    "duloxetine": "Table 11.5: PREDOMINANT CYP1A2 substrate & PREDOMINANT CYP2D6 inhibitor; also CYP2D6 substrate",
+    "escitalopram": "Table 11.5: PREDOMINANT CYP2C19 substrate (also 2D6, minor 3A4*); inhibitor of 2D6 (minor 2C19*)",
+    "fluoxetine": "Table 11.5: PREDOMINANT CYP2D6 substrate; PREDOMINANT inhibitor of CYP2C19, CYP2D6 & CYP3A4 (see verify_flags; minor 2B6*, 2C9* inhibitor; minor 2C9*, 2C19*, 3A4* substrate)",
+    "fluphenazine": "Table 11.5: PREDOMINANT CYP2D6 substrate (also 1A2); CYP2D6 inhibitor",
+    "fluvoxamine": "Table 11.5: PREDOMINANT CYP1A2 inhibitor (also inhibits 2B6, 2C9, 2C19, 3A4, minor 2D6*); substrate of 1A2 & 2D6",
+    "galantamine": "Table 11.5: PREDOMINANT CYP2D6 & CYP3A4 substrate",
+    "haloperidol": "Table 11.5: Substrate of 1A2, 2D6, 3A4; CYP2D6 inhibitor",
+    "iloperidone": "Table 11.5: PREDOMINANT CYP2D6 substrate; inhibitor of 1A2, 2C19, 2D6, 3A4",
+    "imipramine": "Table 11.5: PREDOMINANT CYP2D6 substrate (also 3A4; minor 1A2*, 2C19*)",
+    "lamotrigine": "p.883: PRIMARILY metabolised by UGT (inhibited by valproate!). Table 11.5 also lists bold CYP2C9 substrate — see verify_flags!",
+    "lemborexant": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "levomepromazine": "Table 11.5: PREDOMINANT CYP3A4 substrate (also 1A2); inhibitor of 1A2, 2D6, 3A4; CYP3A4 inducer (Ref 6)",
+    "lumateperone": "p.883 & Table 11.5: PREDOMINANT CYP3A4 substrate; also metabolised by UGT, CYP1A2 & CYP2C8",
+    "lurasidone": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "melatonin": "Table 11.5: PREDOMINANT CYP1A2 substrate (also 2C19); inhibitor of CYP1A2 & CYP2C19 (Ref 5)",
+    "memantine": "Table 11.5: CYP2B6 inhibitor",
+    "methadone": "Table 11.5: PREDOMINANT CYP3A4 substrate (also 2C19; minor 2B6*, 2D6*); minor CYP2D6 inhibitor*",
+    "mianserin": "Table 11.5: PREDOMINANT CYP2D6 substrate",
+    "midazolam": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "mirtazapine": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor 1A2*, 2D6*)",
+    "moclobemide": "Table 11.5: Substrate of 2C19 & 2D6; inhibitor of 1A2, 2C19 & 2D6",
+    "modafinil": "Table 11.5: PREDOMINANT CYP3A4 inducer (minor 1A2*, 2B6* inducer); inhibitor of 2C9 & 2C19; CYP3A4 substrate",
+    "nitrazepam": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "nortriptyline": "Table 11.5: PREDOMINANT CYP2D6 substrate",
+    "olanzapine": "p.883 & Table 11.5: PREDOMINANT CYP1A2 & CYP2D6 substrate; also metabolised by UGT",
+    "paliperidone": "Table 11.5: CYP3A4 substrate (note: primarily renally excreted unchanged)",
+    "paroxetine": "Table 11.5: PREDOMINANT CYP2D6 & CYP3A4 inhibitor (see verify_flags; minor 2B6* inhibitor); CYP2D6 substrate",
+    "perphenazine": "Table 11.5: PREDOMINANT CYP2D6 substrate (also 1A2, 3A4); inhibitor of 1A2, 2D6 & 3A4",
+    "pimavanserin": "Table 11.5: PREDOMINANT CYP3A4 substrate (also CYP2D6 substrate)",
+    "pimozide": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor 1A2*, 2D6*)",
+    "quetiapine": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor CYP2D6*)",
+    "reboxetine": "Table 11.5: PREDOMINANT CYP3A4 substrate; minor inhibitor of CYP2D6* & CYP3A4*",
+    "risperidone": "Table 11.5: PREDOMINANT CYP2D6 substrate (minor CYP3A4*); CYP2D6 inhibitor",
+    "sertindole": "Table 11.5: PREDOMINANT CYP2D6 & CYP3A4 substrate",
+    "sertraline": "Table 11.5: Substrate of CYP2D6 (minor 2B6*, 2C9*, 2C19*, 3A4*); minor inhibitor of CYP2B6* & CYP2D6*",
+    "st-johns-wort": "Table 11.5 (SJW): PREDOMINANT CYP3A4 inducer; also induces CYP2C9 & CYP2C19",
+    "suvorexant": "Table 11.5: PREDOMINANT CYP3A4 substrate (also CYP2C19 substrate)",
+    "topiramate": "p.883 & Table 11.5: Metabolised by UGT; CYP2C19 inhibitor; CYP3A4 inducer",
+    "tranylcypromine": "Table 11.5: CYP2A6 inhibitor",
+    "trazodone": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor CYP2D6*)",
+    "trifluoperazine": "p.883: UGT enzymes involved in metabolism",
+    "trimipramine": "Table 11.5: PREDOMINANT CYP2D6 substrate (minor 2C19*, 3A4*)",
+    "valbenazine": "Table 11.5: PREDOMINANT CYP3A4 substrate (also CYP2D6 substrate)",
+    "valproate": "p.883 & Table 11.5: POTENT UGT INHIBITOR (major lamotrigine interaction!); PREDOMINANT CYP2C9 substrate (also 2C19); CYP2C9 inhibitor",
+    "venlafaxine": "Table 11.5: PREDOMINANT CYP2D6 substrate (also CYP3A4); minor CYP2D6 inhibitor*",
+    "vilazodone": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "vortioxetine": "Table 11.5: PREDOMINANT CYP2D6 substrate",
+    "zaleplon": "Table 11.5: PREDOMINANT CYP3A4 substrate",
+    "ziprasidone": "Table 11.5: PREDOMINANT CYP3A4 substrate; minor inhibitor of CYP2D6* & CYP3A4*",
+    "zolpidem": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor CYP1A2*)",
+    "zopiclone": "Table 11.5: PREDOMINANT CYP3A4 substrate (minor CYP2C8*)",
+    "zuclopenthixol": "Table 11.5: PREDOMINANT CYP2D6 substrate (also CYP3A4 substrate)"
+  },
+  "synonyms": [
+    "Table 11.5",
+    "cytochrome P450",
+    "CYP1A2",
+    "CYP2D6",
+    "CYP3A4",
+    "CYP2C19",
+    "CYP2C9",
+    "P-glycoprotein",
+    "UGT glucuronidation"
+  ],
+  "source": {
+    "chapter": 11,
+    "section": "Psychotropic drugs and cytochrome (CYP) function",
+    "book_pages": "883-887",
+    "pdf_pages": "907-911",
+    "tables_figures": [
+      "Table 11.5 Effects of psychotropics on CYP function (pp.884-887)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "High-Impact Psychotropic CYP Inhibitors & Inducers (Table 11.5 Bold Drivers)",
+      "drug_id": "fluvoxamine",
+      "dose": "Potent inhibitors: Fluvoxamine (1A2), Fluoxetine (2C19/2D6), Paroxetine (2D6), Bupropion (2D6), Duloxetine (2D6), Asenapine (1A2/2D6), Amitriptyline (2D6), Disulfiram (2E1) | Potent inducers: Carbamazepine (1A2/3A4), St John's Wort (3A4), Modafinil (3A4), Phenobarbital/Phenytoin",
+      "evidence": "Maudsley 15e (pp.883-887, Table 11.5): Bold entries indicate predominant metabolic pathways or predominant enzyme inhibition/induction. Non-psychotropic CYP perpetrators are NOT listed in Table 11.5."
+    },
+    {
+      "drug": "Beyond CYPs: P-Glycoprotein (P-gp) Efflux & UGT Phase II Conjugation (Valproate–Lamotrigine!)",
+      "drug_id": "valproate",
+      "dose": "Valproate potently inhibits UGT -> major rise in lamotrigine levels (rash/SJS risk); UGT also clears lumateperone, olanzapine, topiramate & trifluoperazine",
+      "evidence": "Maudsley 15e (p.883): P-gp in gut wall, testes & blood–brain barrier actively ejects drugs (many CYP3A4 substrates are also P-gp substrates); P-gp inhibitors increase uptake and inducers decrease uptake."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "NON-CYP MECHANISMS & PREDICTION LIMITS (p.883): Predicting clinical PK interactions is complex because (1) many drugs use multiple pathways so an alternative enzyme compensates when one is inhibited, (2) CYPs operate outside the liver (gut, brain — psychotropic effects on brain CYPs can differ markedly from hepatic CYPs), (3) P-GLYCOPROTEIN (P-gp) actively pumps diffused drugs back out across the gut wall, testes & blood–brain barrier (inhibitors raise uptake, inducers lower uptake; strong overlap with CYP3A4 substrates), and (4) UGT (UDP-glucuronosyltransferase) drives phase II conjugation — VALPROATE is a potent UGT inhibitor (explaining its major interaction with LAMOTRIGINE); UGT also metabolises lumateperone, olanzapine, topiramate & trifluoperazine. TABLE 11.5 LEGEND: UPPERCASE/BOLD = predominant pathway or predominant inhibition/induction; '*' = minor (not clinically significant); plain text = unclear/unknown clinical significance.",
+      "drug": "Check CYP + P-gp + UGT pathways together (especially valproate UGT inhibition of lamotrigine)",
+      "drug_id": "lamotrigine",
+      "dose": "Remember Table 11.5 lists psychotropics ONLY — always screen non-psychotropic CYP perpetrators separately",
+      "duration": "See Part 2 (pp.888-891) for CYP pharmacogenetics & ancestry phenotype tables (Table 11.6)",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "CYP1A2, CYP2A6, CYP2B6, CYP2B7, CYP2C8, CYP2C9 & CYP2C19 HIGHLIGHTS (pp.884-885, Table 11.5): (1) CYP1A2: Predominant substrates = AGOMELATINE, CLOZAPINE, DULOXETINE, MELATONIN, OLANZAPINE, RAMELTEON (others: caffeine, chlorpromazine, fluphenazine, fluvoxamine, haloperidol, levomepromazine, lumateperone, perphenazine). Predominant inhibitors = FLUVOXAMINE, ASENAPINE (Ref 4). Predominant inducers = CARBAMAZEPINE, PHENOBARBITAL, 'BARBITURATES' (plus smoking — see Smoking topic!). (2) CYP2B6: Predominant substrate = BUPROPION (also nicotine; minor methadone*, sertraline*). (3) CYP2C9: Predominant substrates = VALPROATE (and bold Lamotrigine — see verify_flags!); inhibitors = fluvoxamine, modafinil, valproate; inducers = carbamazepine, SJW. (4) CYP2C19: Predominant substrate = ESCITALOPRAM (also amitriptyline, atomoxetine, citalopram, diazepam, melatonin, methadone, moclobemide, phenytoin, suvorexant, valproate); predominant inhibitor = FLUOXETINE (also fluvoxamine, iloperidone, melatonin, moclobemide, modafinil, topiramate); inducers = carbamazepine, SJW.",
+      "drug": "Key CYP1A2/2B6/2C9/2C19 pairs: Fluvoxamine->Clozapine/Olanzapine/Agomelatine/Duloxetine; Carbamazepine/SJW induction",
+      "drug_id": "clozapine",
+      "dose": "Fluvoxamine potently inhibits CYP1A2 (dramatic clozapine/agomelatine/melatonin elevation)",
+      "duration": "Verify all co-prescribed psychotropics & non-psychotropics",
+      "if_no_response": ""
+    },
+    {
+      "n": 3,
+      "action": "CYP2D6, CYP2E1 & CYP3A4 HIGHLIGHTS (pp.886-887, Table 11.5): (1) CYP2D6 (NO known inducers!): Predominant substrates = AMFETAMINES, ARIPIPRAZOLE, ATOMOXETINE, BREXPIPRAZOLE, CLOMIPRAMINE, DEUTETRABENAZINE, FLUOXETINE, FLUPHENAZINE, GALANTAMINE, ILOPERIDONE, IMIPRAMINE, MIANSERIN, NORTRIPTYLINE, OLANZAPINE, PERPHENAZINE, RISPERIDONE, SERTINDOLE, TRIMIPRAMINE, VENLAFAXINE, VORTIOXETINE, ZUCLOPENTHIXOL. Predominant inhibitors = AMITRIPTYLINE, ASENAPINE, BUPROPION, DULOXETINE, FLUOXETINE, PAROXETINE. (2) CYP2E1: Substrates = bupropion, ethanol; predominant inhibitor = DISULFIRAM (also paracetamol); inducer = ethanol. (3) CYP3A4: Predominant substrates = ALFENTANIL, ALPRAZOLAM, ARIPIPRAZOLE, BLONANSERIN, BREXPIPRAZOLE, BUPRENORPHINE, BUSPIRONE, CARBAMAZEPINE, CARIPRAZINE, CLONAZEPAM, DONEPEZIL, DOSULEPIN, FENTANYL, ?FLURAZEPAM, GALANTAMINE, LEMBOREXANT, LEVOMEPROMAZINE, LUMATEPERONE, LURASIDONE, METHADONE, MIDAZOLAM, MIRTAZAPINE, NITRAZEPAM, PIMAVANSERIN, PIMOZIDE, QUETIAPINE, REBOXETINE, SERTINDOLE, SUVOREXANT, TRAZODONE, VALBENAZINE, VILAZODONE, ZALEPLON, ZIPRASIDONE, ZOLPIDEM, ZOPICLONE. Predominant inducers = CARBAMAZEPINE, MODAFINIL, PHENOBARBITAL/BARBITURATES, PHENYTOIN, ST JOHN'S WORT (SJW), ASENAPINE? (also clozapine, levomepromazine [Ref 6], topiramate).",
+      "drug": "Key CYP2D6 & CYP3A4 pairs: Fluoxetine/Paroxetine/Bupropion/Duloxetine (2D6); Carbamazepine/SJW/Modafinil (3A4 induction)",
+      "drug_id": "carbamazepine",
+      "dose": "CYP2D6 has NO known enzyme inducers; CYP3A4 inducers (CBZ, SJW, modafinil) markedly lower quetiapine, lurasidone, clozapine, aripiprazole, pimozide & benzos",
+      "duration": "Check non-psychotropic 3A4 inhibitors (clarithromycin, azoles, ritonavir) & inducers (rifampicin) separately",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Adding valproate to lamotrigine (or vice versa)",
+      "action": "Valproate potently inhibits UGT conjugation and roughly doubles lamotrigine exposure — halve lamotrigine starting/target doses and follow strict slow titration to prevent SJS/TEN."
+    },
+    {
+      "condition": "Co-prescribing carbamazepine or St John's Wort with CYP3A4/CYP1A2 substrates (e.g. lurasidone, quetiapine, clozapine, aripiprazole, oral contraceptives)",
+      "action": "Expect marked reduction in substrate plasma levels and treatment failure (often contraindicated for lurasidone, pimavanserin, lumateperone, cariprazine & combined oral contraceptives)."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 11.5: Effects of Psychotropics on CYP Function (pp.884-887; UPPERCASE = Predominant, * = Minor)",
+      "headers": [
+        "CYP Isoenzyme",
+        "Substrates",
+        "Inhibitors",
+        "Inducers"
+      ],
+      "rows": [
+        [
+          "CYP1A2",
+          "AGOMELATINE, CLOZAPINE, DULOXETINE, MELATONIN, OLANZAPINE, RAMELTEON; caffeine, chlorpromazine, fluphenazine, fluvoxamine, haloperidol, levomepromazine, lumateperone, perphenazine; minor*: amitriptyline*, bupropion*, clomipramine*, imipramine*, mirtazapine*, pimozide*, zolpidem*",
+          "ASENAPINE (Ref 4), FLUVOXAMINE; iloperidone, levomepromazine, melatonin (Ref 5), moclobemide, perphenazine",
+          "BARBITURATES, CARBAMAZEPINE, PHENOBARBITAL; phenytoin; minor*: modafinil*"
+        ],
+        [
+          "CYP2A6",
+          "Caffeine, nicotine; minor*: bupropion*",
+          "Tranylcypromine",
+          "Phenobarbital"
+        ],
+        [
+          "CYP2B6",
+          "BUPROPION; nicotine; minor*: methadone*, sertraline*",
+          "Fluvoxamine, memantine; minor*: fluoxetine*, paroxetine*, sertraline*",
+          "Phenobarbital, phenytoin; minor*: carbamazepine*, modafinil*"
+        ],
+        [
+          "CYP2B7",
+          "Minor*: buprenorphine*",
+          "Not known",
+          "Not known"
+        ],
+        [
+          "CYP2C8",
+          "Lumateperone; minor*: zopiclone*",
+          "Not known",
+          "Not known"
+        ],
+        [
+          "CYP2C9",
+          "VALPROATE, LAMOTRIGINE (see verify_flags!); amitriptyline, doxepin, phenobarbital, phenytoin; minor*: agomelatine*, bupropion*, fluoxetine*, sertraline*",
+          "Fluvoxamine, modafinil, valproate; minor*: fluoxetine*",
+          "Carbamazepine, SJW"
+        ],
+        [
+          "CYP2C19",
+          "ESCITALOPRAM; amitriptyline, atomoxetine, citalopram, diazepam, melatonin, methadone, moclobemide, phenytoin, suvorexant, valproate; minor*: agomelatine*, carbamazepine*, clomipramine*, fluoxetine*, imipramine*, sertraline*, trimipramine*",
+          "FLUOXETINE; fluvoxamine, iloperidone, melatonin (Ref 5), moclobemide, modafinil, topiramate; minor*: escitalopram*",
+          "Carbamazepine, SJW"
+        ],
+        [
+          "CYP2D6",
+          "AMFETAMINES, ARIPIPRAZOLE, ATOMOXETINE, BREXPIPRAZOLE, CLOMIPRAMINE, DEUTETRABENAZINE, FLUOXETINE, FLUPHENAZINE, GALANTAMINE, ILOPERIDONE, IMIPRAMINE, MIANSERIN, NORTRIPTYLINE, OLANZAPINE, PERPHENAZINE, RISPERIDONE, SERTINDOLE, TRIMIPRAMINE, VENLAFAXINE, VORTIOXETINE, ZUCLOPENTHIXOL; amitriptyline, cariprazine, chlorpromazine, citalopram, doxepin, duloxetine, escitalopram, fluvoxamine, haloperidol, moclobemide, paroxetine, pimavanserin, sertraline, valbenazine; minor*: clozapine*, donepezil*, methadone*, mirtazapine*, pimozide*, quetiapine*, trazodone*",
+          "AMITRIPTYLINE, ASENAPINE (Ref 4), BUPROPION, DULOXETINE, FLUOXETINE, PAROXETINE; chlorpromazine, clomipramine, clozapine, doxepin, escitalopram, fluphenazine, haloperidol, iloperidone, levomepromazine, moclobemide, perphenazine, risperidone; minor*: citalopram*, fluvoxamine*, methadone*, reboxetine*, sertraline*, venlafaxine*, ziprasidone*",
+          "Not known"
+        ],
+        [
+          "CYP2E1",
+          "Bupropion, ethanol",
+          "DISULFIRAM; paracetamol",
+          "Ethanol"
+        ],
+        [
+          "CYP3A4",
+          "ALFENTANIL, ALPRAZOLAM, ARIPIPRAZOLE, BLONANSERIN, BREXPIPRAZOLE, BUPRENORPHINE, BUSPIRONE, CARBAMAZEPINE, CARIPRAZINE, CLONAZEPAM, DONEPEZIL, DOSULEPIN, FENTANYL, ?FLURAZEPAM, GALANTAMINE, LEMBOREXANT, LEVOMEPROMAZINE, LUMATEPERONE, LURASIDONE, METHADONE, MIDAZOLAM, MIRTAZAPINE, NITRAZEPAM, PIMAVANSERIN, PIMOZIDE, QUETIAPINE, REBOXETINE, SERTINDOLE, SUVOREXANT, TRAZODONE, VALBENAZINE, VILAZODONE, ZALEPLON, ZIPRASIDONE, ZOLPIDEM, ZOPICLONE; amitriptyline, chlorpromazine, citalopram, diazepam, haloperidol, imipramine, modafinil, paliperidone, perphenazine, venlafaxine, zuclopenthixol; minor*: bupropion*, clomipramine*, clozapine*, escitalopram*, fluoxetine*, risperidone*, sertraline*, trimipramine*",
+          "FLUOXETINE (see verify_flags!), PAROXETINE (see verify_flags!); fluvoxamine, iloperidone, levomepromazine, perphenazine; minor*: atomoxetine*, reboxetine*, ziprasidone*",
+          "ASENAPINE?, CARBAMAZEPINE, MODAFINIL, PHENOBARBITAL (& other barbiturates), PHENYTOIN, SJW; clozapine (Ref 6), levomepromazine (Ref 6), topiramate"
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Clinical toxicity/efficacy review, TDM (where applicable) & full medication reconciliation including OTC/herbal (St John's Wort) and non-psychotropic perpetrators",
+      "when": "Whenever starting, stopping or dose-adjusting any strong CYP/UGT/P-gp inhibitor or inducer",
+      "action_threshold": "Enzyme inhibition peaks rapidly (days) whereas induction/de-induction evolves over 1–2+ weeks — anticipate delayed loss of efficacy on adding inducers and delayed toxicity on stopping inducers."
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "CYP inhibition of QTc-prolonging substrates (e.g. pimozide, sertindole, citalopram, escitalopram, methadone, TCAs) sharply increases TdP arrhythmia risk.",
+    "substance_use": "Ethanol induces and competes for CYP2E1; tobacco smoke PAHs potently induce CYP1A2 (see dedicated Smoking & Alcohol topics)."
+  },
+  "warnings": [
+    "TABLE 11.5 COVERS PSYCHOTROPICS ONLY: Non-psychotropic CYP inhibitors (e.g. clarithromycin, azole antifungals, ritonavir, ciprofloxacin) and inducers (e.g. rifampicin) are NOT listed here and must always be checked separately.",
+    "VALPROATE + LAMOTRIGINE (UGT INHIBITION): Valproate potently inhibits UGT phase II conjugation — sharply raising lamotrigine exposure and serious rash risk.",
+    "FLUVOXAMINE (POTENT CYP1A2 INHIBITOR): Markedly raises clozapine, olanzapine, agomelatine, duloxetine & melatonin concentrations.",
+    "CARBAMAZEPINE & ST JOHN'S WORT (POTENT CYP3A4/1A2/2C/P-gp INDUCERS): Cause widespread subtherapeutic psychotropic levels and oral contraceptive failure."
+  ],
+  "notes": [
+    "Derived from SPCs/US labelling (August 2024), Hart 2024, AGNP 2017 & Flockhart Table (2024). See Part 2 (pp.888-891) for CYP pharmacogenetics and Table 11.6 ancestry phenotype distributions."
+  ],
+  "verify_flags": [
+    "Internal contradiction & pharmacology error (Book p.885 vs p.883 | PDF pp.909 vs 907, Table 11.5 CYP2C9): Lists 'Lamotrigine' in BOLD as a predominant CYP2C9 substrate, contradicting p.883 ('lamotrigine, a drug which is primarily metabolised by UGT') — lamotrigine is cleared via UGT1A4 glucuronidation, not CYP2C9.",
+    "Questionable CYP3A4 inhibitor classification (Book p.887 | PDF p.911, Table 11.5 CYP3A4): Lists both 'Fluoxetine' and 'Paroxetine' in BOLD as predominant CYP3A4 inhibitors (whereas both are classic potent CYP2D6 inhibitors; paroxetine has minimal CYP3A4 inhibition and fluoxetine/norfluoxetine is weak-to-moderate at CYP3A4).",
+    "Spelling typos (Book p.887 | PDF p.911, Table 11.5 CYP3A4): Prints 'Alfentanyl' (for Alfentanil), 'Blonaserin' (for Blonanserin), and ''and probably other barbituates'' (for barbiturates)."
+  ],
+  "status": "approved"
+}

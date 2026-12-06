@@ -1,0 +1,43 @@
+{
+  "id": "ketamine",
+  "generic_name": "Ketamine",
+  "drug_class": "Antidepressant (NMDA Antagonist)",
+  "brands": [],
+  "synonyms": [
+    "racemic ketamine"
+  ],
+  "topic_ids": [
+    "ch01-acutely-disturbed-or-violent-behaviour-p1",
+    "ch01-acutely-disturbed-or-violent-behaviour-p2",
+    "ch02-bipolar-depression-p1",
+    "ch02-bipolar-depression-p2",
+    "ch02-lithium-p1",
+    "ch03-antidepressant-induced-hyponatraemia",
+    "ch03-antidepressants-general-overview",
+    "ch03-anxiety-spectrum-disorders-p1",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-anxiety-spectrum-disorders-p3",
+    "ch03-drug-treatment-of-depression",
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch03-ketamine",
+    "ch03-management-of-treatment-resistant-depression-other-well-supporte",
+    "ch03-psychostimulants-in-depression",
+    "ch03-psychotic-depression",
+    "ch04-alcohol-dependence-p4",
+    "ch04-drug-induced-excited-state",
+    "ch04-drugs-of-misuse-a-summary",
+    "ch04-interactions-between-illicit-drugs-and-prescribed-psychotropic-d",
+    "ch04-opioid-dependence-p3",
+    "ch04-opioid-dependence-p5",
+    "ch05-depression-in-children-and-adolescents-p1",
+    "ch05-ocd-and-bdd-in-children-and-adolescents-p2",
+    "ch05-ptsd-in-children-and-adolescents",
+    "ch06-dementia-p3",
+    "ch06-depression-in-older-adults",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch09-eating-disorders",
+    "ch13-psychotropics-in-overdose-p1",
+    "ch14-prescribing-drugs-outside-their-licensed-indications-off-label-p"
+  ],
+  "is_example": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": "lofepramine",
+  "generic_name": "Lofepramine",
+  "drug_class": "Antidepressant (TCA)",
+  "brands": [
+    "Gamanil"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch03-antidepressant-induced-arrhythmia",
+    "ch03-antidepressant-induced-hyponatraemia",
+    "ch03-antidepressants-and-sexual-dysfunction",
+    "ch03-antidepressants-relative-adverse-effects-a-rough-guide",
+    "ch03-anxiety-spectrum-disorders-p2",
+    "ch03-cardiac-effects-of-antidepressants-summary",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-recognised-minimum-effective-doses-of-antidepressants",
+    "ch03-ssris-and-bleeding-p1",
+    "ch03-switching-antidepressants-p2",
+    "ch04-opioid-dependence-p4",
+    "ch06-a-guide-to-medication-doses-of-commonly-used-psychotropics-in-ol-p1",
+    "ch06-depression-in-older-adults",
+    "ch06-safer-prescribing-for-physical-conditions-in-dementia-p1",
+    "ch08-renal-impairment-p2",
+    "ch08-renal-impairment-p4",
+    "ch13-psychotropics-in-overdose-p1",
+    "ch14-restarting-psychotropic-medications-after-a-period-of-non-compli"
+  ],
+  "is_example": false
+}

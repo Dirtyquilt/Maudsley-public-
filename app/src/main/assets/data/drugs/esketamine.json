@@ -1,0 +1,29 @@
+{
+  "id": "esketamine",
+  "generic_name": "Esketamine",
+  "drug_class": "Antidepressant (NMDA Antagonist)",
+  "brands": [
+    "Spravato"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch02-bipolar-depression-p1",
+    "ch02-bipolar-depression-p2",
+    "ch03-antidepressant-induced-hyponatraemia",
+    "ch03-drug-interactions-with-antidepressants",
+    "ch03-drug-treatment-of-depression",
+    "ch03-electroconvulsive-therapy-and-psychotropic-drugs",
+    "ch03-introduction-to-depression",
+    "ch03-ketamine",
+    "ch03-management-of-treatment-resistant-depression-other-well-supporte",
+    "ch03-psychotic-depression",
+    "ch05-depression-in-children-and-adolescents-p1",
+    "ch06-depression-in-older-adults",
+    "ch09-borderline-personality-disorder-bpd",
+    "ch09-eating-disorders",
+    "ch10-bariatric-surgery-p1",
+    "ch13-driving-and-psychotropic-medicines",
+    "ch13-psychotropics-in-overdose-p1"
+  ],
+  "is_example": false
+}

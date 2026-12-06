@@ -1,0 +1,22 @@
+{
+  "id": "valbenazine",
+  "generic_name": "Valbenazine",
+  "drug_class": "VMAT-2 Inhibitor (Tardive Dyskinesia)",
+  "brands": [
+    "Ingrezza"
+  ],
+  "synonyms": [],
+  "topic_ids": [
+    "ch01-antipsychotic-associated-hyponatraemia",
+    "ch01-extrapyramidal-symptoms",
+    "ch01-treatment-of-tardive-dyskinesia",
+    "ch05-tics-and-tourettes-syndrome-in-children-and-adolescents",
+    "ch08-hepatic-impairment-p2",
+    "ch08-renal-impairment-p3",
+    "ch10-huntingtons-disease",
+    "ch11-psychotropic-drugs-and-cytochrome-cyp-function-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p1",
+    "ch15-biochemical-and-haematological-effects-of-psychotropics-p2"
+  ],
+  "is_example": false
+}

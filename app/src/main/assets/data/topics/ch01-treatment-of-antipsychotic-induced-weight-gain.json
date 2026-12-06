@@ -1,0 +1,270 @@
+{
+  "id": "ch01-treatment-of-antipsychotic-induced-weight-gain",
+  "title": "Treatment of antipsychotic-induced weight gain",
+  "is_example": false,
+  "type": "adverse_effect",
+  "section_group": "adverse_effects",
+  "condition_tags": [
+    "antipsychotic-metabolic-adverse-effects",
+    "schizophrenia"
+  ],
+  "drug_tags": [
+    "metformin",
+    "liraglutide",
+    "semaglutide",
+    "aripiprazole",
+    "ziprasidone",
+    "lurasidone",
+    "olanzapine",
+    "clozapine",
+    "amantadine",
+    "bupropion",
+    "naltrexone",
+    "fluvoxamine",
+    "melatonin",
+    "modafinil",
+    "reboxetine",
+    "topiramate"
+  ],
+  "drug_roles": {
+    "metformin": "drug of choice for prevention and treatment of antipsychotic-induced weight gain (500-2000mg/day; non-diabetic & diabetic patients; monitor vitamin B12)",
+    "liraglutide": "recommended GLP-1 agonist option (3mg/day SC) in pre-diabetic/diabetic patients and clozapine- or olanzapine-induced weight gain",
+    "semaglutide": "weekly SC GLP-1 agonist (up to 2mg/week) with case-series support where metformin has failed",
+    "aripiprazole": "first-choice switch option OR recommended adjunct (5-15mg/day) specifically for clozapine- or olanzapine-induced weight gain",
+    "ziprasidone": "lower-liability antipsychotic option to switch to for reversing weight gain",
+    "lurasidone": "lower-liability antipsychotic option to switch to for reversing weight gain",
+    "olanzapine": "high weight-gain liability; adjunctive aripiprazole, metformin, liraglutide, or olanzapine/samidorphan combination may mitigate gain",
+    "clozapine": "high weight-gain liability; metformin, adjunctive aripiprazole, liraglutide, exenatide LA, or orlistat (also helps constipation) have specific evidence",
+    "amantadine": "100-300mg/day; limited evidence for olanzapine weight gain, theoretical psychosis risk — not recommended",
+    "bupropion": "effective with calorie restriction; one small positive RCT in antipsychotic weight gain; appears not to worsen psychosis",
+    "naltrexone": "25-50mg/day monotherapy not recommended; bupropion + naltrexone lacks drug-induced weight gain data (not recommended but not ruled out)",
+    "fluvoxamine": "50mg/day attenuated clozapine weight gain in one short RCT, BUT markedly increases clozapine levels — extreme caution; not recommended",
+    "melatonin": "up to 5mg at night; small effect at best in olanzapine weight gain",
+    "modafinil": "up to 300mg/day; negative RCT in clozapine weight gain — not recommended",
+    "reboxetine": "4-8mg/day attenuates olanzapine weight gain and some metabolic changes (effective with betahistine)",
+    "topiramate": "up to 300mg/day reliably reduces weight (stronger for prevention than treatment), limited by sedation, confusion, and cognitive impairment"
+  },
+  "synonyms": [
+    "AIWG",
+    "weight gain",
+    "obesity",
+    "Table 1.32",
+    "GLP-1 agonist",
+    "olanzapine/samidorphan",
+    "orlistat"
+  ],
+  "source": {
+    "chapter": 1,
+    "section": "Treatment of antipsychotic-induced weight gain",
+    "book_pages": "144-149",
+    "pdf_pages": "168-173",
+    "tables_figures": [
+      "Table 1.32 (pp.145-146)"
+    ]
+  },
+  "provenance": "condensed",
+  "first_line": [
+    {
+      "drug": "Metformin",
+      "drug_id": "metformin",
+      "start_dose": "500mg/day (titrate as tolerated)",
+      "usual_dose": "500-2000mg/day",
+      "max_dose": "2000mg/day",
+      "route": "PO",
+      "frequency": "Daily (divided doses with meals)",
+      "notes": "Probably the drug of choice for prevention and treatment of antipsychotic-induced weight gain (especially when behavioural interventions/switching fail or immediate obesity risk exists). Ideal with diabetes or PCOS; increases risk of vitamin B12 deficiency."
+    },
+    {
+      "drug": "Aripiprazole (switch OR adjunct to clozapine/olanzapine)",
+      "drug_id": "aripiprazole",
+      "start_dose": "5mg/day (as adjunct)",
+      "usual_dose": "5-15mg/day (adjunct to clozapine or olanzapine)",
+      "max_dose": "15mg/day (adjunctive weight-gain dosing in Table 1.32)",
+      "route": "PO",
+      "frequency": "Once daily",
+      "notes": "Recommended possible adjunct specifically for clozapine- or olanzapine-induced weight gain; NOT recommended as adjunct to other antipsychotics. Switching to aripiprazole, ziprasidone, or lurasidone is an initial option alongside behavioural lifestyle programmes."
+    },
+    {
+      "drug": "Liraglutide",
+      "drug_id": "liraglutide",
+      "start_dose": "Standard SC titration per obesity labelling",
+      "usual_dose": "3mg/day (higher than diabetes max <=1.8mg/day)",
+      "max_dose": "3mg/day",
+      "route": "SC",
+      "frequency": "Once daily",
+      "notes": "Recommended GLP-1 agonist option in pre-diabetic/diabetic patients and clozapine- or olanzapine-induced weight gain. Well tolerated aside from GI disturbances."
+    }
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "action": "BASELINE & EARLY MONITORING: Record body weight (ideally also BMI and waist circumference) whenever starting or changing an antipsychotic. Weigh every 1-2 weeks for at least the first 6 months; then annually as a minimum. Rapid early gain (>=5% above baseline after 1 month) strongly predicts long-term weight gain and must trigger early preventative/remedial action.",
+      "drug": "",
+      "drug_id": "",
+      "dose": "",
+      "duration": "Every 1-2 weeks for >=6 months, then annually",
+      "if_no_response": ""
+    },
+    {
+      "n": 2,
+      "action": "BEHAVIOURAL LIFESTYLE INTERVENTIONS & ANTIPSYCHOTIC SWITCHING: Initiate structured behavioural lifestyle programmes (diet and physical activity — RCT meta-analyses support both prevention and treatment). Consider switching to a lower-liability antipsychotic (strongest reversal support for aripiprazole, ziprasidone, or lurasidone), balancing relapse/discontinuation risk. Stopping antipsychotics altogether is clinically inappropriate for most multi-episode schizophrenia patients.",
+      "drug": "Aripiprazole, Ziprasidone, or Lurasidone (switch)",
+      "drug_id": "aripiprazole",
+      "dose": "Therapeutic switch dosing",
+      "duration": "Ongoing with lifestyle support",
+      "if_no_response": "Effects of switching/augmentation are often modest; add pharmacological weight-loss therapy if behavioural measures or switching fail or obesity poses clear immediate physical risk."
+    },
+    {
+      "n": 3,
+      "action": "FIRST-CHOICE PHARMACOLOGICAL INTERVENTION — METFORMIN: Start metformin 500-2000mg/day (substantial evidence in non-diabetic patients, clozapine cohorts, and youth with ASD; ideal if diabetes or PCOS coexists). Monitor for vitamin B12 deficiency.",
+      "drug": "Metformin",
+      "drug_id": "metformin",
+      "dose": "500-2000mg/day",
+      "duration": "Ongoing review",
+      "if_no_response": "Consider GLP-1 agonist (liraglutide 3mg/day SC or semaglutide up to 2mg/week SC) or adjunctive aripiprazole (if on clozapine/olanzapine)."
+    },
+    {
+      "n": 4,
+      "action": "TARGETED ADJUNCTS & GLP-1 AGONISTS: For clozapine or olanzapine weight gain, consider adjunctive aripiprazole 5-15mg/day OR liraglutide 3mg/day SC (especially if pre-diabetic/diabetic) OR orlistat 120mg with meals up to TDS (for clozapine — reduces both weight and constipation; requires low-fat diet). Semaglutide up to 2mg/week SC may help when metformin fails. Topiramate up to 300mg/day reduces weight (better for prevention) but causes cognitive/sedative side effects. Bariatric surgery is reserved for rare severe refractory cases (efficacy in drug-induced weight gain remains uncertain).",
+      "drug": "Liraglutide / Semaglutide / Aripiprazole adjunct",
+      "drug_id": "liraglutide",
+      "dose": "Liraglutide 3mg/day SC; Semaglutide up to 2mg/week SC; Aripiprazole 5-15mg/day",
+      "duration": "Ongoing metabolic review",
+      "if_no_response": ""
+    }
+  ],
+  "branches": [
+    {
+      "condition": "Clozapine-induced weight gain",
+      "action": "Evidence-backed options include metformin (cohort prevention data), adjunctive aripiprazole 5-15mg/day, liraglutide 3mg/day SC (pre-diabetic RCT), exenatide LA (once-weekly GLP-1 agonist), or orlistat 120mg TDS with meals (also alleviates clozapine-induced constipation; trial weight benefit seen only in men). Avoid fluvoxamine (50mg/day) outside specialist settings due to marked elevation of clozapine plasma levels."
+    },
+    {
+      "condition": "Olanzapine-induced weight gain",
+      "action": "Consider switching to aripiprazole, ziprasidone, or lurasidone; or adding metformin 500-2000mg/day, adjunctive aripiprazole 5-15mg/day, liraglutide 3mg/day SC, or using the olanzapine/samidorphan combination (FDA approved 2021 to mitigate olanzapine weight gain; higher-quality confirmation still awaited)."
+    },
+    {
+      "condition": "Children and adolescents with ASD on antipsychotics",
+      "action": "Metformin has positive RCT and extension-study data for antipsychotic-induced weight gain in children and adolescents with autism spectrum disorder."
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1.32 Drug treatment of antipsychotic-induced weight gain (alphabetical, pp.145-146)",
+      "headers": [
+        "Drug & dose",
+        "Evidence & clinical recommendation"
+      ],
+      "rows": [
+        [
+          "Alpha-lipoic acid (1200mg/day)",
+          "Small short-term weight loss possible; limited data in AIWG. Not recommended."
+        ],
+        [
+          "Amantadine (100-300mg/day)",
+          "May attenuate olanzapine weight gain; insomnia & abdominal discomfort; theoretical risk of exacerbating psychosis. Evidence too limited to recommend."
+        ],
+        [
+          "Aripiprazole augmentation (5-15mg/day)",
+          "RCTs show weight loss & possible metabolic benefits with clozapine or olanzapine; safe, unlikely to worsen psychosis. Recommended possible option for clozapine/olanzapine; NOT recommended with other antipsychotics."
+        ],
+        [
+          "Betahistine (48mg/day)",
+          "May attenuate olanzapine weight gain; limited data. Not recommended."
+        ],
+        [
+          "Bupropion (formerly amfebutamone)",
+          "Effective in obesity with calorie restriction; unlikely to worsen psychosis (smoking cessation data); one small positive RCT in AIWG."
+        ],
+        [
+          "Bupropion + naltrexone (Contrave/Mysimba)",
+          "Approved for general weight management with diet/exercise; no AIWG data. Not recommended, though not ruled out."
+        ],
+        [
+          "Fluvoxamine (50mg/day)",
+          "One short RCT attenuated clozapine weight gain (higher clozapine:norclozapine ratio), BUT markedly increases clozapine levels — extreme caution. Evidence too limited to recommend."
+        ],
+        [
+          "Liraglutide (3mg/day SC)",
+          "GLP-1 agonist approved for obesity in non-diabetics (3mg/day > diabetes dose <=1.8mg). RCT shows significant loss in overweight pre-diabetics on olanzapine/clozapine + metabolic gains; GI side effects. Recommended in pre-diabetic/diabetic patients & clozapine weight gain. (Exenatide LA may also help in clozapine.)"
+        ],
+        [
+          "Melatonin (up to 5mg at night)",
+          "One small RCT attenuated olanzapine weight gain; other trials negative; effect small if any."
+        ],
+        [
+          "Metformin (500-2000mg/day)",
+          "Drug of choice: substantial non-diabetic data (mainly olanzapine), 2022 Cochrane review ('low-certainty' prevention), clozapine prevention cohort, positive paediatric ASD RCT/extension. Ideal with diabetes or PCOS. Increases risk of vitamin B12 deficiency."
+        ],
+        [
+          "Modafinil (up to 300mg/day)",
+          "Limited positive data and one negative RCT in clozapine weight gain. Not recommended."
+        ],
+        [
+          "Naltrexone (25-50mg/day)",
+          "Limited to two small pilot RCTs. Not recommended."
+        ],
+        [
+          "Orlistat (120mg shortly before/after each meal; max TDS)",
+          "Reliable with calorie restriction; very limited without it. In clozapine/olanzapine trials, effect seen only in men. Fatty diarrhoea & possible oral drug malabsorption if low-fat diet not followed. Good choice in clozapine weight gain (also reduces constipation)."
+        ],
+        [
+          "Reboxetine (4-8mg/day)",
+          "Attenuates olanzapine weight gain & reverses some metabolic changes; effective combined with betahistine."
+        ],
+        [
+          "Samidorphan (mu-opioid antagonist, with olanzapine)",
+          "RCTs show olanzapine + samidorphan mitigates olanzapine weight gain (FDA approved 2021 for schizophrenia & bipolar I); requires further high-quality confirmation."
+        ],
+        [
+          "Semaglutide (up to 2mg/week SC)",
+          "Weekly injectable GLP-1RA; small case series suggests efficacy in AIWG unresponsive to metformin."
+        ],
+        [
+          "Topiramate (up to 300mg/day)",
+          "Reliably reduces weight (meta-analyses suggest stronger for prevention than treatment); may have antipsychotic effects; limited by sedation, confusion, and cognitive impairment."
+        ],
+        [
+          "Zonisamide (100-600mg/day)",
+          "RCT (150mg/day) reduced weight on SGAs; RCT (up to 600mg/day) attenuated olanzapine gain. Sedation, diarrhoea, cognitive impairment. Not recommended."
+        ]
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "test": "Body weight (ideally plus BMI and waist circumference)",
+      "when": "Baseline on starting/changing antipsychotic; every 1-2 weeks for >=6 months; annually thereafter as a minimum",
+      "action_threshold": ">=5% increase above baseline after 1 month strongly predicts long-term weight gain -> initiate preventative/remedial measures promptly"
+    },
+    {
+      "test": "Vitamin B12 (when on Metformin)",
+      "when": "Periodically during long-term metformin therapy",
+      "action_threshold": "Metformin increases risk of vitamin B12 deficiency"
+    }
+  ],
+  "special_populations": {
+    "pregnancy": "",
+    "breastfeeding": "",
+    "elderly": "",
+    "children": "Metformin has positive RCT and open-label extension evidence for antipsychotic-induced weight gain in children and adolescents with autism spectrum disorder.",
+    "renal": "",
+    "hepatic": "",
+    "cardiac": "Weight gain drives major cardiovascular morbidity and mortality; address with urgency.",
+    "substance_use": ""
+  },
+  "warnings": [
+    "Women may be at greater risk of antipsychotic-induced weight gain than men.",
+    "Early weight gain >=5% within the first month strongly predicts substantial long-term weight gain — intervene early.",
+    "Fluvoxamine markedly raises clozapine plasma levels — extreme caution if co-prescribed (not recommended for weight gain).",
+    "Orlistat without a low-fat diet causes fatty diarrhoea and may cause malabsorption of orally administered psychotropic medicines.",
+    "Metformin increases the risk of vitamin B12 deficiency; topiramate and zonisamide cause sedation, confusion, and cognitive impairment."
+  ],
+  "notes": [
+    "Non-indexed agents from Table 1.32 retained in full within the table: alpha-lipoic acid, betahistine, exenatide LA, orlistat, and zonisamide.",
+    "Book pp.147-149 contain References."
+  ],
+  "verify_flags": [
+    "Table 1.32 Liraglutide row (Book p.145 | PDF p.169) states 'Other GLP-1 agonists are currently only approved for diabetes', which lags behind weight-management approval of semaglutide (listed on p.146 up to 2mg/week for AIWG)."
+  ],
+  "status": "approved"
+}
